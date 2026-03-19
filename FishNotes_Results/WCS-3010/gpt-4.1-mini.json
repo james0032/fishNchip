@@ -1,0 +1,83 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: NCSM Aquatic/Marine Field Data Sheet. Some handwritten text is partially illegible or abbreviated, such as '6.5-6.9 ft air' and notes near locality with 'ENE ctr'. Coordinates have very faint characters. Preserved form listed as 'formalin eto'. Some note abbreviations are unclear like 'fisc cden'.",
+    "page_2": "Handwritten species list with several abbreviations and some species names abbreviated or partially illegible (e.g. 'Noti. hudsonius', 'P. flavescens', 'Chann argus'). Some question marks and notes like 'obscu?'. Common and few noted. Scribbled-out line ignored."
+  },
+  "page_1": {
+    "DATE": "3 Sep 2013",
+    "TIME": "0460-1530",
+    "FIELD#": "WCS-3010",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Chesapeake Bay",
+          "RIVER SUBBASINS": "Potomac"
+        },
+        "COUNTRY": "USA",
+        "ST./PROV.": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Stafford",
+      "MAP SHEET": "6.9",
+      "LOCALITY": "Potomac Creek, lower tidal reaches, 6.5-6.9 ft air^mi ENE ctr, Fredericksburg",
+      "LAT": "38.84777 - 38.84866 N",
+      "LONG": "77.35894 - 77.34862 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "VPDGF",
+      "COLLECTORS": "W.C. Starnes, Gm Hague, MG Guttman, J. Odumhirsh",
+      "METHOD CAPTURE": "EFB",
+      "DEPTH CAPTURE": "to 2 m",
+      "PRESERVATIVE": "formalin eto"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large tidal creek",
+      "ELEV.": "",
+      "STREAM WIDTH": "3 m",
+      "MAX DEPTH": "3 m",
+      "CURRENT": "tidal",
+      "COLOR": "fisc cden",
+      "TEMP": "",
+      "SALINITY": "slight med.",
+      "TIDE": "",
+      "BOTTOM TYPE": "sand, silt",
+      "VEGETATION": "heavy hydrailsn 5 m multifoil",
+      "SHORE TYPE": "forest fields, residential"
+    },
+    "ACC.#": "12926",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "Photos 1-5 waypoint 20421"
+  },
+  "page_2": {
+    "species_list": [
+      {"species": "Anguilla", "count/notes": "common"},
+      {"species": "Door-Caped", "count/notes": "\""},
+      {"species": "C. carpio", "count/notes": "\""},
+      {"species": "Car. auratus", "count/notes": "\""},
+      {"species": "Hybog. regios", "count/notes": "few"},
+      {"species": "Notemigonus", "count/notes": "common"},
+      {"species": "Noti. hudsonius", "count/notes": "few"},
+      {"species": "E. oblongus ?", "count/notes": "2 obs'd ?"},
+      {"species": "Ann. catcus", "count/notes": "common"},
+      {"species": "D. nebulosus", "count/notes": "\""},
+      {"species": "Ict. punctatus", "count/notes": "\""},
+      {"species": "M. berglima", "count/notes": "abund."},
+      {"species": "M. american", "count/notes": "\" small"},
+      {"species": "M. saxi.", "count/notes": "few juvs"},
+      {"species": "L. macro.", "count/notes": "1"},
+      {"species": "M. salmita", "count/notes": "common"},
+      {"species": "E. olmstadsii", "count/notes": "1"},
+      {"species": "P. flavescens", "count/notes": "common"},
+      {"species": "Channa argus", "count/notes": "few"}
+    ]
+  }
+}

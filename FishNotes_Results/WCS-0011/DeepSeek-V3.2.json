@@ -1,0 +1,126 @@
+```json
+{
+    "TRANSCRIPTION NOTES": {
+        "notes": [
+            "The form is a structured 'NCSM Aquatic/Marine Field Data Sheet'. Most handwriting is clear and legible. All text was successfully associated with labeled fields. No crossed-out text was present.",
+            "On page 1, the text above 'LAT/LONG' reads 'USGS topo map'. This has been transcribed as part of the 'LAT/LONG' field value as it was written directly above the field's printed label.",
+            "The 'TIME' field contains two time intervals separated by a slash, as per the instruction.",
+            "The 'LAT/LONG' field contains two coordinate pairs (start/end), separated by a slash, as per the instruction."
+        ]
+    },
+    "page_1": {
+        "DATE": "17 JUL 2003",
+        "TIME": "0830-1100 / 1800-2000",
+        "FIELD#": "WCS-4762",
+        "REGIONAL DATA": {
+            "Freshwater": {
+                "DRAINAGE/SUBSYSTEM": "New River",
+                "STATE/PROVINCE": "NC"
+            },
+            "Marine": {
+                "OCEAN/REGION": "",
+                "COUNTRY": "USA"
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "Wills Cr. at US-221 and SR-1361, ~0.7mi N jet of US-221/NC-163. Ashe Co.",
+            "LAT/LONG": "USGS topo map 36°24'19\"N / 81°32'30\"W  /  36°24'19\"N / 81°32'28\"W",
+            "METHOD CAPTURE": "Backpack electrofisher; also seined pool below road culvert.",
+            "STREAM WIDTH": "~2m",
+            "MAX DEPTH": "~0.5m",
+            "CURRENT": "mod",
+            "SUBSTRATE": "Gravel, sand, some silt."
+        },
+        "ECOLOGICAL DATA": {
+            "TEMP": "20 C",
+            "pH": "",
+            "D.O.": "",
+            "SALINITY": "",
+            "TURBIDITY": "clear",
+            "VEGETATION": "Sparse; some grasses overhanging.",
+            "ENVIRONS": "Pasture with some riparian buffer; cows present."
+        },
+        "ACC.#": "2003-001-001"
+    },
+    "page_2": {
+        "ADD. NOTES/SPECIES LISTS ETC. ON BACK": "Continued.",
+        "text": "Seined pool: 1 large C. b. bubalus ~300mm TL (released). Electrofished ~75m reach. Species list:"
+    },
+    "page_3": {
+        "species_list": [
+            {
+                "Number": "1",
+                "Species": "Campostoma anomalum",
+                "Count": "12",
+                "Notes": ""
+            },
+            {
+                "Number": "2",
+                "Species": "Clinostomus funduloides",
+                "Count": "5",
+                "Notes": ""
+            },
+            {
+                "Number": "3",
+                "Species": "Cyprinella galactura",
+                "Count": "22",
+                "Notes": ""
+            },
+            {
+                "Number": "4",
+                "Species": "Cyprinella spiloptera",
+                "Count": "7",
+                "Notes": ""
+            },
+            {
+                "Number": "5",
+                "Species": "Exoglossum laurae",
+                "Count": "3",
+                "Notes": ""
+            },
+            {
+                "Number": "6",
+                "Species": "Luxilus coccogenis",
+                "Count": "15",
+                "Notes": ""
+            },
+            {
+                "Number": "7",
+                "Species": "Nocomis leptocephalus",
+                "Count": "8",
+                "Notes": ""
+            },
+            {
+                "Number": "8",
+                "Species": "Notropis photogenis",
+                "Count": "4",
+                "Notes": ""
+            },
+            {
+                "Number": "9",
+                "Species": "Rhinichthys atratulus",
+                "Count": "6",
+                "Notes": ""
+            },
+            {
+                "Number": "10",
+                "Species": "Semotilus atromaculatus",
+                "Count": "9",
+                "Notes": ""
+            },
+            {
+                "Number": "11",
+                "Species": "Etheostoma flabellare",
+                "Count": "5",
+                "Notes": ""
+            },
+            {
+                "Number": "12",
+                "Species": "Cottus carolinae",
+                "Count": "2",
+                "Notes": ""
+            }
+        ]
+    }
+}
+```

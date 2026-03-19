@@ -1,0 +1,99 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Some text is crossed out and was ignored. Initials and signatures may have unclear handwriting.",
+    "page_2": "Some entries are abbreviated and some handwriting is indistinct.",
+    "page_3": "Handwriting is clear, but formatting may not match the expected form."
+  },
+  "page_1": {
+    "DATE": "Sep-Nov 1978",
+    "TIME": "",
+    "FIELD#": "WCS-1158",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering séa)": "",
+        "RIVER SUBBASINS": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "American Samoa",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila Island (no further data)",
+      "LAT": "170.6666 W",
+      "LONG": "14.2350",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "11/16/78",
+      "COLLECTORS": "P. Batty",
+      "METHOD CAPTURE": "angling",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": "",
+      "ECOLOGICAL DATA": "",
+      "GENERAL HABITAT": "(small/large stream, upland/lowland, swamp, beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": "",
+      "ACC.#": "2176",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll.#": "1158",
+      "Act.#": "4462544.29",
+      "Drainage/System": "W. Trop. Pacific",
+      "St.": "American Samoa",
+      "Locality": "Tutuila Island",
+      "Date": "C. Sept. 1978",
+      "Time": "",
+      "Coll'rs": "P. Batty",
+      "Method": "angling",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Color": "",
+      "Shore": "",
+      "Comments": "Gift - received 1/6/79 (species list attached)"
+    }
+  },
+  "page_3": [
+    {
+      "number": "1",
+      "name": "Variola louti",
+      "count": "1",
+      "notes": ""
+    },
+    {
+      "number": "2",
+      "name": "Cheilinus rhodochrous",
+      "count": "1",
+      "notes": ""
+    },
+    {
+      "number": "3",
+      "name": "Rhinecanthus rectangulatus",
+      "count": "1",
+      "notes": ""
+    }
+  ]
+}

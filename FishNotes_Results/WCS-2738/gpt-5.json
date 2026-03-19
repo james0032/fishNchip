@@ -1,0 +1,98 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "HEADER": {
+      "DATE": "22 Jul 2009",
+      "TIME": "1120-1145",
+      "FIELD#": "WCS-2738"
+    },
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Añasco",
+          "RIVER SUBBASINS": ""
+        },
+        "COUNTRY": "Puerto Rico",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Mun. Los Marias",
+      "MAP SHEET": "at end of drive",
+      "LOCALITY": "Rio Ceseja inn off P.R. Rt. 397\n3.8 air mi. WSW Los Marias",
+      "LAT": "18.2381 N",
+      "LONG": "67.6455 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Same as 2720",
+      "METHOD CAPTURE": "2 bp Shocker",
+      "DEPTH CAPTURE": "to 0.5 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "NCSU Stat# 37E",
+    "other_text": "8/5/09 (written at upper right)"
+  },
+  "page_2": {
+    "species_list_title": "Vial/Tag #",
+    "species_list": [
+      {
+        "Vial/Tag #": "F41",
+        "entry": "Sycidium sp large"
+      },
+      {
+        "Vial/Tag #": "F42-50",
+        "entry": "S. punctatum? (blue male)"
+      },
+      {
+        "Vial/Tag #": "F51",
+        "entry": "S. sp. v large"
+      },
+      {
+        "Vial/Tag #": "F52",
+        "entry": "S punct.? ♂?"
+      },
+      {
+        "Vial/Tag #": "F53-58",
+        "entry": "S \"\" ♀♀ ?"
+      },
+      {
+        "Vial/Tag #": "F59-63",
+        "entry": "S. \"\" ♂ ?"
+      },
+      {
+        "Vial/Tag #": "F64-81",
+        "entry": "S., sp.?"
+      },
+      {
+        "Vial/Tag #": "G1-G9",
+        "entry": "\"\" \"\""
+      }
+    ],
+    "text": ""
+  },
+  "TRANSCRIPTION NOTES": "Form type on page 1 is the NCSM Aquatic/Marine Field Data Sheet; page 2 is a free‑form species list. Several handwritten items were difficult to read. COUNTIES appears to say \"Mun. Los Marias\" (municipality Las/Los Marías in Puerto Rico; spelling as written). BASIN likely intended \"Añasco\"; accent uncertain. LOCALITY first line is hard to decipher; transcribed as \"Rio Ceseja inn off P.R. Rt. 397\" with uncertainty about the river name and the word \"inn\" (possibly \"in\" or \"off\"). Second line reads \"3.8 air mi. WSW Los Marias.\" LAT/LONG were hard to read; transcribed as 18.2381 N and 67.6455 W but digits may not be exact. COLLECTORS appears to be \"Same as 2720\". METHOD CAPTURE looks like \"2 bp Shocker\" (interpreted as two backpack shockers), with depth capture noted as \"to 0.5 m\". ACC.# note reads \"NCSU Stat# 37E\"; the abbreviation may be \"State\" or \"Station\"—transcribed exactly as written. A non-field note \"8/5/09\" appears at upper right of page 1 and is recorded under other_text. On page 2, the genus is written variously as \"Sycidium\" and abbreviated \"S.\"; retained exactly as written though the correct spelling may be Sicydium. Ditto marks (\"\") were transcribed literally. Some sex symbols (♂, ♀) include question marks indicating uncertainty by the author; retained as written."
+}

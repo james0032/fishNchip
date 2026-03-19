@@ -1,0 +1,186 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a NCSM Aquatic/Marine Field Data Sheet; legibility was mostly clear, though some handwritten collector names were ambiguous due to overlapped text and possible initials. Some locality text required interpretation due to flowing across lines. Handwritten notes beside form fields (e.g., photos, WSD) were included as part of the relevant field. On page 2, difficult-to-read portions include some abbreviated scientific names or illegible notes due to penmanship. Some tally entries list only abundance or a note, no count; those fields are left blank. 'ref'd' and 'rat'd' (ratified) are transcribed as written. Several crossings-out were ignored per instructions.",
+  "page_1": {
+    "DATE": "25 Sept '13",
+    "TIME": "1015-1215 / 20'3",
+    "FIELD#": "WC S-3033",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Chesapeake",
+          "RIVER SUBBASINS": "Rappahannock"
+        },
+        "COUNTRY": "USA",
+        "ST/PROV.": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Richmond",
+      "MAP SHEET": "lower",
+      "LOCALITY": "Cat Point, Critical Roads, 6.5 air mi NNE Tappahannock",
+      "LAT": "38.0174 N / 38.0160",
+      "LONG": "76.8757 W / 76.8139",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Sampson, S. Herrmann, M. Blommart",
+      "METHOD CAPTURE": "EPB",
+      "DEPTH CAPTURE": "m +",
+      "PRESERVATIVE": "",
+      "ADDITIONAL": {
+        "WSD": "4-8 / ~60 (finals)",
+        "Photos": "11-18"
+      }
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large tidal creek",
+      "ELEV.": "",
+      "STREAM WIDTH": "200m",
+      "MAX DEPTH": "1-3m",
+      "CURRENT": "tidal",
+      "COLOR": "",
+      "TEMP": "66°",
+      "SALINITY": "1.0",
+      "TIDE": "",
+      "BOTTOM TYPE": "silty, sand",
+      "VEGETATION": "Hydrilla, Najas",
+      "SHORE TYPE": "forested"
+    },
+    "ACC.#": "12726",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "name": "Amia",
+        "count": "",
+        "abundance": "common",
+        "notes": ""
+      },
+      {
+        "name": "L. osseus",
+        "count": "",
+        "abundance": "few",
+        "notes": "2 rat'd"
+      },
+      {
+        "name": "Channa #1",
+        "count": "",
+        "abundance": "",
+        "notes": "502 TL 1034 gr. (clip'd), S. Herrmann"
+      },
+      {
+        "name": "D. ceped.",
+        "count": "",
+        "abundance": "2 n/r",
+        "notes": "common"
+      },
+      {
+        "name": "Alosa",
+        "count": "",
+        "abundance": "",
+        "notes": "1 ref'd"
+      },
+      {
+        "name": "Orguille",
+        "count": "",
+        "abundance": "abund. n/r",
+        "notes": ""
+      },
+      {
+        "name": "Not f. hudsonius",
+        "count": "",
+        "abundance": "common",
+        "notes": ""
+      },
+      {
+        "name": "Hybog, regius?",
+        "count": "",
+        "abundance": "few",
+        "notes": ""
+      },
+      {
+        "name": "E. oblongus",
+        "count": "",
+        "abundance": "common",
+        "notes": ""
+      },
+      {
+        "name": "A. nebulosus",
+        "count": "",
+        "abundance": "few",
+        "notes": "2 rat'd"
+      },
+      {
+        "name": "Esox americanus",
+        "count": "",
+        "abundance": "2",
+        "notes": "1 rat'd"
+      },
+      {
+        "name": "E. niger",
+        "count": "",
+        "abundance": "",
+        "notes": "1 large n/r"
+      },
+      {
+        "name": "M. americana",
+        "count": "",
+        "abundance": "common, abund.",
+        "notes": ""
+      },
+      {
+        "name": "L. auritus",
+        "count": "",
+        "abundance": "few",
+        "notes": ""
+      },
+      {
+        "name": "L. gibbosus",
+        "count": "",
+        "abundance": "",
+        "notes": ""
+      },
+      {
+        "name": "L. macro",
+        "count": "",
+        "abundance": "common",
+        "notes": ""
+      },
+      {
+        "name": "M. salmoides",
+        "count": "",
+        "abundance": "few",
+        "notes": ""
+      },
+      {
+        "name": "P. anoscans",
+        "count": "",
+        "abundance": "abund.",
+        "notes": ""
+      },
+      {
+        "name": "E. olmstedi",
+        "count": "",
+        "abundance": "common",
+        "notes": ""
+      },
+      {
+        "name": "Keystoneus xanthamus",
+        "count": "",
+        "abundance": "2",
+        "notes": "1 rat'd"
+      }
+    ],
+    "text": "Note: 'Not yokeum's band'"
+  }
+}

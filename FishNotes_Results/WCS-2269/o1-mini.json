@@ -1,0 +1,63 @@
+{
+  "TRANSCRIPTION NOTES": "Form type identified as NCSM Aquatic/Marine Field Data Sheet on page 1 and free‐form field notes on page 2. Uncertain readings: Principal Drainage '0161-190'; RIVER SUBBASINS text 'Ohio/Ams' and 'Red' may be mis‐interpreted; COUNTIES line overlaps MAP SHEET line, split as 'Robertson and small mts.' and 'air'; LOCALITY place name 'Greensbrier' and trailing caret ambiguous; COLLECTORS names read as 'WC Starnes, NS Robins' but may be incorrect; PRESERVATIVE two separate words 'formal ethanol'; Page 2 first line 'Copostomus - Can Cr.' uncertain spelling; species list uses repeated quotation marks to indicate same locality, transcribed literally.",
+  "page_1": {
+    "FORM TYPE": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "13 Apr 2001",
+    "TIME": "1130-1215",
+    "FIELD#": "WCS-2269 = MER-2001-13",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "0161-190",
+        "BASIN (entering sea)": "Miss-",
+        "RIVER SUBBASINS": "Ohio/Ams\nRed",
+        "COUNTRY": "USA",
+        "ST./PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Robertson and small mts.",
+      "MAP SHEET": "air",
+      "LOCALITY": "Coan Cr at Hackney Rd, 1.1 mi SW Greensbrier ^",
+      "GPS": {
+        "LAT": "36.4208 N",
+        "LONG": "86.8214 W",
+        "OTHER COORDS": ""
+      },
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "TexEA 1189",
+      "COLLECTORS": "WC Starnes, NS Robins",
+      "METHOD CAPTURE": "6' seine",
+      "DEPTH CAPTURE": "0.3 m",
+      "PRESERVATIVE": "formal ethanol"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland stream & tiny trib",
+      "ELEV.": "274",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "7410",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_2": {
+    "FORM TYPE": "Free-form notes",
+    "text": "Copostomus - Can Cr.\nPhoxinus from small trib only\nRhinichthys \"\" \" \" \"\nSemotilus \" in \" \" \"\nNoturus exilis Can C.\nFundulus \" \" \" \"\nE. squamosus from Can C. & trib"
+  }
+}

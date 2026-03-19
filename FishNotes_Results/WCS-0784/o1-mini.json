@@ -1,0 +1,98 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1: The 'RIVER SUBBASINS' handwritten entry is read as 'Colorado' but is somewhat ambiguous.",
+    "Page 2: The Etheostoma species name is transcribed as 'Etheostoma micatell', reflecting the handwritten text which is difficult to read.",
+    "Page 2: Printed field labels on the W.C. Starnes card were partially obscured; headings for water temperature, current, width, depth, substrate, vegetation, and shore type are inferred but no values were entered.",
+    "Page 2: The 'System/Drainage Co., Sta.' field is reconstructed from context; handwritten reads 'Kerr Co.; Tex. Sta#'."
+  ],
+  "page_1": {
+    "FORM TYPE": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "2 July 1977",
+    "TIME": "1600",
+    "FIELD#": "UC5-0784",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Amer. 0113-007",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "San Antonio Bay",
+          "RIVER SUBBASINS": "Colorado"
+        },
+        "COUNTRY": "USA",
+        "ST./PROV.": "TX"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Kerr",
+      "MAP SHEET": "",
+      "LOCALITY": "Bumble Bee Creek at TX 39 ca. 5 mi W Ingram",
+      "LAT": "30.6704",
+      "LONG": "-98.3015",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "TX P&W",
+      "COLLECTORS": "WC Starnes & LB Starnes",
+      "METHOD CAPTURE": "Seine",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_2": {
+    "FORM TYPE": "W.C. Starnes Collections Card",
+    "System/Drainage Co., Sta.": "Kerr Co.; Tex. Sta#",
+    "Locality, River": "Bumble Bee Creek; TX Hwys 39 ca. 5 mi W Ingram",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Vegetation": "",
+    "Shore Type": "",
+    "Date": "2/7/78",
+    "Coll'n No.": "680",
+    "Time": "0930",
+    "Method": "Seine",
+    "Species List": [
+      {
+        "No.": "2",
+        "Species": "Campostoma anomalum",
+        "Cat#": ""
+      },
+      {
+        "No.": "3",
+        "Species": "Etheostoma micatell",
+        "Cat#": ""
+      }
+    ],
+    "Herp": [
+      {
+        "No.": "1",
+        "Species": "Bufo punctatus"
+      }
+    ]
+  }
+}

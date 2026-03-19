@@ -1,0 +1,79 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "3 Apr 1989",
+    "TIME": "",
+    "FIELD#": "WCS-0005",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am",
+        "PRINCIPAL DRAINAGE": "Miss. (handwritten abbreviation)",
+        "BASIN (entering sea)": "",
+        "RIVER-SUBBASINS": "Ohio/Tenn; Little Tenn",
+        "COUNTRY": "USA",
+        "ST/PROV": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Monroe",
+      "MAP SHEET": "C",
+      "LOCALITY": "Citico C. con.; 1 mi. above mouth / w/ Little Tennessee R.; ca 16 mi E Madisonville",
+      "LAT": "35.5873 N",
+      "LONG": "84.046 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, D.A. Etnier, R. Stiles",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large upland creek",
+      "ELEV.": "",
+      "STREAM WIDTH": "20-30",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "gravel etc.",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "* This area now impounded; L. appendix - 2 (from spawning chubs)"
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll#": "0005",
+    "Drainage/System": "Tenn. / L. Tenn.",
+    "ST": "Tn",
+    "Co": "Monroe",
+    "Locality": "Citico Cr. con., 1 mi. above mouth",
+    "Date": "3 Apr 1989",
+    "Time": "",
+    "Coll'rs": "W.C. Starnes, D. A. Etnier, R. Stiles",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "lampreys spawning & L. appendix",
+    "species_list_note": "(species list attached) 2"
+  },
+  "TRANSCRIPTION NOTES": "Overall legibility fair; many abbreviated or overlapped handwritten entries. Page 1 is an NCSM Aquatic/Marine Field Data Sheet; page 2 is a W.C. Starnes Collections card. Uncertainties: the handwritten abbreviation for PRINCIPAL DRAINAGE on page 1 appears to be 'Miss.' but the exact letters are unclear; BASIN (entering sea) on page 1 seems blank or illegible. RIVER-SUBBASINS includes two parts 'Ohio/Tenn' and 'Little Tenn' written on successive lines; combined here. Locality second line: the direction before Madisonville looks like 'E' (east) but could be ambiguous. The note near the bottom of page 1 reads 'L. appendix - 2 (from spawning chubs)'; the species name and parenthetical were difficult to decipher but likely refer to American brook lamprey; transcribed exactly as read with uncertainty. A marginal note near LOCATE DATA area ('Info original 9/1/10') was present but not tied to a specific field and is recorded here. Coordinates transcribed as given with N/W suffixes. No method of capture, temperature, current, depth, vegetation, or permit information is provided on either page."
+}

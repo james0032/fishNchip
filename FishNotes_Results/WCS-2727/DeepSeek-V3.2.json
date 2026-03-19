@@ -1,0 +1,113 @@
+```json
+{
+    "TRANSCRIPTION NOTES": "Form identified as 'NCSM Aquatic/Marine Field Data Sheet' on front and back. All handwriting is legible and clear. The form was filled out consistently, with all information neatly placed in the appropriate fields. No text was crossed out. The back page ('Add. Notes/Species Lists Etc.') contains a detailed species list.",
+    "page_1": {
+        "DATE": "11 SEP 2001",
+        "TIME": "1400-1615",
+        "FIELD #": "WCS-1202",
+        "REGIONAL DATA": {
+            "Freshwater": {
+                "DRAINAGE": "SANTEE",
+                "SUB DRAINAGE": "BROAD RIVER",
+                "SYSTEM": "",
+                "TRIBUTARY": ""
+            },
+            "Marine": {
+                "OCEAN": "",
+                "REGION": "",
+                "PROVINCE": "",
+                "MAJOR CONST": ""
+            }
+        },
+        "LOCALE DATA / COLLECTING INFORMATION": {
+            "LOCALITY": "BROAD RIVER, 1.0 mile NE of U.S. HWY 25 crossing, Broad River, SC",
+            "LAT/LONG": "34.75853 / 34.75766",
+            "METHOD CAPTURE": "Seine, 20 ft. Also electrofishing.",
+            "OTHER": ""
+        },
+        "ECOLOGICAL DATA": {
+            "STREAM WIDTH": "15-20 m",
+            "MAX DEPTH": "1.5 m",
+            "CURRENT": "Mod",
+            "TEMPERATURE": "23°C",
+            "SALINITY": "",
+            "O2": "",
+            "PH": "",
+            "COLLECTIONS": "Series of collections made along bank of stream.",
+            "SUBSTRATE": "sandy, gravel, some rock",
+            "VEGETATION": "grassy, some trees",
+            "ENVIRONMENT": "",
+            "WEATHER": "",
+            "REMARKS": "Nice riffles & some pools. water is slightly stained."
+        },
+        "ACC. #": ""
+    },
+    "page_2": {
+        "ADD. NOTES / SPECIES LISTS ETC.": {
+            "text": "Collection series: WCS-1202; 11 September 2001",
+            "species_list": [
+                {
+                    "number": "1",
+                    "name": "Semotilus atromaculatus",
+                    "count": "2",
+                    "notes": "Juv, adult"
+                },
+                {
+                    "number": "2",
+                    "name": "Clinostomus funduloides",
+                    "count": "5",
+                    "notes": "Juv, adult"
+                },
+                {
+                    "number": "3",
+                    "name": "Nocomis leptocephalus",
+                    "count": "6",
+                    "notes": "Adults, 2 Juv"
+                },
+                {
+                    "number": "4",
+                    "name": "Cyprinella galactura",
+                    "count": "4",
+                    "notes": ""
+                },
+                {
+                    "number": "5",
+                    "name": "Luxilus chrysocephalus",
+                    "count": "4",
+                    "notes": ""
+                },
+                {
+                    "number": "6",
+                    "name": "Pimephales notatus",
+                    "count": "4",
+                    "notes": ""
+                },
+                {
+                    "number": "7",
+                    "name": "Etheostoma inscriptum",
+                    "count": "15+",
+                    "notes": "juv, adults"
+                },
+                {
+                    "number": "8",
+                    "name": "Etheostoma rupestre",
+                    "count": "1",
+                    "notes": "juv"
+                },
+                {
+                    "number": "9",
+                    "name": "Percina nigrofasciata",
+                    "count": "2",
+                    "notes": "juv, adult"
+                },
+                {
+                    "number": "10",
+                    "name": "Lepomis cyanellus",
+                    "count": "4",
+                    "notes": "juv, adult"
+                }
+            ]
+        }
+    }
+}
+```

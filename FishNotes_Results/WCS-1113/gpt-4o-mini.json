@@ -1,0 +1,74 @@
+{
+  "TRANSCRIPTION NOTES": "Some handwriting was difficult to read, especially in abbreviations and cursive sections. Minor smearing and crossed-out text ignored. Form types identified as NCSM Aquatic/Marine Field Data Sheet and W.C. Starnes Collections card.",
+  "page_1": {
+    "DATE": "4 Aug 1979",
+    "TIME": "0900-1200",
+    "FIELD#": "WCS-1113",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Atlantic",
+        "OCEAN SUBBASIN": "Gulf of Maine",
+        "COUNTRY (if coastal collection)": "USA",
+        "ST./PROV.": "ME"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Hancock",
+      "MAP SHEET": "",
+      "LOCALITY": "Gulf of Maine, 3 mi. E. Seal Harbor",
+      "LAT": "44.2870 N",
+      "LONG": "68.0960 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "N/A",
+      "COLLECTORS": "W.C. & L.B. Starnes, C.C. Swift, G.H. Burgess",
+      "METHOD CAPTURE": "seine",
+      "DEPTH CAPTURE": "20 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small/large stream, upland/lowland, swamp, beach, etc.)",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": "",
+      "ACC.#": "2176",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  },
+  "page_2": {
+    "Coll.#": "1113",
+    "Drainage/System": "W. N. Atlantic, St. Me. Co. Hancock",
+    "Locality": "Gulf of Maine - 3 mi. E. Seal Harbor",
+    "Date": "4 Aug 1979",
+    "Time": "0900-1200",
+    "Coll'rs": "W.C. & L.B. Starnes, C.C. Swift, G. H. Burgess",
+    "Method": "seine",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "13'",
+    "Substrate": "rocky?",
+    "Veget.": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "Cal dfish (species list attached)"
+  }
+}

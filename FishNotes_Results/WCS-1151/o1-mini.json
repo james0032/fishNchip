@@ -1,0 +1,90 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1 identified as 'NCSM Aquatic/Marine Field Data Sheet'.",
+    "Uncertainty in reading the RIVER SUBBASINS field on page 1; transcribed as 'Ohio/Tenn./Clinch'.",
+    "The circled '001-149' on page 1 could not be associated with a specific field and was omitted.",
+    "Time field on page 1 was left blank on the original form.",
+    "Page 2 identified as 'W.C. Starnes Collections card'.",
+    "On page 2 the 'H2O Temp' field was left blank; 'Current' is transcribed exactly as 'ft. slpg.'.",
+    "Vegetation on page 2 reads 'fustics', exact spelling preserved though uncertain.",
+    "Comments on page 2 include several hard-to-read words; transcribed exactly including '(species list attached)'.",
+    "Page 3 contains only a handwritten note 'Pt 628'; treated as free-form text."
+  ],
+  "page_1": {
+    "DATE": "20 Oct 1979",
+    "TIME": "",
+    "FIELD#": "WCS-1151",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Miss.",
+          "RIVER SUBBASINS": "Ohio/Tenn./Clinch"
+        },
+        "COUNTRY": "USA",
+        "ST/PROV.": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Scott",
+      "MAP SHEET": "",
+      "LOCALITY": "Copper Cr. by Rt 627 3.0 rd mi E Rt 665 jct; 2.3 air mi NNW Gate City 36.693 N 89.582 W",
+      "LAT": "",
+      "LONG": "",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. & L.B. Starnes, A.E. Bogan",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_2": {
+    "Coll.#": "1151",
+    "Drainage/System": "Tenn R./ Clinch",
+    "St.": "",
+    "Co": "Scott",
+    "Locality": "Copper Cr. - by Rt 627 3.0 rd mi above (E) of Rt 665 jct @3.5 air mi NNW Gate City",
+    "Date": "20 Oct 1979",
+    "Time": "1900-2100",
+    "Coll'rs": "W.C.S., A. Bgan",
+    "Method": "12' seine",
+    "H2O Temp": "",
+    "Current": "ft. slpg.",
+    "Width": "30'",
+    "Depth": "1-3'",
+    "Substrate": "gravel, sand, rubble",
+    "Veget.": "fustics",
+    "Color": "clear",
+    "Shore": "blk oak, decd wood",
+    "Comments": "Noturus flavipinnis & 2 - large rosette indistinct - debris stream rubble over sand & grant w/ gartle root (species list attached)"
+  },
+  "page_3": {
+    "text": "Pt 628"
+  }
+}

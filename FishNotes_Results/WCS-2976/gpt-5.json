@@ -1,0 +1,174 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "13 Nov 2011",
+    "TIME": "1310-1450",
+    "FIELD#": "WCS-2978",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Miss./ Ohi/Tenn",
+        "RIVER SUBBASINS": "Clinch",
+        "COUNTRY": "USA.",
+        "ST./PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Hancock",
+      "MAP SHEET": "4",
+      "LOCALITY": "Clinch R. at Frost Ford by Tinnie Roberts Rd (RM 0.4 m above Panthera.) 3.6 air mi E of Sneedville",
+      "LAT": "36.3802 N",
+      "LONG": "83.1509 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "TWRA",
+      "COLLECTORS": "Sw 2967",
+      "METHOD CAPTURE": "bp elec / 12' seine",
+      "DEPTH CAPTURE": "to 1m+",
+      "PRESERVATIVE": "Form. eth."
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "med. Ridge valley river",
+      "ELEV.": "",
+      "STREAM WIDTH": "50 mt",
+      "MAX DEPTH": "2 m+",
+      "CURRENT": "fast/mod.",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "gravel, sand, ledge rock/cbls",
+      "VEGETATION": "Podost.",
+      "SHORE TYPE": "fields & riparian trees etc."
+    },
+    "ACC.#": "12646",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "* Frost Ford is a local name, not find on most maps"
+  },
+  "page_2": {
+    "type": "species_list",
+    "handwritten_notes": "Reps of all kept. 2 - clipped (placed w/ WCS-2978 to keep separate).",
+    "species_list": [
+      {
+        "species": "Icthyomyzon sp.",
+        "abundance/notes": "2 - clipped"
+      },
+      {
+        "species": "Campostoma",
+        "abundance/notes": "abund."
+      },
+      {
+        "species": "Hy. orthops",
+        "abundance/notes": "\""
+      },
+      {
+        "species": "Cyp. galactura",
+        "abundance/notes": "few"
+      },
+      {
+        "species": "Lux. chrysoceph.",
+        "abundance/notes": "comm."
+      },
+      {
+        "species": "Noc. micropogon",
+        "abundance/notes": "\""
+      },
+      {
+        "species": "Not. sp. (Sartin)",
+        "abundance/notes": "\""
+      },
+      {
+        "species": "N. telescopus",
+        "abundance/notes": "abund."
+      },
+      {
+        "species": "N. leuciodus",
+        "abundance/notes": "abund."
+      },
+      {
+        "species": "Pim. notatus",
+        "abundance/notes": "1"
+      },
+      {
+        "species": "Mox. duq.",
+        "abundance/notes": "\""
+      },
+      {
+        "species": "Not. eleutherus",
+        "abundance/notes": "1"
+      },
+      {
+        "species": "Fund. catenatus",
+        "abundance/notes": "comm."
+      },
+      {
+        "species": "Cottus carolinae",
+        "abundance/notes": ""
+      },
+      {
+        "species": "Lepo. auritus",
+        "abundance/notes": "few"
+      },
+      {
+        "species": "Amb. rupestris",
+        "abundance/notes": "\""
+      },
+      {
+        "species": "Mic. dolomieu",
+        "abundance/notes": "few"
+      },
+      {
+        "species": "L. megalotis",
+        "abundance/notes": "abund."
+      },
+      {
+        "species": "E. camurum",
+        "abundance/notes": "few"
+      },
+      {
+        "species": "E. caerulea",
+        "abundance/notes": ""
+      },
+      {
+        "species": "E. rennmoii",
+        "abundance/notes": "few"
+      },
+      {
+        "species": "E. ruf.",
+        "abundance/notes": "abund."
+      },
+      {
+        "species": "E. denoncanti",
+        "abundance/notes": "comm."
+      },
+      {
+        "species": "E. maclea",
+        "abundance/notes": "few"
+      },
+      {
+        "species": "P. evides",
+        "abundance/notes": "abund."
+      },
+      {
+        "species": "E. tennesseensis",
+        "abundance/notes": "comm."
+      },
+      {
+        "species": "E. vulneratum",
+        "abundance/notes": "2"
+      },
+      {
+        "species": "E. zonale",
+        "abundance/notes": "comm."
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": "Form type on page 1 identified as 'NCSM Aquatic/Marine Field Data Sheet'; page 2 is a free-form handwritten species list. Several items were difficult to read due to handwriting. Uncertain or approximate readings include: FIELD# appears as WCS-2978 with earlier number scribbled out; 'Collectors' reads 'Sw 2967' (likely initials; unclear). METHOD CAPTURE written as 'bp elec / 12' seine'—the 'bp elec' portion is presumed to mean backpack electrofisher but only 'bp elec' was legible. LOCALITY contains unclear words: the phrase 'by Tinnie Roberts Rd (RM 0.4 m above Panthera.)' had uncertain spellings ('Tinnie', 'Panthera'); parentheses text was faint. A small word 'Google' appears near the latitude/longitude lines; not tied to a field. ECOLOGICAL DATA 'BOTTOM TYPE' reads 'gravel, sand, ledge rock/cbls' where 'cbls' was an abbreviation resembling 'cobble'. Page 2 species list entries are transcribed as written, retaining abbreviations and ditto marks (\" meaning same abundance as above). Several names are uncertain due to legibility (e.g., 'Hy. orthops', 'Not. sp. (Sartin)', 'Mox. duq.', 'E. rennmoii', 'E. denoncanti', 'E. maclea'); spellings follow the handwritten forms exactly. Where only numbers were present (e.g., '1', '2'), they are recorded in the 'abundance/notes' field."
+}

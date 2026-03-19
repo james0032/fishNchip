@@ -1,0 +1,52 @@
+{
+  "TRANSCRIPTION NOTES": "The first page is a species list card; the second page is a W.C. Starnes Collections card. The species names and counts are consistent, but some text was not perfectly legible due to the handwritten nature of the documents.",
+  "page_1": {
+    "General Information": {
+      "Location": "Hat Creek ¼ mi above Cal 299 @ 10 mi W Fall River Mills, Shasta Co., Cal.",
+      "Date": "17 June 1981",
+      "Collectors": "W & L Starnes"
+    },
+    "Species List": [
+      {
+        "Number": "01",
+        "Name": "Lampetra lethophaga ?",
+        "Count": "5",
+        "Notes": "(ammocoetes)"
+      },
+      {
+        "Number": "02",
+        "Name": "Catostomus occidentalis",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "Number": "03",
+        "Name": "Cottus klamathensis",
+        "Count": "26",
+        "Notes": "(19 juv)"
+      }
+    ],
+    "Det": "WCS 12/81"
+  },
+  "page_2": {
+    "Collection Information": {
+      "Continent": "N. Am",
+      "Country": "USA",
+      "State": "Cal.",
+      "County": "Shasta",
+      "Locality": "Hat Cr. ¼ mi above Cal. 299",
+      "Date": "17 June 1981",
+      "Collectors": "W & L S.",
+      "Method": "12' seines",
+      "H2O Temp": "-62°",
+      "Current": "fast",
+      "Width": "40-80",
+      "Depth": "2-5",
+      "Color": "clear",
+      "Substrate": "gravel-sand, boulder",
+      "Vegetation": "varied submergent",
+      "Environs": "field, bluff, and riparian vegt.",
+      "Comments": "Cottus from vegt."
+    }
+  }
+}

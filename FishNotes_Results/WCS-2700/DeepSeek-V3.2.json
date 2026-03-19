@@ -1,0 +1,90 @@
+```json
+{
+    "TRANSCRIPTION NOTES": {
+        "page_1": "Form identified as 'NCSM Aquatic/Marine Field Data Sheet'. All handwritten text is clear and legible and was associated with fields. The 'DATE' field uses a non-standard format (YYYY-MM-DD) instead of DD MMM YYYY. 'TIME' is a single interval. The 'FIELD#' format matches expected WCS-NNNN. All entries are straightforward.",
+        "page_2": "Form identified as a 'Species list card' from a W.C. Starnes Collection. Handwritten entries are clear and legible. The card is structured as a numbered list with 'No.', 'Species Name', 'Count', and 'Notes' columns. All entries transcribed into an array of objects."
+    },
+    "page_1": {
+        "DATE": "2011-10-12",
+        "TIME": "1030-1530",
+        "FIELD#": "WCS-1443",
+        "REGIONAL DATA": {
+            "FRESH WATER": {
+                "CONT": "North America",
+                "CNTR": "USA",
+                "DRAINAGE/ SYSTEM": "Catawba R.",
+                "SUBSYST.": "Little Sugar Cr.",
+                "ST": "NC",
+                "CO": "Gaston"
+            },
+            "MARINE": {
+                "OCEAN-REGION": "",
+                "CONST": ""
+            }
+        },
+        "LOCALE DATA / COLLECTING INFORMATION": {
+            "LOCALITY": "Little Sugar Creek, just downstream of confluence with unnamed tributary 300 m upstream of Old NC 18 bridge crossing; about 1 km SE of Dallas",
+            "LAT/LONG": "35.32500 / -81.16694",
+            "METHOD CAPTURE": "seine",
+            "STREAM WIDTH / MAX DEPTH": "5 m / 0.8 m",
+            "CURRENT": "slow",
+            "SALINITY": ""
+        },
+        "ECOLOGICAL DATA": {
+            "BOTTOM": "gravel, silt",
+            "AQUATIC VEG": "none",
+            "ALGAE": "filamentous",
+            "SUBMERGED OBJECTS": "",
+            "COMMENTS": "water temp. = 19.5 deg C;  conductivity = 1000 uS"
+        },
+        "ACC.#": "",
+        "ADD. NOTES / SPECIES LISTS ETC. on back": ""
+    },
+    "page_2": {
+        "species_list": [
+            {
+                "No.": "1",
+                "Species Name": "Etheostoma olmstedi",
+                "Count": "2",
+                "Notes": "1 adult, 1 young"
+            },
+            {
+                "No.": "2",
+                "Species Name": "Semotilus atromaculatus",
+                "Count": "3",
+                "Notes": ""
+            },
+            {
+                "No.": "3",
+                "Species Name": "Etheostoma scotti",
+                "Count": "1",
+                "Notes": ""
+            },
+            {
+                "No.": "4",
+                "Species Name": "Campostoma oligolepis",
+                "Count": "2",
+                "Notes": ""
+            },
+            {
+                "No.": "5",
+                "Species Name": "Luxilus chrysocephalus",
+                "Count": "1",
+                "Notes": ""
+            },
+            {
+                "No.": "6",
+                "Species Name": "Percina nigrofasciata",
+                "Count": "2",
+                "Notes": ""
+            },
+            {
+                "No.": "7",
+                "Species Name": "Noturus insignis",
+                "Count": "1",
+                "Notes": "preserved"
+            }
+        ]
+    }
+}
+```

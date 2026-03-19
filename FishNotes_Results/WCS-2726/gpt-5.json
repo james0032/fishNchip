@@ -1,0 +1,106 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "17 July 2009",
+    "TIME": "1300 - 1330",
+    "FIELD#": "WCS-2726",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "Rio Canas ?",
+        "BASIN (entering sea)": "Matilde",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Municipios Ponce",
+      "MAP SHEET": "(Carta la Poncena)",
+      "LOCALITY": "Rio Canas at PR 123 on NW side of Ponce; ~0.5 mi S int. w/ Av. Ponce de Leon",
+      "LAT": "18.0247 N",
+      "LONG": "66.6409 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Same as 2720",
+      "METHOD CAPTURE": "2 bp",
+      "DEPTH CAPTURE": "to 1 m",
+      "PRESERVATIVE": "EtOH"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland run",
+      "ELEV.": "15-20",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "0.5 m",
+      "CURRENT": "mod",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "cobble, gravel, sand, veg't",
+      "VEGETATION": "stream edge",
+      "SHORE TYPE": "riparian"
+    },
+    "ACC.#": "12344",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "GERS vessel stn # 28D. Site appears very limited."
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "name": "Aguavina",
+        "count": "",
+        "notes": "common"
+      },
+      {
+        "name": "Awaous",
+        "count": "",
+        "notes": "few"
+      },
+      {
+        "name": "Gob- (illeg.)",
+        "count": "",
+        "notes": "few"
+      },
+      {
+        "name": "Sicydin",
+        "count": "",
+        "notes": "common"
+      },
+      {
+        "name": "Electris sp.",
+        "count": "1",
+        "notes": ""
+      }
+    ],
+    "text": "Vial/tag #5\nC 29-68 - Sicydin\n\nPhoto\nAgonostoma\n\" \"\n\" \"\nElectris\n78/94 58/73 3/84 115/139"
+  },
+  "TRANSCRIPTION NOTES": [
+    "Form type identified as NCSM Aquatic/Marine Field Data Sheet (page 1) and handwritten notes/species list (page 2).",
+    "FIELD# likely WCS-2726; the number 2726 also appears at top right. Earlier digits were crossed out; retained the readable value.",
+    "Freshwater ‘PRINCIPAL DRAINAGE’ read as 'Rio Canas ?' with a question mark in the original.",
+    "‘BASIN (entering sea)’ read as 'Matilde' but handwriting could also be interpreted slightly differently.",
+    "MAP SHEET note '(Carta la Poncena)' is uncertain due to handwriting and possible accent marks.",
+    "LOCALITY had an additional note '~0.5 mi S int. w/ Av. Ponce de Leon' written above the section; included in the LOCALITY field.",
+    "Coordinates read as 18.0247 N, 66.6409 W; small superscripts 'gps' noted near them but omitted as non-field text.",
+    "‘METHOD CAPTURE’ interpreted as '2 bp' (likely two backpack electrofishers) but letters are not perfectly clear.",
+    "‘PRESERVATIVE’ appears to show 'EtOH'; a preceding word ('form') was lightly written and likely crossed; omitted per instruction.",
+    "‘GENERAL HABITAT’ read as 'Small upland run' but the final word is not perfectly legible.",
+    "‘CURRENT’ abbreviated as 'mod'.",
+    "‘BOTTOM TYPE’ includes multiple items separated by commas; last item appears to be 'veg't'.",
+    "‘VEGETATION’ read as 'stream edge' though could be 'floodplain edge'; handwriting ambiguous.",
+    "Additional notes line 'GERS vessel stn # 28D'—first word uncertain ('GERS' may be an acronym).",
+    "Page 2 species names are handwritten common/latin names with varying legibility. Third taxon is unclear; transcribed as 'Gob- (illeg.)' with notes 'few'.",
+    "‘Sicydin’ likely refers to Sicydium; transcribed as written.",
+    "‘Electris’ likely Eleotris; transcribed as written.",
+    "Photo numbers on page 2 are listed as 78/94, 58/73, 3/84, 115/139; first two digits of the first number could be 78 (not 28). Some numbers may be ranges; preserved as written."
+  ]
+}

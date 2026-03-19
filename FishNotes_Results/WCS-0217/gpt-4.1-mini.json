@@ -1,0 +1,38 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "W.C. Starnes Collections card",
+      "uncertain_fields": [
+        "The drainage/system name has a handwritten 'Pee Dee' above the printed label.",
+        "Under 'ST' handwritten 'NC' is present.",
+        "Under 'Co' handwritten 'Union' is present.",
+        "Locality handwritten text is slightly unclear but seems to read 'Goose G.  1587' with some uncertainty on 'G.' and '1587'.",
+        "Coll'rs handwritten as 'B. Mundeuhn' or 'B. Mundeuhk' - unclear on final letter(s).",
+        "Comments handwritten date is 'Aug 8 - 1993' in pencil/light ink."
+      ],
+      "legibility": "Most of the typed text is clear. Handwritten notes are legible but slightly faint in some areas.",
+      "general": "No strongly ambiguous or overwritten fields except minor ambiguity in collector's name and locality."
+    }
+  },
+  "page_1": {
+    "Coll.#": "217",
+    "Drainage/System": "Pee Dee",
+    "ST": "NC",
+    "Co": "Union",
+    "Locality": "Goose G. 1587",
+    "Date": "9/1/61",
+    "Time": "",
+    "Coll'rs": "B. Mundeuhn",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "Aug 8 - 1993",
+    "species list attached": ""
+  }
+}

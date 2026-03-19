@@ -1,0 +1,83 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "11 Apr 1969",
+    "TIME": "",
+    "FIELD#": "WCS-0008",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Miss.",
+        "RIVER SUBBASINS": "Ohio / Tenn / Hiwassee",
+        "COUNTRY": "USA",
+        "ST/PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Polk",
+      "MAP SHEET": "",
+      "LOCALITY": "Hiwassee R. below Appalachia Powerhouse; ca. 10.8 mi SE Etowah",
+      "LAT": "35.1835 N",
+      "LONG": "84.4937 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, D.A. S[illeg.], W. Seawell, P. Wilkins (TWRA)",
+      "METHOD CAPTURE": "rotenone",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "med. upland river",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. STARNES COLLECTIONS card",
+    "Coll#": "0008",
+    "Drainage/System": "Tenn/Hiwassee  ST TN  Co Polk",
+    "Locality": "Hiwassee R. below Appalachia powerhouse",
+    "Date": "11 Apr 1969",
+    "Time": "",
+    "Coll'rs": "W.C.S., D.A. S[illeg.], W. Seawell, P. Wilkins (TWRA)",
+    "Method": "rotenone",
+    "H2O Temp.": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "Several spp. (species list attached)"
+  },
+  "TRANSCRIPTION NOTES": [
+    "Page 1 is an NCSM Aquatic/Marine Field Data Sheet; page 2 is a W.C. Starnes Collections card.",
+    "Collector name after 'W.C. Starnes' is partially illegible on both pages; transcribed as 'D.A. S[illeg.]'.",
+    "COUNTIES field appears to have a scratched-out word before 'Polk'; only 'Polk' was transcribed.",
+    "There are stray notations near the coordinates/left margin on page 1 ('L1' and '0101-143'); they could not be confidently tied to a specific field and were not entered.",
+    "Coordinates read as 35.1835 N and 84.4937 W; decimal places were interpreted from handwriting.",
+    "Agency acronym '(TWRA)' appears with the final collector; assumed to be part of the collectors field.",
+    "No species list pages were included in the provided images; page 2 mentions that a species list is attached."
+  ]
+}

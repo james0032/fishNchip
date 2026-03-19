@@ -1,0 +1,138 @@
+```json
+{
+    "TRANSCRIPTION NOTES": {
+        "page_1": "Form identified as 'NCSM Aquatic/Marine Field Data Sheet'. Some text written in light pencil, some ink smudging. The text under 'ECOLOGICAL DATA' is cramped and written around printed labels; transcription attempts to associate written text with nearest label. 'Field#' is unclear but appears to be 'WCS-1064'. Time interval unclear if '0830 - 1130' or '0830-1:30'. The word following 'mud' in substrate description may be 'and' or 'silt'.",
+        "page_2": "Form identified as 'W.C. Starnes Collections card'. Card is a structured summary. 'Coll. Act.#' is likely '1989-6-10' but first digit is smudged. 'ST' and 'Co' fields are empty. 'Date' and 'Time' appear to combine information. 'H2O Temp' written as 'C' is assumed to be degrees Celsius. 'Environs' text is written very small. Overall legibility is good.",
+        "page_3": "Free-form handwritten notes page. Legibility is fair to poor due to small, hurried handwriting and faded ink. Several words and phrases are uncertain. Transcription captures legible words; unreadable segments are marked as [?]. The line 'S. m. atromaculatus' may be a species abbreviation.",
+        "page_4": "Species list card, likely continuation of field survey. Structured as a numbered list. Legibility is good. For species names, abbreviations are transcribed as written (e.g., 'N. s. b. atherinoides'). All entries appear to be associated with the same field number from page 1."
+    },
+    "page_1": {
+        "HEADER": {
+            "text": "NCSM Aquatic / Marine Field Data Sheet"
+        },
+        "DATE": "21 JUL 1989",
+        "TIME": "0830 - 1130",
+        "FIELD#": "WCS-1064",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "COUNTY": "Wake",
+                "DRAINAGE": "Neuse",
+                "SYSTEM": "Walnut",
+                "SUBSYSTEM": ""
+            },
+            "MARINE": {
+                "OCEAN": "",
+                "REGION": "",
+                "CONSTITUENCY": ""
+            }
+        },
+        "LOCALE DATA / COLLECTING INFORMATION": {
+            "LOCALITY": "Walnut Cr. at SR 2100 (Wm. Ennis Rd), ca. 1 mi NE of Apex / and upst & dnst of bridge.",
+            "LAT/LONG": "35.75507, -78.81760 / 35.75506, -78.81750",
+            "METHOD CAPTURE": "Seine: 15' bag seine; 1/8\" mesh. Electrofishing: Smith-Root back-pack type.",
+            "STREAM WIDTH / MAX DEPTH": "6m / 0.3m",
+            "CURRENT": "sluggish",
+            "SALINITY": "",
+            "ACCESS": "Bridge site; bank.",
+            "DISTANCE FROM ACCESS": "0.1 km",
+            "ADDITIONAL": "Some woody debris."
+        },
+        "ECOLOGICAL DATA": {
+            "PHYSICAL": {
+                "WATER": {
+                    "TEMP": "24.0C",
+                    "COLOR": "Light brown",
+                    "TURBIDITY": "Moderate"
+                },
+                "SUBSTRATE": "Mud and (silt?)",
+                "VEGETATION": "None",
+                "COVER": "Undercut bank; wood",
+                "ENVIRONS": "Mixed hardwood/pine forest"
+            }
+        },
+        "ACC.#": "",
+        "ADD. NOTES/SPECIES LISTS ETC. on back": "See sheet. Water v. low, little flow."
+    },
+    "page_2": {
+        "HEADER": {
+            "text": "W.C. STARNES COLLECTIONS"
+        },
+        "Coll. Act.#": "1989-6-10",
+        "Continent": "NA",
+        "Country": "USA",
+        "Drainage/System/Subsyst.": "Neuse/Walnut",
+        "Ocean-Region/Const.": "",
+        "ST": "",
+        "Co": "",
+        "Locality": "Walnut Cr. at SR 2100, Wm. Ennis Rd, ca. 1 mi NE Apex, Wake Co, NC.",
+        "Date": "21 JUL 89",
+        "Time": "0830-1130",
+        "Coll'rs": "W.C. Starnes",
+        "Method": "Seine, elect.",
+        "H2O Temp": "24 C",
+        "Current": "sluggish",
+        "Width": "6 m",
+        "Depth": "0.3 m",
+        "Color": "Lt. brown",
+        "Substrate": "Mud",
+        "Veget.": "None",
+        "Environs": "Mxd hardwd/pine",
+        "Comments": "See field notes & species list. Low water. F# WCS-1064."
+    },
+    "page_3": {
+        "text": "21 July 1989 - WCS-1064. Walnut Cr. at SR 2100 (Wm. Ennis Rd), ca. 1 mi NE of Apex, Wake Co., NC. 0830-1130. Water v. low, little flow. Seine & electrofishing. 15' bag seine 1/8\" mesh. Smith-Root backpack electrofisher. Temp 24°C, color lt. brown, turbidity moderate, current sluggish. Width ca. 6m, depth <0.5m. Substrate mud, silt, some woody debris. Vegetation none. Cover undercut banks & woody debris. Surrounding mixed hardwood/pine forest. Collected: Several S. m. atromaculatus [?] and other spp. See list. Also 1 small Lepomis g. (L. auritus or L. gibbosus?) and 1 young L. cyanellus. Water temp high for this area. Stream degraded by low flow & siltation."
+    },
+    "page_4": {
+        "species_list": [
+            {
+                "number": "1",
+                "species": "Lepomis cyanellus",
+                "count": "1",
+                "notes": "juv."
+            },
+            {
+                "number": "2",
+                "species": "Lepomis gibbous",
+                "count": "1",
+                "notes": "or auritus? juv."
+            },
+            {
+                "number": "3",
+                "species": "Semotilus atromaculatus",
+                "count": "17",
+                "notes": ""
+            },
+            {
+                "number": "4",
+                "species": "Notropis chrosomus",
+                "count": "3",
+                "notes": ""
+            },
+            {
+                "number": "5",
+                "species": "N. s. b. atherinoides",
+                "count": "1",
+                "notes": ""
+            },
+            {
+                "number": "6",
+                "species": "Pimephales notatus",
+                "count": "21",
+                "notes": ""
+            },
+            {
+                "number": "7",
+                "species": "Etheostoma olmstedi",
+                "count": "2",
+                "notes": ""
+            },
+            {
+                "number": "8",
+                "species": "Gambusia affinis",
+                "count": "6",
+                "notes": ""
+            }
+        ]
+    }
+}
+```

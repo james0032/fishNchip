@@ -1,0 +1,97 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+      "notes": [
+        "Some handwriting was partially unclear but readable with context (e.g. 'Little R. at US 411, 5.1 air mi ENE of Maryville').",
+        "Latitude and longitude are handwritten with decimal degrees.",
+        "Method capture was difficult but read as 'Seine'.",
+        "General Habitat description is 'Small upland river'.",
+        "No entries for elevation, stream width, max depth, current, color, temp, salinity, tide, bottom type, vegetation, or shore type.",
+        "Handwritten notes and signatures are included where labeled 'Collectors'.",
+        "Date was crossed out once and rewritten."
+      ]
+    },
+    "page_2": {
+      "form_type": "W.C. Starnes Collections card",
+      "notes": [
+        "Handwriting was generally legible but some abbreviation interpretation involved (e.g. 'W.C.Starnes', 'D.A.Striker', 'R.A.Kuchna').",
+        "Comments field has 'p. mercury blks-1'.",
+        "No values recorded for H2O Temp, Current, Width, Depth, Substrate, Vegetation color, or Shore."
+      ]
+    }
+  },
+  "page_1": {
+    "DATE": "15 May 1990",
+    "TIME": "",
+    "FIELD#": "WCS-0082",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "0101-163",
+        "BASIN (entering sea)": "Miss-",
+        "RIVER SUBBASINS": "Big Tenn. / Little",
+        "COUNTRY": "USA",
+        "ST./PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Blount",
+      "MAP SHEET": "",
+      "LOCALITY": "Little R. at US 411, 5.1 air mi ENE of Maryville",
+      "LAT": "35.7866 N",
+      "LONG": "83.8834 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, D.A. Striker, R.A. Kuchna",
+      "METHOD CAPTURE": "Seine"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland river",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll.#": "0082",
+      "Drainage/System": "Tenn. / Little",
+      "ST": "TN",
+      "Co.": "Blount",
+      "Locality": "Little R. at US 411",
+      "Date": "15 May 1990",
+      "Time": "",
+      "Coll'rs": "W.C. Starnes, D.A. Striker, R.A. Kuchna",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Color": "",
+      "Shore": "",
+      "Comments": "p. mercury blks-1"
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "page_1": {
+    "DATE": "9 Jan 1978",
+    "TIME": "1800-2000",
+    "FIELD#": "WCS-0905",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "SW",
+      "LOCALITY": "Tutuila I., SW shore, Leone Bay basin & tidal pools at Vailoatai\n14 35.50' S / 170 17.80' W",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "SW 0897",
+      "COLLECTORS": "WC & LB Starnes, P. Batty",
+      "METHOD CAPTURE": "rOt[o]new dip nets",
+      "DEPTH CAPTURE": "1 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Drainage/System": "Pacific O.",
+    "W.C. STARNES": "",
+    "Coll.#": "0905-9",
+    "Co": "Am. Samoa",
+    "St.": "",
+    "Locality": "Tutuila I. South shore - shore tidal pools - Vailoatai",
+    "Date": "6/9/78",
+    "Time": "18-2000",
+    "Coll'rs": "W.C.S., P. Batty",
+    "Method": "dip net rotonew",
+    "H2O Temp": "29 °c",
+    "Current": "",
+    "Width": "",
+    "Depth": "1-3",
+    "Substrate": "lavaflow rock",
+    "Veget.": "",
+    "Shore": "rock + jungle",
+    "Comments": "shore rock to west",
+    "No. Spns. Species": "",
+    "* temp. in tidepools": ""
+  },
+  "page_3": {
+    "text": "Adioryx ?\nlacteoguttatus ?\nKuhlia mugil ? - (i)\nCrenimugil crenilabis\nAbudefduf sordidus ?\nAcanthurus triostegus ?\nBathygobius ? (Schultz)\nTrimma ? sp. ?"
+  },
+  "page_4": {
+    "text": "Adioryx lacteoguttatus ??\nKuhlia mugil\nMugil ? - (i)\nCrenimugil crenilabis\nAbudefduf sordidus ?\nAcanthurus triostegus ?\nBathygobius ? (Schultz)\nTrimma ? sp. ?"
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Method capture: 'rOtonew' is uncertain, appears as 'rotonet' with handwriting unclear; likely 'rotonew dip nets'.",
+    "page_2": "Abbreviations and slight overwriting present, e.g. 'rotonew' in method.",
+    "page_3": "Text partly overlapping and faint, some question marks uncertain.",
+    "page_4": "Handwriting clearer than page 3; species list matches page 3.",
+    "form_types": {
+      "page_1": "NCSM Aquatic/Marine Field Data Sheet",
+      "page_2": "W.C. Starnes Collections card",
+      "page_3": "Species list card (free-form notes)",
+      "page_4": "Species list card"
+    }
+  }
+}

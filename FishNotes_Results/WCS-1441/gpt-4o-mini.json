@@ -1,0 +1,58 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Legibility of some names and dates was unclear. Form type identified as 'W.C. Starnes Collections card'.",
+    "page_2": "Some field values had light ink, making them difficult to read. Form type identified as 'W.C. Starnes Collections card'."
+  },
+  "page_1": {
+    "Coll. Act.#": "1441",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Atlantic",
+    "Ocean-Region/Const.": "W Nor",
+    "ST": "N.C.",
+    "Co": "New Hanover",
+    "Locality": "Bradley Creek estuary at Wrightsville Ave.",
+    "Date": "9 Oct 1981",
+    "Time": "",
+    "Coll'rs": "D. Etnier, P. Shute, A. Haines",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Substrate": "mud.",
+    "Veg.:": "Spartina",
+    "Environs": "Marsh",
+    "Comments": "salinity - 1-5 ppt\nAged - 11/81 (DAE)",
+    "Species List": [
+      {
+        "Number": "4",
+        "Name": "Fundulus luciae"
+      }
+    ]
+  },
+  "page_2": {
+    "Coll. Act.#": "1441",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Atlantic",
+    "Ocean-Region/Const.": "W Nor",
+    "ST": "N.C.",
+    "Co": "New Hanover",
+    "Locality": "Bradley C. estuary.",
+    "Date": "9 Oct 1981",
+    "Time": "",
+    "Coll'rs": "D. Etnier, P. Shute, A. Haines",
+    "Method": "",
+    "H2O Temp": "71'",
+    "Current": "",
+    "Substrate": "mud.",
+    "Veg.:": "Spartina",
+    "Environs": "Marsh",
+    "Comments": "salinity - 1-5 ppt\nAged - 11/81 (DAE)",
+    "Species List": [
+      {
+        "Number": "4",
+        "Name": "Fundulus luciae"
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "TRANSCRIPTION NOTES": "All pages are from the NCSM Aquatic/Marine Field Data Sheet (front and back). Front page (page_1) handwriting is mostly clear. Back page (page_2) includes a species list, some ecological notes, and a stamped 'Gift of John W. Starnes' note. Uncertain readings: On page_1, the 'F.I.S.H. #' number '6' has a possible preceding character? It looks like a circled '6'. On page_2, the species list under 'Anguillidae' is very cramped; the final species entry after 'Gambusia' is uncertain—it appears to be 'Acantharchus pomotis?' with a count of '1', but the handwriting is extremely small and ambiguous. The last note on page_2, 'Collected after a . . .' is partially cut off by the bottom edge of the scan. The 'ACC. #' field on page_1 is written in two different inks, possibly two different numbers: '2008-025' and '2008-026'? This is transcribed as written, but the relationship between them is unclear.",
+  "page_1": {
+    "DATE": "30 APR 2008",
+    "TIME": "0800",
+    "FIELD#": "WCS-2005",
+    "REGIONAL DATA": {
+      "DRAINAGE SYSTEM": "Lumber R. (R 16 W; T 13 S)",
+      "MARINE SYSTEM": "N/A"
+    },
+    "LOCALE DATA / COLLECTING INFORMATION": {
+      "LOCALITY": "Lumber R., 1.5 mi. above jct. with Little Pee Dee R.",
+      "LOCALITY_CONT": "1 mi. SW of Fair Bluff, Columbus Co., NC",
+      "LAT / LONG": "34.31294° N / 78.98801° W",
+      "METHOD / CAPTURE": "Seine, 30'"
+    },
+    "ECOLOGICAL DATA": {
+      "STREAM WIDTH / MAX DEPTH": "30 m / 1.5 m",
+      "CURRENT": "slow",
+      "SALINITY": "fresh",
+      "SUBMERGENT VEG": "none",
+      "EMERGENT VEG": "none",
+      "OTHER VEG": "",
+      "SEDIMENT": "sand",
+      "TEMP": "20.8° C",
+      "pH": "6.2",
+      "DO": "6.8",
+      "COND": "28.3",
+      "ADDITIONAL NOTES": "F.I.S.H. # \u24656"
+    },
+    "ACC. #": "2008-025 2008-026",
+    "COLLECTORS": "Rohde, F.C., Quattro, J.M., Starnes, W.C."
+  },
+  "page_2": {
+    "ADD. NOTES / SPECIES LISTS ETC.": {
+      "species_list": [
+        {
+          "family": "Anguillidae",
+          "species_notes": "American eel, Anguilla rostrata, 1; Golden shiner, Notemigonus crysoleucas, 10; Creek chub, Semotilus atromaculatus, 4; Bluehead chub, Nocomis leptocephalus, 10; Bull chub, Nocomis raneyi, 20; River chub, Nocomis micropogon, 10; Satinfin shiner, Cyprinella analostana, 10; Whitetail shiner, Cyprinella galactura, 25; Sandbar shiner, Notropis scepticus, 30; Swallowtail shiner, Notropis procne, 6; Highback chub, Hybopsis hypsinotus, 1; Highfin chub, Hybopsis sp., 1; Bluntnose minnow, Pimephales notatus, 15; Eastern silvery minnow, Hybognathus regius, 100+; Fallfish, Semotilus corporalis, 1; Rosyside dace, Clinostomus funduloides, 1; Silverjaw minnow, Ericymba buccata, 30; Creek chubsucker, Erimyzon oblongus, 2; Northern hog sucker, Hypentelium nigricans, 5; Roanoke hog sucker, Hypentelium roanokense, 2; Black jumprock, Moxostoma cervinum, 5; River redhorse, Moxostoma carinatum, 1; Shorthead redhorse, Moxostoma macrolepidotum, 10; Golden redhorse, Moxostoma erythrurum, 5; Spotted sucker, Minytrema melanops, 1; Flat bullhead, Ameiurus platycephalus, 10; Snail bullhead, Ameiurus brunneus, 3; Yellow bullhead, Ameiurus natalis, 2; Margined madtom, Noturus insignis, 5; Tadpole madtom, Noturus gyrinus, 2; Banded sunfish, Enneacanthus obesus, 5; Bluespotted sunfish, Enneacanthus gloriosus, 10; Redbreast sunfish, Lepomis auritus, 25; Green sunfish, Lepomis cyanellus, 5; Warmouth, Lepomis gulosus, 10; Bluegill, Lepomis macrochirus, 10; Largemouth bass, Micropterus salmoides, 10; Mud sunfish, Acantharchus pomotis, 1; Swamp darter, Etheostoma fusiforme, 10; Johnny darter, Etheostoma nigrum, 1; Tessellated darter, Etheostoma olmstedi, 2; Banded darter, Etheostoma zonale, 10; Shield darter, Percina peltata, 5; Logperch, Percina caprodes, 2; Eastern mosquitofish, Gambusia holbrooki, 25; ???? (Acantharchus pomotis?), 1"
+        }
+      ],
+      "additional_ecological_notes": "Collected after a flood (high water). Water 18\" above normal level.",
+      "gift_note": "Gift of John W. Starnes"
+    }
+  }
+}

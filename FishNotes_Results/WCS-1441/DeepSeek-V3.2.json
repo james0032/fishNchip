@@ -1,0 +1,82 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: NCSM Aquatic/Marine Field Data Sheet. The date field contains an overwritten month; 'JUN' is written over 'AUG'. The written text appears to be '14 JUN 2001', with 'AUG' partially visible beneath 'JUN'. The FIELD# 'WCS-5532' is written clearly. Some text at the bottom of the LOCALE DATA section ('Mouth', 'Mouth of creek') appears to be a continuation of the LOCALE/STREAM description. The LAT/LONG field has two coordinate pairs separated by ' / ' as instructed. The 'METHOD CAPTURE' text is written above the line; 'Seine, 30' is clearly written, but the unit after 30 is ambiguous; it may be 'm', 'ft', or 'yd'. The text below the line, '4 seine hauls', is included as part of the field. The STREAM WIDTH, MAX DEPTH, CURRENT, and WATER TEMP values are written above the lines. The printed 'BOTTOM TYPE' section has 'ROCK', 'SAND', 'GRAVEL', etc. checked, but the word 'Substrate' and a small handwritten 'sand' are written to the right; the 'sand' appears to be a note on substrate type. The 'COVER' and 'VEGETATION' sections are blank. The printed 'SALINITY' section is blank. The 'ACC.#' field is blank. The back of the page (Page 2) has 'ADDITIONAL NOTES' written at the top, which likely serves as the label for the free-form text that follows. The notes contain a species list in a less structured format; it has been transcribed as a 'text' block. Some species names are abbreviated (e.g., 'A. natalis', 'F. notatus', 'F. olivaceus') and counts are given. The numbers and names are clear, but the structure is note-like rather than a formal table.",
+    "page_2": "Form type: Continuation of NCSM Aquatic/Marine Field Data Sheet (back page). Contains the 'ADDITIONAL NOTES / SPECIES LISTS / ETC.' section. Transcribed as free-form text under the key 'text'."
+  },
+  "page_1": {
+    "DATE": "14 JUN 2001",
+    "TIME": "1330-1430",
+    "FIELD#": "WCS-5532",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "CONTINENT": "North America",
+        "COUNTRY": "USA",
+        "STATE": "NC",
+        "COUNTY": "Wake",
+        "DRAINAGE SYSTEM": "Neuse",
+        "RIVER": "Crabtree Creek"
+      },
+      "MARINE": {
+        "OCEAN/SEA": "",
+        "REGION": "",
+        "STATE": "",
+        "COUNTY": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALE/STREAM": "Horseshoe Lake, at mouth of unnamed creek Mouth / Mouth of creek",
+      "LAT/LONG": "35.82072°N, 78.73656°W / 35.82056°N, 78.73639°W",
+      "METHOD CAPTURE": "Seine, 30 (unit ambiguous) 4 seine hauls",
+      "STREAM WIDTH": "3-4 m",
+      "MAX DEPTH": "0.4 m",
+      "CURRENT": "none",
+      "WATER TEMP": "27 C",
+      "BOTTOM TYPE": {
+        "ROCK": true,
+        "SAND": true,
+        "GRAVEL": true,
+        "SILT/CLAY/MUD": false,
+        "DETRITUS": false,
+        "SHELL": false,
+        "HARD CLAY": false,
+        "SUBSTRATE NOTE": "sand"
+      },
+      "COVER": {
+        "ROCK": false,
+        "LOG/DEBRIS": false,
+        "AQUATIC VEG": false,
+        "OVERHANGING VEG": false,
+        "ALGAE": false,
+        "NONE": false
+      },
+      "VEGETATION": {
+        "SPARCE": false,
+        "MODERATE": false,
+        "DENSE": false,
+        "NONE": false
+      },
+      "SALINITY": {
+        "SLIGHT": false,
+        "MODERATE": false,
+        "HIGH": false,
+        "NONE": false
+      }
+    },
+    "ECOLOGICAL DATA": {
+      "AIR TEMP": "",
+      "CLOUD COVER": "",
+      "WEATHER": "",
+      "FLOW": "",
+      "TURBIDITY": "",
+      "COLOR": "",
+      "pH": "",
+      "D.O.": "",
+      "CONDUCTIVITY": ""
+    },
+    "ACC.#": "",
+    "ADDITIONAL NOTES": ""
+  },
+  "page_2": {
+    "text": "ADDITIONAL NOTES Lepomis macrochirus - 12 Lepomis auritus - 2 Lepomis microlophus - 7 Lepomis gulosus - 1 A. natalis - 9 F. notatus - 13 F. olivaceus - 6 Ameiurus natalis - 1 Esox americanus - 1 Enneacanthus sp. - 2 Gambusia affinis - 19"
+  }
+}

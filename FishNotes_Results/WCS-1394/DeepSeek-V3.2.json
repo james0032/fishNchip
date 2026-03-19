@@ -1,0 +1,66 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a pre-printed 'NCSM Aquatic/Marine Field Data Sheet' form with clear handwriting. A few specifics: The 'TIME' field entry is complex, with '1330' over a line connecting to an end time of '1600', and a second interval '0930-1125' written below, so both intervals are transcribed. The 'METHOD CAPTURE' field includes text above the line ('seine') and below the line ('electrofishing boat'), which are included. The 'CURRENT' value 'fast' is circled and could also be interpreted as 'swift', but 'fast' is the more common term on these forms. A stray handwritten note '3.5 m' near the 'STREAM WIDTH' section has been transcribed. Page 2 is a free-form 'Species List' card. Handwriting is clear. The species names are transcribed exactly, including the shorthand 'sp.' and a note for 'C. variegatus'. The 'no.' column is ambiguous—it may represent a collection number or a sequence number, but it is transcribed as written. A checkmark next to 'Lepomis macrochirus' is ignored as per instructions for crossed-out/scribbled-out markings. The species are presented in the order they appear.",
+  "page_1": {
+    "NCSM Aquatic/Marine Field Data Sheet": {
+      "DATE": "4 SEP 1999",
+      "TIME": "1330-1600 / 0930-1125",
+      "FIELD#": "",
+      "REGIONAL DATA": {
+        "FRESHWATER": {
+          "DRAINAGE": "St. Johns River",
+          "RIVER": "St. Johns River",
+          "STREAM/SL": "Rice Cr."
+        },
+        "MARINE": {
+          "OCEAN": "",
+          "REGION": "",
+          "COUNTRY": "",
+          "STATE": "",
+          "COUNTY": ""
+        }
+      },
+      "LOCALE DATA/COLLECTING INFORMATION": {
+        "LOCALITY": "Rice Cr at S.R. 46\njust S of I-4",
+        "LAT/LONG (START/END)": "28.71820 / 28.71250",
+        "METHOD CAPTURE": "seine\nelectrofishing boat",
+        "STREAM WIDTH (M) / MAX DEPTH (M)": "15m / 3.5 m"
+      },
+      "ECOLOGICAL DATA": {
+        "CURRENT (fast/moderate/sluggish)": "fast",
+        "SALINITY (ppt or qualitative)": "",
+        "REMARKS": "",
+        "ACC.#": "",
+        "ADD. NOTES/SPECIES LISTS ETC.": ""
+      }
+    }
+  },
+  "page_2": {
+    "Species List": [
+      {
+        "no.": "1",
+        "Species": "Lepomis macrochirus",
+        "notes": ""
+      },
+      {
+        "no.": "2",
+        "Species": "Lepomis auritus",
+        "notes": ""
+      },
+      {
+        "no.": "3",
+        "Species": "Lepomis sp.",
+        "notes": ""
+      },
+      {
+        "no.": "4",
+        "Species": "Cichlasoma bimaculatum",
+        "notes": ""
+      },
+      {
+        "no.": "5",
+        "Species": "C. variegatus",
+        "notes": "2 spec"
+      }
+    ]
+  }
+}

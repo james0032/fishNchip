@@ -1,0 +1,149 @@
+```json
+{
+    "TRANSCRIPTION NOTES": [
+        "Page 1 identified as 'NCSM Aquatic/Marine Field Data Sheet'. Most fields are legible; some handwritten notes are ambiguous.",
+        "Page 1 'TIME' field: Start time '0830' is clear. The time after the hyphen is less clear but appears to be '1100'.",
+        "Page 1 'FIELD#' field: The number 'WCS-1261' is clear.",
+        "Page 1 'REGIONAL DATA / FRESH' - 'OCEAN': 'N. Atlantic' is written under 'FRESH' and 'Ocean' is left blank, which is unusual but transcribed as written.",
+        "Page 1 'LAT./LONG.' field: Coordinates are partially smudged. The first set appears to be '35°13.31'N / 75°43.78'W'. The second set appears to be '35°13.30'N / 75°43.78'W'. This yields a very slight change in latitude. Transcribed as written.",
+        "Page 1 'METHOD CAPTURE' field: Text is written above and below the line. Above: 'electrofishing boat'. Below: '100 ft seine'. Transcribed with a slash as per instructions.",
+        "Page 1 'MAX DEPTH' field: The unit is unclear; it could be 'm', 'mt', or 'ft'. It resembles a cursive 'mt' but is transcribed as 'm' for consistency.",
+        "Page 1 'CURRENT' field: The word is 'sluggish' but the handwriting is slightly unclear.",
+        "Page 1 'ADD. NOTES/SPECIES LISTS ETC.' field: Contains a species list, which is transcribed as a string. Some species names are written with abbreviations ('sp.').",
+        "Page 2 identified as 'W.C. Starnes Collection Card'. This is a summary card. Most fields are legible.",
+        "Page 2 'Coll. Act.#' field: 'WCS 1261' is clear.",
+        "Page 2 'Continent' and 'Country' fields are blank, which is unusual but transcribed as such.",
+        "Page 2 'Drainage/System/Subsyst.' field: 'Pamilco Sound' is clear.",
+        "Page 2 'Ocean-Region/Const.' field: 'Wimble Shoe' is transcribed; 'Shoal' is a likely interpretation but 'Shoe' is what is written.",
+        "Page 2 'ST' and 'Co' fields: 'NC' and 'Carteret' are clear.",
+        "Page 2 'Date' field: '26 March 1993' is clear.",
+        "Page 2 'Time' field: '0830-1100' is clear.",
+        "Page 2 'Coll'rs' field: 'L. Dorsey, J. K. Reed' is clear.",
+        "Page 2 'H2O Temp' field: '63F' is clear.",
+        "Page 2 'Current' field: 'sluggish' is clear.",
+        "Page 2 'Width' and 'Depth' fields: '20m' and '1.2m' are clear. The depth unit is 'm'.",
+        "Page 2 'Color' field: 'clear' is clear.",
+        "Page 2 'Substrate' field: 'sandy mud' is clear.",
+        "Page 2 'Veget.' field: 'sparse' is clear.",
+        "Page 2 'Environs' field: 'shallow shoreline' is clear.",
+        "Page 2 'Comments' field: Text is clear and transcribed.",
+        "Page 3 identified as a handwritten species list on a pre-printed form with 'WCS-1261' and a numbered grid. The form has columns for 'NO.', 'SPECIES', and 'REMARKS'. Each row is transcribed as an object in an array.",
+        "Page 3 'SPECIES' column: Names are transcribed as written; some include abbreviations ('sp.') and 'cf.'.",
+        "Page 3 'REMARKS' column: Contains counts (e.g., '#', numbers) and notes (e.g., 'dead', 'caudal damage')."
+    ],
+    "page_1": {
+        "DATE": "26 March 1993",
+        "TIME": "0830-1100",
+        "FIELD#": "WCS-1261",
+        "REGIONAL DATA": {
+            "FRESH": "N. Atlantic",
+            "OCEAN": ""
+        },
+        "LOCALE DATA / COLLECTING INFORMATION": {
+            "CONTINENT": "",
+            "COUNTRY": "",
+            "ST/CO": "NC / Carteret Co.",
+            "LOCALITY": "Pamilco Sound, SE side of Wimble Shoals, off Drum Inlet",
+            "LOCATION": "",
+            "LAT./LONG.": "35°13.31'N / 75°43.78'W / 35°13.30'N / 75°43.78'W",
+            "METHOD CAPTURE": "electrofishing boat / 100 ft seine",
+            "STREAM WIDTH": "20 m",
+            "MAX DEPTH": "1.2 m",
+            "CURRENT": "sluggish",
+            "SALINITY": "",
+            "WATER": {
+                "COLOR": "clear",
+                "TEMP": "63°F",
+                "pH": ""
+            },
+            "SUBSTRATE": "sandy mud",
+            "VEGETATION": "sparse",
+            "ENVIRONS": "shallow shoreline"
+        },
+        "ECOLOGICAL DATA": {
+            "HABITAT": "",
+            "BEHAVIOR": "",
+            "ASSOCIATIONS": ""
+        },
+        "ACC.#": "",
+        "ADD. NOTES/SPECIES LISTS ETC.": "1) Paralichthys dentatus - 1 (dead) / 2) Paralichthys lethostigma - 2 (dead) / 3) Cynoscion regalis - 1 / 4) Leiostomus xanthurus - 50+ / 5) Brevoortia tyrannus - 1 / 6) Lagodon rhomboides - 1 / 7) Orthopristis chrysoptera - 50+ / 8) Membras martinica - 50+ / 9) Menidia sp. - 20+"
+    },
+    "page_2": {
+        "Coll. Act.#": "WCS 1261",
+        "Continent": "",
+        "Country": "",
+        "Drainage/System/Subsyst.": "Pamilco Sound",
+        "Ocean-Region/Const.": "Wimble Shoe",
+        "ST": "NC",
+        "Co": "Carteret",
+        "Locality": "Pamilco Sound, SE side of Wimble Shoals, off Drum Inlet",
+        "Date": "26 March 1993",
+        "Time": "0830-1100",
+        "Coll'rs": "L. Dorsey, J. K. Reed",
+        "Method": "electrofishing boat / 100 ft seine",
+        "H2O Temp": "63F",
+        "Current": "sluggish",
+        "Width": "20m",
+        "Depth": "1.2m",
+        "Color": "clear",
+        "Substrate": "sandy mud",
+        "Veget.": "sparse",
+        "Environs": "shallow shoreline",
+        "Comments": "See species list - several flounder dead upon capture, perhaps from shock."
+    },
+    "page_3": {
+        "WCS-1261": [
+            {
+                "NO.": "1",
+                "SPECIES": "Paralichthys dentatus",
+                "REMARKS": "1 dead"
+            },
+            {
+                "NO.": "2",
+                "SPECIES": "Paralichthys lethostigma",
+                "REMARKS": "2 dead"
+            },
+            {
+                "NO.": "3",
+                "SPECIES": "Cynoscion regalis",
+                "REMARKS": "1"
+            },
+            {
+                "NO.": "4",
+                "SPECIES": "Leiostomus xanthurus",
+                "REMARKS": "50+, caudal damage on some"
+            },
+            {
+                "NO.": "5",
+                "SPECIES": "Brevoortia tyrannus",
+                "REMARKS": "1"
+            },
+            {
+                "NO.": "6",
+                "SPECIES": "Lagodon rhomboides",
+                "REMARKS": "1"
+            },
+            {
+                "NO.": "7",
+                "SPECIES": "Orthopristis chrysoptera",
+                "REMARKS": "50+"
+            },
+            {
+                "NO.": "8",
+                "SPECIES": "Membras martinica",
+                "REMARKS": "50+"
+            },
+            {
+                "NO.": "9",
+                "SPECIES": "Menidia sp.",
+                "REMARKS": "20+"
+            },
+            {
+                "NO.": "10",
+                "SPECIES": "cf. Anchoa sp.",
+                "REMARKS": "1 dead"
+            }
+        ]
+    }
+}
+```

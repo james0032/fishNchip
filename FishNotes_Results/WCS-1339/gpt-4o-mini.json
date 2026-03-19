@@ -1,0 +1,59 @@
+{
+  "TRANSCRIPTION NOTES": "Both pages contain handwritten data from W.C. Starnes Collections card. All fields were legible. No uncertain readings.",
+  "page_1": {
+    "Coll. Act.#": "1339",
+    "Continent": "N. Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Tenn. R/",
+    "Ocean-Region/Const.": "French Broad/Nolichucky",
+    "ST": "TN",
+    "Co": "Greene",
+    "Locality": "Nolichucky R. at Steele I. (RM 19.7)",
+    "Date": "24 June 1978",
+    "Time": "",
+    "Coll'rs": "R. Bryant, M. Crawford",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "",
+    "Species": [
+      {
+        "Name": "Hybopsis aestivalis",
+        "Count": "10"
+      },
+      {
+        "Name": "Phenabobus uranops",
+        "Count": "5"
+      }
+    ]
+  },
+  "page_2": {
+    "Coll. Act.#": "1339",
+    "Continent": "N. Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Tenn. R/",
+    "Ocean-Region/Const.": "French Broad/Nolichucky",
+    "ST": "TN",
+    "Co": "Greene",
+    "Locality": "Nolichucky R. - Steele I. (RM 19.7)",
+    "Date": "24 June 1978",
+    "Time": "",
+    "Coll'rs": "R. Bryant, M. Crawford",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "Hybopsis aestivalis - 10 / Phenabobus uranops - 5"
+  }
+}

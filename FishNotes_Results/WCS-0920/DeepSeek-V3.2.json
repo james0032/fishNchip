@@ -1,0 +1,98 @@
+{
+  "page_1": {
+    "NCSM Aquatic/Marine Field Data Sheet": {
+      "DATE": "20 MAY 2015",
+      "TIME": "1545-1800",
+      "FIELD#": "WCS-12971",
+      "REGIONAL DATA": {
+        "freshwater": {
+          "DRAINAGE/REGION": "Oklawaha River Basin",
+          "RIVER/SYSTEM": "Harris Basin",
+          "STREAM/SPRING": "Harris Bay Canal"
+        },
+        "marine": {
+          "BAY/SOUND": "",
+          "ESTUARY/CONSTITUENT": "",
+          "ISLAND/COUNTRY": "",
+          "OCEAN/REGION": ""
+        }
+      },
+      "LOCALE DATA/COLLECTING INFORMATION": {
+        "LOCALITY": "Harris Bay Canal, at SR-19 crossing at Astor, Lake County, Florida.",
+        "LAT/LONG": "29.17433°N, 81.54450°W / 29.17607°N, 81.54498°W",
+        "METHOD CAPTURE": "seine, 20' x 4'",
+        "STREAM WIDTH (m)": "3",
+        "MAX DEPTH (m)": "0.8",
+        "CURRENT": "slow",
+        "SALINITY": "fresh",
+        "HABITAT DESCRIPTION (e.g. undercut banks, debris, veg., etc.)": "Dense hyacinth, water lilies along margins. Some sand bars."
+      },
+      "ECOLOGICAL DATA": {
+        "WATER TEMP (°C)": "26",
+        "AIR TEMP (°C)": "",
+        "pH": "",
+        "SPECIFIC CONDUCTANCE": "",
+        "CLARITY": "",
+        "SUBSTRATE": "",
+        "VEGETATION": ""
+      },
+      "ACC.#": "ACC. 2015-0111",
+      "ADD. NOTES/SPECIES LISTS ETC. (on back)": ""
+    }
+  },
+  "page_2": {
+    "ADD. NOTES/SPECIES LISTS ETC. (on back)": {
+      "Species List": [
+        {
+          "No.": "1",
+          "Species Name": "Dorosoma cepedianum",
+          "Count": "27"
+        },
+        {
+          "No.": "2",
+          "Species Name": "Notemigonus crysoleucas",
+          "Count": "2"
+        },
+        {
+          "No.": "3",
+          "Species Name": "Notropis maculatus",
+          "Count": "4"
+        },
+        {
+          "No.": "4",
+          "Species Name": "Menidia beryllina",
+          "Count": "6"
+        },
+        {
+          "No.": "5",
+          "Species Name": "Gambusia holbrooki",
+          "Count": "9"
+        },
+        {
+          "No.": "6",
+          "Species Name": "Lepomis macrochirus",
+          "Count": "2"
+        },
+        {
+          "No.": "7",
+          "Species Name": "Lepomis microlophus",
+          "Count": "8"
+        },
+        {
+          "No.": "8",
+          "Species Name": "Lepomis punctatus",
+          "Count": "13"
+        },
+        {
+          "No.": "9",
+          "Species Name": "Micropterus salmoides",
+          "Count": "1"
+        }
+      ]
+    }
+  },
+  "TRANSCRIPTION NOTES": [
+    "Page 1: Form identified as 'NCSM Aquatic/Marine Field Data Sheet' (front). Most entries are printed text and clear. 'LOCALITY' and 'METHOD CAPTURE' entries combine text printed above and on the line. 'LAT/LONG' coordinates appear to be start and end points, separated with a slash. 'MAX DEPTH' value '0.8' is handwritten above the line. 'HABITAT DESCRIPTION' entry is handwritten and clear.",
+    "Page 2: Form identified as the 'ADD. NOTES/SPECIES LISTS ETC.' back side of the NCSM sheet. Contains a structured species list numbered 1-9. All entries are legible, printed text."
+  ]
+}

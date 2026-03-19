@@ -1,0 +1,114 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a 'W.C. Starnes Collections' card. Some handwriting was challenging, especially with city and collector names. The city field appears to be 'Suisun', but 'Suisun Marsh S Suisun' is also written. The collector names are abbreviated and written in two spots—uncertainty about exact full names. On Page 2, the species list is typed and clear, but there is some ambiguity in handwritten numbers (especially for species 11 and 12, which seem to be 25 and 21, respectively; checked against the tally marks). The abbreviation '(4 UT)' appears beside some species counts but is unexplained on the card.",
+  
+  "page_1": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "136 / 1371 / V1243",
+      "Continent": "N. Am",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "",
+      "Ocean-Region/Const.": "Sacramento",
+      "ST": "Cal",
+      "Co": "Solano",
+      "Locality": "Suisun Marsh S Suisun / Suisun",
+      "City": "",
+      "Date": "12 June 1981",
+      "Time": "10-1200",
+      "Coll'rs": "W.& L.S. P.Moyle B.Herbold",
+      "Method": "seine",
+      "H2O Temp": "68°",
+      "Current": "0",
+      "Width": "4",
+      "Depth": "4.25",
+      "Color": "turbid",
+      "Substrate": "silt sand",
+      "Veget.": "tule",
+      "Environs": "tule marsh",
+      "Comments": "Pogonichthys from mid-channel mostly 38.1808 122.2407 Dsl"
+    }
+  },
+
+  "page_2": {
+    "Species List": [
+      {
+        "number": "01",
+        "name": "Dorosoma petenense",
+        "count": "3",
+        "notes": ""
+      },
+      {
+        "number": "02",
+        "name": "Hypomesus transpacificus",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "03",
+        "name": "Pogonichthys macrolepidotus",
+        "count": "22",
+        "notes": "(4 UT)"
+      },
+      {
+        "number": "04",
+        "name": "Ptychocheilus grandis",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "05",
+        "name": "Catostomus occidentalis",
+        "count": "8",
+        "notes": ""
+      },
+      {
+        "number": "06",
+        "name": "Menidia beryllina",
+        "count": "12",
+        "notes": ""
+      },
+      {
+        "number": "07",
+        "name": "Gasterosteus aculeatus",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "08",
+        "name": "Cottus asper",
+        "count": "5",
+        "notes": ""
+      },
+      {
+        "number": "09",
+        "name": "Leptocottus armatus",
+        "count": "7",
+        "notes": ""
+      },
+      {
+        "number": "10",
+        "name": "Morone saxatilis",
+        "count": "25",
+        "notes": "(4 UT)"
+      },
+      {
+        "number": "11",
+        "name": "Hysterocarpus traski",
+        "count": "21",
+        "notes": ""
+      },
+      {
+        "number": "12",
+        "name": "Acanthogobius flavimanus",
+        "count": "",
+        "notes": "Det WCS 8/81"
+      }
+    ],
+    "Header": {
+      "Region": "SACRAMENTO",
+      "Coll#": "1371",
+      "Locality": "Suisun Marsh S Suisun City, Solano Co., Cal.",
+      "Date": "12 June 1981",
+      "Collectors": "W & L Starnes, P. Moyle"
+    }
+  }
+}

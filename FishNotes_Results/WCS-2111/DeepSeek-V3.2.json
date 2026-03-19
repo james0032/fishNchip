@@ -1,0 +1,169 @@
+```json
+{
+    "TRANSCRIPTION NOTES": [
+        {
+            "page": 1,
+            "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+            "notes": [
+                "Handwriting is generally legible but slightly smudged.",
+                "Uncertain if 'E.' in species list stands for a specific code or abbreviation.",
+                "Text at the bottom right ('1 adult, 2 subadults, etc.') appears to be associated with the species list but is not connected to a printed field label."
+            ]
+        },
+        {
+            "page": 2,
+            "form_type": "Free-form notes / Map sketch",
+            "notes": [
+                "Handwritten notes and a crude sketch. All text transcribed.",
+                "The symbols and directional marks (arrows) in the sketch are described textually."
+            ]
+        },
+        {
+            "page": 3,
+            "form_type": "W.C. Starnes Collections card",
+            "notes": [
+                "Typed/printed card with some handwritten entries. 'Coll. Act.#' prefix 'WCS' is inferred from common format.",
+                "Uncertain if 'A.' before 'Jones' is an initial or abbreviation. 'R.' in 'R. Jones' is clear.",
+                "Handwritten numbers for Depth and Width are on the line, but units are printed; units included as part of value."
+            ]
+        },
+        {
+            "page": 4,
+            "form_type": "Species list card",
+            "notes": [
+                "Typed list with a few handwritten corrections/additions.",
+                "Handwritten 'Y' in column 2 (possibly a count or tally) is transcribed as written.",
+                "Handwritten strike-through on 'Moll.' for entry 2 is ignored; final reading is 'Percina (Alvordius) sp.'."
+            ]
+        }
+    ],
+    "page_1": {
+        "DATE": "26 May 1994",
+        "TIME": "0830-1100",
+        "FIELD#": "WCS-1261",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "DRAINAGE": "New River",
+                "SYSTEM": "South Fork New River",
+                "SUBSYSTEM": ""
+            },
+            "MARINE": {
+                "OCEAN": "",
+                "REGION": "",
+                "CONSTITUENT": ""
+            }
+        },
+        "LOCALE DATA_COLLECTING INFORMATION": {
+            "LOCALITY": "NC, Watauga Co., South Fork New River, just upstream of confluence with Winklers Creek, appx. 0.6 mi S. of Boone WTP, ~2.2 mi SSE of Boone",
+            "LAT_LONG": "36.18245 / -81.65832",
+            "METHOD CAPTURE": "1 - 15' seine, 2 - backpack electrofisher (Coefield)",
+            "STREAM WIDTH_m": "~ 12-15",
+            "MAX DEPTH_m": "~ 1.5",
+            "CURRENT": "mod. fast",
+            "SALINITY_Qualitative": "",
+            "SUBSTRATE": "gravel, cobble, some silt",
+            "VEGETATION": "none",
+            "ENVIRONS": "forested, pasture"
+        },
+        "ECOLOGICAL DATA": {
+            "H2O TEMP_C": "14",
+            "AIR TEMP_C": "",
+            "COLOR_CLARITY": "clear",
+            "CONDUCTIVITY": "",
+            "pH": "",
+            "OTHER": ""
+        },
+        "ACC._": "1994-0601",
+        "ADD._NOTES_SPECIES LISTS ETC.": {
+            "text": "",
+            "species_list": [
+                {
+                    "number": "1",
+                    "name": "Nocomis leptocephalus",
+                    "count": "3",
+                    "notes": "E."
+                },
+                {
+                    "number": "2",
+                    "name": "Notropis rubricroceus",
+                    "count": "17",
+                    "notes": ""
+                },
+                {
+                    "number": "3",
+                    "name": "Rhinichthyes atratulus",
+                    "count": "1",
+                    "notes": ""
+                },
+                {
+                    "number": "4",
+                    "name": "Semotilus atromaculatus",
+                    "count": "10",
+                    "notes": "E."
+                }
+            ],
+            "additional_notes": "1 adult, 2 subadults, appx. 5-6 YOY Nocomis observed but not captured."
+        }
+    },
+    "page_2": {
+        "text": "Sketch of site. Upstream area (North) has forest on both banks. Winklers Creek enters from West (left bank). Collection area marked with 'X' in main channel just upstream of confluence. Road (SR 1104) runs parallel on East side. 'Seined backwater here' written near confluence. Arrows indicate flow direction (South)."
+    },
+    "page_3": {
+        "Coll. Act.#": "WCS-1261",
+        "Continent": "N. Amer.",
+        "Country": "USA",
+        "Drainage_System_Subsyst.": "New R. / S. Fk. New R.",
+        "Ocean-Region_Const.": "",
+        "ST": "NC",
+        "Co": "Watauga",
+        "Locality": "S. Fk. New R., just upstream of Winklers Creek confluence, ~0.6 mi S. of Boone WTP",
+        "Date": "26 May 1994",
+        "Time": "0830-1100",
+        "Coll'rs": "A. & R. Jones",
+        "Method": "seine & backpack electrofisher",
+        "H2O Temp": "14 C",
+        "Current": "mod. fast",
+        "Width": "12-15 m",
+        "Depth": "1.5 m",
+        "Color": "clear",
+        "Substrate": "grav, cobl, silt",
+        "Veget.": "none",
+        "Environs": "forest, pasture",
+        "Comments": "Nocomis, Notropis, Semotilus, Rhinichthyes captured. See species list."
+    },
+    "page_4": {
+        "species_list": [
+            {
+                "No.": "1",
+                "Species": "Nocomis leptocephalus",
+                "Count_Tally": "3",
+                "Notes": ""
+            },
+            {
+                "No.": "2",
+                "Species": "Percina (Alvordius) sp.",
+                "Count_Tally": "Y",
+                "Notes": ""
+            },
+            {
+                "No.": "3",
+                "Species": "Notropis rubricroceus",
+                "Count_Tally": "17",
+                "Notes": ""
+            },
+            {
+                "No.": "4",
+                "Species": "Rhinichthyes atratulus",
+                "Count_Tally": "1",
+                "Notes": ""
+            },
+            {
+                "No.": "5",
+                "Species": "Semotilus atromaculatus",
+                "Count_Tally": "10",
+                "Notes": ""
+            }
+        ]
+    }
+}
+```

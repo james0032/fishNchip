@@ -1,0 +1,116 @@
+{
+  "TRANSCRIPTION NOTES": "All pages were generally legible. Some handwritten numbers and short letter clusters (such as d/c, \", etc.) could potentially vary in interpretation but were transcribed as written. All form field labels were faithfully followed as per instructions. The following form types were used: Page 1: typed species list; Page 2: partially filled handwritten field card (W.C. Starnes format); Page 3: W.C. Starnes summary collection card. On Page 1, the meaning of 'd/c' and '\"' in the notes column is unclear but was transcribed literally. On Pages 2 and 3, some filled-in blanks e.g., 'Environs' used slightly unclear handwriting, but were interpretable. No free-form notes appeared on any page.",
+  "page_1": {
+    "header": {
+      "system": "OHIO/GREEN",
+      "Coll#": "851"
+    },
+    "location_and_date": "Allen Cr. at US 127 7 mi SW Liberty, Casey Co., Ky.\n23 Oct 1977.  W. & L. Starnes.",
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Campostoma anomalum",
+        "count": "2",
+        "notes": "d/c"
+      },
+      {
+        "number": "02",
+        "name": "Notropis ardens",
+        "count": "3",
+        "notes": "\""
+      },
+      {
+        "number": "03",
+        "name": "N. cornutus",
+        "count": "1",
+        "notes": "\""
+      },
+      {
+        "number": "04",
+        "name": "Fundulus catenatus",
+        "count": "13",
+        "notes": ""
+      },
+      {
+        "number": "05",
+        "name": "Etheostoma barbouri",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "06",
+        "name": "E. bellum",
+        "count": "4",
+        "notes": ""
+      },
+      {
+        "number": "07",
+        "name": "E. caeruleum",
+        "count": "3",
+        "notes": "d/c"
+      },
+      {
+        "number": "08",
+        "name": "E. flabellare",
+        "count": "10",
+        "notes": ""
+      },
+      {
+        "number": "09",
+        "name": "E. spectabile",
+        "count": "1",
+        "notes": "d/c"
+      }
+    ],
+    "footer": "Det WCS 6/81"
+  },
+  "page_2": {
+    "System": "Ohio/Green",
+    "Co.": "Casey",
+    "St#": "Ky.",
+    "W.C. STARNES": "",
+    "Date": "10/23/77",
+    "Time": "16-1800",
+    "Coll#": "01462-8 / 851",
+    "Locality": "Allen Cr. at US 127 7 mi. SW of Liberty",
+    "Coll'rs": "W. & L. S.",
+    "Method": "seine",
+    "H2O Temp": "55°",
+    "Current": "mod/slug",
+    "Width": "10'-15'",
+    "Depth": "0.5'-3'",
+    "Substrate": "chert, slate",
+    "Veget.": "",
+    "Shore": "brush, grass",
+    "No.": "",
+    "Species": "",
+    "Cat#": "",
+    "Note": "T8 3x5 11/3/83"
+  },
+  "page_3": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "851",
+      "Continent": "N. Am",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "",
+      "Ocean-Region/Const.": "OHIO/GREEN",
+      "ST": "KY",
+      "Co": "CASEY",
+      "Locality": "ALLEN CR AT US 127 7 MI SW OF LIBERTY",
+      "Date": "10/23/77",
+      "Time": "16-1700",
+      "Coll'rs": "W/L S",
+      "Method": "SEINE",
+      "H2O Temp": "55°",
+      "Current": "MOD/SLUG",
+      "Width": "10-15'",
+      "Depth": "0.5-3'",
+      "Color": "",
+      "Substrate": "CHERT, SLATE",
+      "Veget.": "",
+      "Environs": "BRUSH, GRASS",
+      "Comments": ""
+    },
+    "footer": "Collection Lists Filed Separately by Drainage/System, Ocean-Region/Const., or Continent/Country/ST. (Territorials)."
+  }
+}

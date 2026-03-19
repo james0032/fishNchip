@@ -1,0 +1,72 @@
+{
+  "TRANSCRIPTION NOTES": "The forms were mostly legible, though some handwriting was slightly smudged. I identified the first page as an 'NCSM Aquatic/Marine Field Data Sheet' and the second page as a 'W.C. Starnes Collections card'.",
+  "page_1": {
+    "DATE": "29 Dec 1972",
+    "TIME": "",
+    "FIELD#": "WSS-0020",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Miss.",
+        "BASIN (entering sea)": "M. s.",
+        "RIVER SUBBASINS": "Obi/Tenn."
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Cocke",
+      "MAP SHEET": "",
+      "LOCALITY": "Caddy G. at TN 32 6.5 min. S",
+      "LAT": "35.8729° N",
+      "LONG": "83.2224° W",
+      "OTHER COORDS": ""
+    },
+    "VESSEL": "",
+    "CRUISE": "",
+    "STA#": "",
+    "PERMIT": "",
+    "COLLECTORS": "W.C. Starnes, R.E. Brandon",
+    "METHOD CAPTURE": "",
+    "DEPTH CAPTURE": "",
+    "PRESERVATIVE": "",
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small/large stream, upland/lowland, swamp; beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2726",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "0020 V",
+      "Drainage/System": "French Broad River",
+      "Locality": "Caddy G. at TN 32",
+      "Date": "29 Dec 1972",
+      "Time": "",
+      "Coll'rs": "W.C. Starnes, R.E. Brandon",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Color": "",
+      "Shore": "",
+      "Comments": "(species list attached)"
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "TRANSCRIPTION NOTES": "All fields were legible. The form type identified is 'NCSM Aquatic/Marine Field Data Sheet' for the first page and 'W.C. Starnes Collections card' for the second and third pages. Some crossed-out text was ignored as per instructions.",
+  "page_1": {
+    "DATE": "28 JI 1969",
+    "TIME": "",
+    "FIELD#": "WCS-0013",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Albemarle",
+        "BASIN (entering sea)": "Albemarle",
+        "RIVER SUBBASINS": "Chowan",
+        "RIVER": "Nottoway"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      },
+      "COUNTRY": "United States",
+      "ST/PROV": "Virginia"
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Southampton",
+      "MAP SHEET": "",
+      "LOCALITY": "Nottoway R. at VA 35 1 mi w Courtland",
+      "LAT": "36.91779 N",
+      "LONG": "77.0752 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes",
+      "METHOD CAPTURE": "4' seine",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "mud-silted river",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Coll#": "0013",
+    "Drainage/System": "Chowan",
+    "Locality": "Nottoway R. w of Courtland",
+    "Date": "20th July 1969",
+    "Time": "",
+    "Coll'rs": "W.C.S.",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": [
+      "C. punctatus",
+      "E. albellus",
+      "Z. vitrea",
+      "P. cunneus",
+      "(species list attached)"
+    ]
+  },
+  "page_3": {
+    "text": "On day off (the moon waning) from Ft. Eustis. Went fishing w/ fellow from Courtland who dropped by. Caught some redbreasts. Took me home for steak dinner."
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "TRANSCRIPTION NOTES": "Page_1 identified as NCSM Aquatic/Marine Field Data Sheet; page_2 as free-form species list and DNA vials/tags. Uncertain readings: COUNTIES 'Municipio & Rio Grande'; METHOD CAPTURE '2 bp Shocker'; PRESERVATIVE 'form. 95% ethyl'; CURRENT 'torrnt / mod.'; COLOR 'slight dingy'. Species names and counts on page_2 partially illegible (e.g. Argonstomus, Gobionus, ret'd counts).",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "15 July 2009",
+    "TIME": "1545-1630",
+    "FIELD#": "WCS-2721",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "Rio Espiritu Santo",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "Puerto Rico",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Municipio & Rio Grande",
+      "MAP SHEET": "",
+      "LOCALITY": "Rio Espiritu Santo at Rte 186 - 1 air mi S El Verde, 2.5 air mi SSE Rio Grande (town)",
+      "LAT": "18.3470° N",
+      "LONG": "65.8240° W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Same as 2720",
+      "METHOD CAPTURE": "2 bp Shocker",
+      "DEPTH CAPTURE": "to 1 m",
+      "PRESERVATIVE": "form. 95% ethyl"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large high gradient creek",
+      "ELEV.": "20-40'",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "2 m",
+      "CURRENT": "torrnt / mod.",
+      "COLOR": "slight dingy",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "bedrock / boulder / cobble",
+      "VEGETATION": "",
+      "SHORE TYPE": "riparian forest"
+    },
+    "ACC.#": "12344",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_2": {
+    "species_tally": [
+      {
+        "Species": "Anguilla",
+        "Count/Notes": "few 4/lr"
+      },
+      {
+        "Species": "Argonstomus",
+        "Count/Notes": "1 recdf"
+      },
+      {
+        "Species": "Gobionus",
+        "Count/Notes": "2 rated"
+      },
+      {
+        "Species": "Sicydium sp",
+        "Count/Notes": "47 ret'd"
+      }
+    ],
+    "dna_vials_tags": [
+      {
+        "Tag": "A-48",
+        "Notes": "->"
+      },
+      {
+        "Tag": "A-48-52",
+        "Species": "Sicydium"
+      },
+      {
+        "Tag": "A-53",
+        "Species": "small blue Sicydium"
+      },
+      {
+        "Tag": "A-54-69",
+        "Species": "Sicydium"
+      },
+      {
+        "Tag": "A-70",
+        "Species": "Gobionous"
+      }
+    ]
+  }
+}

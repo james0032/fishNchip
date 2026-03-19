@@ -1,0 +1,96 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: Species list card. In field 'O2 - Prosopium williamsoni', 'williamsoni' had a typographical issue with characters close together. 'UT' likely means 'Upper Trophic' or some status, inferred from parentheses but transcribed as is. 'C. macrocheilus' has handwritten note '(nup. male)' which was unclear but transcribed as is.",
+    "page_2": "Form type: W.C. Starnes Collections card. Some handwriting was difficult to read (e.g., '12-1600' time was assumed to be '12-1600', H2O temperature as '65°', 'past' appeared as a note next to current field. '2 mi N.S. Corvallis' was interpreted as '2 mi N. S. Corvallis' but spelled out as '2 mi N S Corvallis'. Some field values have multiple elements joined by slashes or spaces. 'R. falcatus' was noted in comments and handwritten but separated for clarity."
+  },
+  "page_1": {
+    "COLUMBIA/WILLAMETTE": {
+      "Coll#": "1402",
+      "Locality": "Willamette R. - E side Kiger I. off US 99W 2 mi S Corvallis, Benton Co., Ore.",
+      "Date": "28 June 1981",
+      "Collectors": "W & L Starnes, C. Gilbert",
+      "Species List": [
+        {
+          "No": "01",
+          "Species": "Oncorhynchus tshawytscha",
+          "Count": "1",
+          "Notes": "juv"
+        },
+        {
+          "No": "02",
+          "Species": "Prosopium williamsoni",
+          "Count": "3",
+          "Notes": "(1 UT)"
+        },
+        {
+          "No": "03",
+          "Species": "Ptychocheilus oregonensis",
+          "Count": "20",
+          "Notes": "(5 UT)"
+        },
+        {
+          "No": "04",
+          "Species": "Rhinichthys falcatus",
+          "Count": "40",
+          "Notes": "(\" \" )"
+        },
+        {
+          "No": "05",
+          "Species": "R. osculus",
+          "Count": "8",
+          "Notes": ""
+        },
+        {
+          "No": "06",
+          "Species": "Richardsonius balteatus",
+          "Count": "14",
+          "Notes": "(UT)"
+        },
+        {
+          "No": "07",
+          "Species": "Catostomus columbianus",
+          "Count": "1",
+          "Notes": ""
+        },
+        {
+          "No": "08",
+          "Species": "C. macrocheilus",
+          "Count": "1",
+          "Notes": "(nup. male)"
+        },
+        {
+          "No": "09",
+          "Species": "Cottus rhotheus",
+          "Count": "2",
+          "Notes": "juv. (UT)"
+        }
+      ],
+      "Determined by": "WCS 12/81"
+    }
+  },
+  "page_2": {
+    "W. C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "1402",
+      "Drainage/System/Subsyst.": "Columbia / Willamette",
+      "Continent": "N. Am.",
+      "Country": "USA",
+      "Ocean-Region/Const.": "",
+      "ST": "Ore.",
+      "Co": "Benton",
+      "Locality": "Willamette R. - E side Kiger I. off US 99W 2 mi N S Corvallis",
+      "Date": "28 June 1981",
+      "Time": "12-1600",
+      "Coll'rs": "W. & L.S., C. Gilbert",
+      "Method": "seine",
+      "H2O Temp": "65°",
+      "Current": "past",
+      "Width": "200 ft",
+      "Depth": "1-4 ft",
+      "Color": "clear",
+      "Substrate": "gravel",
+      "Veget.": "",
+      "Environs": "open / filled rip. bush",
+      "Comments": "R. falcatus in shallow warmer water near margin May add. spec. - CRG"
+    }
+  }
+}

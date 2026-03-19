@@ -1,0 +1,61 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "The form is legible, and all fields are adequately filled except where noted. Some text is handwritten and may appear ambiguous. The form type is identified as 'NCSM Aquatic/Marine Field Data Sheet.'",
+    "page_2": "The second page is completely blank."
+  },
+  "page_1": {
+    "DATE": "6 Mar 2001",
+    "TIME": "",
+    "FIELD#": "WCS-2253",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST.PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Indian",
+        "OCEAN SUBBASIN": "Andaman Sea",
+        "COUNTRY (if coastal collection)": "Myanmar - Thailand",
+        "ST.PROV.": "Ranong (Thailand) / Tanintharyi (Myanmar)"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Myeik (Mergui) / Ranong (TH).",
+      "GPS": "",
+      "LAT": "10.3771 N / 098.7506 E",
+      "LONG": "",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Call w/ Thailand Fisheries",
+      "COLLECTORS": "E.W.C. Starnes, C. Vidthayanon, Janya L., Jadyjaroen",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "KD Arman",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large stream (small / large stream, upland/lowland, swamp, beach, etc.)",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "sandy / muddy",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "7410",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "puduct at 2 mth  in [illegible text] Kraburi"
+  },
+  "page_2": {}
+}

@@ -1,0 +1,113 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 was a NCSM Aquatic/Marine Field Data Sheet. Some handwritten portions were difficult to read, especially collector names and some locality details; best attempt made. On Page 2, species codes and some abbreviated names were somewhat unclear but transcribed as legible. Several abbreviations and question marks are present in the original text. The handwritten notes for method of capture contain some ambiguous words, attempted to transcribe as written ('Shadown'?).",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "22 Jul 2009",
+    "TIME": "1120-1145",
+    "FIELD#": "WCS-2738",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Añasco",
+          "RIVER SUBBASINS": ""
+        },
+        "COUNTRY": "Puerto Rico",
+        "ST/PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Mun. Los Marias",
+      "MAP SHEET": "art end of curve",
+      "LOCALITY": "Rio Caseya INN off B.Q. P.R. Rt. 397 . 3.8 mi. WSW Los Marias",
+      "LAT": "18.2381 N",
+      "LONG": "67.6455 W",
+      "OTHER COORDS": "Coordenadas",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Some as 2720",
+      "METHOD CAPTURE": "2 by Shadown",
+      "DEPTH CAPTURE": "to 0.5 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "(small/ large stream, upland/lowland, swamp, beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "NCSU Stat# 37E"
+  },
+  "page_2": {
+    "form_type": "Species list card / free-form notes",
+    "species_list": [
+      {
+        "number": "F41",
+        "name": "Sycidium sp large",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "number": "F42-50",
+        "name": "S. punctatum?",
+        "count": "",
+        "notes": "(blue males)"
+      },
+      {
+        "number": "F51",
+        "name": "S. sp. n large",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "number": "F52",
+        "name": "S. punct.",
+        "count": "?",
+        "notes": "♂"
+      },
+      {
+        "number": "F53-58",
+        "name": "S. punct.",
+        "count": "♀ ?",
+        "notes": ""
+      },
+      {
+        "number": "F59-63",
+        "name": "S. punct.",
+        "count": "♂ ?",
+        "notes": ""
+      },
+      {
+        "number": "F64-81",
+        "name": "S. sp.?",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "number": "G1-G9",
+        "name": "S. sp.",
+        "count": "",
+        "notes": ""
+      }
+    ],
+    "text": ""
+  }
+}

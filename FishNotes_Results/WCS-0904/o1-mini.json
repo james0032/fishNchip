@@ -1,0 +1,111 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page_1: Ocean 'Pacific' handwritten; reading uncertain due to scribble.",
+    "Page_1: Depth Capture '2 m +' written with an unclear '+' sign.",
+    "Page_2: Depth '1-30' uncertain; unit not specified.",
+    "Page_2: Shore 'with boulders' read from abbreviation 'w/ bould.'.",
+    "Page_2: Comments 'b. tide: 1600' ambiguous abbreviation.",
+    "Page_3: Free-form species scribbles; entries 'Apogon ralliopterus' and 'Priellus initialis' are speculative readings.",
+    "Page_3: Form type identified as free-form notes.",
+    "Page_4: Form type identified as species list card."
+  ],
+  "page_1": {
+    "DATE": "9 Jul 1978",
+    "TIME": "1300-1600",
+    "FIELD#": "WCS-0904",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I., S shore, W. of Pago Pago, fringing reef, rocky reef area",
+      "LAT": "14.2633 S",
+      "LONG": "170.00 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "see 0847",
+      "COLLECTORS": "WC & LB Starnes",
+      "METHOD CAPTURE": "hand net / spear",
+      "DEPTH CAPTURE": "2 m +",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Drainage/System": "Pacific R.",
+    "Coll. #": "0904",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "Tutuila I., bay, rocky reef area",
+    "Date": "6/9/78",
+    "Time": "1300-1600",
+    "Coll'rs": "W.C.S.",
+    "Method": "hand net, spear",
+    "H2O Temp.": "85°",
+    "Current": "tidal",
+    "Width": "",
+    "Depth": "1-30",
+    "Color": "",
+    "Substrate": "coral reef and rubble & rock",
+    "Veget.": "",
+    "Shore": "with boulders",
+    "Comments": "b. tide: 1600"
+  },
+  "page_3": {
+    "text": "Corythoichthys intestinalis\nAmblygobius phalaena\nApogon ralliopterus\nScorpaenoides guamensis\nPriellus initialis\nEupomacentrus nigricornis"
+  },
+  "page_4": {
+    "species_list": [
+      {
+        "species": "Corythoichthys intestinalis"
+      },
+      {
+        "species": "Amblygobius phalaena"
+      },
+      {
+        "species": "Apogon kallopterus"
+      },
+      {
+        "species": "Scorpaenodes guamensis"
+      },
+      {
+        "species": "Eupomacentrus nigricornis"
+      },
+      {
+        "species": "Praealticus natalis",
+        "notes": "(blenny)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "TRANSCRIPTION NOTES": "All text was transcribed as written. No crossed-out text was included. All handwritten notes were legible. The forms are field data sheets used for fish population surveys.",
+  "page_1": {
+    "PUGET SOUND/PUYALLUP/CARBON": {
+      "Coll#": "1405",
+      "Trib.": "Carbon R. @ 1 mi W Mt. Rainier Nat. Park boundary, Pierce Co., Wa. 1 July 1981. W & L Starnes",
+      "Species List": [
+        {
+          "Number": "01",
+          "Name": "Salmo gairdneri",
+          "Count": "2 (5+ n/r)"
+        },
+        {
+          "Number": "02",
+          "Name": "Salvelinus fontinalis",
+          "Count": "3+ n/r"
+        }
+      ]
+    }
+  },
+  "page_2": {
+    "CHEHALIS": {
+      "Coll#": "1405",
+      "Chehalis R. & mouth Satsop R. 2 mi SSW Satsop, Grays Harbor Co., Wa. 1 July 1981. W & L Starnes": "",
+      "Species List": [
+        {
+          "Number": "01",
+          "Name": "Oncorhynchus tshawytscha",
+          "Count": "4"
+        },
+        {
+          "Number": "02",
+          "Name": "Prosopium williamsoni",
+          "Count": "1"
+        },
+        {
+          "Number": "03",
+          "Name": "Salmo gairdneri",
+          "Count": "3"
+        },
+        {
+          "Number": "04",
+          "Name": "Ptychocheilus oregonensis",
+          "Count": "4"
+        },
+        {
+          "Number": "05",
+          "Name": "Rhinichthys osculus",
+          "Count": "7"
+        },
+        {
+          "Number": "06",
+          "Name": "Richardonius balteatus",
+          "Count": "5"
+        },
+        {
+          "Number": "07",
+          "Name": "Catostomus macrocheilus",
+          "Count": "3 juv."
+        },
+        {
+          "Number": "08",
+          "Name": "Gasterosteus aculeatus",
+          "Count": "20"
+        },
+        {
+          "Number": "09",
+          "Name": "Cottus asper",
+          "Count": "16"
+        },
+        {
+          "Number": "10",
+          "Name": "C. rhotheus",
+          "Count": "5"
+        }
+      ]
+    }
+  },
+  "page_3": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "1405",
+      "Continent": "N Am",
+      "Country": "U.S.A.",
+      "ST": "Wa.",
+      "Co": "Pierce",
+      "Locality": "Trib. B Carbon R. @ 1 mi",
+      "Date": "1 July 1981",
+      "Coll'rs": "W. & L. S.",
+      "Method": "",
+      "H2O Temp": "58°",
+      "Current": "",
+      "Width": "6-15'",
+      "Depth": "1-3'",
+      "Color": "Clear",
+      "Substrate": "boulder cobble",
+      "Veget.": "",
+      "Environs": "Conif. forest",
+      "Comments": "Fished - Carbon R. for S. confluentus w/ no result. Aware S. quadriceps 3 NR (sim. w/ glacial melt)"
+    }
+  }
+}

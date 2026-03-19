@@ -1,0 +1,108 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: Form identified as NCSM Aquatic/Marine Field Data Sheet. Several handwritten notes obscure parts of the page, especially around the locality description and collectors' names (partially overwritten and not fully clear—interpreted as 'Same as 2720'). Some abbreviations and shorthand were used, e.g., 'bl' for 'below' or 'bp' for 'backpack.' Overwritten/crossed-out locality text and collectors' notes were omitted. \nPage 2: Free-form notes, species tallies, and DNA vial/tag notes. Some genus/species names are unclear due to handwriting (e.g., 'Awaous,' 'Eleotris'). Several handwritten lines at the bottom are difficult to read due to overlapping strokes. Ambiguous abbreviations (e.g., S/gydium) retained as written.",
+  "page_1": {
+    "DATE": "16 July 2009",
+    "TIME": "0830-0900",
+    "FIELD#": "WCS-2722",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Fajardo",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "Puerto Rico",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Fajardo",
+      "MAP SHEET": "0.25 air mi",
+      "LOCALITY": "Quebrada Juan Diego\nwt. 400m off PR 976, at Calle las Gauchas\nvicin.: El Yunque, 5.1 air mi. SW Fajardo",
+      "LAT": "18°16’35.94”",
+      "LONG": "65°44’58.79”",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "GS-7/6/09 CW",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Same as 2720",
+      "METHOD CAPTURE": "7 bp\nShocker",
+      "DEPTH CAPTURE": "to 0.5 m",
+      "PRESERVATIVE": "formal, ethanol"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland stream",
+      "ELEV.": "",
+      "STREAM WIDTH": "2-4 m",
+      "MAX DEPTH": "0.5 m",
+      "CURRENT": "mod.",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "cobble/pebble/gravel",
+      "VEGETATION": "",
+      "SHORE TYPE": "rip. trees, etc."
+    },
+    "ACC.#": "17344",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "NCSU Sfx 7A\n*road connecting ± 0.2 mi between PR 976 & Calle las Gauchas (is not named on Google maps). \nCalle las Gauchas is just beyond on Google maps*"
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "name": "Anguilla",
+        "count": "",
+        "notes": "Comm. r/k"
+      },
+      {
+        "name": "Agonostomus",
+        "count": "",
+        "notes": "(few resid.)"
+      },
+      {
+        "name": "Awaous",
+        "count": "1",
+        "notes": "relef"
+      },
+      {
+        "name": "Eleotris",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "Stenogobium",
+        "count": "47",
+        "notes": ""
+      }
+    ],
+    "dna_vials_tags": [
+      {
+        "tag": "A71-81",
+        "species": "Stenogobium spp."
+      },
+      {
+        "tag": "B1-B36",
+        "species": "Stenogobium",
+        "notes": ""
+      },
+      {
+        "tag": "B37",
+        "species": "Eleotris"
+      },
+      {
+        "tag": "B38",
+        "species": "Awaous"
+      }
+    ],
+    "notes": [
+      "1 Eleotris",
+      "1 large Stenogobium photoed - 88/106 SL/TL",
+      "1 small do do 54/65 B-17"
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+```json
+{
+    "TRANSCRIPTION NOTES": {
+        "page_1": {
+            "identified_form": "NCSM Aquatic/Marine Field Data Sheet (Front)",
+            "issues": [
+                "Multiple lines of handwritten text above the 'DATE' field are not clearly associated with any labeled form field.",
+                "The 'REGIONAL DATA / FRESH WATER' section header has been overwritten with a new value ('MARINE'); only the overwritten text was transcribed.",
+                "Some text written below the 'REGIONAL DATA' section may not correspond to any specific field.",
+                "The 'TIME' field has two distinct values separated by a slash; the transcription follows the rule for two intervals.",
+                "The 'LAT/LONG' field has two coordinate sets, which are transcribed with a slash separator.",
+                "The 'COUNTRY / STATE' field contains 'USA' written on a separate line above the main value 'North Carolina'; both are transcribed, separated by a space.",
+                "The 'HABITAT / WATER BODY' field value runs over the printed 'WATER BODY' label.",
+                "Handwriting is generally legible but somewhat cramped in the 'ECOLOGICAL DATA' section."
+            ],
+            "unassociated_text": "Text above 'DATE': 'NCSM 12091-12093', 'NCSM 12266', 'NCSM 12718-12722'. Text to left of 'METHOD CAPTURE': 'NCSM 12718-12722' (repeated)."
+        },
+        "page_2": {
+            "identified_form": "NCSM Aquatic/Marine Field Data Sheet (Back - Species List & Notes)",
+            "issues": [
+                "The left column contains a structured species list. Column headers are inferred as they are not explicitly printed; transcribed as a list of objects with keys 'count' and 'name'.",
+                "The right column contains free-form notes. The handwriting is dense and some words are abbreviated or unclear.",
+                "The word after 'HABITAT:' in the notes may be 'Shallow' but is uncertain.",
+                "The phrase 'Riprap bank' is clear, but the subsequent description contains potential abbreviations like '&' and 'veg'.",
+                "The final sentence structure is ambiguous; transcribed as written."
+            ]
+        }
+    },
+    "page_1": {
+        "header_unassociated": "NCSM 12091-12093 NCSM 12266 NCSM 12718-12722",
+        "DATE": "30 SEP 1998",
+        "TIME": "0830-1100 / 1600-1900",
+        "FIELD#": "WCS-1210",
+        "REGIONAL_DATA": {
+            "MARINE": "OCEAN - CONTINENTAL SHELF",
+            "COUNTRY_STATE": "USA North Carolina",
+            "COUNTY": "CARTERET",
+            "NEAREST_POST_OFFICE": "BEAUFORT"
+        },
+        "LOCALE_DATA": {
+            "LOCALITY": "NEWPORT RIVER ESTUARY AT HIGHWAY 70 BRIDGE (WILLIS LANDING), NEAR BEAUFORT, NC"
+        },
+        "LAT_LONG": "34.70313 / -76.65678",
+        "HABITAT_WATER_BODY": "SALT MARSH TIDAL CREEK",
+        "COLLECTING_INFORMATION": {
+            "METHOD_CAPTURE": "15 FT MINNOW SEINE (1/8\" MESH)",
+            "WATER_TEMP_AIR_TEMP": "29 / 30",
+            "COLLECTORS": "W. STARNES, S. DUNN"
+        },
+        "ECOLOGICAL_DATA": {
+            "STREAM_WIDTH": "4",
+            "MAX_DEPTH": "1.5",
+            "CURRENT": "SLACK",
+            "SALINITY": "FULL STRENGTH",
+            "SUBSTRATE": "SILT, SHELL",
+            "VEGETATION": "SPARSE",
+            "WATER_CLARITY_COLOR": "CLEAR",
+            "MISCELLANEOUS": "TIDAL CREEK"
+        },
+        "ACC": "NCSM 12718-12722",
+        "ADDITIONAL_NOTES": "SEE SPECIES LIST AND NOTES ON REVERSE."
+    },
+    "page_2": {
+        "SPECIES_LIST": [
+            {
+                "count": "15",
+                "name": "Fundulus heteroclitus"
+            },
+            {
+                "count": "28",
+                "name": "Fundulus majalis"
+            },
+            {
+                "count": "1",
+                "name": "Mugil cephalus"
+            },
+            {
+                "count": "1",
+                "name": "Leiostomus xanthurus"
+            },
+            {
+                "count": "1",
+                "name": "Lagodon rhomboides"
+            },
+            {
+                "count": "1",
+                "name": "Anchoa mitchilli"
+            },
+            {
+                "count": "1",
+                "name": "Bairdielle chrysoura"
+            }
+        ],
+        "text": "HABITAT: Shallow marsh pool adjacent to tidal creek. Riprap bank & little veg. Some debris (tires). Some silting."
+    }
+}
+```

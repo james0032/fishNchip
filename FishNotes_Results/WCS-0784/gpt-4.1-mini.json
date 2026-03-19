@@ -1,0 +1,92 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: NCSM Aquatic/Marine Field Data Sheet. Some handwritten text near 'ST./PROV.' in marine section is difficult to fully interpret; transcribed as-is. Locality field spans two lines with a caret continuation; transcribed the whole text together. LAT field includes 5 decimal places. Some abbreviations and unclear handwritten words in locality and notes, but transcribed literally. No values for some ecological data fields; they are left blank as per instructions.",
+    "page_2": "Form type: W.C. Starnes Collections card. Handwritten text is mostly clear. Some clarity issues with punctuation and cramped writing in locality and method fields but transcribed literally. Species and catalog number fields are partly crossed out (Ethostoma), crossed-out text ignored. 'Cat#' field has no visible value. 'Herp:' indicates amphibian species, transcribed directly."
+  },
+  "page_1": {
+    "DATE": "2 July 1977",
+    "TIME": "1600",
+    "FIELD#": "WCS-0784",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "San Antonio Bay",
+        "RIVER SUBBASINS": "Colorado",
+        "COUNTRY": "USA",
+        "ST./PROV.": "TX",
+        "Additional note near CONTINENT": "0113-007"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": "Ca. name apparatus for coast sign; Can't locate this creek by name on topo map str.; lat-long is"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Kerr",
+      "MAP SHEET": "",
+      "LOCALITY": "Bumble Bee Creek at TX 39 ca. 5 km W Fugroan; best manual test conditions",
+      "LAT": "30.0704",
+      "LONG": "98.3815",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Tx. P&W",
+      "COLLECTORS": "WC Starnes & LB Starnes",
+      "METHOD CAPTURE": "Seine",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "W.C. STARNES": {
+      "System/Drainage": "Kerr Co. Texas",
+      "Locality": "Bumble Bee Creek, tx.39; time 1600; Coll. WCS",
+      "H2O Temp": "24°",
+      "Current": "slow",
+      "Width": "3",
+      "Depth": "6-7",
+      "Substrate": "rock, rubble",
+      "Veget.": "on",
+      "Shore": "wood"
+    },
+    "Date/Time": "2/7/77, 1600",
+    "Species List": [
+      {
+        "No.": "2",
+        "Species": "Campostoma anomalum",
+        "Cat#": ""
+      },
+      {
+        "No.": "3",
+        "Species": "Etheostoma spectabile",
+        "Cat#": ""
+      }
+    ],
+    "Herp:": [
+      {
+        "No.": "1",
+        "Species": "Bufo punctatus"
+      }
+    ]
+  }
+}

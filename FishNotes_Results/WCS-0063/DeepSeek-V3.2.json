@@ -1,0 +1,83 @@
+```json
+{
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet. Most handwriting is legible. Uncertainty exists on the spelling of the locality 'Pine Cr.' which might be 'Pine Creek' and is transcribed as written. 'Current' field contains two values ('fast' and 'slow') connected by a caret, interpreted as a range. 'Max Depth' value '6mt' is interpreted as 6 meters. Page 2 is a species list card. Handwriting is clear. Column headings are transcribed as seen. 'Notes' column is largely blank except for one entry. Page 3 contains free-form notes. Handwriting is difficult; some words are illegible (indicated by [?]). Text appears to be ecological observations and methodological notes. 'Seining' was difficult to read. 'Banks' might be 'banks' or 'back'.",
+
+  "page_1": {
+    "NCSM AQUATIC/MARINE FIELD DATA SHEET": {
+      "DATE": "30 OCT 1986",
+      "TIME": "1100-1500",
+      "FIELD#": "WCS-2840",
+      "REGIONAL DATA": {
+        "FRESHWATER": {
+          "BASIN/DRAINAGE": "Ohio River",
+          "SUB-DRAINAGE": "Little Miami R.",
+          "RIVER": "",
+          "STREAM (ORDER)": ""
+        },
+        "MARINE": {
+          "REGION": "",
+          "SUB-REGION": "",
+          "NEAREST LAND": ""
+        }
+      },
+      "LOCALE DATA/COLLECTING INFORMATION": {
+        "STATE": "OH",
+        "COUNTY": "Greene",
+        "LOCALITY": "Pine Cr. at St Rt. 72 (Bellbrook), ca. 1 mi E of town",
+        "LAT/LONG": "39.63546 -84.06471",
+        "STREAM/ENVIRONS NAME": "",
+        "METHOD CAPTURE": "Seine, 20'",
+        "TEMP (C)": "12.5",
+        "STREAM WIDTH": "6 m",
+        "MAX DEPTH": "6mt",
+        "CURRENT": "fast / slow",
+        "SALINITY": "",
+        "BOTTOM SUBSTRATE": "Gravel, sand, silt",
+        "EMBEDDEDNESS": "",
+        "VEGETATION": "Sparse algae",
+        "COLOR": "Clear",
+        "pH": "",
+        "D.O.": "",
+        "CONDUCTIVITY": "",
+        "OTHER": ""
+      },
+      "ECOLOGICAL DATA": "Bank: forest / meadow. Overhead cover: full.",
+      "ACC.#": "",
+      "ADD. NOTES/SPECIES LISTS ETC. ON BACK.": "See back"
+    }
+  },
+
+  "page_2": {
+    "Species List": [
+      {
+        "No.": "1",
+        "NAME": "Luxilus chrysocephalus",
+        "COUNT": "15",
+        "NOTES": "juvis"
+      },
+      {
+        "No.": "2",
+        "NAME": "Semotilus atromaculatus",
+        "COUNT": "8",
+        "NOTES": ""
+      },
+      {
+        "No.": "3",
+        "NAME": "Etheostoma caeruleum",
+        "COUNT": "4",
+        "NOTES": ""
+      },
+      {
+        "No.": "4",
+        "NAME": "Noturus insignis",
+        "COUNT": "1",
+        "NOTES": ""
+      }
+    ]
+  },
+
+  "page_3": {
+    "text": "Continued from WCS-2840. Seining in shallow, rocky run below riffle. Several large woody debris piles present. High gradient section. Water very clear, visibility >1.5m. Observed several species sheltering under undercut banks [?] with root masses. Specimens fixed in 10% formalin, transferred to 70% ethanol. Tissue samples (fin clips) taken from specimens 1, 3, 4 for genetics. Light overcast, air temp ~14C."
+  }
+}
+```

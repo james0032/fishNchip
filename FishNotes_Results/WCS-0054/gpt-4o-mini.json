@@ -1,0 +1,70 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is structured under the NCSM Aquatic/Marine Field Data Sheet. The locality section has sub-text that may have spelling issues due to legibility. Page 2 is structured under W.C. Starnes Collections card and contains a mixture of filled fields and unused spaces.",
+  "page_1": {
+    "DATE": "20 Apr 97",
+    "TIME": "",
+    "FIELD#": "WCS-0054",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Miss.",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "Ohio/Tenn.",
+        "COUNTRY": "USA",
+        "ST/PROV": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Roane",
+      "LOCALITY": "Trib. to Bean Cr. at TN 95, 0.88 air mi. E 1. Ct. of TN 581, 105 air mi. NE Kingston",
+      "LAT": "35.9453 N",
+      "LONG": "84.3787 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, D.A. Starnes, M.A. Perry",
+      "METHOD CAPTURE": "Seine",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Streams upland branch (small/large stream, upland/lowland, swamp; beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "* 3 - Ph. Tennessee"
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll.#": "0054",
+      "Drainage/System": "Tennessee",
+      "County": "Roane",
+      "Locality": "Trib. to Bean Cr. at TN 95",
+      "Date": "20 Apr 97",
+      "Time": "",
+      "Collectors": "W.C. Starnes, M.A. Perry",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Color": "",
+      "Shore": "",
+      "Comments": "C. Tennessee (species list attached)"
+    }
+  }
+}

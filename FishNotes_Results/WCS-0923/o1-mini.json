@@ -1,0 +1,319 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1: Date field has scrawled note 'Ch 1974-1977' above it, unclear purpose; COUNTRY under Marine reads 'Am. Samoa' though lettering faint.",
+    "Page 1: Method Capture 'Vol.' and Depth Capture 'Unk.' abbreviated, uncertain if exact.",
+    "Page 2: Coll. # handwritten 'WTP/SM-27' below printed '-0923 Coll.#'. Many metadata fields blank.",
+    "Page 2: Species list entries include a line of blacked‐out XXXXXXXXX which has no clear data.",
+    "Page 3: Multiple species names (e.g. 'POMPHORUS MANGULA', 'PARUROPOUS TRIFASCIATUS') may be misspelled or mis‐read.",
+    "Page 4: Many handwritten species names very difficult to read (e.g. 'Zingrar melanocrathus'); transcribed as seen with notes where provided.",
+    "Page 5: First species 'Zorches monocerus' is uncertain; signature reads 'John Balch' but spelling uncertain."
+  ],
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "",
+    "TIME": "",
+    "FIELD#": "WCS-0923",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I area, various localities",
+      "LAT": "-14.2350 S",
+      "LONG": "-170.6666 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "R.C. Wess et al",
+      "METHOD CAPTURE": "Vol.",
+      "DEPTH CAPTURE": "Unk.",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "Misc.": "Misc. fisher agd ??? wess 7/20/78",
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Metadata": {
+      "Coll. #": "WTP/SM-27",
+      "Drainage/System": "",
+      "Continent": "",
+      "Ocean-Region/Const.": "",
+      "Co. St.": "",
+      "Locality": "Tutuila I area, various localities",
+      "Date": "7/20/78",
+      "Time": "",
+      "Coll'rs": "R.C. Wess",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Vegetation": "",
+      "Environs": "",
+      "Comments": ""
+    },
+    "Species List": [
+      {
+        "No.": "1",
+        "Species": "Labroides sp. (ex. Macropharyngodon meleagris)"
+      },
+      {
+        "No.": "1",
+        "Species": "Macropharyngodon meleagris"
+      },
+      {
+        "No.": "1",
+        "Species": "Labropsis sp. \"B\""
+      },
+      {
+        "No.": "",
+        "Species": "XXXXXXXXX"
+      },
+      {
+        "No.": "1",
+        "Species": "Zanclus canescens"
+      },
+      {
+        "No.": "1",
+        "Species": "Ostracion melagris"
+      },
+      {
+        "No.": "1",
+        "Species": "Cephalopholis n sp."
+      }
+    ]
+  },
+  "page_3": {
+    "form_type": "Species list",
+    "entries": [
+      {
+        "name": "POMPHORUS MANGULA",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "PARUROPOUS TRIFASCIATUS",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "name": "RABULA FUSCOMACULATA",
+        "count": "?",
+        "notes": "spotted?"
+      },
+      {
+        "name": "PARAPORCUS CEPHALOPUNCTATAS",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "GYMNOTHORAX MONOSTIGMOS",
+        "count": "1",
+        "notes": "TAIL OUTLINED WHITE; LABIOUS SAW - WHITE SPOTS"
+      },
+      {
+        "name": "Chromis caeruleus",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "name": "Cephalopholis",
+        "count": "",
+        "notes": "n.sp? ask Randall"
+      },
+      {
+        "name": "Chromis iomelaneous",
+        "count": "2",
+        "notes": "bicolor"
+      },
+      {
+        "name": "C. ambonensis",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "C. velani",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "Wetmorella ocellata",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "name": "Stethojulis bialteata",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "name": "Thalassoma lutescens",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "Labrodon sp. ex rubrolabiatus",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "Macropharyngodon meleagris",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "Labropsis n.sp. 'B'",
+        "count": "1",
+        "notes": "over"
+      }
+    ]
+  },
+  "page_4": {
+    "form_type": "Species list continued",
+    "notes": "blue spotted",
+    "entries": [
+      {
+        "name": "Ammampopses caeruleospintatus",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "Cheilinus oxycephalus",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "Cirrhilabrus n.sp. 'C'",
+        "count": "1",
+        "notes": "black D + A streaks"
+      },
+      {
+        "name": "(Halichoeres?) nanaratus",
+        "count": "",
+        "notes": "blue w/ black line"
+      },
+      {
+        "name": "Stegisteus pardalie",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "Zingrar melanocrathus",
+        "count": "1",
+        "notes": "smaller"
+      },
+      {
+        "name": "Liza fuschellus",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "Gymnothorax margarotaphonus",
+        "count": "",
+        "notes": "white spots"
+      },
+      {
+        "name": "Ustraginus xanthigerus",
+        "count": "1",
+        "notes": "small"
+      },
+      {
+        "name": "Belonoperca chabanaudi",
+        "count": "1",
+        "notes": "spiny dorsal scaled ? half"
+      },
+      {
+        "name": "Anthias pascatus",
+        "count": "1",
+        "notes": "forked tail"
+      },
+      {
+        "name": "Gravus sexcilintus",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "Cephalopholis leopardus",
+        "count": "1",
+        "notes": "lighter"
+      },
+      {
+        "name": "C. argus",
+        "count": "1",
+        "notes": "darker"
+      },
+      {
+        "name": "Gnammotrops ocellatus",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "hypogramma eroum lineata",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "centholaster janthigraptus",
+        "count": "1",
+        "notes": ""
+      }
+    ]
+  },
+  "page_5": {
+    "form_type": "Species list",
+    "header": {
+      "Bag": "2"
+    },
+    "entries": [
+      {
+        "name": "Zorches monocerus",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "Brotula townsendi",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "name": "Ostracion melagris",
+        "count": "2",
+        "notes": ""
+      }
+    ],
+    "signature": "John Balch"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "TRANSCRIPTION NOTES": "Form type: NCSM Aquatic/Marine Field Data Sheet. Legibility is generally good. Field number is written as 'WCS-20473', with the last digit '3' slightly ambiguous but most likely a '3'. The 'A. Number' field is checked but no value is written; this field has been left blank. The 'Lat / Long' field contains values '35°29.756' and '-78°02.568' for the start, but the end coordinates are not clearly indicated on the form; the second value on the same line appears to be a repetition of '35°29.756' and the third is illegible, so only the start coordinates have been transcribed. The 'SALINITY' field has a checkmark next to 'slight', but also an ambiguous handwritten word that could be '??eam' (possibly 'stream') next to it; the word after 'slight' has been transcribed as-is.",
+  "page_1": {
+    "DATE": "03 May 2000",
+    "TIME": "0830-1100",
+    "FIELD#": "WCS-20473",
+    "REGIONAL DATA": {
+      "freshwater": {
+        "DRAINAGE": "",
+        "RIVER": "Cape Fear",
+        "COUNTY": "Sampson Co., NC",
+        "STATE": ""
+      },
+      "marine": {
+        "OCEAN": "",
+        "BAY/ESTUARY": "",
+        "COUNTY": "",
+        "STATE": ""
+      }
+    },
+    "LOCALE DATA / COLLECTING INFORMATION": {
+      "LOCALITY": "At SR 1501 bridge 4.5 mi. WNW of Newton Grove.",
+      "LAT / LONG": "35°29.756 -78°02.568 / 35°29.756",
+      "A. #": "",
+      "B. SITE #": "",
+      "METHOD CAPTURE": "seine\n10 m",
+      "ENVIRONS": "stream and associated pool"
+    },
+    "ECOLOGICAL DATA": {
+      "STREAM WIDTH": "4 m",
+      "MAX DEPTH": "1 m",
+      "CURRENT": "fast - mod",
+      "SALINITY": "slight ??eam",
+      "SUBSTRATE": "silt/sand/gravel",
+      "VEGETATION": "none",
+      "WATER TEMP": "23 C",
+      "AIR TEMP": "",
+      "TIDAL STAGE": "",
+      "PH": "",
+      "D.O.": "",
+      "OTHER": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES / SPECIES LISTS ETC.": ""
+  },
+  "page_2": {
+    "text": "Microprerus salmoides \u00be\nLepomis macrochirus \u00be\nNotropis chalybaeus \u00be\nAmeiurus natalis 1\nEsox americanus \u00bd\nLepomis auritus \u00bd\nLepomis gulosus \u00bd\nLepomis microlophus \u00bc"
+  }
+}

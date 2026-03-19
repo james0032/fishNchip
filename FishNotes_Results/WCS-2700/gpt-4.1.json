@@ -1,0 +1,125 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: Very tight and somewhat disordered handwriting in fields such as LOCALITY and ADD. NOTES/SPECIES LISTS ETC., with some text in between lines and arrows/carets connecting lines—every effort made to keep these together. Some collector names partially unclear, best interpretation given. Crossed-out or overwritten text in LOCALITY and ADD. NOTES/SPECIES LISTS omitted per instructions. Page 2: The species names and counts are in somewhat ambiguous handwriting; attempted to interpret all binomials as accurately as possible, but some abbreviations and characters (especially for genus abbreviations and species epithets) may be approximate. Some uncertainty with the abbreviations used (e.g., 'E.' for Etheostoma), attempted best match. Form types: Page 1 is the NCSM Aquatic/Marine Field Data Sheet. Page 2 is a handwritten species tally/list.",
+  "page_1": {
+    "DATE": "12 Nov 2008",
+    "TIME": "1440-1735",
+    "FIELD#": "WCS-2706",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Miss.",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "Ohio River / Sequatchie",
+        "COUNTRY": "USA",
+        "ST./PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Sequatchie Co",
+      "MAP SHEET": "",
+      "LOCALITY": "Sequatchie R., shoal area ~300m above TN 111 (~12M 499) 2.8 air mi. NE Dunlap",
+      "LAT": "35.3946 N",
+      "LONG": "85.3585 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, M.C. Raley, B.H. Tracy",
+      "METHOD CAPTURE": "dip / seine\n12' seine",
+      "DEPTH CAPTURE": "to 0.7 m",
+      "PRESERVATIVE": "form + etoh"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland river",
+      "(small/large stream, upland/lowland, swamp, beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "20-30",
+      "MAX DEPTH": "1 m",
+      "CURRENT": "fast/slg",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "gravel, rubble, bedrock; sand districts",
+      "VEGETATION": "",
+      "SHORE TYPE": "rip-rap walls"
+    },
+    "ACC.#": "12302",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "accessed from dead end rd. N off Hayden Wilson Rd (or Welch Ln?), from E side of river (Dunlap sch turnoff & GoogleEarth designation off Dunlap Co. name on road name)."
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "name": "L. chrysocephalus",
+        "notes": "?"
+      },
+      {
+        "name": "Lux. coccogenis",
+        "notes": "abund."
+      },
+      {
+        "name": "L. iris?",
+        "notes": "few"
+      },
+      {
+        "name": "Not. microlepidotum",
+        "notes": ""
+      },
+      {
+        "name": "Notr. sp. \"Santoin\"",
+        "notes": "?"
+      },
+      {
+        "name": "Hyp. nigrimus",
+        "notes": "few"
+      },
+      {
+        "name": "Lab. siccatus",
+        "notes": "1"
+      },
+      {
+        "name": "Cat. cornutum",
+        "notes": "few"
+      },
+      {
+        "name": "L. omistus",
+        "notes": "few"
+      },
+      {
+        "name": "E. blennioides",
+        "notes": "common"
+      },
+      {
+        "name": "E. stigmaeum?",
+        "notes": "few"
+      },
+      {
+        "name": "E. tennesseensis",
+        "notes": "\" \""
+      },
+      {
+        "name": "E. newmani",
+        "notes": "\" \""
+      },
+      {
+        "name": "E. flabellare",
+        "notes": "abund."
+      },
+      {
+        "name": "E. zonale",
+        "notes": "few"
+      }
+    ],
+    "other_observations": [
+      "crayfis'?", 
+      "snails"
+    ]
+  }
+}

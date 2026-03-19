@@ -1,0 +1,99 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1 form type: Typed species list (PAMLICO/TAR header).",
+    "Page 2 form type: W.C. Starnes Collections card.",
+    "Uncertain reading of species name 'Notropis albeolus' (possible misspelling).",
+    "Determination 'Det WCS 12/79' on page 1 treated as page-level 'Determination'.",
+    "On page 2 'Time' field left blank.",
+    "Field 'Current' on page 2 transcribed as 'mod.-slg' (unclear abbreviation).",
+    "Width field on page 2 transcribed as '15. +' including plus sign as written.",
+    "Depth field on page 2 transcribed as '1-2t.' including 't.' as written, possibly abbreviation for feet."
+  ],
+  "page_1": {
+    "form_type": "PAMLICO/TAR species list",
+    "Drainage/System": "PAMLICO/TAR",
+    "Coll#": "1093",
+    "Locality": "Coon Cr. - Rt 1609, @ 4 mi SE Oxford, Granville Co., N.C.",
+    "Date": "7 July 1979",
+    "Collectors": "W. & L. Starnes",
+    "Determination": "Det WCS 12/79",
+    "Species_list": [
+      {
+        "number": "01",
+        "species": "Clinostomus funduloides",
+        "count": "4"
+      },
+      {
+        "number": "02",
+        "species": "Nocomis leptocephalus",
+        "count": "14"
+      },
+      {
+        "number": "03",
+        "species": "Notropis albeolus",
+        "count": "39"
+      },
+      {
+        "number": "04",
+        "species": "N. analostanus",
+        "count": "7"
+      },
+      {
+        "number": "05",
+        "species": "N. ardens",
+        "count": "4"
+      },
+      {
+        "number": "06",
+        "species": "N. procne",
+        "count": "5"
+      },
+      {
+        "number": "07",
+        "species": "Catostomus commersoni",
+        "count": "1",
+        "notes": "(juv)"
+      },
+      {
+        "number": "08",
+        "species": "Hypentelium nigricans",
+        "count": "2"
+      },
+      {
+        "number": "09",
+        "species": "Etheostoma nigrum",
+        "count": "3"
+      },
+      {
+        "number": "10",
+        "species": "Percina peltata",
+        "count": "1"
+      },
+      {
+        "number": "11",
+        "species": "P. roanoka",
+        "count": "4"
+      }
+    ]
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll#": "1093",
+    "Drainage/System": "Tar",
+    "St": "N.C.",
+    "Co": "Granville",
+    "Locality": "Coon Cr. :- Rt.1609. @4 mi. SE Oxford",
+    "Date": "7 July 1979",
+    "Time": "",
+    "Coll'rs": "W.&L.S.",
+    "Method": "Seine",
+    "H2O Temp": "~70°",
+    "Current": "mod.-slg",
+    "Width": "15. +",
+    "Depth": "1-2t.",
+    "Substrate": "sand - rubble",
+    "Veget": "muddy",
+    "Shore": "decid.-pine",
+    "Comments": "(species list attached)"
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "26 Apr 2009",
+    "TIME": "0945-1600 / 0930-1430",
+    "FIELD#": "WCS-2701",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "Apalachicola",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "USA",
+        "ST./PROV.": "FL"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Gadsden - Jackson",
+      "MAP SHEET": "w 1/2 nw 1/4",
+      "LOCALITY": "Apalachicola R. from just below Woodruff Dam to Mosquito Creek on W side of Chattahoochee",
+      "LAT": "30.7026 / 30.6928",
+      "LONG": "84.9426 / 84-6666",
+      "OTHER COORDS": "J. Zesly's Fla.",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": ""
+    },
+    "COLLECTORS": "W.C. Starnes, G.M. Hays, Josh Tannahill (GA DNR), Travis Ingram, Frank",
+    "METHOD CAPTURE": "boat shocker / angling",
+    "DEPTH CAPTURE TO": "2 m",
+    "PRESERVATIVE": "ethanol",
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Very large coastal plain river",
+      "ELEV.": "",
+      "STREAM WIDTH": "~100 m",
+      "MAX DEPTH": "30'+",
+      "CURRENT": "strong",
+      "COLOR": "turbid",
+      "TEMP": "18°C",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "sand, limestone, silt, detritus",
+      "VEGETATION": "",
+      "SHORE TYPE": "riparian woods"
+    },
+    "ACC.#": "12344",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "up 15+ ft"
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "name": "Lepisosteus osseus",
+        "count": "",
+        "notes": "abundant; 2 roten"
+      },
+      {
+        "name": "L. platyrhynchus ?",
+        "count": "",
+        "notes": "abundant; several"
+      },
+      {
+        "name": "Alosa alabamae",
+        "count": "10+",
+        "notes": "2 nets"
+      },
+      {
+        "name": "A. chrysochloris",
+        "count": "10+",
+        "notes": "from nets; several by angling"
+      },
+      {
+        "name": "D. cepedianum",
+        "count": "",
+        "notes": "abundant"
+      },
+      {
+        "name": "D. petenense",
+        "count": "",
+        "notes": "common (from nets)"
+      },
+      {
+        "name": "C. velifer",
+        "count": "15+",
+        "notes": "very large"
+      },
+      {
+        "name": "Cy. carpio",
+        "count": "6-8",
+        "notes": ""
+      },
+      {
+        "name": "Cyp. venusta",
+        "count": "2-3",
+        "notes": ""
+      },
+      {
+        "name": "Cyprinella cf. cyan...",
+        "count": "",
+        "notes": "from nets"
+      },
+      {
+        "name": "Cyprinella cf. ...",
+        "count": "two",
+        "notes": "(2 nets)"
+      },
+      {
+        "name": "Moxostoma sp.",
+        "count": "1",
+        "notes": "redhorse"
+      },
+      {
+        "name": "Polyodon",
+        "count": "2",
+        "notes": "observed"
+      },
+      {
+        "name": "My?/cycla",
+        "count": "15+",
+        "notes": "small (2 nets)"
+      },
+      {
+        "name": "Strongylura marina",
+        "count": "30+",
+        "notes": "from nets"
+      },
+      {
+        "name": "Morone hybrid ?",
+        "count": "2",
+        "notes": "small; by angling"
+      },
+      {
+        "name": "Morone chrysops",
+        "count": "few",
+        "notes": "4 total!!"
+      },
+      {
+        "name": "M. saxatilis",
+        "count": "7-8",
+        "notes": "2 clipped"
+      },
+      {
+        "name": "L. macroch.",
+        "count": "4-5",
+        "notes": "1 nets"
+      },
+      {
+        "name": "L. microlye",
+        "count": "a few",
+        "notes": "1 nets"
+      },
+      {
+        "name": "M. salmoides",
+        "count": "40+",
+        "notes": "n/12 (1 nets)"
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": "Form type on page 1 is the NCSM Aquatic/Marine Field Data Sheet; page 2 is a free-form handwritten species list. Many handwritten entries were difficult to read due to cursive script and overlapping text. Uncertain readings include: TIME values (two ranges given; both transcribed), MAP SHEET ('w 1/2 nw 1/4'—remainder illegible), LOCALITY second line ('to Mosquito Creek on W side of Chattahoochee'—best reading of difficult script), coordinates under LAT/LONG (the exact digits and punctuation were hard to discern; LONG includes one value written with a hyphen), OTHER COORDS ('J. Zesly's Fla.' uncertain spelling), COLLECTORS list (names after Josh Tannahill uncertain; read as 'Travis Ingram, Frank'), METHOD CAPTURE interpreted as 'boat shocker / angling', TEMP read as '18°C' though prefixed characters were unclear. ACC.# read as '12344' but the final digit could be misread. Page 2 species list contains many uncertain scientific names and notes; several abbreviations were left as seen (e.g., 'C. velifer', 'Cy. carpio', 'Cyp. venusta', 'L. macroch.'), and some entries include ellipses where letters were illegible. Counts such as 'two', 'few', '10+', etc., were transcribed as written. Notes like 'from nets', 'observed', '2 clipped' were captured when legible. Where text such as 'roten' or 'n/12' appeared unclear, it was transcribed verbatim. Overall legibility issues: smearing/overwriting, small script, and ambiguous characters."
+}

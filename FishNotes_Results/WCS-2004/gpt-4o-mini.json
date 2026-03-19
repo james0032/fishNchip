@@ -1,0 +1,152 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type identified as NCSM Aquatic/Marine Field Data Sheet. Most fields were legible; some handwritten notations were not entirely clear. Additional notes and descriptions were free-form and might have variations in legibility.",
+    "page_2": "Form type identified as a mixed species list with tallies. A few entries are nebulous due to unclear handwriting."
+  },
+  "page_1": {
+    "DATE": "11 Oct 1960",
+    "TIME": "18:00 / 23:2400",
+    "FIELD#": "WCS 2004",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "6101-147",
+        "BASIN (entering sea)": "Miss. R.",
+        "RIVER SUBBASINS": "Hiwassee / Tanyard / Hualley",
+        "COUNTRY": "USA",
+        "ST./PROV.": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Cherokee",
+      "MAP SHEET": "Peachtree 7.5",
+      "LOCALITY": "Valley R. & Riverband Campground, by US 19-24, 2.3 miles NE Murphy",
+      "LAT": "35.1276 N",
+      "LONG": "83.9822 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NCMN 0592",
+      "COLLECTORS": "W.C. Starnes, K.D. Fitzpatrick, R.E. Judkins, A.G. Genrdon, A.B. Broadfoot, B.B. Branchchild, N.C. Clements",
+      "METHOD CAPTURE": "Dip. seine",
+      "DEPTH CAPTURE TO": "2'",
+      "PRESERVATIVE": "formalin"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland river in wide valley (small/large stream, upland/lowland, swamp, beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "4'",
+      "MAX DEPTH": "5-6'",
+      "CURRENT": "fast",
+      "COLOR": "clear",
+      "TIDE": "",
+      "BOTTOM TYPE": "bedrock / pebbles / gravel / sand",
+      "VEGETATION": "p. d. (planted)",
+      "SHORE TYPE": "riparian trees / ferns"
+    },
+    "ACC.#": "97-11-3",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "text": "",
+    "species_list": [
+      {
+        "number": "1",
+        "name": "Lux. coccagine",
+        "count": "17",
+        "notes": ""
+      },
+      {
+        "number": "2",
+        "name": "Cyp. galatian",
+        "count": "3",
+        "notes": ""
+      },
+      {
+        "number": "3",
+        "name": "Compsopoma",
+        "count": "20",
+        "notes": "11/nt."
+      },
+      {
+        "number": "4",
+        "name": "Hybops. amblops",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "5",
+        "name": "Nocomis micropogon",
+        "count": "30",
+        "notes": "(11 nt.)"
+      },
+      {
+        "number": "6",
+        "name": "Notropis laceratus",
+        "count": "8",
+        "notes": ""
+      },
+      {
+        "number": "7",
+        "name": "N. rubellus",
+        "count": "3",
+        "notes": ""
+      },
+      {
+        "number": "8",
+        "name": "N. spectrunculus",
+        "count": "28",
+        "notes": "14"
+      },
+      {
+        "number": "9",
+        "name": "M. rupestris",
+        "count": "4-5",
+        "notes": "(12 nt.)"
+      },
+      {
+        "number": "10",
+        "name": "E. blanchaire",
+        "count": "4-5",
+        "notes": "(3\")"
+      },
+      {
+        "number": "11",
+        "name": "F. rutilemenatus",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "12",
+        "name": "P. aurantis",
+        "count": "5-6",
+        "notes": "Sec. 1/2 (2 nt.)"
+      },
+      {
+        "number": "13",
+        "name": "M. dalomani",
+        "count": "2-3",
+        "notes": "(1 nt.)"
+      },
+      {
+        "number": "14",
+        "name": "M. salmoides",
+        "count": "1",
+        "notes": "(1 nt.)"
+      },
+      {
+        "number": "15",
+        "name": "Cattus sp.",
+        "count": "39",
+        "notes": "(1 nt.)"
+      }
+    ]
+  }
+}

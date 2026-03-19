@@ -1,0 +1,51 @@
+```json
+{
+    "TRANSCRIPTION NOTES": "Page 1 is a partially filled NCSM Aquatic/Marine Field Data Sheet. Some sections are left blank. The handwriting is mostly legible but some values are abbreviated or written in all caps. Field labels 'DATE', 'TIME', 'FIELD#', and 'LOCALITY' are clearly filled. The 'ECOLOGICAL DATA' section is mostly blank except for 'CURRENT'. The bottom sections ('ACC.#', 'SYS. GROUP', etc.) are blank. No crossed-out text noted. The 'ADD. NOTES/SPECIES LISTS ETC.' section on the back (page 2) is blank.",
+    "page_1": {
+        "DATE": "24 MAY 1991",
+        "TIME": "1015-1215",
+        "FIELD#": "WCS-1111",
+        "REGIONAL DATA": {
+            "freshwater": {
+                "CONTINENT": "",
+                "COUNTRY": "",
+                "DRAINAGE/SYSTEM/SUBSYST.": "",
+                "WATERSHED": "",
+                "WATERBODY": "",
+                "RIVER/STREAM": ""
+            },
+            "marine": {
+                "OCEAN": "",
+                "REGION/CONT.": "",
+                "BAY/GULF/STRAIT": "",
+                "NEARSHORE/ISLAND": ""
+            }
+        },
+        "LOCALE DATA / COLLECTING INFORMATION": {
+            "LOCALITY": "TUCKASEGEE RIVER, HWY 19 BRIDGE AT BRYSON CITY",
+            "LAT. / LONG.": "",
+            "ELEV.": "",
+            "METHOD CAPTURE": "",
+            "STREAM WIDTH": "",
+            "MAX DEPTH": ""
+        },
+        "ECOLOGICAL DATA": {
+            "AIR TEMP.": "",
+            "H2O TEMP.": "",
+            "CURRENT": "FAST",
+            "SALINITY": "",
+            "COLOR": "",
+            "PH": "",
+            "D.O.": "",
+            "SUBSTRATE": "",
+            "VEGETATION": "",
+            "ENVIRONS": ""
+        },
+        "ACC.#": "",
+        "SYS. GROUP": "",
+        "PREP.": "",
+        "ADD. NOTES/SPECIES LISTS ETC. (PAGE TWO)": ""
+    },
+    "page_2": {}
+}
+```

@@ -1,0 +1,97 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: NCSM Aquatic/Marine Field Data Sheet. Some handwriting was difficult to read, especially river subbasins and locality lines due to crossing out and overwriting.",
+    "page_2": "Form type: W.C. Starnes Collections card. Some small marginal handwritten comments unclear (e.g. 'Measured?').",
+    "page_3": "Form type: Species list card. All typed and clear."
+  },
+  "page_1": {
+    "DATE": "7 Sept 1968",
+    "TIME": "",
+    "FIELD#": "WCS-0021",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Narragansett Bay",
+        "RIVER SUBBASINS": "Pawtuxet / Blackstone",
+        "COUNTRY": "USA",
+        "ST./PROV.": "MA",
+        "CODE": "0036-010"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Worchester",
+      "MAP SHEET": "",
+      "LOCALITY": "Jordan Pond near junc. MA 140 & Williams St. in West Upton",
+      "LAT": "42.1741 N",
+      "LONG": "71.6378 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "R. W. Bouchard",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "276",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "2 - L. gibbosus rec’d from Bouchard 12/69"
+  },
+  "page_2": {
+    "Coll. Act.#": "0021",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Merrimack ?",
+    "Ocean-Region/Const.": "",
+    "ST": "Mass.",
+    "Co": "Worchester",
+    "Locality": "Jordan Pond",
+    "Date": "",
+    "Time": "",
+    "Coll'rs": "R. Bouchard",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "2 - Lepomis gibbosus Age 2 12/69"
+  },
+  "page_3": {
+    "species_list": [
+      {
+        "number": "01",
+        "species": "Lepomis gibbosus",
+        "count": "2"
+      }
+    ],
+    "location": "Jordan Pond, Worchester Co., Mass.",
+    "collector": "R. Bouchard",
+    "year": "1969",
+    "Coll#": "021",
+    "Det": "WCS 1981"
+  }
+}

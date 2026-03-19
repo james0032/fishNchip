@@ -1,0 +1,47 @@
+```json
+{
+    "TRANSCRIPTION NOTES": "Page 1 is a structured form titled 'NCSM AQUATIC/MARINE FIELD DATA SHEET'. Some handwriting is challenging to decipher, particularly in the TIME and REGIONAL DATA sections. For TIME, the second interval appears to be a time range written below the line but is smudged and partially illegible. The LAT/LONG and METHOD CAPTURE fields have annotations above and below the printed lines. In the REGIONAL DATA section, the handwritten text for 'Ocean/Region/Const.' does not perfectly align with the printed layout, and the handwriting is cramped. Page 2 appears to be a continuation in a free-form notes style on the back of the form. The handwriting is less structured and the connection of some phrases to specific fields is ambiguous. Words like 'silt', 'boulders', and 'root mats' are believed to be part of an ecological description but were not placed near a specific printed label.",
+    "page_1": {
+        "DATE": "16 JUL 1999",
+        "TIME": "1200-1230 / 1400-1500?",
+        "FIELD#": "WCS-4666",
+        "REGIONAL DATA": {
+            "Freshwater": {
+                "Continent": "N. America",
+                "Country": "USA",
+                "State": "NC",
+                "County": "Swain",
+                "Drainage/System": "Little Tennessee",
+                "Subsyst.": "Nantahala R."
+            },
+            "Marine": {
+                "Ocean/Region/Const.": ""
+            }
+        },
+        "LOCALE DATA / COLLECTING INFORMATION": {
+            "LOCALITY": "Nantahala R. at Patton's Run Campground & picnic area, \nUSFS Rd 416, ~1.6 mi. E jet NC 28",
+            "LAT/LONG": "35.27300°N / 83.55600°W",
+            "METHOD CAPTURE": "seine 20 ft. 1/4\" mesh, electrofishing boat w/ Honda gen. & Coffelt",
+            "STREAM WIDTH": "50m",
+            "MAX DEPTH": "2.5m",
+            "CURRENT": "moderate",
+            "SALINITY": "",
+            "WATER TEMP": "24 C",
+            "CONDUCTIVITY": "45"
+        },
+        "ECOLOGICAL DATA": {
+            "CLARITY": "",
+            "SUBSTRATE": "silt, sand, gravel, cobble",
+            "COVER": "boulders, logs, root mats",
+            "AQUATIC VEGETATION": "none",
+            "BANKS": "forested, some riprap",
+            "LAND USE": "recreation"
+        },
+        "ACC.#": "",
+        "ADD. NOTES/SPECIES LISTS ETC.": "SEE BACK"
+    },
+    "page_2": {
+        "text": "Species collected (seine & shocking): 1. Cyprinella galactura (20) 2. Nocomis leptocephalus (5) 3. Rhinichthys cataractae (2) 4. Campostoma anomalum (15) 5. Clinostomus funduloides (8) 6. Noturus insignis (1) Habitat: mostly runs & riffles, some pools. Substrate silt, sand, gravel, cobble. Cover: boulders, logs, root mats. Banks forested with some riprap near campground. Land use: recreation (campground/picnic area)."
+    }
+}
+```

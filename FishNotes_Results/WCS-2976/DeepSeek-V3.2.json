@@ -1,0 +1,68 @@
+```json
+{
+    "TRANSCRIPTION NOTES": "Page 1 is an 'NCSM Aquatic/Marine Field Data Sheet' with pre-printed sections filled out by hand. The 'DATE' field uses an abbreviation for the month. The handwritten 'METHOD CAPTURE' text is split and wrapped around the printed line. The 'MAX DEPTH' value '0.20' has a unit written above the line. 'SALINITY' has a short descriptive entry. The 'ADD. NOTES' section contains a species list with numeric codes, counts, and notes. All handwriting is legible. Page 2 is a typed species list titled 'W.C. Starnes Collection Data' with an 'ENVIRONS:' note at the top. It is structured as a table. All text is typed and legible.",
+    "page_1": {
+        "DATE": "18 OCT 1994",
+        "TIME": "1000-1200",
+        "FIELD #": "WCS-94/103",
+        "REGIONAL DATA": {
+            "freshwater": {
+                "DRAINAGE": "Pasquotank R.",
+                "ST": "NC",
+                "CO": "Camden"
+            },
+            "marine": {
+                "OCEAN-REGION": "",
+                "STATE": "",
+                "COUNTY": ""
+            }
+        },
+        "LOCALE DATA / COLLECTING INFORMATION": {
+            "LOCALITY": "Durant's Island (NE side), just W of mouth of \"The Straits\", Pasquotank River, Albemarle Sound",
+            "LATITUDE / LONGITUDE (if known)": "36.12213 / -75.87645",
+            "METHOD CAPTURE": "Seine (4.5 m) and 1-m otter trawl",
+            "H2O TEMP (C)": "18.8",
+            "SALINITY": "Slight",
+            "STREAM WIDTH (m)": "5",
+            "MAX DEPTH (m)": "0.20",
+            "CURRENT": "Still",
+            "WATER COLOR": "Tan/brown (silt)"
+        },
+        "ECOLOGICAL DATA": {
+            "SUBSTRATE": "Soft, silty mud, some dead shells",
+            "VEGETATION (live or dead)": "",
+            "ENVIRONS (general habitat description)": "Open shore, small wavelets, in front of saltgrass marsh"
+        },
+        "ACC. #": "",
+        "ADD. NOTES / SPECIES LISTS / ETC.": [
+            {
+                "No.": "1",
+                "Species": "Leiostomus xanthurus",
+                "Count": "200+",
+                "Notes": "juvenile; 25-45 mm SL"
+            },
+            {
+                "No.": "2",
+                "Species": "Micropogonias undulatus",
+                "Count": "4",
+                "Notes": "juvenile; 80-110 mm SL"
+            },
+            {
+                "No.": "3",
+                "Species": "Trinectes maculatus",
+                "Count": "1",
+                "Notes": "50 mm SL"
+            },
+            {
+                "No.": "4",
+                "Species": "Gobiosoma bosci",
+                "Count": "2",
+                "Notes": ""
+            }
+        ]
+    },
+    "page_2": {
+        "text": "W.C. Starnes Collection Data\nENVIRONS: Open shore, small wavelets, in front of saltgrass marsh.\n\nNo.          Species                                   Count                  Notes\n1.           Leiostomus xanthurus                      200+           juvenile; 25-45 mm SL\n2.           Micropogonias undulatus                   4              juvenile; 80-110 mm SL\n3.           Trinectes maculatus                       1              50 mm SL\n4.           Gobiosoma bosci                           2"
+    }
+}
+```

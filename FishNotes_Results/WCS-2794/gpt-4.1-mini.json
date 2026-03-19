@@ -1,0 +1,138 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Legible overall. Some handwriting cursive and abbreviated. 'Google' written in margin not associated with field. 'VBGF' at permit field may be an abbreviation. Elevation field was left mostly blank. Some text in locality field is crossed out and ignored.",
+    "page_2": "Species list handwritten in cursive, some species names abbreviated or shorthand. Some length/amount abbreviations next to species names. The '-' sometimes denotes absence or notes, ambiguous context for some dash placements. '3' related to 'Corydoras aeneus' seems to be a count. Checkmarks were ignored. Some species with comments like 'few', 'common', 'absent'."
+  },
+  "page_1": {
+    "DATE": "1 Jun 2010",
+    "TIME": "1415 - 1610",
+    "FIELD#": "WCS - 2794",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "Chesapeake Bay",
+        "RIVER SUBBASINS": "Potomac",
+        "COUNTRY": "USA",
+        "ST./PROV.": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Fairfax",
+      "MAP SHEET": "",
+      "LOCALITY": "Little Difficult Run by Stuart Mill Rd., ~1.4 rd. mi. E off Fox Mill Rd, 4.2 air mi. W cros Vienna",
+      "LAT": "38.91241 N",
+      "LONG": "77.3393 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "VBGF  038577",
+      "COLLECTORS": "WC Starnes, ME Raley, GM Hogue, MG Gatens, JS Odcnikic",
+      "METHOD CAPTURE": "6p Sharpe",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland stream",
+      "ELEV.": "",
+      "STREAM WIDTH": "1-4 m",
+      "MAX DEPTH": "1 m t",
+      "CURRENT": "mod. easily riful",
+      "COLOR": "muddy",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "glazed leaf silt",
+      "VEGETATION": "",
+      "SHORE TYPE": "rip. bottom forest"
+    },
+    "ACC.#": "12537",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "species": "Anguilla",
+        "count": "5+",
+        "notes": "observed"
+      },
+      {
+        "species": "Climatus fundulan",
+        "count": "",
+        "notes": "absent"
+      },
+      {
+        "species": "Lustius cornutus",
+        "count": "",
+        "notes": "common"
+      },
+      {
+        "species": "Exog. max",
+        "count": "",
+        "notes": "few"
+      },
+      {
+        "species": "R. atratulus",
+        "count": "",
+        "notes": "absent"
+      },
+      {
+        "species": "R. cataractae",
+        "count": "few",
+        "notes": "(some large!)"
+      },
+      {
+        "species": "Semotilus atrom.",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "Nodiropis procre",
+        "count": "2-3",
+        "notes": ""
+      },
+      {
+        "species": "Cat. commersonii",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "species": "Not. insignis",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "species": "Lep. macroch.",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "species": "L. microlap",
+        "count": "\"\"",
+        "notes": ""
+      },
+      {
+        "species": "L. ornatus",
+        "count": "\"\"",
+        "notes": ""
+      },
+      {
+        "species": "Eth. olmstedi",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "species": "Corydoras aeneus",
+        "count": "3",
+        "notes": ""
+      }
+    ]
+  }
+}

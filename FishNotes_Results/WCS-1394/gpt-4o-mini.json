@@ -1,0 +1,72 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Species name 'Lampetra lethophaga?' has a '?' indicating uncertainty. Counts for species list are noted. Reading of some numbers is ambiguous due to formatting.",
+    "page_2": "Field 'Time' seems unclear as there is no specific time provided. Confirmed the structure is for W.C. Starnes Collections."
+  },
+  "page_1": {
+    "KLAMATH (lower)": "",
+    "Spencer Cr. @ 4 mi above Klamath R. @ 15 air mi W Klamath Falls, Klamath Co., Ore.": "",
+    "Date": "21 June 1981",
+    "Collectors": "W & L Starnes",
+    "Species List": [
+      {
+        "No": "01",
+        "Name": "Lampetra lethophaga?",
+        "Count": "1",
+        "Notes": "185 mm TL, teeth mod. well-dev., gut non-func.(?), but buccal 14% of TL (?) (found dead)"
+      },
+      {
+        "No": "02",
+        "Name": "Salmo gairdneri",
+        "Count": "2",
+        "Notes": ""
+      },
+      {
+        "No": "03",
+        "Name": "Rhinichthys osculus",
+        "Count": ".33",
+        "Notes": ""
+      },
+      {
+        "No": "04",
+        "Name": "Catostomus rimiculus",
+        "Count": "1",
+        "Notes": "Det WCS 8/81"
+      },
+      {
+        "No": "05",
+        "Name": "Gasterosteus aculeatus",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "No": "06",
+        "Name": "Cottus klamathensis?",
+        "Count": "1",
+        "Notes": ""
+      }
+    ]
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": "",
+    "Coll. Act.#": "1394",
+    "Continent": "N. Am.",
+    "Country": "Oreg.",
+    "ST": "Ore.",
+    "Co": "Klamath",
+    "Locality": "Spencer G.C. 4 mi above confluence",
+    "Date": "21 June 1981",
+    "Time": "",
+    "Coll'rs": "W.H.S.",
+    "Method": "seine",
+    "H2O Temp": "60°F",
+    "Current": "",
+    "Width": "12-15'",
+    "Depth": "1-4'",
+    "Color": "Clear",
+    "Substrate": "silt, sand, debris",
+    "Veget.": "thick marginal, mostly",
+    "Environs": "rip. bush, meadow, conf. just.",
+    "Comments": ""
+  }
+}

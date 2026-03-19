@@ -1,0 +1,107 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "6 May 2005",
+    "TIME": "1130-1345; 1440 secs shock time",
+    "FIELD#": "WCS-2518",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Pee Dee",
+        "RIVER SUBBASINS": "Little",
+        "COUNTRY": "USA",
+        "ST/PROV": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Montgomery",
+      "MAP SHEET": "",
+      "LOCALITY": "Little R. immediately below below Smitherman Dam & just above Cander Rd.; 2.5 air mi. ESE of Troy (SR 1557?). [notes in margin: landed above ... at mill? moved boat up ca. 2.5 mi to Smitherman]",
+      "LAT": "35.3839",
+      "LONG": "79.8537",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NC 1062",
+      "COLLECTORS": "W.C. Starnes, J.P. Fercanti, B. Tracy (R.E. Jenkins) (W.H. Dixon)",
+      "METHOD CAPTURE": "boat shock",
+      "DEPTH CAPTURE": "1-3'",
+      "PRESERVATIVE": "form"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small cool piedmont river",
+      "(small/ large stream, upland/lowland, swamp, beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "avg. 40-60'",
+      "MAX DEPTH": "4-5+'",
+      "CURRENT": "fast - slg",
+      "COLOR": "turbid",
+      "TEMP": "19.8 C",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "gravel-silty bedrock",
+      "VEGETATION": "",
+      "SHORE TYPE": "rip. trees etc."
+    },
+    "ACC.#": "11769",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "* rain nite before"
+  },
+  "page_2": {
+    "type": "free-form notes",
+    "text": "L. esseens 4-5 obs.\nMox. collapsum common n/l\nMox. sp. 'Carolina' 9 (1 ret'd ?). 8 PIT-tagged & rel. & fin-clipped.\n[PH??]s & Bob.\n2518-1 - processed (not clipped) (# not well). 470 FL 378 SL 1190 g.\n[Following lines appear to be a numbered list of PIT tag codes with lengths/weights; many characters illegible in scan.]\nScart. sp. - abundant 1 riv. with\nCatostom - 1 or 2 (prob. sev. present?)\nErimyzon oblongus ? - 1 net'd?\nGambusia holbr. - 1 obs.\nL. auritus - Several obs.\nL. cyanellus - \"\nL. macroch - \"\nL. microlop - \"\nM. dolomieu - few",
+    "species_list": [
+      {
+        "species": "Moxostoma collapsum",
+        "notes": "common n/l"
+      },
+      {
+        "species": "Moxostoma sp. 'Carolina'",
+        "notes": "9 (1 ret'd ?); 8 PIT-tagged & released; fin-clipped"
+      },
+      {
+        "species": "Scart. sp.",
+        "notes": "abundant (context unclear)"
+      },
+      {
+        "species": "Catostom",
+        "notes": "1 or 2 (prob. several present?)"
+      },
+      {
+        "species": "Erimyzon oblongus ?",
+        "notes": "1 net'd?"
+      },
+      {
+        "species": "Gambusia holbr.",
+        "notes": "1 observation"
+      },
+      {
+        "species": "L. auritus",
+        "notes": "several observed"
+      },
+      {
+        "species": "L. cyanellus",
+        "notes": "several observed"
+      },
+      {
+        "species": "L. macroch",
+        "notes": "several observed"
+      },
+      {
+        "species": "L. microlop",
+        "notes": "several observed"
+      },
+      {
+        "species": "M. dolomieu",
+        "notes": "few"
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": "Form type on page 1: NCSM Aquatic/Marine Field Data Sheet. Page 2 is free-form notes/species list.\nLegibility issues: Many handwritten entries are faint or crowded; several words are uncertain. TIME had an adjacent note ('1440 secs shock time') which seems associated with TIME; captured after a semicolon. Locality contained margin notes about landing near a mill and moving boat; these were bracketed and included in the field. Coordinates were written without minus sign; transcribed as shown. Collector names after W.C. Starnes are uncertain (J.P. Fercanti/Fercatti?, W.H. Dixon?). PRESERVATIVE appears truncated ('form'); not expanded. CURRENT read as 'fast - slg' (sluggish abbrev.). STREAM WIDTH read as 'avg. 40-60''. Page 2 contained a long numbered list of PIT tag codes with measurements that was largely illegible; this was summarized in text and noted as illegible rather than guessed. Several species abbreviations were preserved exactly as written (e.g., 'L. macroch', 'L. microlop', 'Gambusia holbr.'). The first line 'L. esseens' is uncertain in spelling."
+}

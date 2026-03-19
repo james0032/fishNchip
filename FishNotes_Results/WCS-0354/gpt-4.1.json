@@ -1,0 +1,48 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: Typed card, legible with no uncertainties. Species name and collector details are clear. Page 2: W.C. Starnes Collections card, handwritten responses. Handwriting is legible overall. Slight ambiguity in the handwriting for 'rocky' under Environs, but confident in reading. 'Taken in pool about 100' above uppermost Chimney Trail crossing' in Comments section is clear. Form types: Page 1 - species list card, Page 2 - W.C. Starnes Collections card.",
+  "page_1": {
+    "Location": "TENNESSEE/FRENCH BROAD/LITTLE PIGEON",
+    "Coll#": "354",
+    "Description": "Road Prong (trib. W Prong L. Pigeon R.) @ ½ mi above mouth, @ 7 air mi S Gatlinburg, GSMNP, Seveir Co., Tn.",
+    "Date": "26 Apr. 1975",
+    "Collectors": "W. & L. Starnes",
+    "Species List": [
+      {
+        "Number": "01",
+        "Name": "Salvelinus fontinalis",
+        "Count": "1",
+        "Notes": "Det WCS 1975"
+      }
+    ]
+  },
+  "page_2": {
+    "Form": "W. C. STARNES COLLECTIONS",
+    "Coll. Act.#": "0354",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subyst.": "Tenn./Fr. Broad",
+    "Ocean-Region/Const.": "L. Pigeon",
+    "ST": "TN",
+    "Co": "Seveir",
+    "Locality": "Road Prong, ½ mi above confluence W. Prong Little Pigeon R. @ 7 air mi S Gatlinburg (GSMNP)",
+    "Date": "26 Apr 1975",
+    "Time": "",
+    "Coll'rs": "W. & L. S.",
+    "Method": "Angle",
+    "H2O Temp": "",
+    "Current": "fast",
+    "Width": "6-10",
+    "Depth": ".5-2'",
+    "Color": "clear",
+    "Substrate": "boulder, sand",
+    "Veget.": "",
+    "Environs": "mountain veget., rocky, shade",
+    "Comments": "Taken in pool about 100' above uppermost Chimney Trail crossing",
+    "Species List": [
+      {
+        "Name": "Salvelinus fontinalis",
+        "Count": "1"
+      }
+    ]
+  }
+}

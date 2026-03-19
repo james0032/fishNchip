@@ -1,0 +1,82 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "The FIELD# format is unclear but appears to follow WCS-NNNN. Some field values are filled with uncertain handwriting. LEGIBILITY: Mostly clear, but some characters may be difficult to read.",
+    "page_2": "The collection number and other details are somewhat smudged, but the information appears to be organized correctly. Some characters may be unclear."
+  },
+  "page_1": {
+    "DATE": "5 Apr 1969",
+    "TIME": "",
+    "FIELD#": "WCS-0006",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Mobile",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "Dal. / Cang.",
+        "COUNTRY": "USA",
+        "ST/PROV": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Bradley",
+      "MAP SHEET": "(Hunt Ref.?)",
+      "LOCALITY": "Cahalla C. at 2nd crossing, N of GA",
+      "LAT": "35.02794 N",
+      "LONG": "89.8480 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, D.A. Stites, M. Reiser",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "small / upland C.",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll.#": "0006",
+      "Drainage/System": "Mobile / Catawba / St. TN Co. Bradley",
+      "Locality": "Cahalla C. at 2nd bridge, about",
+      "Date": "5 Apr 1969",
+      "Time": "",
+      "Coll'rs": "W.C. Starnes, D.A. Stites, M. Reiser",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Color": "",
+      "Shore": "",
+      "Comments": ""
+    },
+    "SPECIES LIST": {
+      "0": {
+        "notes": "(species list attached)"
+      }
+    }
+  }
+}

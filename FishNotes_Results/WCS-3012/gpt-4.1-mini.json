@@ -1,0 +1,63 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: NCSM Aquatic/Marine Field Data Sheet. Handwriting was mostly legible but some locality and drainage basin details were somewhat unclear due to overwritten text; interpretation based on closest clear reading. 'Potomac R.' and 'Chesapeake Bay' were inferred with minor uncertainty. Watershed locality notes contain several interlined annotations that were integrated as best as possible. Stream width and max depth values had small handwriting that took effort to decipher. Method capture is recorded as 'EF boat' (electrofishing boat). Preservative, vessel, cruise, and time separation slightly unclear but presumed 0930-1130. Some shorthand abbreviations and ecology characterizations were transcribed literally.",
+    "page_2": "Form type: Handwritten species list and notes related to field #3010. Some species names abbreviated and/or misspelled (likely abbreviated scientific names or codes). The line 'Some as 3010 Except:' links this list to previous data, implying additions or differences. Several species entries ('L. macro.', 'L. gibbosus', 'L. microleph.', 'M. salmoides', 'Cherax', 'F. dirph.', 'Pomi. nigro.') had abundance/occurrence notes like 'common', 'few', 'abundant'. Abbreviation expansion was not attempted beyond immediate legibility. The check mark was noted but not included as data."
+  },
+  "page_1": {
+    "DATE": "4 Sept 2013",
+    "TIME": "0930-1130",
+    "FIELD#": "WCS-3012",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Amer.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Chesapeake Bay",
+          "RIVER SUBBASINS": "Potomac"
+        },
+        "COUNTRY": "USA",
+        "ST./PROV.": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Fairfax - Prince William",
+      "MAP SHEET": "",
+      "LOCALITY": "Powell Bay Lower tidal portion Kane Co. (county line) and Belmont Bay area of Potomac R.",
+      "LAT": "38.64960 / 38.63827",
+      "LONG": "77.19647 / 77.21278",
+      "OTHER COORDS": "approx 2-3 ft. ESE, cfr. Woodbridge",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "VDGIF",
+      "COLLECTORS": "See 3010",
+      "METHOD CAPTURE": "EF boat",
+      "DEPTH CAPTURE": "to 2 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "tidal creek & adjacent embayment",
+      "ELEV.": "",
+      "STREAM WIDTH": "low",
+      "MAX DEPTH": "2-3 m",
+      "CURRENT": "slug",
+      "COLOR": "Very clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "silts, sand",
+      "VEGETATION": "abundant hydrilla, some carpophory & other",
+      "SHORE TYPE": "wooded"
+    },
+    "ACC.#": "12926",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "text": "Some as 3010 Except: No Largbass, Guinnypuss, M. 507 but plus: L. macro. - common L. gibbosis - '1 L. microleph. - few M. salmoides - abundant Cherax - 2 F. dirph. - abund. Pom. nigro. - common"
+  }
+}

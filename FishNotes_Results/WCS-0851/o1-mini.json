@@ -1,0 +1,61 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a typed species list card for sample Coll# 851. Page 2 is a small W.C. Starnes field card front with pre-printed labels. Page 3 is a W.C. Starnes Collections form (letter-size). On page 2 the handwritten 'Current' value reads 'mod/slug.' (uncertain if 'slug.' or 'slugg.'). The substrate on page 2 is written as 'chut, slate' (likely 'chert, slate'). The Width and Depth on page 2 are given as '10.-15.' and '.5-3.' without explicit units. Page 2 'Shore' field has 'brush, grass'. No other illegible text was omitted.",
+  "page_1": {
+    "Drainage/System/Subsyst.": "OHIO/GREEN",
+    "Coll#": "851",
+    "Locality": "Allen Cr. at US 127 7 mi SW Liberty, Casey Co., Ky.",
+    "Date": "23 Oct 1977",
+    "Collectors": "W. & L. Starnes",
+    "Species List": [
+      { "No.": "01", "Species": "Campostoma anomalum",     "Count": "2",  "Notes": "d/c" },
+      { "No.": "02", "Species": "Notropis ardens",         "Count": "3",  "Notes": "d/c" },
+      { "No.": "03", "Species": "N. cornutus",             "Count": "1",  "Notes": "d/c" },
+      { "No.": "04", "Species": "Fundulus catenatus",      "Count": "13", "Notes": ""    },
+      { "No.": "05", "Species": "Etheostoma barbouri",     "Count": "2",  "Notes": ""    },
+      { "No.": "06", "Species": "E. bellum",               "Count": "4",  "Notes": ""    },
+      { "No.": "07", "Species": "E. caeruleum",            "Count": "3",  "Notes": "d/c" },
+      { "No.": "08", "Species": "E. flabellare",           "Count": "10", "Notes": ""    },
+      { "No.": "09", "Species": "E. spectabile",           "Count": "1",  "Notes": "d/c" }
+    ],
+    "Det": "WCS 6/81"
+  },
+  "page_2": {
+    "System":    "Ohio/Green Co.",
+    "St sys":    "W.C. STARNES",
+    "Date":      "10/22/77",
+    "Time":      "16:00",
+    "Coll#":     "04/02-8",
+    "Locality":  "Allen Cr at US 127 7.0 mi SW of Liberty",
+    "Coll'rs":   "W. & L. S.",
+    "Method":    "seine",
+    "H2O Temp":  "55°",
+    "Current":   "mod/slug.",
+    "Width":     "10.-15.",
+    "Depth":     ".5-3.",
+    "Substrate": "chut, slate",
+    "Veget.":    "",
+    "Shore":     "brush, grass"
+  },
+  "page_3": {
+    "Coll. Act.#":            "851",
+    "Continent":              "N. AM",
+    "Country":                "USA",
+    "Drainage/System/Subsyst.":"OHIO/GREEN",
+    "ST":                     "KY",
+    "Co":                     "CASEY",
+    "Locality":               "Allen Cr at US 127 7rd mi SW of Liberty",
+    "Date":                   "10/22/77",
+    "Time":                   "16-1700",
+    "Coll'rs":                "W & L S",
+    "Method":                 "seine",
+    "H2O Temp":               "55°",
+    "Current":                "mod/slugg",
+    "Width":                  "10-15'",
+    "Depth":                  ".5-3'",
+    "Color":                  "",
+    "Substrate":              "chert, slate",
+    "Veget.":                 "",
+    "Environs":               "brush, grass",
+    "Comments":               ""
+  }
+}

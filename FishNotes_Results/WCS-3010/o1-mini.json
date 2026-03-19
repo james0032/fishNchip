@@ -1,0 +1,84 @@
+{
+  "TRANSCRIPTION NOTES": "- Page 1 form identified as NCSM Aquatic/Marine Field Data Sheet. PRESERVATIVE field reading 'formalin + etho' is uncertain. LOCALITY line '6.5-9 ft delta' scribble uncertain. COLLECTORS entry 'MG Guttans' uncertain. TEMP vs SALINITY ordering ambiguous (slight/med). VEGETATION text 'heavy hydration\\n5 m multifil' is poorly legible. - Page 2 is a free‐form species list; many abbreviations and names (e.g. Dor.-Coped., E. oblangus?, Ann. Cutes) are uncertain. One line was heavily crossed out and omitted.",
+  "page_1": {
+    "FORM TYPE": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "3 Sep 2013",
+    "TIME": "0460-1530",
+    "FIELD#": "WCS-3010",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Chesapeake Bay",
+          "RIVER SUBBASINS": "Potomac"
+        },
+        "COUNTRY": "USA",
+        "ST./PROV.": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Stafford",
+      "MAP SHEET": "",
+      "LOCALITY": "Potomac Creek, lower tidal reach, 6.5-9 ft delta\nmi ENE of Fredericksburg",
+      "GPS": {
+        "LAT": "38.34777 - 38.34866 N",
+        "LONG": "77.35874 - 77.34872 W"
+      },
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "VDGIF",
+      "COLLECTORS": "WC Starnes, GM Hague, MG Guttans, J. Odenkirk",
+      "METHOD CAPTURE": "EFB",
+      "DEPTH CAPTURE": "to 2 m",
+      "PRESERVATIVE": "formalin + etho"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large tidal creek",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "3 m+",
+      "CURRENT": "tidal",
+      "COLOR": "turbid/clear",
+      "TEMP": "slight",
+      "SALINITY": "med",
+      "TIDE": "",
+      "BOTTOM TYPE": "sand/grit",
+      "VEGETATION": "heavy hydration\n5 m multifil",
+      "SHORE TYPE": "forest/shrub, residential"
+    },
+    "ACC.#": "12926",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "FORM TYPE": "Species List / Free-form notes",
+    "species": [
+      { "species": "Anguilla", "notes": "common" },
+      { "species": "Dor.-Coped.", "notes": "''" },
+      { "species": "C. carpio", "notes": "''" },
+      { "species": "Car. auratus", "notes": "''" },
+      { "species": "Hydog. reggio3", "notes": "few" },
+      { "species": "Notemigonus", "notes": "common" },
+      { "species": "Noti. hudsonius", "notes": "few" },
+      { "species": "E. oblangus?", "notes": "2 obsud?" },
+      { "species": "Ann. Cutes", "notes": "common" },
+      { "species": "D. nebulosus", "notes": "''" },
+      { "species": "Ist. percutatus", "notes": "''" },
+      { "species": "M. brevilina", "notes": "global." },
+      { "species": "M. americana", "notes": "'' small" },
+      { "species": "M. saxi.", "notes": "few juvs" },
+      { "species": "L. macro.", "notes": "1" },
+      { "species": "M. salmonia", "notes": "common" },
+      { "species": "E. olmstadi", "notes": "1" },
+      { "species": "P. florescens", "notes": "common" },
+      { "species": "Channa argus", "notes": "few" }
+    ]
+  }
+}

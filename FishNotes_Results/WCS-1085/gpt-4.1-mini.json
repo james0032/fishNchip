@@ -1,0 +1,129 @@
+{
+  "page_1": {
+    "DATE": "6 Jul 1979",
+    "TIME": "",
+    "FIELD#": "WCS-1085",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Pee dee",
+          "RIVER SUBBASINS": "Waccamaw"
+        },
+        "COUNTRY": "USA",
+        "ST./PROV.": "NC",
+        "0060-007": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": "Date rec’d. 9/60 79"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Columbus",
+      "MAP SHEET": "",
+      "LOCALITY": "Lake Waccamaw, S shore 0.2-0.5 mi E spillway dam ca 12 mi ESE Whiteville",
+      "LAT": "34.2594° N",
+      "LONG": "78.5138° W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. & L.B. STARNES, J.R. & P. Shute, D. Lindquist",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll #": "1085",
+      "Drainage/System": "Pee dee / Waccamaw",
+      "St": "NC",
+      "Co": "Columbus",
+      "Locality": "Lake Waccamaw, S shore ca 1/4 mi E of dam",
+      "Date": "7/6/79",
+      "Time": "1430-1630",
+      "Coll'rs": "W.C.S., R.P. Shute, Lindquist",
+      "Method": "seine",
+      "H2O Temp": "86",
+      "Current": "0",
+      "Width": "3.5 m",
+      "Depth": "1-2",
+      "Substrate": "sand",
+      "Veget.": "miller cane",
+      "Color": "acidic stain",
+      "Shore": "pine - cypress",
+      "Comments": "Broadtail madtom from beer can - 1/4 mi E of dam"
+    }
+  },
+  "page_3": {
+    "PEEDEE/WACCAMAW R.": {
+      "Coll#": "1085",
+      "Locality": "Lake Waccamaw - S shore, ¼ to ½ mi E of dam, Columbus Co., N.C. 6 July 1979. W. & L. Starnes, R. & P. Shute, D. Lindquist",
+      "Species": [
+        {
+          "No.": "01",
+          "Name": "Notropis petersoni",
+          "Count": "6",
+          "Notes": ""
+        },
+        {
+          "No.": "02",
+          "Name": "Noturus gyrinus",
+          "Count": "3",
+          "Notes": "in beer cans"
+        },
+        {
+          "No.": "03",
+          "Name": "Noturus sp. (broadtail)",
+          "Count": "1",
+          "Notes": "\""
+        },
+        {
+          "No.": "04",
+          "Name": "Fundulus waccamensis",
+          "Count": "6",
+          "Notes": ""
+        },
+        {
+          "No.": "05",
+          "Name": "Menidia extensa",
+          "Count": "51",
+          "Notes": "10 - UT"
+        },
+        {
+          "No.": "06",
+          "Name": "Etheostoma perlongum",
+          "Count": "1",
+          "Notes": "LLS=54, A=II-10, nape part naked"
+        }
+      ],
+      "Det WCS": "12/79"
+    }
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: NCSM Aquatic/Marine Field Data Sheet. Handwritten text mostly legible; some abbreviations and possible shorthand noted but transcribed as-is. The '0060-007' inside an oval was included although its purpose is unclear.",
+    "page_2": "Form type: W.C. Starnes Collections card. Some handwriting abbreviated (e.g. 'miller cane' could be 'miller cane' or 'miller cane veget.'), some text faint but interpretable.",
+    "page_3": "Form type: Species list card typed. Notes about beer cans and UT, LLS, A, nape part naked transcribed exactly as shown."
+  }
+}

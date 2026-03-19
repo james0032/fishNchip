@@ -1,0 +1,60 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Some handwritten text is hard to read, such as COUNTY and LOCALITY. The method of capture is also partially obscured.",
+    "page_2": "This page is blank."
+  },
+  "page_1": {
+    "DATE": "1 apr 2003",
+    "TIME": "1745-1845",
+    "FIELD#": "WCS-2392",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Savannah",
+        "BASIN (entering sea)": "Savannah",
+        "RIVER SUBBASINS": "Stevens C.",
+        "COUNTRY": "USA",
+        "ST./PROV": "SC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Edgefield",
+      "MAP SHEET": "",
+      "LOCALITY": "Beaverdam C. / 51 / 5.2 mi / www Edgefield",
+      "LAT": "33.8137",
+      "LONG": "-82.058",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "SC-03-19",
+      "COLLECTORS": "Sa 2391",
+      "METHOD CAPTURE": "Seine",
+      "DEPTH CAPTURE": "to 3' / Preservative Eth.",
+      "12.5 m": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "11363",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "5/2002 notes"
+  },
+  "page_2": {}
+}

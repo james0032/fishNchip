@@ -1,0 +1,107 @@
+{
+  "TRANSCRIPTION NOTES": "The form types identified are 'W.C. Starnes Collections card' for the first page and a 'Species list card' for the second page. Some handwriting was difficult to read, but all attempts were made to accurately transcribe the entries.",
+  "page_1": {
+    "Coll. Act.#": "136",
+    "Continent": "N. Am.",
+    "Country": "Cal.",
+    "Drainage/System/Subsyst.": "Suisun",
+    "Ocean-Region/Const.": "Sacramento",
+    "ST": "Cal.",
+    "Co": "Solano",
+    "Locality": "Suisun Marsh S Suisun",
+    "City": "Suisun",
+    "Date": "12 June 1981",
+    "Time": "10-1200",
+    "Coll'rs": "W. & L. Starnes, P. Moyle",
+    "Method": "seine",
+    "H2O Temp": "68°",
+    "Current": "0",
+    "Width": "4",
+    "Depth": "4.25",
+    "Color": "turbid",
+    "Substrate": "silt and",
+    "Veget.": "tule",
+    "Environs": "tule marsh",
+    "Comments": "Pogonicthys from mid-channel mostly.",
+    "LAT/LONG": "38.1808 / -122.4407",
+    "text": ""
+  },
+  "page_2": {
+    "Coll#": "1371",
+    "text": "Suisun Marsh S Suisun City, Solano Co., Cal. 12 June 1981. W. & L. Starnes, P. Moyle",
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Dorosoma petenense",
+        "count": "3",
+        "notes": ""
+      },
+      {
+        "number": "02",
+        "name": "Hypomesus transpacificus",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "03",
+        "name": "Pogonichthys macrolepidotus",
+        "count": "22",
+        "notes": "(4 UT)"
+      },
+      {
+        "number": "04",
+        "name": "Ptychocheilus grandis",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "05",
+        "name": "Catostomus occidentalis",
+        "count": "8",
+        "notes": ""
+      },
+      {
+        "number": "06",
+        "name": "Menidia beryllina",
+        "count": "12",
+        "notes": ""
+      },
+      {
+        "number": "07",
+        "name": "Gasterosteus aculeatus",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "08",
+        "name": "Cottus aspera",
+        "count": "5",
+        "notes": ""
+      },
+      {
+        "number": "09",
+        "name": "Leptocottus armatus",
+        "count": "7",
+        "notes": ""
+      },
+      {
+        "number": "10",
+        "name": "Morone saxatilis",
+        "count": "25",
+        "notes": "(4 UT)"
+      },
+      {
+        "number": "11",
+        "name": "Hysterocarpus traski",
+        "count": "21",
+        "notes": ""
+      },
+      {
+        "number": "12",
+        "name": "Acanthogobius flavimanus",
+        "count": "",
+        "notes": ""
+      }
+    ]
+  }
+}

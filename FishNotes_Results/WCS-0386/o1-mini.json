@@ -1,0 +1,122 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: Identified as W.C. Starnes Collections card. 'Environs' transcribed as 'OLO CHANNEL / WOODS' though likely 'OLD CHANNEL'. Page 2: Identified as species list card. 'Collection #' handwritten as '#NU1' transcribed as 'NU1'. 'Shore' field scribble transcribed as 'All channels found' with uncertainty. Species #3 name unclear, transcribed literally as written 'Eurizon stelliferus'. Bottom free-form release notes partially illegible ('5-6 cross').",
+  "page_1": {
+    "Coll. Act.#": "386",
+    "Continent": "NAM",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "Neuse",
+    "ST": "N.C.",
+    "Co": "Pitt",
+    "Locality": "Swift Cr at Co. Rd. 1126",
+    "Date": "6/27/75",
+    "Time": "",
+    "Coll'rs": "Starnes, Betson",
+    "Method": "SEINE",
+    "H2O Temp": "",
+    "Current": "0",
+    "Width": "5-20",
+    "Depth": "2'",
+    "Color": "",
+    "Substrate": "MUD",
+    "Veget.": "",
+    "Environs": "OLO CHANNEL / WOODS",
+    "Comments": "LIST\nFLOW 0; ISOLATED POOLS, FISH CONCENTRATED"
+  },
+  "page_2": {
+    "System": "Neuse",
+    "Date": "6/27/75",
+    "Collection #": "NU1",
+    "Locality": "Swift Cr. at Co. Rd. 1126",
+    "Co.": "Pitt",
+    "St.": "N.C.",
+    "Depth": "2'",
+    "Width": "5-20'",
+    "Current": "0",
+    "Shore": "All channels found",
+    "Temp": "",
+    "Substrate": "mud",
+    "Collectors": "Starnes, Betson",
+    "Collection Data": [
+      {
+        "No.": "1.",
+        "Species": "Esox americanus americanus",
+        "No. coll'd.": "3",
+        "Cat. #": ""
+      },
+      {
+        "No.": "2.",
+        "Species": "Notropis cupidoensis",
+        "No. coll'd.": "10",
+        "Cat. #": ""
+      },
+      {
+        "No.": "3.",
+        "Species": "Eurizon stelliferus",
+        "No. coll'd.": "6",
+        "Cat. #": ""
+      },
+      {
+        "No.": "4.",
+        "Species": "Ictalurus natalis",
+        "No. coll'd.": "7",
+        "Cat. #": ""
+      },
+      {
+        "No.": "5.",
+        "Species": "I. nebulosus",
+        "No. coll'd.": "1",
+        "Cat. #": ""
+      },
+      {
+        "No.": "6.",
+        "Species": "Gambusia affinis",
+        "No. coll'd.": "18",
+        "Cat. #": ""
+      },
+      {
+        "No.": "7.",
+        "Species": "Aphredoderus sayanus",
+        "No. coll'd.": "1",
+        "Cat. #": ""
+      },
+      {
+        "No.": "8.",
+        "Species": "Centrarchus macropterus",
+        "No. coll'd.": "1",
+        "Cat. #": ""
+      },
+      {
+        "No.": "9.",
+        "Species": "Enneacanthus gloriosus",
+        "No. coll'd.": "3",
+        "Cat. #": ""
+      },
+      {
+        "No.": "10.",
+        "Species": "Lepomis auritus",
+        "No. coll'd.": "5",
+        "Cat. #": ""
+      },
+      {
+        "No.": "11.",
+        "Species": "L. gibbosus",
+        "No. coll'd.": "8",
+        "Cat. #": ""
+      },
+      {
+        "No.": "12.",
+        "Species": "L. gulosus",
+        "No. coll'd.": "3",
+        "Cat. #": ""
+      },
+      {
+        "No.": "13.",
+        "Species": "L. microchirus",
+        "No. coll'd.": "4",
+        "Cat. #": ""
+      }
+    ],
+    "text": "Flow 0, isolated pools, fish concentrated\nReleased:\nIctalurus\n5-6 cross, many Lepomis, Gambusia\nNotropis\n2/6/83"
+  }
+}

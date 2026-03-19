@@ -1,0 +1,228 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1: vessel '51' is uncertain; method capture text partly illegible (angling vs. hand nets).",
+    "Page 3: very faint, handwritten scribbles; transcription may contain errors or omissions.",
+    "Page 3 form type identified as Free-form Notes; Page 4 as Species List."
+  ],
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "15-17 Jun 1978",
+    "TIME": "",
+    "FIELD#": "WCS-0915",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am Somoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I, north shore, Fagasa Bay (w shore)",
+      "LAT": "14.2500 S",
+      "LONG": "170.7220 W",
+      "OTHER COORDS": "",
+      "VESSEL": "51",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "SM 0837",
+      "COLLECTORS": "W.C. & L.B. Starnes",
+      "METHOD CAPTURE": "angling / hand nets",
+      "DEPTH CAPTURE": "to 5m",
+      "PRESERVATIVE": "",
+      "Collecting visits": "over 3 days"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections Card",
+    "Drainage/System": "Pacific",
+    "Collector": "W.C. Starnes",
+    "Collection#": "78",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "Tutuila I. N. shore. Fagasa Bay",
+    "Date": "6/15-17/78",
+    "Time": "12-17:00",
+    "Coll'rs": "W.C. & L.S.",
+    "Method": "hand net / angle",
+    "H2O Temp": "85",
+    "Current": "tidal",
+    "Width": "",
+    "Depth": "1-6",
+    "Substrate": "coralline rock, coral",
+    "Veget.": "",
+    "Shore": "basaltic rock",
+    "Comments": "much live coral",
+    "Coordinates": "14.2872 / 170.7247"
+  },
+  "page_3": {
+    "form_type": "Free-form Notes",
+    "text": "(Blennies)\nEntomacrodus striatus - ?\nAlticus saliens - 2\n- sand gobies ??\nAdioryx microstomus ?\nFlammeo gammarus ?\nDendrochirus brachypterus\nCephalopholis urodelaus\nEpinephelus hexagonata\nApogon novemfasciatus\nGat? Plectorhinchus\n\nGlyphidontops glaucus\nG. leucopomus ?\nEupomacentrus albofasciatus (white band)\nCirrhitus pinnulatus\nParacirrhites forsteri\nAbudefduf sordidus\nThalassoma quinquevittata\nHalichoeres marginatus\nH. centiquadrus (small b&w)\nRhinecanthus aculeatus\nCanthigaster solandri (3)\nOxymonacanthus longirostris\nValenciennea striata\nPlesiops coeruleolineatus or P. coralliicola"
+  },
+  "page_4": {
+    "form_type": "Species List",
+    "species": [
+      {
+        "species": "Etomacrodus striatus",
+        "count": "1",
+        "notes": "?"
+      },
+      {
+        "species": "Alticus saliens",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "species": "sand gobies",
+        "count": "",
+        "notes": "??"
+      },
+      {
+        "species": "Adioryx microstomus",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "Flammeo gammarus",
+        "count": "",
+        "notes": "?"
+      },
+      {
+        "species": "Dendrochirus brachypterus",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "Cephalopholis urodelaus",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "Epinephelus hexagonata",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "Apogon novemfasciatus",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "Gat? Plectorhinchus",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "Chaetodon auriga",
+        "count": "",
+        "notes": "black dorsal spot"
+      },
+      {
+        "species": "Chaetodon citrinellus",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "Megaprotodon strigangularis",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "Glyphidodontops glaucus",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "Glyphidodontops leucopomus",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "Eupomacentrus albofasciatus",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "Cirrhitus pinnulatus",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "Paracirrhites forsteri",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "Abudefduf sordidus",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "Thalassoma quinquevittata",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "Halichoeres marginatus",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "H. centiquadrus",
+        "count": "",
+        "notes": "small b&w"
+      },
+      {
+        "species": "Rhinecanthus aculeatus",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "Canthigaster solandri",
+        "count": "3",
+        "notes": ""
+      },
+      {
+        "species": "Oxymonacanthus longirostris",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "Valenciennea striata",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "Plesiops coeruleolineatus or P. coralliicola",
+        "count": "",
+        "notes": ""
+      }
+    ]
+  }
+}

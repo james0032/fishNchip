@@ -1,0 +1,92 @@
+{
+  "TRANSCRIPTION NOTES": "The first page is a structured form titled 'NCSM Aquatic/Marine Field Data Sheet'. Handwriting is generally clear. The DATE field has a superscript 'th' after 24 which is transcribed. The TIME field is a single value, not a range. 'Watauga' and 'Wilkes' counties are inferred from context but transcribed as written. LAT/LONG values have five decimal places as expected. In the ECOLOGICAL DATA section, 'Turbid' and 'Fast' are transcribed, and 'Silt' with a possible 's' superscript is rendered as 'silts'. 'Riparian' is written in a way that partially overlays 'veget' in the field label; the full written word 'Riparian' is transcribed. The second page is a typed and handwritten species list. The typed section is transcribed as written in the columns 'NUMBER', 'Name', and 'Count'. The number '6' is handwritten on the left margin, possibly a page or total number, and is included in the notes. Handwritten notes to the right are included in the 'notes' field for the relevant species. The text in the bottom left ('D.J.') is not clearly associated with a species entry and is included in the free-form text key. The third page contains a single line of handwritten text at the top. The rest of the form is blank pre-printed lines. The handwritten text is not clearly associated with a specific pre-printed field, so the page is transcribed as free-form text.",
+  "page_1": {
+    "Form Type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "24th SEPT 2013",
+    "TIME": "1730",
+    "FIELD#": "WCS-11355",
+    "REGIONAL DATA": {
+      "Freshwater": {
+        "Continent": "NA",
+        "Country": "USA",
+        "State": "NC",
+        "County": "Watauga / Wilkes"
+      },
+      "Marine": {
+        "Ocean Region": "",
+        "Constituent": ""
+      }
+    },
+    "LOCALE DATA / COLLECTING INFORMATION": {
+      "LOCALITY": "W. Fork Lewis Fk, New River, at dam below mouth of Elk Cr, on Hwy 88, at New River State Park",
+      "LAT / LONG": "36.36143 / 36.36234",
+      "METHOD CAPTURE": "backpack electro fisher"
+    },
+    "ECOLOGICAL DATA": {
+      "STREAM WIDTH (m) / MAX DEPTH (mt)": "10m / .6mt",
+      "CURRENT": "Fast",
+      "COLOR": "Turbid",
+      "SUBSTRATE": "silts and rock",
+      "RIPARIAN VEGET": "Riparian"
+    },
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_2": {
+    "Form Type": "Species List Card",
+    "text": "D.J.",
+    "species_list": [
+      {
+        "NUMBER": "1",
+        "Name": "Nocomis leptocephalus",
+        "Count": "15",
+        "notes": ""
+      },
+      {
+        "NUMBER": "2",
+        "Name": "Campostoma anomalum",
+        "Count": "45",
+        "notes": "young of the year and adults"
+      },
+      {
+        "NUMBER": "3",
+        "Name": "Hypentelium nigricans",
+        "Count": "3",
+        "notes": ""
+      },
+      {
+        "NUMBER": "4",
+        "Name": "Percina roanoka",
+        "Count": "10",
+        "notes": ""
+      },
+      {
+        "NUMBER": "5",
+        "Name": "Cottus bairdi",
+        "Count": "1",
+        "notes": ""
+      },
+      {
+        "NUMBER": "6",
+        "Name": "Notropis rubricroceus",
+        "Count": "1",
+        "notes": ""
+      },
+      {
+        "NUMBER": "7",
+        "Name": "Luxilus cerasinus",
+        "Count": "8",
+        "notes": ""
+      },
+      {
+        "NUMBER": "8",
+        "Name": "Rhinichthys atratulus",
+        "Count": "5",
+        "notes": ""
+      }
+    ]
+  },
+  "page_3": {
+    "Form Type": "Free-form Notes / Blank Form",
+    "text": "New River State Park, Elk Cr"
+  }
+}

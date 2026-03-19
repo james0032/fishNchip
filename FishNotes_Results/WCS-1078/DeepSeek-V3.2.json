@@ -1,0 +1,29 @@
+```json
+{
+    "TRANSCRIPTION NOTES": "Page 1 appears to be a structured form titled 'NCSM AQUATIC/MARINE FIELD DATA SHEET', but it is completely blank with no handwritten entries. Page 2 is a 'W.C. STARNES COLLECTIONS' card with multiple fields filled out by hand. Handwriting is generally clear. 'Drainage/System/Subsyst.' field's value trails off the edge of the card and is not fully legible; only the beginning 'Santee-Cooper...' is transcribed. 'Substrate' field appears to have two words, the second is possibly 'sand' but is ambiguous due to writing style. 'Coll. Act.#' field's value is clearly 'WCS-158'. 'Locality' field is extensive, running onto a second line of the form; all text has been transcribed.",
+    "page_1": {},
+    "page_2": {
+        "Coll. Act.#": "WCS-158",
+        "Continent": "N. Amer.",
+        "Country": "USA",
+        "Drainage/System/Subsyst.": "Santee-Cooper...",
+        "Ocean-Region/Const.": "",
+        "ST": "SC",
+        "Co": "Berkeley Co.",
+        "Locality": "Santee R., 0.8 km S Hwy 52 bridge, 1.0 km W US Hwy 17A (old). From shoreline out to 1.5 m depth.",
+        "Date": "28 May 1997",
+        "Time": "1300-1510",
+        "Coll'rs": "W.C. Starnes, T.A. Echelle",
+        "Method": "seine",
+        "H2O Temp": "22-22.5",
+        "Current": "slight",
+        "Width": "",
+        "Depth": "1.5 m",
+        "Color": "",
+        "Substrate": "soft ?sand?",
+        "Veget.": "",
+        "Environs": "",
+        "Comments": ""
+    }
+}
+```

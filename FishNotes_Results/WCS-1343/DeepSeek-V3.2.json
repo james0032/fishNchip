@@ -1,0 +1,109 @@
+{
+  "page_1": {
+    "DATE": "23 Jul 1983",
+    "TIME": "1100-1500",
+    "FIELD#": "WCS-",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "WATERSHED": "Tar River",
+        "RIVER/DRAINAGE": "Tar River",
+        "OTHER (RIDGE/PLAIN/ISLAND)": ""
+      },
+      "MARINE": {
+        "OCEAN": "",
+        "SEA/BAY/ESTUARY": "",
+        "REEF/HABITAT": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "Tar River just north of SR 1587 (Satterwhite Point Bridge), ~0.2 mi. upstream from SR 1447. Rocky Shoals Nat. Area of Env. Concern.",
+      "LAT/LONG": "36.09196 / 79.74338",
+      "METHOD CAPTURE": "Hip boots & seine",
+      "HABITAT/ MICROHABITAT": "",
+      "SUBSTRATE": "Sand, gravel, some rock",
+      "PHYSIOGRAPHY": "",
+      "COLL'RS": "Rohde, Starnes, Hall, Davis, Fritts"
+    },
+    "ECOLOGICAL DATA": {
+      "AIR TEMP °C": "28.9",
+      "WATER TEMP °C": "28.5",
+      "PH": "6.4",
+      "D.O.": "8.7",
+      "CURRENT": "Slow",
+      "SALINITY (QUAL)": "",
+      "CONDUCTIVITY": "",
+      "COLLECTION DATA": {
+        "STREAM WIDTH": "",
+        "MAX DEPTH": "",
+        "COLOR": "Slight brown tinge",
+        "CLARITY": "Clear",
+        "SURFACE": "Riffles & pools"
+      },
+      "NOTES": "Many chubs."
+    },
+    "ACC.#": "NCSM 1983-0640"
+  },
+  "page_2": {
+    "Species List": [
+      {
+        "Number": "1",
+        "Name": "Percina nigrofasciata",
+        "Count": "5",
+        "Notes": "2 juv, 1 female, 1 male"
+      },
+      {
+        "Number": "2",
+        "Name": "Etheostoma olmstedi",
+        "Count": "10+",
+        "Notes": ""
+      },
+      {
+        "Number": "3",
+        "Name": "Notropis scepticus",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "Number": "4",
+        "Name": "Pimephales promelas",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "Number": "5",
+        "Name": "Semotilus atromaculatus",
+        "Count": "6",
+        "Notes": ""
+      },
+      {
+        "Number": "6",
+        "Name": "Lepomis megalotis",
+        "Count": "2",
+        "Notes": ""
+      },
+      {
+        "Number": "7",
+        "Name": "Micropterus sp.?",
+        "Count": "1 juv",
+        "Notes": ""
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1_notes": [
+      "Form identified as 'NCSM Aquatic/Marine Field Data Sheet'.",
+      "FIELD# appears to be incomplete. Only 'WCS-' is written; the number is missing.",
+      "LAT/LONG field has a single coordinate pair. The ' / ' is used as instructed, but there is no start/end pair.",
+      "Method of capture 'Hip boots & seine' is written across and below the printed line. All text included.",
+      "Water TEMP °C value '28.5' is partially smudged but legible.",
+      "The printed label 'D.O.' is unclear; assumed to be 'Dissolved Oxygen' based on form context.",
+      "The 'Many chubs.' note in ECOLOGICAL DATA NOTES is not associated with a specific species in the tally."
+    ],
+    "page_2_notes": [
+      "Form identified as a species list card. Data transcribed as an array of objects.",
+      "Count for species #2 is '10+'. The plus sign transcribed as written.",
+      "Species #7 is recorded as 'Micropterus sp.?' with count '1 juv'. The question mark transcribed as written.",
+      "The 'Notes' column for several entries is blank, represented as empty string."
+    ]
+  }
+}

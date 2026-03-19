@@ -1,0 +1,73 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+      "uncertain_fields": [
+        "BASIN (entering sea)",
+        "RIVER SUBBASINS",
+        "COUNTRY",
+        "ST/PROV",
+        "LAT",
+        "LONG",
+        "Vessel",
+        "CRUISE",
+        "Permit",
+        "Acc. #",
+        "Depth Capture",
+        "Vegetation"
+      ],
+      "legibility_issues": [
+        "Some handwriting is difficult to read, particularly in the ECOLOGICAL DATA section."
+      ]
+    }
+  },
+  "page_1": {
+    "DATE": "1 Jun 2003",
+    "TIME": "1030-1200",
+    "FIELD#": "WCS-29430",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "Alatwalan",
+        "RIVER SUBBASINS": "Bafouria",
+        "COUNTRY": "USA",
+        "ST/PROV": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Calhoun",
+      "MAP SHEET": "",
+      "LOCALITY": "Locust Bayou at US 278 ( > NERK4)",
+      "LAT": "33.580 / 33.580",
+      "LONG": "92.6759 / 92.6759",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "2426",
+      "COLLECTORS": "See 2426",
+      "METHOD CAPTURE": "12' seine / DEPTH CAPTURE to 1 m / PRESERVATIVE"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "mad-long lowland creek",
+      "ELEV": "5-10m",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "1m",
+      "CURRENT": "sluggish",
+      "COLOR": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "silty sand detritus",
+      "VEGETATION": "a thick of green",
+      "SHORE TYPE": "lowland forest"
+    },
+    "ACC.#": "11363",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {}
+}

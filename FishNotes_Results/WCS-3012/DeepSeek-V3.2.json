@@ -1,0 +1,44 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a completed 'NCSM Aquatic/Marine Field Data Sheet'. Handwriting is generally clear and fits within labeled fields. No significant legibility issues. The 'ECOLOGICAL DATA' section has several lines left blank (e.g., TURBIDITY, SEDIMENTS) as instructed by the form's note. The handwritten content for 'LAT/LONG' appears slightly above the printed line but is clearly associated with that field.",
+  "page_1": {
+    "DATE": "25 JUL 2006",
+    "TIME": "0930-1130 / 1340-1545",
+    "FIELD#": "WCS-12600",
+    "REGIONAL DATA": {
+      "CONTINENT/OCEAN": "N. America",
+      "COUNTRY/SEA": "USA",
+      "STATE/PROVINCE": "Tennessee",
+      "COUNTY/DISTRICT": "Hancock",
+      "DRAINAGE/SYSTEM/SUBSYSTEM": "Mississippi River / Tennessee River / South Fork Holston River",
+      "STREAM": "Big Creek",
+      "OCEAN-REGION/CONSTITUENT": ""
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "TN, Hancock Co., Big Creek at its confluence with South Fork Holston River",
+      "ROAD DIST/TOWN DIR/DISTANCE": "0.4 rd mi N of Kyle's Ford",
+      "LAT/LONG": "36.55203, -82.95452 / 36.55214, -82.95442",
+      "METHOD CAPTURE": "Seine, 6' x 3' (hand held). Electrofishing boat.",
+      "SAMPLE STATIONS": "3.5",
+      "SAMPLE STATION COORDINATES": "36.55194, -82.95460 / 36.55242, -82.95433"
+    },
+    "ECOLOGICAL DATA": {
+      "STREAM WIDTH": "4.5 m",
+      "MAX DEPTH": "0.8 m",
+      "CURRENT": "slow / sluggish",
+      "SUBSTRATE": "rock / gravel",
+      "VEGETATION": "some algae",
+      "TEMPERATURE": "24.0 C",
+      "pH": "7.0",
+      "TURBIDITY": "",
+      "SALINITY": "slight",
+      "CONDUCTIVITY": "",
+      "DISSOLVED OXYGEN": "",
+      "COLOR": "",
+      "SEDIMENTS": "",
+      "OTHER OBSERVATIONS": "Stream low & clear. Rip. veg.: trees and brush."
+    },
+    "ACC.#": "NCSM 49545",
+    "ADD. NOTES/SPECIES LISTS ETC.": "",
+    "COLLECTORS": "R.M., B.B."
+  }
+}

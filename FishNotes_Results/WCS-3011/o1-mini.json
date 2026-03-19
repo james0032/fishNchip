@@ -1,0 +1,59 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet. Some handwritten numbers were crossed out or ambiguous: the second‐line distance in LOCALITY (’83–8.4’ crossed out before ’9.2 air mi ENE of the Fredericksburg’), the allocation of ’3 m t ?’ between STREAM WIDTH and MAX DEPTH, and the exact reading of ’slug.’ for current and ’light turbid’ for colors. Vessel, Cruise, and STA# fields were left blank. PRESERVATIVE was blank. Page 2 is free‐form notes; included the check‐mark symbol at end.",
+  "page_1": {
+    "DATE": "3 Sep 2013",
+    "TIME": "1600–1700",
+    "FIELD#": "WCS-3011",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "Chesapeake Bay",
+        "RIVER SUBBASINS": "Potomac",
+        "COUNTRY": "USA",
+        "ST./PROV.": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Stafford",
+      "MAP SHEET": "",
+      "LOCALITY": "Accokeek Creek, lower tidal reach, 9.2 air mi ENE of the Fredericksburg",
+      "LAT": "38.37134 N / 38.3654 N",
+      "LONG": "77.35376 / 77.32788",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "VPBGF",
+      "COLLECTORS": "See WCS-3010"
+    },
+    "METHOD CAPTURE": "EF boat",
+    "DEPTH CAPTURE": "2 m+",
+    "PRESERVATIVE": "",
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large tidal Creek w/ heavy saw etc.",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "3 m t ?",
+      "CURRENT": "slug.",
+      "COLORS": "light turbid",
+      "TEMP": "",
+      "SALINITY": "low",
+      "TIDE": "high",
+      "BOTTOM TYPE": "mud, sand, etc.",
+      "VEGETATION": "Hydrilla & other",
+      "SHORE TYPE": "wooded"
+    },
+    "ACC.#": "12926",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "text": "Some as 3010\nexcept: No Hybogn., Erimyzon, M. sax.\nplus - Cat. commersonii - 1 rest'd ✓"
+  }
+}

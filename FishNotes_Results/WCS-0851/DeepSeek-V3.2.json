@@ -1,0 +1,148 @@
+```json
+{
+    "TRANSCRIPTION NOTES": "Page 1 appears to be a pre-printed 'NCSM Aquatic/Marine Field Data Sheet' with handwritten entries. Several fields have entries that blend into pre-printed text (e.g., 'Drainage:' on page 1, 'Locality:' on page 1). The handwriting is generally clear, but some words are difficult to interpret: The final word in the 'CURRENT' field may be 'fast' or 'last'; the word in the 'SUBSTRATE' field following 'sand' is unclear; the two entries on the 'HABITAT' line are unclear. The text under 'NOTES/SPECIES LISTS ETC.' on page 1 is partially in cursive and runs off the edge of the page, making the final few words difficult to decipher. The 'SPECIES' list on page 1 is a separate typed list appended to the form. 'METHOD CAPTURE' field contains entries written on, above, and below the printed line.",
+    "page_1": {
+        "NCSM Aquatic/Marine Field Data Sheet": {
+            "DATE": "1 Aug 1986",
+            "TIME": "1130-1330",
+            "FIELD#": "WCS-86-21",
+            "REGIONAL DATA": {
+                "FRESH WATER": {
+                    "CONTINENT": "N America",
+                    "STATE": "NC",
+                    "COUNTY": "Pamlico",
+                    "DRAINAGE": "Neuse River drainage"
+                },
+                "MARINE": {
+                    "OCEAN": "",
+                    "REGION": "",
+                    "CONSTITUENCY": ""
+                }
+            },
+            "LOCALE DATA/COLLECTING INFORMATION": {
+                "LOCALITY": "Intake canal at Carolina Power & Light Co., Havelock Plant (Sunnyside). ca. 1.5 mi. ENE of NC 101 bridge over Neuse R., Pamlico Co., NC.",
+                "LAT/LONG": "35.03231 / -76.91242",
+                "MAP": "USGS 7.5' New Bern NW",
+                "METHOD CAPTURE": "seine (25') & dipnet; also backpack electrofisher",
+                "ACC.#": ""
+            },
+            "ECOLOGICAL DATA": {
+                "STREAM WIDTH": "12 mt",
+                "MAX DEPTH": "1.8 mt",
+                "CURRENT": "sluggish",
+                "SALINITY": "slight",
+                "TEMPERATURE": "30.5 C",
+                "HABITAT": "mud, silt",
+                "SUBSTRATE": "sand, [illegible], mud",
+                "NOTES/SPECIES LISTS ETC.": "This survey was conducted to determine if the endangered Cape Fear shiner, Notropis mekistocholas, occurs in the lower Neuse River system. A total of 17 species were collected."
+            },
+            "ADD. NOTES/SPECIES LISTS ETC. (cont.)": {
+                "SPECIES": [
+                    {
+                        "Number": "1",
+                        "Scientific Name": "Notemigonus crysoleucas",
+                        "Common Name": "golden shiner",
+                        "Count": "2"
+                    },
+                    {
+                        "Number": "2",
+                        "Scientific Name": "Notropis hudsonius",
+                        "Common Name": "spottail shiner",
+                        "Count": "4"
+                    },
+                    {
+                        "Number": "3",
+                        "Scientific Name": "Notropis chiliticus",
+                        "Common Name": "redlip shiner",
+                        "Count": "3"
+                    },
+                    {
+                        "Number": "4",
+                        "Scientific Name": "Notropis procne",
+                        "Common Name": "swallowtail shiner",
+                        "Count": "2"
+                    },
+                    {
+                        "Number": "5",
+                        "Scientific Name": "Pimephales notatus",
+                        "Common Name": "bluntnose minnow",
+                        "Count": "2"
+                    },
+                    {
+                        "Number": "6",
+                        "Scientific Name": "Dorosoma cepedianum",
+                        "Common Name": "gizzard shad",
+                        "Count": "1"
+                    },
+                    {
+                        "Number": "7",
+                        "Scientific Name": "Gambusia holbrooki",
+                        "Common Name": "mosquitofish",
+                        "Count": "25"
+                    },
+                    {
+                        "Number": "8",
+                        "Scientific Name": "Elassoma zonatum",
+                        "Common Name": "banded pygmy sunfish",
+                        "Count": "1"
+                    },
+                    {
+                        "Number": "9",
+                        "Scientific Name": "Enneacanthus gloriosus",
+                        "Common Name": "bluespotted sunfish",
+                        "Count": "5"
+                    },
+                    {
+                        "Number": "10",
+                        "Scientific Name": "Lepomis auritus",
+                        "Common Name": "redbreast sunfish",
+                        "Count": "1"
+                    },
+                    {
+                        "Number": "11",
+                        "Scientific Name": "Lepomis macrochirus",
+                        "Common Name": "bluegill",
+                        "Count": "1"
+                    },
+                    {
+                        "Number": "12",
+                        "Scientific Name": "Lepomis gulosus",
+                        "Common Name": "warmouth",
+                        "Count": "3"
+                    },
+                    {
+                        "Number": "13",
+                        "Scientific Name": "Lepomis cyanellus",
+                        "Common Name": "green sunfish",
+                        "Count": "1"
+                    },
+                    {
+                        "Number": "14",
+                        "Scientific Name": "Micropterus salmoides",
+                        "Common Name": "largemouth bass",
+                        "Count": "1"
+                    },
+                    {
+                        "Number": "15",
+                        "Scientific Name": "Etheostoma olmstedi",
+                        "Common Name": "tessellated darter",
+                        "Count": "1"
+                    },
+                    {
+                        "Number": "16",
+                        "Scientific Name": "Mugil cephalus",
+                        "Common Name": "striped mullet",
+                        "Count": "5"
+                    },
+                    {
+                        "Number": "17",
+                        "Scientific Name": "Trinectes maculatus",
+                        "Common Name": "hogchoker",
+                        "Count": "1"
+                    }
+                ]
+            }
+        }
+    }
+}
+```

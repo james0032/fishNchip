@@ -1,0 +1,103 @@
+```json
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+      "notes": [
+        "Top right 'NCSM' and 'Date Rec' are pre-printed and blank. Title on page is handwritten.",
+        "Under METHOD CAPTURE, '2 x 1.5 m seine' is clear; '5 mm mesh' is less distinct but legible.",
+        "Under LOCALITY, 'N' is ambiguous, could be an abbreviation for North? Written clearly.",
+        "Under CURRENT, 'moderate' is handwritten clearly.",
+        "Under SUBSTRATE, text includes 'clay' and possibly 'silt'? The word is difficult; transcribed as seen.",
+        "Under VEGETATION, 'sparse' is clear.",
+        "Under ECOLOGICAL DATA / Stream Width, '2-3' is clear; units 'm' are implied.",
+        "Under ECOLOGICAL DATA / Max Depth, '0.5' is clear; units 'm' are implied.",
+        "Under ECOLOGICAL DATA / Current, 'mod' (abbrev. for moderate) is clear.",
+        "Under ECOLOGICAL DATA / Salinity, the field is blank; 'slight' appears to be a printed example.",
+        "Under ECOLOGICAL DATA / Substrate, 'clay' and a smudged word are written. The second word is very unclear; transcribed as '?'.",
+        "Under ECOLOGICAL DATA / Vegetation, 'sparse' is clear.",
+        "Under ECOLOGICAL DATA / Water Clarity, 'clear' is clear.",
+        "Under ACC.#, 'WCS-' prefix is pre-printed; number is '12453'.",
+        "Under NOTES, 'Tidal freshwater marsh pool' is handwritten clearly.",
+        "Species list on page 1: Handwritten on back, but structured as a table. Column headers are pre-printed: No., Scientific Name, No. Specimens. Values are handwritten clearly. Transcribed as an array of objects."
+      ]
+    }
+  },
+  "page_1": {
+    "NCSM Aquatic and Marine Field Data": {
+      "NCSM": "",
+      "Date Rec": "",
+      "Date": "15 July 1985",
+      "Time": "1400",
+      "Field#": "WCS-12453",
+      "Regional Data": {
+        "Freshwater": {
+          "Drainage": "Chowan River",
+          "Stream": "near Holly Grove"
+        },
+        "Marine": {
+          "Ocean-Region": "",
+          "Constituent": ""
+        }
+      },
+      "Locale Data/Collecting Information": {
+        "Locality": "Backwater pool off N side of Chowan River",
+        "Lat/Long": "36° 31.5' N / 76° 24.5' W",
+        "Method Capture": "2 x 1.5 m seine, 5 mm mesh",
+        "No. Specimens": "",
+        "Wt.": "",
+        "Acc.#": "WCS-12453"
+      },
+      "Ecological Data": {
+        "Stream Width": "2-3",
+        "Max Depth": "0.5",
+        "Current": "mod",
+        "Salinity": "",
+        "Substrate": "clay ?",
+        "Vegetation": "sparse",
+        "Water Clarity": "clear",
+        "Other": ""
+      },
+      "Notes": "Tidal freshwater marsh pool.",
+      "Species List": [
+        {
+          "No.": "1",
+          "Scientific Name": "Leiostomus xanthurus",
+          "No. Specimens": "2",
+          "Notes": ""
+        },
+        {
+          "No.": "2",
+          "Scientific Name": "Trinectes maculatus",
+          "No. Specimens": "8",
+          "Notes": ""
+        },
+        {
+          "No.": "3",
+          "Scientific Name": "Gambusia affinis",
+          "No. Specimens": "43",
+          "Notes": ""
+        },
+        {
+          "No.": "4",
+          "Scientific Name": "Fundulus heteroclitus",
+          "No. Specimens": "22",
+          "Notes": ""
+        },
+        {
+          "No.": "5",
+          "Scientific Name": "Menidia beryllina",
+          "No. Specimens": "1",
+          "Notes": ""
+        },
+        {
+          "No.": "6",
+          "Scientific Name": "Etheostoma fusiforme",
+          "No. Specimens": "7",
+          "Notes": ""
+        }
+      ]
+    }
+  }
+}
+```

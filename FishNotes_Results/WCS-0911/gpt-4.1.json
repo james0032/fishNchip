@@ -1,0 +1,125 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: Some handwritten locality and collector details were difficult to decipher (e.g., 'Faga Nia Nia' and collector initials). Map coordinates use a mix of symbols and shorthand. Method capture field is written 'angling' but is somewhat stylized. Permit reads 'see 087.' Field number and date are clear. Page 2: Substrate, current, and some eco fields slightly ambiguous ('coralline rock,' 'tidal'). Shore type written as 'sand rubble beach.' Some species names hard to read but best guess provided. Page 3: Several handwritten species; ink is somewhat faint. 'Kyphosus vaigiensis' clearly written at top, others are pale and partial, best interpretations made. Page 4: Clearly a species list card with straightforward transcription.",
+  "page_1": {
+    "FORM_TYPE": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "12 Jun 1978",
+    "TIME": "1530-1730",
+    "FIELD#": "WCS-0911",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific O.",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I, south shore, near Pago, Faga Nia Nia",
+      "LAT": "14° 20'S / 14° 20'S",
+      "LONG": "170.68'W / 6700",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "see 087",
+      "COLLECTORS": "WC & LB Starnes",
+      "METHOD CAPTURE": "angling",
+      "DEPTH CAPTURE": "to 12m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "(small/ large stream, upland/lowland, swamp, beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": "",
+      "ACC.#": "2176"
+    },
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "FORM_TYPE": "W.C. Starnes Collections card",
+    "Coll.#": "6911",
+    "Drainage/System": "Pacific O.",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "Tutuila I., south shore, Faga Nia Nia",
+    "Date": "6/12/78",
+    "Time": "15-1730",
+    "Coll'rs": "W.C.L.S.",
+    "Method": "angling",
+    "H2O Temp.": "85°",
+    "Current": "tidal",
+    "Width": "",
+    "Depth": "3-40",
+    "Substrate": "coralline rock",
+    "Color": "",
+    "Veget.": "",
+    "Shore": "sand rubble beach",
+    "Comments": "",
+    "Species List": [
+      {
+        "No. Spns.": "",
+        "Species": "(1 Kyphosus - lg. spm. cont.)"
+      }
+    ]
+  },
+  "page_3": {
+    "FORM_TYPE": "Handwritten species notes / list",
+    "Species": [
+      {
+        "Species": "Kyphosus vaigiensis"
+      },
+      {
+        "Species": "great - Scolopsus trilineata"
+      },
+      {
+        "Species": "Epinephelus merra - 1"
+      },
+      {
+        "Species": "E. sp. ??"
+      },
+      {
+        "Species": "Parapercis clathrata"
+      }
+    ]
+  },
+  "page_4": {
+    "FORM_TYPE": "Species list card",
+    "0911x": [
+      {
+        "Species": "Kyphosus vaigiensis"
+      },
+      {
+        "Species": "great - Scolopsus trilineata"
+      },
+      {
+        "Species": "Epinephelus merra - 1"
+      },
+      {
+        "Species": "E. sp. ??"
+      },
+      {
+        "Species": "Parapercis clathrata"
+      }
+    ]
+  }
+}

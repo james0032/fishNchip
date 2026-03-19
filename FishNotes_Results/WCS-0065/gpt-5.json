@@ -1,0 +1,79 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "16 Oct 1977",
+    "TIME": "",
+    "FIELD#": "WCS-0065",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "Miss. R.",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "USA.",
+        "ST/PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Lauderdale",
+      "MAP SHEET": "",
+      "LOCALITY": "Open Lake (oxbow of Miss. R.) at public access on w bank, NE off TN 19, 9.7 mi WNW Ripley",
+      "LAT": "35.2869 N",
+      "LONG": "89.6966 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, D.P. Starnes, M.A. Parry, W.C. Dickinson, E.V. Daley, C.F. Snyder, Robinson, A. Murray, R. Holloway, S. Gregg",
+      "METHOD CAPTURE": "Seine",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "3 L. humilis (other sp. to UT)"
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll.#": "0065",
+    "Drainage/System": "Miss. R.",
+    "ST": "TN",
+    "Co.": "Lauderdale",
+    "Locality": "Open lake at public access on w bank @ 12 mi WNW of Ripley",
+    "Date": "16 Oct 1977",
+    "Time": "",
+    "Coll'rs": "W.C. Starnes, W. Parry",
+    "Method": "seine",
+    "H2O Temp": "",
+    "Current": "0",
+    "Width": "",
+    "Depth": "1.5 ft.",
+    "Color": "dk.",
+    "Shore": "cypress bottom",
+    "Substrate": "bottom",
+    "Veget.": "cypress",
+    "Environs": "",
+    "Comments": "Lepomis humilis - 3; 1 other sp. not (species list attached) by UT."
+  },
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet; page 2 is a W.C. Starnes Collections card. Several handwritten items were difficult to read due to cursive, crowding, and faint writing. On page 1, the 'PRINCIPAL DRAINAGE' entry was not legible (looked like code-like characters) and is left blank. In 'LOCALITY', the compass abbreviation after 'on w bank,' appears to be 'NE off TN 19' but could be read differently; distance appears as 9.7 mi WNW of Ripley. Latitude/Longitude read as 35.2869 N and 89.6966 W. The 'COLLECTORS' line contains many names; those included are the ones most legible (D.P. Starnes, M.A. Parry, W.C. Dickinson, E.V. Daley, C.F. Snyder, Robinson, A. Murray, R. Holloway, S. Gregg); some surnames may be slightly misspelled due to legibility. 'ADD. NOTES' reads '3 L. humilis (other sp. to UT)'. Page 2: 'Coll.#' handwriting partially overlapped by other marks; transcribed as 0065. Locality distance reads '12 mi WNW of Ripley', which differs from page 1; both values are preserved as written on their respective pages. 'Coll'rs' were hard to read; only the two clearest names are included. 'Current' appears as '0'. Comments line reads 'Lepomis humilis - 3; 1 other sp. not (species list attached) by UT.', but some words (e.g., 'not') may reflect ambiguous handwriting."
+}

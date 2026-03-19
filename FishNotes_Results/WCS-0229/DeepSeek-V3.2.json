@@ -1,0 +1,96 @@
+{
+  "TRANSCRIPTION NOTES": "Some text is partially cropped or cut off at the edges of the scan, particularly on the right side of page 1. On page 1, the 'FIELD#' appears to be handwritten as 'WCS-1504' but the '1504' is very faint and cropped. The 'RIVER km' field value is partially cut off. The 'BOTTOM' field has text above and below the line which has been transcribed as a single line. On page 2, the 'Coll. Act.#' value is fully handwritten and may be 'WCS-1578'; the final digit is slightly ambiguous. Several printed field labels on the Starnes card (page 2) have '^' marks in the original; these have been transcribed as part of the key names. The species list on page 3 is clear and structured.",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "6 JUN 1979",
+    "TIME": "1000-1200",
+    "FIELD#": "WCS-1504",
+    "REGIONAL DATA": {
+      "CONTINENT": "No. Amer.",
+      "COUNTRY": "USA",
+      "STATE": "Tenn.",
+      "COUNTY": "Obion",
+      "OCEAN REGION": "",
+      "PROVINCE": ""
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "Fk. of Obion R. at bridge on Hwy 157 / 3.2 km E. Dukedom",
+      "LAT/LONG": "36.50109 / -88.68459",
+      "DRAINAGE/SYSTEM/SUB-SYST.": "Mississippi R.",
+      "RIVER km": "??.??",
+      "METHOD CAPTURE": "Seine, 20' bag, backpack electrofish",
+      "STREAM WIDTH": "4 m",
+      "MAX DEPTH": ".25 m",
+      "CURRENT": "mod. fast",
+      "SALINITY": "",
+      "BOTTOM": "silt mud sand, leaf litter",
+      "TURBIDITY": "light stain",
+      "COLOR": "",
+      "VEGETATION": "none",
+      "COLLECTORS": "W. C. Starnes, E. T. Hogue"
+    },
+    "ECOLOGICAL DATA": {
+      "HABITAT": "Shallow, flowing water",
+      "TEMPERATURE": "22 C",
+      "pH": "",
+      "D.O.": "",
+      "ENVIRONS": "",
+      "ASSOC. SPECIES": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC. ON BACK": "See attached list."
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll. Act.#": "WCS-1578",
+    "Continent": "No. Amer.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Mississippi R.",
+    "Ocean-Region/Const.": "",
+    "ST": "Tenn.",
+    "Co": "Obion",
+    "Locality": "Fork of Obion R. at Hwy. 157, 3.2 km E. Dukedom",
+    "Date": "6 Jun 1979",
+    "Time": "1000-1200",
+    "Coll'rs": "W. C. Starnes, E. T. Hogue",
+    "Method": "Seine, backpack electrofish",
+    "H2O Temp": "22 C",
+    "Current": "mod. fast",
+    "Width": "4 m",
+    "Depth": ".25 m",
+    "Color": "light stain",
+    "Substrate": "silt, mud, sand, leaf litter",
+    "Veget.": "none",
+    "Environs": "",
+    "Comments": "Shallow, flowing water."
+  },
+  "page_3": {
+    "form_type": "Species list card",
+    "species_list": [
+      {
+        "number": "1",
+        "species_name": "Lepisosteus osseus",
+        "count": "4",
+        "notes": "juv., 20-25 mm TL"
+      },
+      {
+        "number": "2",
+        "species_name": "Labidesthes sicculus",
+        "count": "15",
+        "notes": "30-50 mm SL"
+      },
+      {
+        "number": "3",
+        "species_name": "Gambusia affinis",
+        "count": "23",
+        "notes": "juv. & adult, 15-38 mm"
+      },
+      {
+        "number": "4",
+        "species_name": "Lepomis cyanellus",
+        "count": "6",
+        "notes": "20-25 mm TL"
+      }
+    ]
+  }
+}

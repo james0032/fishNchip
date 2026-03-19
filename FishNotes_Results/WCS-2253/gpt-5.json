@@ -1,0 +1,69 @@
+{
+  "page_1": {
+    "form_type": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES - AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "6 May 2001",
+    "TIME": "",
+    "FIELD#": "WCS - 2253",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Indian",
+        "OCEAN SUBBASIN": "Andaman Sea",
+        "COUNTRY (if coastal collection)": "Myanmar - Thailand",
+        "ST./PROV.": "Ranong (Thailand) / Tanintharyi (Myanmar)"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "astrony",
+      "LOCALITY": "Kra Buri (province). N of Ranong (Th.). From the markets in town (Kraburi town).",
+      "LAT": "10.37 N",
+      "LONG": "098.7506 E",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Coll. w/ Thai Fisheries",
+      "COLLECTORS": "W.C. Starnes, C. Vidthayanon, Jamya Jadjaroen, K D Armann?",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large estuary",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "patchy s/mud",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "7410",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "purchased at 2 markets in town Kraburi"
+  },
+  "page_2": {
+    "text": ""
+  },
+  "TRANSCRIPTION NOTES": [
+    "Form type: NCSM Aquatic/Marine Field Data Sheet.",
+    "Some handwriting was faint/ambiguous. The MAP SHEET entry looks like 'astrony' but is uncertain.",
+    "LOCALITY lines were difficult to read; clearly includes 'Kra Buri', 'N of Ranong (Th.)', and 'From the markets in town (Kraburi town)'. Any additional words before 'Kra Buri' were illegible.",
+    "Coordinates: LAT line not fully legible; recorded as '10.37 N'. LONG was read as '098.7506 E'. 'GPS' was written in the margin near this area.",
+    "Collectors: Names beyond W.C. Starnes and C. Vidthayanon were hard to decipher; transcribed as 'Jamya Jadjaroen' and 'K D Armann?' with uncertainty.",
+    "Bottom type read as 'patchy s/mud' (interpreting 's' as 'sand'); handwriting could also be read slightly differently.",
+    "A small note 'Coll. w/ Thai Fisheries' appears in PERMIT.",
+    "Additional marginal notes such as 'LS', 'W/E 25 m (mt?)' were present but not clearly associated with a specific field and were not transcribed into fields.",
+    "Page 2 is blank."
+  ]
+}

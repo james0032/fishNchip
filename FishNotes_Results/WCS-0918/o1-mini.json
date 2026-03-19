@@ -1,0 +1,105 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Permit field 'Geo 0847' could be 'Geo. 0847' or 'GEO 0847'; reading uncertain.",
+    "Locality text combined from two handwritten lines; original separation ambiguous.",
+    "W.C. Starnes card H2O Temp had a leading dash; assumed positive 85°.",
+    "Coordinates '-14.2828 / 170.6824' scribbled on W.C. Starnes card were not assigned to a printed field.",
+    "Scribbled Poecilia species name on page_3 is illegible; marked with '?'.",
+    "Form types identified per page: page_1 NCSM Aquatic/Marine Field Data Sheet; page_2 W.C. Starnes Collections card; page_3 Free-form notes; page_4 Species list card."
+  ],
+  "page_1": {
+    "FORM TYPE": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "18 Jan. 1978",
+    "TIME": "1500",
+    "FIELD#": "WCS-0918",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "0700 - 001",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "Am. Samoa",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "South shore",
+      "LOCALITY": "Tutuila Island, Pago Pago; Freshwater stream (ditch) entering sea at Utulei Beach",
+      "LAT": "14.2700° S",
+      "LONG": "170.6750° W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Geo 0847",
+      "COLLECTORS": "W C & C B Starnes",
+      "METHOD CAPTURE": "hand net",
+      "DEPTH CAPTURE": "0.3 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "(small/large stream, upland/lowland, swamp, beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "FORM TYPE": "W.C. Starnes Collections card",
+    "Drainage/System": "Pacific O.",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "Tutuila Is. S shore. Freshwater stream entering sea at Utulei beach",
+    "Date": "6/18/78",
+    "Time": "1500",
+    "Coll'rs": "W.C.S. & C.B.S.",
+    "Method": "hand net",
+    "H2O Temp.": "85°",
+    "Current": "slg",
+    "Width": "4.5",
+    "Depth": "1.1",
+    "Substrate": "cobble",
+    "Veget.": "grass + algal",
+    "Shore": "ditch",
+    "Comments": ""
+  },
+  "page_3": {
+    "FORM TYPE": "Free-form notes",
+    "text": "Poecilia gillictne? Styphodon elegans (striped) Stenogobius genivittatus (vert bars)"
+  },
+  "page_4": {
+    "FORM TYPE": "Species list card",
+    "header": "0918 x",
+    "species_list": [
+      {
+        "Species": "Poecilia",
+        "Notes": "species illegible"
+      },
+      {
+        "Species": "Stiphodon elegans",
+        "Notes": "striped"
+      },
+      {
+        "Species": "Stenogobius genivittatus",
+        "Notes": "Vert. bars"
+      }
+    ]
+  }
+}

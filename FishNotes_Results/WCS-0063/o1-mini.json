@@ -1,0 +1,76 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: Uncertain about the small scribble in the top right corner (appears to read 'v26/01'). The handwritten note at the bottom of page 1 'aged 9/71 C. Smith' has been associated with ADD. NOTES. Page 2: The header 'Coll#..0063..' interpreted as Coll.#: '0063'. Drainage/System handwritten as 'Catawba St. N.C. Co. Mecklenburg'. Time and Method fields left blank where no entry. 'species list attached' included as a printed note.",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "4 Aug 1971",
+    "TIME": "",
+    "FIELD#": "WCS-0063",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Santee",
+        "RIVER SUBBASINS": "Catawba",
+        "COUNTRY": "USA",
+        "ST/PROV": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Mecklenburg",
+      "MAP SHEET": "",
+      "LOCALITY": "Catawba R., Lake Norman Reservoir; Davidson-Cornelius area",
+      "LAT": "35.4846",
+      "LONG": "80.9149",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Chris Smith",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2725",
+    "ADD. NOTES/SPECIES LISTS ETC.": "aged 9/71 C. Smith"
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll.#": "0063",
+    "Drainage/System": "Catawba St. N.C. Co. Mecklenburg",
+    "Locality": "Lake Norman Res.",
+    "Date": "17 Aug 1971",
+    "Time": "",
+    "Coll'rs": "Chris. Smith",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "Aged 9/71 C. Smith",
+    "SPECIES LIST ATTACHED": "(species list attached)"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "TRANSCRIPTION NOTES": "- Page 1 is an NCSM Aquatic/Marine Field Data Sheet. Permit line “Seamen off. yre. res. #5” is illegible and transcribed exactly but uncertain. ADD. NOTES/SPECIES LISTS ETC. on back has an illegible scribble transcribed as “1/4”.\n- Page 2 is a W.C. Starnes Collections card. Date “6/7/78” could be day/month or month/day. The locality “Tutuila I. Pago Pago beach + rocky reef area” is spread across two lines on the original. Substrate list punctuation is inconsistent.\n- Page 3 is free‐form field notes with two rough columns of fish identifications; many spellings and line breaks are uncertain (e.g. “Adiorix diadema”, “Chelolypterus gungu lineata”).\n- Page 4 is a species list card headed “0897x”. The species names and any appended counts/notes are transcribed per line. The entry “2 G” is unclear whether it is a count or a separate species entry.",
+  "page_1": {
+    "DATE": "7 Jun 1978",
+    "TIME": "1100-1600",
+    "FIELD#": "WCS-0897",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "American Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila Island, S shore W of Pago Pago, Pago Pago beach & reef area",
+      "LAT": "14° 26.333' S",
+      "LONG": "170° 40.6800 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Seamen off. yre. res. #5",
+      "COLLECTORS": "W.C. Starnes, C.B. Starnes",
+      "METHOD CAPTURE": "hand net/spear",
+      "DEPTH CAPTURE TO": "2 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC.": "1/4"
+  },
+  "page_2": {
+    "Drainage/System": "Pacific Ocean",
+    "Coll. #": "UTP/SM-1",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "Tutuila I. Pago Pago beach + rocky reef area",
+    "Date": "6/7/78",
+    "Time": "11-1600",
+    "Coll'rs": "W.C.S.",
+    "Method": "hand net/spear",
+    "H2O Temp": "85°",
+    "Current": "mod. tidal",
+    "Width": "",
+    "Depth": "1-30",
+    "Color": "",
+    "Substrate": "Coral, coral rocks, coral rubble",
+    "Veget": "",
+    "Shore": "coral rubble",
+    "Comments": "most coral dead"
+  },
+  "page_3": {
+    "text": "Scorpodes sp. (Schultz)\n- Scorp ?\nAdiorix diadema\nCorythoichthys intestinalis\n\nChelolypterus gungu lineata -> parupeneus ??\nHeniochus permutatus\nChaetodon citrinellus\nEntomacanthus? Salarias fasciatus\nEupomacentrus albifasciatus\nParupeneus ??\nGobiodon (2 sp.)\n2 Gobiodon ?\nArothron nigropunctatus - puffer\nAsterropteryx semipunctatus? smaller eleotrid goby\nEviota sp. -1"
+  },
+  "page_4": {
+    "field_number": "0897x",
+    "species": [
+      { "name": "Synodus sp. (Schultz)" },
+      { "name": "Scorpaenid" },
+      { "name": "Adiorx diadema" },
+      { "name": "Corythoichthys intestinalis" },
+      { "name": "Cheilodipterus quinguelinata" },
+      { "name": "Parupeneus??" },
+      { "name": "Heniochus permutatus" },
+      { "name": "Chaetodon citrinellus" },
+      { "name": "Salarias faciatus" },
+      { "name": "Eupomacentrus albifasciatus" },
+      { "name": "Dascyllus aruanus" },
+      { "name": "Gobiodon (2 sp.)" },
+      { "name": "2 G" },
+      { "name": "Arothron nigropunctatus - puffer" },
+      { "name": "Asterropteryx semipunctatus? smaller eleotrid goby" },
+      { "name": "Eviota sp. - 1" }
+    ]
+  }
+}

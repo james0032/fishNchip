@@ -1,0 +1,47 @@
+```json
+{
+    "TRANSCRIPTION NOTES": "Page 1 appears to be a structured 'NCSM Aquatic/Marine Field Data Sheet' form. Legibility is generally good. Under 'LOCALITY', the word on the first line is somewhat unclear, possibly 'Frog'. The word after 'Ck.' on the second line is unclear but appears to be 'Cove'. Some numbers and letters are handwritten over pre-printed text, which is transcribed as written. All text is associated with specific fields. Page 2 appears to be blank.",
+    "page_1": {
+        "DATE": "31 AUG 2010",
+        "TIME": "1545-1700",
+        "FIELD#": "WCS-12034",
+        "REGIONAL DATA": {
+            "freshwater": {
+                "DRAINAGE": "Lake Murray",
+                "RIVER": "",
+                "WATERSHED": "Broad River"
+            },
+            "marine": {
+                "OCEAN": "",
+                "BAY": "",
+                "COUNTRY": "",
+                "STATE": "SC"
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "Frog Hollow Lake? / Ck. on north side of Lake Murray, just east of 'BIG Cove'",
+            "LAT/LONG": "34.13393° / -81.26523°",
+            "METHOD CAPTURE": "backpack electrofisher",
+            "STREAM WIDTH": "2-5 m",
+            "MAX DEPTH": "0.5 m",
+            "CURRENT": "none (impounded)",
+            "SALINITY": ""
+        },
+        "ECOLOGICAL DATA": {
+            "SUBSTRATE": "silt / clay",
+            "VEGETATION": "",
+            "WATER CLARITY": "clear",
+            "WATER TEMP": "29.5° C",
+            "pH": "",
+            "DO": "",
+            "SP CONDUCTANCE": "55",
+            "AIR TEMP": "",
+            "SKY": "",
+            "WEATHER": ""
+        },
+        "ACC.#": "",
+        "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    },
+    "page_2": {}
+}
+```

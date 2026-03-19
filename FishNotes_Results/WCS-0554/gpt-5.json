@@ -1,0 +1,78 @@
+{
+  "page_1": {
+    "form_type": "W.C. STARNES COLLECTIONS",
+    "Coll. Act.#": "554",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "Everglades",
+    "Continent": "N. Am",
+    "Country": "USA",
+    "ST": "FL",
+    "Co": "Collins",
+    "Locality": "Tamiami Canal by US 41 / Ca. 2 mi E. Ochopee",
+    "Date": "23 Mar 1976",
+    "Time": "",
+    "Coll'rs": "WCS, L. Starnes",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "5 spp. list -> 5 x8 / See 5x8"
+  },
+  "page_2": {
+    "text": "James\nMississ[ippi]\nMissouri\nMobile\nTenn.\nTar\nSt. Johns\nSuwannee\nSatilla\nSantee\nRoanoke\nPamlico\nPeeDee\nCape Fear\nNeuse\nOgeechee r\nEdisto\nSavannah\nEscambia\nChoctawhatchee\nEastern Everglades\nAltamaha\nApalachicola"
+  },
+  "page_3": {
+    "form_type": "Species list card (typed)",
+    "Header": {
+      "System": "Everglades",
+      "Co.": "Collier",
+      "St.": "Fla.",
+      "Collector": "W.C. STARNES",
+      "Date": "3/23/76",
+      "Time": "1600",
+      "Coll#": "554 EVL"
+    },
+    "Locality": "Tamiami Canal about 2 mi. E. of Ochopee along US 41",
+    "Coll'rs": "w.c. & l.s.",
+    "Method": "seine",
+    "Site_Notes": {
+      "H2O Temp": "",
+      "Current": "slg",
+      "Width": "20'",
+      "Depth": "1-3'",
+      "Substrate": "muck/grass",
+      "Veget.": "heavy",
+      "Shore": "wd."
+    },
+    "species_list": [
+      {
+        "No.": "9",
+        "Species": "Lepisosteus platyrhincus",
+        "Cat#": "EV/1-1 (2 to UT)"
+      },
+      {
+        "No.": "15",
+        "Species": "Lucania goodei",
+        "Cat#": "-2"
+      },
+      {
+        "No.": "4",
+        "Species": "Heterandria formosa",
+        "Cat#": "-3"
+      },
+      {
+        "No.": "8",
+        "Species": "Gambusia affinis",
+        "Cat#": "-4"
+      }
+    ],
+    "Determination notes": "Det. WCS, 4/77",
+    "Additional notes": "to 3x5 11/95"
+  },
+  "TRANSCRIPTION NOTES": "Form types: page_1 is a W.C. Starnes Collections card; page_2 is a free-form notes sheet of drainage/river names; page_3 is a typed species list card. Page_1: County appears to be written as 'Collins' (typed page 3 indicates 'Collier'); transcribed exactly as written on page_1. Coll'rs line read as 'WCS, L. Starnes'; punctuation ambiguous. A note 'See 5x8' was written near the middle of the card; included in Comments. Page_2: Very faint/fragmentary; only names that were reasonably legible were transcribed; bracketed '[ippi]' indicates partial reading from 'Mississ[ippi]'. Layout suggests column headings of river drainages; exact order/spacing uncertain. Page_3: Time looks like '1600'; could be read as '600' but 24‑hr format likely; recorded as '1600'. 'Coll#' at top right shows '554' with 'EVL'—entered as '554 EVL'. Current abbreviated as 'slg' (sluggish). Substrate read as 'muck/grass' but handwriting could be different; shore note read as 'wd.' (wood). First species appears as 'Lepisosteus platyrhincus' with hand correction; spelling uncertain—transcribed as shown. The Cat# column shows 'EV/1-1 (2 to UT)' on the first line and '-2', '-3', '-4' on subsequent lines; preserved verbatim."
+}

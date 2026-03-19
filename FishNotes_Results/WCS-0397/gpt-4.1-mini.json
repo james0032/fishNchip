@@ -1,0 +1,127 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "Species list card with notes",
+      "notes": [
+        "Some handwriting was faint or ambiguous, especially around substrate and vegetation fields.",
+        "The word 'recheck' near Eucinostomus melanopterus is unclear but transcribed as is.",
+        "Handwritten notes mentioning specimen additions and cataloging are partially faded but transcribed fully as best as possible."
+      ]
+    },
+    "page_2": {
+      "form_type": "W.C. Starnes Collections card",
+      "notes": [
+        "Handwritten comment at the bottom is lightly written and somewhat abbreviated but fully transcribed.",
+        "No values entered for Method, H2O Temp, Current, Width, Depth, Color, Substrate, Veget, Environs."
+      ]
+    }
+  },
+  "page_1": {
+    "System": "Atlantic Co",
+    "Patent": "St.",
+    "N.C.": "",
+    "W.C. Starnes": "",
+    "Date": "6/30/95",
+    "Time": "",
+    "Coll #": "",
+    "Locality": "West end of Bogue Sound - estuary",
+    "Coll'rs": "W.C.S., L. Retson",
+    "Method": "seine",
+    "H2O Temp": "",
+    "Current": "tidal",
+    "Width": "",
+    "Depth": "1-4",
+    "Substrate": "mud, sand, oyster bed",
+    "Veget": "spatina",
+    "Shore": "",
+    "species_list": [
+      {
+        "No.": 7,
+        "Species": "Gambusia affinis",
+        "Cat#": ""
+      },
+      {
+        "No.": 2,
+        "Species": "Cyprinodon variegatus",
+        "Cat#": ""
+      },
+      {
+        "No.": 10,
+        "Species": "Mugil curema",
+        "Cat#": ""
+      },
+      {
+        "No.": 1,
+        "Species": "M. cephalus",
+        "Cat#": ""
+      },
+      {
+        "No.": 14,
+        "Species": "Lagodon rhomboides",
+        "Cat#": ""
+      },
+      {
+        "No.": 14,
+        "Species": "Leiostomus xanthurus",
+        "Cat#": ""
+      },
+      {
+        "No.": 2,
+        "Species": "Paralichthys lethostigma",
+        "Cat#": ""
+      },
+      {
+        "No.": 2,
+        "Species": "Strongylura marina",
+        "Cat#": ""
+      },
+      {
+        "No.": 15,
+        "Species": "Menidia menidia",
+        "Cat#": ""
+      },
+      {
+        "No.": 42,
+        "Species": "M. beryllina",
+        "Cat#": ""
+      },
+      {
+        "No.": 2,
+        "Species": "Gobiosoma bosci",
+        "Cat#": ""
+      },
+      {
+        "No.": 6,
+        "Species": "Eucinostomus melanopterus",
+        "Cat#": "",
+        "Notes": "recheck??"
+      }
+    ],
+    "notes": "Specimen added from second jar 5/98 - recheck ids & recount before cataloging. Specimens flaccid?"
+  },
+  "page_2": {
+    "W.C. Starnes Collections": {
+      "Coll. Act.#": "397"
+    },
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "W. Cen Atlantic",
+    "ST": "NC",
+    "Co": "Carteret",
+    "Locality": "Bogue Sound, west end on island side",
+    "Date": "6/30/95",
+    "Time": "",
+    "Coll'rs": "WCS, L Retson",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "spns. - slightly flaccid - (orig. prev. defective) ssplist / old notes not located (10/95)"
+  }
+}

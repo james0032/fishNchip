@@ -1,0 +1,62 @@
+{
+  "TRANSCRIPTION NOTES": "Both pages were clear with typed and handwritten responses. The species list on page 1 was typed and unambiguous. On page 2, the handwritten form is legible, though some handwriting for notes and the temperature symbol (~65°) required careful reading. The 'many additional spp. ret. by CRG' was written in the comments area. No significant ambiguities. Page 1 is a species/tally card; page 2 is a W.C. Starnes Collections card.",
+  "page_1": {
+    "Collection": "UMPQUA/S UMPQUA",
+    "Coll#": "1400",
+    "Location": "South Umpqua, R. 1/4 mi below (W) I-5, Douglas Co., Ore.",
+    "Date": "27 June 1981",
+    "Collectors": "W & L Starnes, C. Gilbert, G. Burgess",
+    "Species List": [
+      {
+        "number": "01",
+        "name": "Ptychocheilus umpquae",
+        "count": "13",
+        "notes": "(2 UT)"
+      },
+      {
+        "number": "02",
+        "name": "Rhinichthys evermanni",
+        "count": "10",
+        "notes": "(1 \" )"
+      },
+      {
+        "number": "03",
+        "name": "Catostomus macrocheilus",
+        "count": "6",
+        "notes": "juv"
+      },
+      {
+        "number": "04",
+        "name": "Cottus perplexus",
+        "count": "22",
+        "notes": "(4 UT)"
+      }
+    ],
+    "Det": "WCS 12/81"
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "1400",
+      "Continent": "N. Am.",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "Umpqua/",
+      "Ocean-Region/Const.": "S. Umpqua",
+      "ST": "Ore.",
+      "Co": "Douglas",
+      "Locality": "South Umpqua R.-1/4 mi below I-5",
+      "Date": "27 June 1981",
+      "Time": "1530-1700",
+      "Coll'rs": "W. & L.S., C. Gilbert, G. Burgess",
+      "Method": "25' seine",
+      "H2O Temp": "~65°",
+      "Current": "fast",
+      "Width": "100'+",
+      "Depth": "1-4'+",
+      "Color": "murky",
+      "Substrate": "boulder-cobble, bed rock",
+      "Veget.": "Elodea in pools",
+      "Environs": "ripar. brush, Conif. forest",
+      "Comments": "R. evermanni from fast water w/ large cobbles\nmany additional spp. ret. by CRG"
+    }
+  }
+}

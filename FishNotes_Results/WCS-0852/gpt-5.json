@@ -1,0 +1,124 @@
+{
+  "page_1": {
+    "header": "OHIO/GREEN",
+    "Coll#": "852",
+    "Locality": "Trace Fork at Labascus by Rt 501 3.3 mi E US 127 jct, Casey Co., Ky. 23 Oct 1977. W. & L. Starnes.",
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Campostoma anomalum",
+        "count": "1",
+        "notes": "d/c"
+      },
+      {
+        "number": "02",
+        "name": "Hybopsis amblops",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "03",
+        "name": "Notropis ardens",
+        "count": "2",
+        "notes": "d/c"
+      },
+      {
+        "number": "04",
+        "name": "N. cornutus",
+        "count": "1",
+        "notes": "\""
+      },
+      {
+        "number": "05",
+        "name": "N. leuciodus",
+        "count": "4",
+        "notes": ""
+      },
+      {
+        "number": "06",
+        "name": "Moxostoma erythrurum",
+        "count": "2",
+        "notes": "d/c"
+      },
+      {
+        "number": "07",
+        "name": "Noturus elegans",
+        "count": "3",
+        "notes": ""
+      },
+      {
+        "number": "08",
+        "name": "Etheostoma barbouri",
+        "count": "19",
+        "notes": ""
+      },
+      {
+        "number": "09",
+        "name": "E. bellum",
+        "count": "3",
+        "notes": ""
+      },
+      {
+        "number": "10",
+        "name": "E. blennioides",
+        "count": "1",
+        "notes": "d/c"
+      },
+      {
+        "number": "11",
+        "name": "E. caeruleum",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "12",
+        "name": "E. flabellare",
+        "count": "7",
+        "notes": ""
+      },
+      {
+        "number": "13",
+        "name": "E. (Ulocentra) sp.",
+        "count": "2",
+        "notes": ""
+      }
+    ],
+    "footer": "Det WCS 6/81"
+  },
+  "page_2": {
+    "- W. C. STARNES COLLECTIONS -": {
+      "Coll. Act.#": "852",
+      "Continent": "N. Am.",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "Ohio / Green",
+      "Ocean-Region/Const.": "",
+      "ST": "Ky.",
+      "Co": "Casey",
+      "Locality": "TRACE Fork at Labascus by Rt 501 3.3 mi E US 127",
+      "Date": "23 Oct 1977",
+      "Time": "1900",
+      "Coll'rs": "W. & L.S.",
+      "Method": "seine",
+      "H2O Temp": "58°",
+      "Current": "moderate",
+      "Width": "10-15'",
+      "Depth": "1-2'",
+      "Color": "Clear",
+      "Substrate": "bedrock, scattered gravel",
+      "Veget.": "",
+      "Environs": "ripar. bush.",
+      "Comments": "ulocentra along gravel - bedrock interface (only 2 seen)"
+    }
+  },
+  "TRANSCRIPTION NOTES": [
+    "Form types: page_1 is a typed species list card; page_2 is a W.C. Starnes Collections card.",
+    "Page 1 locality line may read 'by Rt 501' or possibly 'by Hy/Hwy 501'—the typed text is ambiguous; 'Rt' was chosen to match page_2.",
+    "Species list notes: some entries show a ditto mark (\") in the notes column to repeat 'd/c'; these were transcribed literally as a single double-quote character.",
+    "Counts and species names were transcribed exactly as typed; no counts were inferred.",
+    "Page 2 'Coll'rs' handwriting is abbreviated and could be read as 'W. & L.S.'; full surnames are not given on this side of the card.",
+    "Page 2 'Substrate' handwriting may read 'scattered gravel'; the original looks like 'scatter/gravel'.",
+    "Page 2 'Environs' read as 'ripar. bush.' (abbreviation for riparian).",
+    "Page 2 'Width' interpreted as '10-15'' (feet); characters could be read as 10–15 with foot marks.",
+    "All other fields were legible."
+  ]
+}

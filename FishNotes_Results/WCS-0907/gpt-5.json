@@ -1,0 +1,142 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "16 Jun 1978",
+    "TIME": "",
+    "FIELD#": "Fish-0907",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I., south shore, Faga Na Na bay near Pago Pago",
+      "LAT": "14.280 S",
+      "LONG": "170.670 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Sm 0897",
+      "COLLECTORS": "WC + LB Starnes",
+      "METHOD CAPTURE": "angling",
+      "DEPTH CAPTURE": "to 10 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "(small/ large stream, upland/lowland, swamp; beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Drainage/System": "Pacific O.",
+    "Ocean-Region/Const. / Subsyst.": "Tutuila Is.",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "S. south shore, Faga Na Na bay",
+    "Date": "6/16/78",
+    "Time": "",
+    "Coll'rs": "W.C., L.B., R. Batty",
+    "Method": "angling",
+    "H2O Temp": "~85",
+    "Current": "tidal",
+    "Width": "",
+    "Depth": "2-3 ft",
+    "Color": "",
+    "Substrate": "coral heads - sand",
+    "Veget.": "",
+    "Environs": "",
+    "Shore": "rocky beach",
+    "Comments": "",
+    "species_list": [
+      {
+        "No. Spns.": "1",
+        "Species": "(Acan? melanog?)",
+        "Notes": "by spear"
+      }
+    ]
+  },
+  "page_3": {
+    "form_type": "Free-form species list",
+    "species_list": [
+      {
+        "species": "Adioryx microstoma"
+      },
+      {
+        "species": "Lethrinus harak"
+      },
+      {
+        "species": "L. fulvus"
+      },
+      {
+        "species": "Scorpaenopsis ?? (Schulz)"
+      },
+      {
+        "species": "Halichoeres centiquadrus"
+      },
+      {
+        "species": "Balistapus undulatus"
+      }
+    ]
+  },
+  "page_4": {
+    "form_type": "Species list card",
+    "header": "0907x",
+    "species_list": [
+      {
+        "species": "Adioryx microstomas"
+      },
+      {
+        "species": "Lethrinus harak"
+      },
+      {
+        "species": "L. ? (species illegible)"
+      },
+      {
+        "species": "Scorpaenopsis ?? (Schultz)"
+      },
+      {
+        "species": "Halichoeres centiquadrus"
+      },
+      {
+        "species": "Balistapus undulatus"
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": [
+    "Page 1 is the NCSM Aquatic/Marine Field Data Sheet. Some entries are hard to read. DATE interpreted as 16 Jun 1978. FIELD# written as 'Fish-0907'.",
+    "Page 1: 'MAP SHEET' line contains handwriting that was not clearly legible; left blank. Locality deciphered as 'Tutuila I., south shore, Faga Na Na bay near Pago Pago' based on legible portions; earlier crossed-out words ignored. LAT/LONG read as '14.280 S' and '170.670 W' but the digits had overwriting; values may be approximate. Permit appears to read 'Sm 0897' (uncertain letters).",
+    "Page 2 is a W.C. Starnes Collections card. Some field labels vary; captured as seen. Time not recorded. H2O temperature shows a tilde '~85'. Current appears to read 'tidal'.",
+    "Page 2 bottom had a single handwritten species note; only parts of the name were legible (looked like 'Acan... melan...'); recorded as '(Acan? melanog?)' with note 'by spear'.",
+    "Page 3 is a free-form species list written lightly in pencil; genus/species spellings are as seen. 'Scorpaenopsis ?? (Schulz)' includes question marks written by the author. The left column included 'L. fulvus'.",
+    "Page 4 is another species list (header '0907x') apparently a cleaned-up version of the page 3 list. It includes 'L. ? (species illegible)'. Minor spelling differences among pages were preserved.",
+    "Overall legibility issues: faint pencil, overwritten numbers, and some ambiguous characters, especially for the species note on page 2 and the exact LAT/LONG and permit code on page 1."
+  ]
+}

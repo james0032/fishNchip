@@ -1,0 +1,98 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "13 Apr 2001",
+    "TIME": "1130-1215",
+    "FIELD#": "WCS-2269 / MER-2001-83",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "0101-190",
+        "BASIN (entering sea)": "W/S-",
+        "RIVER SUBBASINS": "Oh / Cumb; Red",
+        "COUNTRY": "USA",
+        "ST/PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Robertson",
+      "MAP SHEET": "air",
+      "LOCALITY": "Can. Cr. at Hatchery Rd, 1.1 mi SW Greenbrier",
+      "LAT": "36.4208 N",
+      "LONG": "86.8214 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "TWRA 1189",
+      "COLLECTORS": "WC Starnes, MS Relyea",
+      "METHOD CAPTURE": "6' seine",
+      "DEPTH CAPTURE TO": "0.3 m",
+      "PRESERVATIVE": "formal / ethanol"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland stream & tiny trib",
+      "ELEV.": "774'",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "7410",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "text": "Coopertown — Can C.",
+    "species_list": [
+      {
+        "species": "Phoxinus",
+        "notes": "Small trib. only"
+      },
+      {
+        "species": "Rhinichthys",
+        "notes": "Small trib. only"
+      },
+      {
+        "species": "Semotilus",
+        "notes": "Small trib. only"
+      },
+      {
+        "species": "Noturus exilis",
+        "notes": "Can C."
+      },
+      {
+        "species": "Fundulus",
+        "notes": "Can C."
+      },
+      {
+        "species": "E. squamiceps",
+        "notes": "from Can C. + trib"
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": [
+    "Form type on page 1 is the NCSM Aquatic/Marine Field Data Sheet; page 2 is free‑form notes/species list.",
+    "FIELD# shows two identifiers; written exactly as 'WCS-2269 / MER-2001-83'.",
+    "Several items were difficult to read: PRINCIPAL DRAINAGE code ('0101-190'), BASIN text ('W/S-'), and RIVER SUBBASINS ('Oh / Cumb; Red'); these are best readings but uncertain.",
+    "COUNTIES appears to read 'Robertson'; neighboring county name was not clearly written anywhere else.",
+    "LOCALITY road name interpreted as 'Hatchery Rd' though handwriting is ambiguous; original characters could be read as 'Hachery/Hachany'.",
+    "MAP SHEET appears to read 'air' (uncertain).",
+    "PERMIT likely 'TWRA 1189' (Tennessee Wildlife Resources Agency); numerals slightly unclear.",
+    "COLLECTORS read as 'WC Starnes, MS Relyea'; second surname handwriting was difficult.",
+    "PRESERVATIVE shows 'formal' with 'ethanol' written to the side; transcribed as 'formal / ethanol'.",
+    "Latitude/Longitude recorded as 36.4208 N and 86.8214 W from handwritten 'GPS' values.",
+    "Page 2 species names are generic or abbreviated; notes with ditto marks were normalized (e.g., entries marked with quotation marks were taken to mean the same note as the previous line)."
+  ]
+}

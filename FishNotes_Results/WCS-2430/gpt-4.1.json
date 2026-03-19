@@ -1,0 +1,61 @@
+{
+  "TRANSCRIPTION NOTES": "Form type identified as 'NCSM Aquatic/Marine Field Data Sheet' on page 1. Several handwritten entries were somewhat difficult to interpret due to cursive script, especially in 'BASIN (entering sea)', 'RIVER SUBBASINS', 'GENERAL HABITAT', 'VEGETATION', and 'SHORE TYPE'. In 'BASIN (entering sea)', uncertain transcription: 'Arkotafaya' (may be 'Arkansas'). 'RIVER SUBBASINS': uncertain, possibly 'Red/Ouchita' (may be 'Ouachita'). In 'LOCALITY', the phrase after US 278 is unclear, appears to be '(= ARK4)'. Collector initials and permit notation difficult but read as 'See 2426'. Additional handwritten notes in bottom left corner: '3.2', '3', '96' — not clearly associated with any field, so left under ADD. NOTES/SPECIES LISTS ETC. on back. Page 2 is blank.",
+  "page_1": {
+    "DATE": "1 Jun 2003",
+    "TIME": "1030-1200",
+    "FIELD#": "WCS-2430 / WSER-2003-16",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Arkotafaya",
+          "RIVER SUBBASINS": "Red/Ouchita"
+        },
+        "COUNTRY": "USA",
+        "ST/PROV.": "ARK"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Calhoun",
+      "MAP SHEET": "",
+      "LOCALITY": "Locust Bayou at US 278 (= ARK4)\n9.6 air mi. E Camden",
+      "LAT": "33.3580",
+      "LONG": "92.6759",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "See 2426",
+      "COLLECTORS": "See 2426",
+      "METHOD CAPTURE": "12' seine",
+      "DEPTH CAPTURE": "to 1m",
+      "PRESERVATIVE": "formal etc."
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "stocked mud-large lowland creek",
+      "(small/ large stream, upland/lowland, swamp, beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "5-10m",
+      "MAX DEPTH": "1m",
+      "CURRENT": "sluggish",
+      "COLOR": "muddy",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "silty sand detritus",
+      "VEGETATION": "a thick is open area",
+      "SHORE TYPE": "lowland forest"
+    },
+    "ACC.#": "11363",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "3.2\n3\n96"
+  },
+  "page_2": {
+    "text": ""
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+      "comments": "Some fields were left blank. Handwriting is generally legible. Locality written on two lines was detected.",
+      "unclear_fields": ["LAT", "LONG"]
+    },
+    "page_2": {
+      "form_type": "W.C. Starnes Collections card",
+      "comments": "Legibility issues with some handwritten abbreviations and numbers. Some fields were less clear but mostly legible."
+    }
+  },
+  "page_1": {
+    "DATE": "15 Feb 02",
+    "TIME": "",
+    "FIELD#": "WCS 0924",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Same data as  6923",
+      "LAT": "",
+      "LONG": "",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small/ large stream, upland/lowland, swamp; beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Coll. Act.#": "0924",
+    "Continent": "",
+    "Country": "",
+    "Drainage/System": "",
+    "Ocean-Region/Const.": "",
+    "ST": "",
+    "Co": "",
+    "Locality": "R. Wilson, I.D.",
+    "Date": "23 May 78",
+    "Time": "",
+    "Coll'rs": "",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Species": [
+      {
+        "No.": 1,
+        "Species": "Entamocorus striatus",
+        "Count": 1,
+        "Notes": ""
+      },
+      {
+        "No.": 2,
+        "Species": "Acanthurus lineolatus",
+        "Count": 1,
+        "Notes": ""
+      },
+      {
+        "No.": 3,
+        "Species": "A. nigrofuscus",
+        "Count": 2,
+        "Notes": ""
+      },
+      {
+        "No.": 4,
+        "Species": "Ctenochaetus binotatus",
+        "Count": 1,
+        "Notes": ""
+      },
+      {
+        "No.": 5,
+        "Species": "C. striatus",
+        "Count": 1,
+        "Notes": ""
+      }
+    ],
+    "text": ""
+  }
+}

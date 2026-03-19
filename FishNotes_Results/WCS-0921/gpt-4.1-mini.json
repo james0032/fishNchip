@@ -1,0 +1,89 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: NCSM Aquatic/Marine Field Data Sheet. Handwritten text is legible but some words have ambiguous spelling such as 'B sooth shore' which might be 'Besouth shore' or 'B smooth shore'. The METHOD CAPTURE looks like 'angling' but was written in a highly cursive style. Locality field contains multiple lines and some text was combined.",
+    "page_2": "Form type: W.C. Starnes Collections card. Handwriting is mostly clear; some abbreviations like 'angling' are cursive but legible. Veget and Shore fields left blank. Date and time are complete and clear.",
+    "page_3": "Form type: Species list card. Contains one entry only. '0921' is presumably the collection number or code. Species name 'Caranx' is legible. No additional columns present."
+  },
+  "page_1": {
+    "DATE": "17 Jun 1978",
+    "TIME": "",
+    "FIELD#": "WCS - 0921",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I. B sooth shore, Pago Pago Harbor at oil jetty",
+      "LAT": "14.2370",
+      "LONG": "170.680",
+      "OTHER COORDS": "14.2370 / 170.680",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Sea 6897",
+      "COLLECTORS": "W.C. & L.B. Starnes",
+      "METHOD CAPTURE": "angling",
+      "DEPTH CAPTURE": "To 2m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "217C",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "217C",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Drainage/System": "Pacific O.",
+    "W.C. STARNES": "",
+    "Coll.#": "0921 - 25",
+    "Co.": "Am. Samoa",
+    "St": "",
+    "Locality": "Tutuila I. Pago Pago Harbor oil jetty",
+    "Date": "6/19/78",
+    "Time": "",
+    "Coll'rs": "W.C. & L.B. S",
+    "Method": "angling",
+    "H2O Temp": "85",
+    "Current": "",
+    "Width": "",
+    "Depth": "20 ft",
+    "Substrate": "rock ?",
+    "Veget.": "",
+    "Shore": "",
+    "Comments": "",
+    "Coordinates": "14.2721 / 170.6910"
+  },
+  "page_3": {
+    "species_list": [
+      {
+        "No.": "2",
+        "Species": "Caranx"
+      }
+    ]
+  }
+}

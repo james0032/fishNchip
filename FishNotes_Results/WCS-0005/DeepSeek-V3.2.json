@@ -1,0 +1,45 @@
+{
+  "TRANSCRIPTION NOTES": "The first page appears to be a standard NCSM Aquatic/Marine Field Data Sheet (Form 2-A). Handwriting is generally clear, with some potential abbreviations. Uncertainties: The time entry for the first sample is unclear whether '0830-1100 /' indicates a second interval was started but not completed, or if the slash is part of the writing. The entry for 'REGIONAL DATA: County' is written in a format that could be interpreted as 'Co. / Co.' referring to the two sample points; I have transcribed it exactly as written, 'Co / Co.'. The entry for 'METHOD CAPTURE' for the second sample includes 'electrofishing boat'; the word 'electrofishing' is clear, but 'boat' is slightly abbreviated and could be interpreted differently. The phrase '~1/2 way to mouth' associated with 'LOCALE DATA/COLLECTING INFORMATION' for the first sample is positioned slightly ambiguously but clearly belongs to the locality description. 'COLLECTION #' and 'COLLECTOR(S)' are pre-printed but not filled in on this sheet, so are left as empty strings. The form has a section for 'NCSM ACC. #' which is blank. 'ADD. NOTES/SPECIES LISTS ETC.' section is blank on this page. The form was double-sided, but only one side is visible in the provided context, so I am assuming this is page 1.",
+
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet (Form 2-A)",
+    "DATE": "17-19 Jun 1992",
+    "TIME": "0830-1100 /",
+    "FIELD#": "WCS-4530",
+    "REGIONAL DATA": {
+      "freshwater": {
+        "State": "FL",
+        "County": "Co / Co.",
+        "Drainage or System": "Pensacola Bay",
+        "Subsystem": "Econfina R."
+      },
+      "marine": {
+        "Ocean or Sea": "",
+        "Region": "",
+        "Constituent": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "Econfina River, at SR-20 bridge, N of Freeport.\nand ~1/2 way to mouth, S side of river.",
+      "LAT/LONG": "30.43500, -85.87000 / 30.37500, -85.90500",
+      "METHOD CAPTURE": "15' seine (1/8\" mesh) / electrofishing boat",
+      "STREAM WIDTH": "1-1.5 m / 15-20 m",
+      "MAX DEPTH": "0.3 m / 2.0 m",
+      "CURRENT": "fast / slight",
+      "SALINITY": "fresh / slight"
+    },
+    "ECOLOGICAL DATA": {
+      "pH": "",
+      "H2O Temp (°C)": "",
+      "Air Temp (°C)": "",
+      "Color": "",
+      "Substrate": "sand, rock / sand, silt",
+      "Vegetation": "none / moderate",
+      "Surrounding Terrestrial Environment": "pine flatwoods"
+    },
+    "ACC.#": "",
+    "COLLECTION #": "",
+    "COLLECTOR(S)": "",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "TRANSCRIPTION NOTES": "The form is a North Carolina State Museum of Natural Sciences Aquatic/Marine Field Data Sheet. Some handwritten entries were difficult to read, particularly locality details and certain species names. Fields for species count and comments were not consistently filled in. The species lists appear on follow-up cards and are combined.",
+  "page_1": {
+    "DATE": "18 Jan 1978",
+    "TIME": "1500",
+    "FIELD#": "WCS-0918",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "0700 - 001",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "Am. Samoa",
+        "ST/PROV": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "South shore",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutu'ila Inlet, entering a freshwater stream (ditch) at Utulei beach.",
+      "LAT": "-14.206 S",
+      "LONG": "170.6750 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Eco 0847",
+      "COLLECTORS": "W.C. & C.B. Starnes",
+      "METHOD CAPTURE": "hand net",
+      "DEPTH CAPTURE": "0.3 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Drainage/System": "Pacific O.",
+    "W.C. STARNES": "Coll.# 0918",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "Tutu'ila to 5 from freshwater stream entering sea at Utulei beach.",
+    "Date": "6/18/78",
+    "Time": "1500",
+    "Coll'rs": "W.C. Starnes",
+    "Method": "hand net",
+    "H2O Temp": "85",
+    "Current": "",
+    "Width": "4",
+    "Depth": "1",
+    "Substrate": "cobble",
+    "Veget": "",
+    "Shore": "",
+    "Comments": ""
+  },
+  "page_3": {
+    "text": "No. Spns. Species No. Spns. Species"
+  },
+  "page_4": {
+    "text": "Poecilia (species illegible) / Stiphodon elegans (striped) / Stenogobius genivittatus (Vert. bars)"
+  }
+}

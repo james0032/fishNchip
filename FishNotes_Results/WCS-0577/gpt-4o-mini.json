@@ -1,0 +1,58 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Field for 'Species' contains some unclear details. The species name 'I. furecatus' appears to have an unclear spelling.",
+    "page_2": "Minor legibility issues with handwriting in the comments section."
+  },
+  "page_1": {
+    "System": "Miss R. Co. Plaquemines St. ",
+    "Locality": "Mississippi R. at Riverside Ranch 586",
+    "H2O Temp": "",
+    "Current": "mod.",
+    "Width": "60.00",
+    "Depth": "1.00",
+    "Substrate": "sand / soil",
+    "Veget.": "",
+    "Shore": "",
+    "Species List": [
+      {
+        "No": "1",
+        "Species": "larval arthroire",
+        "Cat#": "n/r"
+      },
+      {
+        "No": "I.",
+        "Species": "furecatus",
+        "Cat#": "1"
+      },
+      {
+        "No": "4",
+        "Species": "Gambusia",
+        "Cat#": "n/r"
+      }
+    ],
+    "text": ""
+  },
+  "page_2": {
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Miss. R.",
+    "Ocean-Region/Const.": "",
+    "ST": "LA",
+    "Co": "Plaquemines",
+    "Locality": "Mississippi R. by Riverside",
+    "Date": "23 Apr 1976",
+    "Time": "",
+    "Coll'rs": "W. C. Starnes, J. Loos",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "Sand / soil",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "I. furecatus - 1",
+    "text": ""
+  }
+}

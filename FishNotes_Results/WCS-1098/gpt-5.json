@@ -1,0 +1,128 @@
+{
+  "page_1": {
+    "header": {
+      "title": "OHIO/KANAWHA/NEW (N Fk)",
+      "Coll#": "1098"
+    },
+    "locality_line": "New R. (N Fk) - off NC 88 just below Fig (town), Ashe Co., N.C. 8 July 1979. W. & L. Starnes",
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Campostoma anomalum",
+        "count": "9",
+        "notes": ""
+      },
+      {
+        "number": "02",
+        "name": "Exoglossum laurae",
+        "count": "7",
+        "notes": "(juv)"
+      },
+      {
+        "number": "03",
+        "name": "Nocomis platyrhynchus",
+        "count": "3",
+        "notes": "(juv)"
+      },
+      {
+        "number": "04",
+        "name": "Notropis rubellus",
+        "count": "15",
+        "notes": ""
+      },
+      {
+        "number": "05",
+        "name": "N. photogenis",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "06",
+        "name": "N. scabriceps",
+        "count": "16",
+        "notes": ""
+      },
+      {
+        "number": "07",
+        "name": "Phenacobius teretulus",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "08",
+        "name": "Phoxinus oreas",
+        "count": "17",
+        "notes": ""
+      },
+      {
+        "number": "09",
+        "name": "Rhinichthys atratulus",
+        "count": "4",
+        "notes": ""
+      },
+      {
+        "number": "10",
+        "name": "R. cataractae",
+        "count": "5",
+        "notes": ""
+      }
+    ],
+    "footer": "(cont'd)"
+  },
+  "page_2": {
+    "header": {
+      "title": "OHIO/KANAWHA/NEW (N Fk)",
+      "Coll#": "1098 (cont'd)"
+    },
+    "species_list": [
+      {
+        "number": "11",
+        "name": "Semotilus atromaculatus",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "12",
+        "name": "Ambloplites rupestris",
+        "count": "3",
+        "notes": "(juv)"
+      },
+      {
+        "number": "13",
+        "name": "Lepomis gibbosus",
+        "count": "1",
+        "notes": "*(unusual drainage record)"
+      },
+      {
+        "number": "14",
+        "name": "Etheostoma flabellare",
+        "count": "11",
+        "notes": ""
+      }
+    ],
+    "notes": "Det WCS 12/79"
+  },
+  "page_3": {
+    "form_type": "W.C. STARNES COLLECTIONS",
+    "Coll#": "1098",
+    "Drainage/System": "Ohio/ Kanawha / New",
+    "ST": "NC",
+    "Co": "Ashe",
+    "Locality": "North Fork New R - off NC 88, below Fig",
+    "Date": "8 July 1979",
+    "Time": "2130-2230",
+    "Coll'rs": "W. & L.S.",
+    "Method": "seine",
+    "H2O Temp": "70°",
+    "Current": "fast",
+    "Width": "30'",
+    "Depth": "1-3'",
+    "Color": "",
+    "Substrate": "cobble, sand, clay",
+    "Veget.": "",
+    "Shore": "field-bushs",
+    "Environs": "",
+    "Comments": "Checked by Game Warden 1- Salmon 2/12 (species list attached)"
+  },
+  "TRANSCRIPTION NOTES": "Form types: pages 1–2 are typed species list cards; page 3 is a W.C. Starnes Collections card. Some handwritten text was difficult to read. On page 3, the 'Drainage/System' appears with 'Kanawha' inserted above the line; rendered as 'Ohio/ Kanawha / New'. 'Shore' entry is uncertain — looks like 'field-bushs' (possibly 'fields/brush'). 'Comments' line has unclear wording after 'Checked by Game Warden'; transcribed as '1- Salmon 2/12'. Temperature symbol copied as 70°. Species abbreviations (e.g., 'N. photogenis') were left as written without expanding the genus. All other fields were clear."
+}

@@ -1,0 +1,31 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet. The handwriting is generally clear, but some sections were partially completed. The field numbers at the top ('Field 4') were written in the margin and are not part of the pre-printed form labels; they have been included in a 'field_number' key. 'Lat/Long' entry appears to list two points separated by a dash; transcribed as per the rule for two values. The 'Method Capture' entry has text above and below the printed line; all transcribed. Some salinity and substrate abbreviations were transcribed as written. No crossed-out text observed.",
+  "page_1": {
+    "DATE": "11 SEP 2015",
+    "TIME": "0900-1200",
+    "FIELD#": "WCS-11866",
+    "REGIONAL DATA": {
+      "STATE-PROVINCE": "VA",
+      "COUNTY": "Chesapeake City",
+      "COUNTRY": "USA"
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "Elizabeth R. - below Bowers Hill Road bridge, between Elizabeth River Park and US Navy facility.",
+      "LAT/LONG": "36.78219, -76.29005 / 36.78239, -76.29143",
+      "ELEV.": "",
+      "Method Capture": "25' seine 1/8\" mesh, plus backpack electrofisher and dip net.",
+      "STREAM WIDTH": "15 m",
+      "MAX DEPTH": "0.9 m",
+      "CURRENT": "moderate",
+      "WATER TEMP.": "25.5 C",
+      "SALINITY": "slight",
+      "Substrate": "sand, mud",
+      "Vegetation": "Phragmites marsh edge"
+    },
+    "ECOLOGICAL DATA": {
+      "COMMENTS/ADDITIONAL ENVIRONMENTAL": "Tidal freshwater, Phragmites marsh channel. Site visit with M. Sanderson."
+    },
+    "ACC.#": "2015-0101",
+    "ADD. NOTES/SPECIES LISTS ETC.": "See species list on card."
+  }
+}

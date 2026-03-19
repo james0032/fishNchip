@@ -1,0 +1,41 @@
+{
+  "TRANSCRIPTION NOTES": "The document consists of a single page that is a pre-printed 'NCSM Aquatic/Marine Field Data Sheet'. Most fields are filled in with clear handwritten text. The 'DATE' field contains an annotation (likely '12 Aug 1975') that has been partially scribbled out with a dark, overlapping '6'. The primary, clear date entered is '7 Aug 1975', which is transcribed. The text 'backwater at mouth of creek' is written in the middle of the 'LOCALE DATA / COLLECTING INFORMATION' section but does not clearly align with a single printed label; it is included within that object. The 'METHOD (CAPTURE)' field contains superscript 'L', which is transcribed as a note. 'AIR TEMP' and 'H2O TEMP' are grouped in the 'ECO. DATA' section. Some printed labels have been slightly abbreviated (e.g., 'MAX' for 'MAX DEPTH'). The reverse side of the form is blank, which is represented as page_2.",
+  "page_1": {
+    "DATE": "7 Aug 1975",
+    "TIME": "0800-0900",
+    "FIELD #": "WCS-10546",
+    "REGIONAL DATA": {
+      "COUNTRY": "USA",
+      "STATE": "SC",
+      "COUNTY": "Jasper",
+      "FRESHWATER": {
+        "DRAINAGE": "Savannah R.",
+        "SUB-BASIN": "New R.",
+        "STREAM/LAKE NAME": "Savannah R"
+      },
+      "MARINE": {
+        "OCEAN/BAY": "",
+        "CONSTITUENT": "",
+        "BEACH/INLET/ETC.": ""
+      }
+    },
+    "LOCALE DATA / COLLECTING INFORMATION": {
+      "LOCALITY": "backwater at mouth of creek / Savannah R. 2.6 mi S Coosawhatchie on US 17",
+      "LAT/LONG": "32.54480 / -80.92120",
+      "METHOD (CAPTURE)": "seine 50' L",
+      "STREAM WIDTH": "50m",
+      "MAX DEPTH": "3m",
+      "CURRENT": "sluggish",
+      "SALINITY": "slight"
+    },
+    "ECO. DATA": {
+      "AIR TEMP": "26C",
+      "H2O TEMP": "29C"
+    },
+    "ACC. #": "",
+    "ADD. NOTES / SPECIES LISTS ETC.": "Collected during drought period. Stream at low water stage, water clear."
+  },
+  "page_2": {
+    "text": ""
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Field# format may be SCS-NNNN; 'METHOD CAPTURE' text is unclear; 'ELEV.' value hard to determine, could refer to stream width or maximum depth.",
+    "page_2": "No content on this page."
+  },
+  "page_1": {
+    "DATE": "04 Jun 2003",
+    "TIME": "2040-2115",
+    "FIELD#": "WCS-2452",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Miss.",
+        "BASIN": "",
+        "RIVER SUBBASINS": "White",
+        "COUNTRY": "USA",
+        "ST/PROV": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Independence",
+      "MAP SHEET": "",
+      "LOCALITY": "Sullivan Creek at Sandtown Rd., ca. 9.3 air mi. N of ctn. Batesville",
+      "LAT": "35.9039",
+      "LONG": "91.6357",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "2436",
+      "PERMIT": "SCS 2451",
+      "METHOD CAPTURE": "12' seine / DEPTH CAPTURE / 10m / PRESERVATIVE",
+      "ECOLOGICAL DATA": {
+        "GENERAL HABITAT": "(small/large stream, upland/lowland, swamp, beach, etc.)",
+        "ELEV.": "6-10 m",
+        "STREAM WIDTH": "",
+        "MAX DEPTH": "1 m",
+        "CURRENT": "Fast",
+        "COLOR": "Clear",
+        "TEMP": "",
+        "SALINITY": "",
+        "TIDE": "",
+        "BOTTOM TYPE": "Rubble, grassy, silted",
+        "VEGETATION": "",
+        "SHORE TYPE": "Sandy, rip rap",
+        "ACC.#": "11363",
+        "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+      }
+    }
+  },
+  "page_2": {}
+}

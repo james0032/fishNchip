@@ -1,0 +1,119 @@
+{
+  "TRANSCRIPTION NOTES": "Some fields were hard to read due to handwriting quality. Uncertainty regarding some abbreviation meanings. The form type identified as 'NCSM Aquatic/Marine Field Data Sheet'.",
+  "page_1": {
+    "DATE": "12 Jun 1978",
+    "TIME": "1530-1730",
+    "FIELD#": "WKS-0691",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I, South shore, Pago Pago",
+      "LAT": "14.2800 S",
+      "LONG": "170.6000 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "See 087",
+      "COLLECTORS": "W.C. & L.B. Starnes",
+      "METHOD CAPTURE": "seine",
+      "DEPTH CAPTURE": "to 12 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small/large stream, upland/lowland, swamp, beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Drainage/System": "Pacific O.",
+    "W.C. STARNES": "-0691 Coll.#",
+    "Co": "Am. Samoa",
+    "St": "",
+    "Locality": "Tutuila I, South shore, Pago Pago",
+    "Date": "6/12/78",
+    "Time": "15:30",
+    "Collectors": "W.C.L. S.",
+    "H2O Temp": "85",
+    "Current": "",
+    "Width": "",
+    "Depth": "3-40",
+    "Substrate": "Coral rock",
+    "Vegetation": "Shore and middle beach",
+    "Comments": "",
+    "Species List": [
+      {
+        "No. Spns.": "",
+        "Species": "Kyphosus vaigiensis"
+      },
+      {
+        "No. Spns.": "1",
+        "Species": "Scolopsis trilineata"
+      },
+      {
+        "No. Spns.": "",
+        "Species": "Epinephelus merra - 1"
+      },
+      {
+        "No. Spns.": "",
+        "Species": "E. sp.??"
+      },
+      {
+        "No. Spns.": "",
+        "Species": "Parapercis clathrata"
+      }
+    ]
+  },
+  "page_3": {
+    "Species List": [
+      {
+        "No. Spns.": "",
+        "Species": "Kyphosus vaigiensis"
+      },
+      {
+        "No. Spns.": "",
+        "Species": "Scolopsis trilineata"
+      },
+      {
+        "No. Spns.": "",
+        "Species": "Epinephelus merra - 1"
+      },
+      {
+        "No. Spns.": "",
+        "Species": "E. sp.??"
+      },
+      {
+        "No. Spns.": "",
+        "Species": "Parapercis clathrata"
+      }
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 contains legible handwritten values, but some spellings and formatting were unclear. The date on Page 1 was numbered, leading to uncertainty. Page 2 has some crossed-out or unclear notations.",
+  "page_1": {
+    "DATE": "12 Jul 1977",
+    "TIME": "",
+    "FIELD#": "WCS-0783",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "San Antonio Bay",
+        "RIVER SUBBASINS": "Guadalupe",
+        "COUNTRY": "N. Am.",
+        "ST/PROV.": "Tx"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "K",
+      "MAP SHEET": "",
+      "LOCALITY": "Guadalupe R. below dam, below",
+      "LAT": "29.97500 N",
+      "LONG": "94.10620 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Tx P",
+      "COLLECTORS": "W. C. & L. B. Starnes",
+      "METHOD CAPTURE": "Seine",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small/large stream, upland/lowland, swamp; beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "279",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "on back"
+  },
+  "page_2": {
+    "Coll. Act.#": "W.C. Starnes",
+    "Continent": "",
+    "Country": "",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "",
+    "ST": "",
+    "Co": "",
+    "Locality": "Guadalupe R. below dam, below",
+    "Date": "12 Jul 1977",
+    "Time": "",
+    "Coll'rs": "W. C. Starnes",
+    "Method": "Seine",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "",
+    "Species": [
+      {
+        "No": 1,
+        "Species": "Alosa chrysoscloris",
+        "Count": 1
+      },
+      {
+        "No": 2,
+        "Species": "Campostoma anomalum",
+        "Count": 10
+      },
+      {
+        "No": 3,
+        "Species": "Notropis rubriventris",
+        "Count": 12
+      },
+      {
+        "No": 4,
+        "Species": "N. volucellus",
+        "Count": 10
+      },
+      {
+        "No": 5,
+        "Species": "M. venetum",
+        "Count": 23
+      },
+      {
+        "No": 6,
+        "Species": "Finestoma congestum",
+        "Count": 24
+      },
+      {
+        "No": 7,
+        "Species": "Rutilus puntatus",
+        "Count": 4
+      },
+      {
+        "No": 8,
+        "Species": "Lepomis auritus",
+        "Count": 14
+      },
+      {
+        "No": 9,
+        "Species": "Lepomis macrochirus",
+        "Count": 3
+      },
+      {
+        "No": 10,
+        "Species": "Micropterus salmoides",
+        "Count": 2
+      },
+      {
+        "No": 11,
+        "Species": "M. treculi",
+        "Count": 5
+      }
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1: The 'System' field handwritten 'Atlantic coastwise - St. Fla.' is partially illegible and interpreted from context.",
+    "Page 1: 'Current' field reads 'in' but the full description is unclear.",
+    "Page 1: Width value '500ft' and Depth '1-3ft' units inferred; original handwriting somewhat ambiguous.",
+    "Page 1: Bracketed notes and scribbles next to multiple species (e.g. 'discarded due to determiner 10/29/95', 'to 345 10/95', 'kkkkkkk') could not be clearly associated with individual entries and are omitted from the species table.",
+    "Page 2: Drainage/System/Subsyst. left blank; 'Ocean-Region/Const.' was filled with 'W Cen Atl' possibly meaning Western Central Atlantic.",
+    "Page 2: The handwritten 'Seine 5 x 8' appears on the Substrate line but likely refers to gear/method; placed under Substrate per its position on the form.",
+    "Page 2: Comments 'sp. list -> 5 x 8' is ambiguous and transcribed verbatim."
+  ],
+  "page_1": {
+    "form_type": "Species List Card",
+    "System": "Atlantic coastwise - St. Fla.",
+    "W.C. STARNES": "",
+    "Date": "3/26/76",
+    "Time": "18:30",
+    "Collr": "W.H.S.",
+    "Locality": "Indian R. ca. 2 mi. S. Ft. Pierce Beach",
+    "Coll'rs": "W.H.S.",
+    "Method": "Seine",
+    "H2O Temp": "70°",
+    "Current": "in",
+    "Width": "500ft",
+    "Depth": "1-3ft",
+    "Substrate": "soft mud",
+    "Vegetation": "mangrove",
+    "Shore": "margin",
+    "Species_List": [
+      {
+        "No.": "1",
+        "Species": "Gymnura micrura",
+        "Cat#": "ATLFL-1",
+        "Notes": "retained"
+      },
+      {
+        "No.": "9",
+        "Species": "Anchoa mitchelli",
+        "Cat#": "",
+        "Notes": ""
+      },
+      {
+        "No.": "1",
+        "Species": "Synodus foetens",
+        "Cat#": "",
+        "Notes": ""
+      },
+      {
+        "No.": "1",
+        "Species": "Leostomus xanthurus",
+        "Cat#": "",
+        "Notes": ""
+      },
+      {
+        "No.": "1",
+        "Species": "Mugil curema",
+        "Cat#": "",
+        "Notes": ""
+      },
+      {
+        "No.": "1",
+        "Species": "Achirus lineatus",
+        "Cat#": "",
+        "Notes": ""
+      }
+    ]
+  },
+  "page_2": {
+    "form_type": "W.C. STARNES Collections Card",
+    "Coll. Act.#": "566",
+    "Continent": "",
+    "Country": "",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "W Cen Atl",
+    "ST": "FL",
+    "Co": "St. Lucie",
+    "Locality": "Indian R., E side ca 2 mi S Ft Pierce Beach",
+    "Date": "3/26/76",
+    "Time": "",
+    "Coll'rs": "WCS, L. Starnes",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "Seine 5 x 8",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "sp. list -> 5 x 8\nGymnura micrura -- only sp. still retained"
+  }
+}

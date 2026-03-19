@@ -1,0 +1,58 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type identified as Species list card. Species names are legible. The number columns and notes are clear.",
+    "page_2": "Form type identified as W.C. Starnes Collections card. Some handwritten text such as 'fast' and 'varied submergd.' are somewhat quickly written but readable. Ocassional minor smearing or slight overwriting in H2O Temp and Width fields but context clarifies the values."
+  },
+  "page_1": {
+    "Coll#": "1379",
+    "Location": "Hat Creek ¼ mi above Cal 299 @ 10 mi W Fall River Mills, Shasta Co., Cal.",
+    "Date": "17 June 1981",
+    "Collectors": "W & L Starnes",
+    "Species List": [
+      {
+        "Number": "01",
+        "Species Name": "Lampetra lethophaga ?",
+        "Count": "5",
+        "Notes": "(ammocoetes)"
+      },
+      {
+        "Number": "02",
+        "Species Name": "Catostomus occidentalis",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "Number": "03",
+        "Species Name": "Cottus klamathensis",
+        "Count": "26",
+        "Notes": "(19 juv)"
+      }
+    ],
+    "Det": "WCS 12/81"
+  },
+  "page_2": {
+    "W. C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "1379",
+      "Continent": "N. Am",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "Sacramento",
+      "Ocean-Region/Const.": "Pit / 7",
+      "ST": "Cal.",
+      "Co": "Shasta",
+      "Locality": "Hat Cr. ¼ mi above Cal. 299 @ 10 mi W Fall R. Mills",
+      "Date": "17 Jun 1981",
+      "Time": "",
+      "Coll'rs": "W. & L. S.",
+      "Method": "12 min seine",
+      "H2O Temp": "62°",
+      "Current": "fast",
+      "Width": "40-50",
+      "Depth": "2-5+",
+      "Color": "clear",
+      "Substrate": "gravel - sand, boulder",
+      "Veget.": "varied submergd.",
+      "Environs": "field, sluff, green riparian veget.",
+      "Comments": "Cottus from veget."
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is an Aquatic/Marine Field Data Sheet. Some parts of the handwritten text are unclear, particularly in the locality section. Page 2 contains a species list with some crossed-out entries and illegible notes.",
+  "page_1": {
+    "DATE": "6 May 2005",
+    "TIME": "1130-1345",
+    "FIELD#": "WCS-2518",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Pee Dee",
+        "BASIN (entering sea)": "Little",
+        "RIVER SUBBASINS": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Montgomery",
+      "MAP SHEET": "",
+      "LOCALITY": "Little R. immediately below spillway at Smitherman Dam & just above Candor Rd, 7.5 mi from",
+      "LAT": "35.37381",
+      "LONG": "77.8537",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NC 1062",
+      "COLLECTORS": "W.C. Starnes, J.P. Ferrante, Bill Trecay",
+      "METHOD CAPTURE": "seine",
+      "DEPTH CAPTURE": "1-3",
+      "PRESERVATIVE": "formal",
+      "ECOLOGICAL DATA": {
+        "GENERAL HABITAT": "Small seed/present river (small/large stream, upland/lowland, swamp, beach, etc.)",
+        "ELEV.": "19.8 C",
+        "STREAM WIDTH": "46-66",
+        "MAX DEPTH": "4' - 5'",
+        "CURRENT": "fast - sluggish",
+        "COLOR": "turbid",
+        "TEMP": "",
+        "SALINITY": "",
+        "TIDE": "",
+        "BOTTOM TYPE": "gravel/silty substrate",
+        "VEGETATION": "vines, trees, etc."
+      },
+      "ACC.#": "11769",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  },
+  "page_2": {
+    "Species List": [
+      {
+        "#": "1",
+        "name": "L. cessens",
+        "count": "4-5",
+        "notes": ""
+      },
+      {
+        "name": "Mox. colla son",
+        "count": "Common",
+        "notes": ""
+      },
+      {
+        "name": "Mox. sp. 'Carolina'",
+        "count": "9",
+        "notes": "1 ret'd 878"
+      },
+      {
+        "name": "PIT tags & Bob.",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "2518-1 - processed (not clipped)",
+        "count": "",
+        "notes": "(# not well)"
+      },
+      {
+        "#": "2",
+        "name": "45090B0143",
+        "count": "579",
+        "notes": "415"
+      },
+      {
+        "#": "3",
+        "name": "454B16526",
+        "count": "579",
+        "notes": "427"
+      },
+      {
+        "#": "4",
+        "name": "454B985277C",
+        "count": "423",
+        "notes": "387"
+      },
+      {
+        "#": "5",
+        "name": "454B821CLF",
+        "count": "520",
+        "notes": "441"
+      },
+      {
+        "#": "6",
+        "name": "454B938D05",
+        "count": "520",
+        "notes": "441"
+      },
+      {
+        "#": "7",
+        "name": "454B977294D",
+        "count": "579",
+        "notes": "421"
+      },
+      {
+        "#": "8",
+        "name": "458B848943",
+        "count": "528",
+        "notes": "491"
+      },
+      {
+        "#": "9",
+        "name": "458B949301B",
+        "count": "481",
+        "notes": ""
+      }
+    ],
+    "text": "Scant. sp. - abundant 1 riv. rth. Catostomus - 1 old (prob. sec. present?) Erimyzon oblongus 2 - 1 rat. Gambusia holbrooki - 1 obs."
+  }
+}

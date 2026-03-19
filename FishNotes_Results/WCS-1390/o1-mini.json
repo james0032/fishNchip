@@ -1,0 +1,57 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1 identified as a species list card with typed headers and species entries.",
+    "Page 2 identified as a W.C. Starnes Collections card.",
+    "On page 2, the Drainage/System/Subsyst. field was crossed out and ambiguous; left blank.",
+    "On page 2, the handwritten substrate text reads as 'sand-silty rocks' but is somewhat unclear.",
+    "All other handwritten and typed text transcribed as legible."
+  ],
+  "page_1": {
+    "form_type": "Species list card",
+    "SACREMENTO/PIT": "SACREMENTO/PIT",
+    "Coll#": "1390",
+    "Locality and Collection Information": {
+      "Locality": "Thomas Cr. @ 8 mi NW Lakeview, Lake Co., Ore.",
+      "Date": "20 June 1981",
+      "Collectors": "W & L Starnes"
+    },
+    "Species List": [
+      {
+        "No.": "01",
+        "Scientific Name": "Rhinichthys osculus",
+        "Count": "7"
+      },
+      {
+        "No.": "02",
+        "Scientific Name": "Catostomus occidentalis",
+        "Count": "7",
+        "Notes": "1 UT"
+      }
+    ],
+    "Det.": "WCS 12/81"
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll. Act.#": "1390",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "Pit",
+    "ST": "Ore.",
+    "Co": "Lake",
+    "Locality": "Thomas Cr. - @ 8 mi NW Lakeview",
+    "Date": "20 June 1981",
+    "Time": "",
+    "Coll'rs": "W. & L. S.",
+    "Method": "12' seine",
+    "H2O Temp": "70°",
+    "Current": "mod.",
+    "Width": "12'",
+    "Depth": "<2'",
+    "Color": "Clear",
+    "Substrate": "sand-silty rocks",
+    "Veget.": "thick submergent",
+    "Environs": "conif. forest, meadow",
+    "Comments": ""
+  }
+}

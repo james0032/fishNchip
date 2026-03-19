@@ -1,0 +1,96 @@
+{
+  "TRANSCRIPTION NOTES": "All pages were mostly clear, though some handwritten text was difficult to read or had smudges. I identified the forms primarily as W.C. Starnes Collections cards and a species list card. Some abbreviations were less clear, and there might be minor uncertainties in the counts.",
+  "page_1": {
+    "Coll. Act. #": "0364",
+    "Continent": "N. Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "Catawba",
+    "ST": "N.C.",
+    "Co": "Muhlenberg",
+    "Locality": "Mallard Creek at Mallard Cr Road",
+    "Date": "5/27/75",
+    "Time": "",
+    "Coll'rs": "Starnes, UT REC",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "MOD",
+    "Width": "10-15'",
+    "Depth": "0.5-2'",
+    "Color": "",
+    "Substrate": "SAND/GRAVEL",
+    "Veget.": "",
+    "Environs": "CHANNEL",
+    "Comments": "N. chlorostictus 36 UT\nN. chologlyphalus 54 (UT-44)\nEtheostoma clintonium 4 UT\nNocomis leptocithecus 9 UT\nClinostomus funduloides 2"
+  },
+  "page_2": {
+    "Coll. Act. #": "364",
+    "Drainage/System": "",
+    "ST": "N.C.",
+    "Co": "",
+    "Locality": "Mallard",
+    "Date": "5/27/75",
+    "Time": "",
+    "Coll'rs": "",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "(species list attached)"
+  },
+  "page_3": {
+    "System": "Catawba",
+    "Date": "5/27/75",
+    "Collection #": "CTZ",
+    "Locality": "Mallard Cr at Mallard Cr Rd",
+    "Co": "Muhlenburg",
+    "St": "N.C.",
+    "Depth": "0.5-2'",
+    "Width": "10-15'",
+    "Current": "MOD",
+    "Shore": "CHANNEL",
+    "Temp": "",
+    "Substrate": "SAND/GRAVEL",
+    "Collect.": "Starnes, UT REC",
+    "Collection Data": {
+      "Species": [
+        {
+          "No.": 1,
+          "Species": "Notropis alburnus",
+          "No. coll'd.": 16,
+          "Cat. #": "UT"
+        },
+        {
+          "No.": 2,
+          "Species": "N. chlorosiphala",
+          "No. coll'd.": 54,
+          "Cat. #": "(44-UT)"
+        },
+        {
+          "No.": 3,
+          "Species": "Etheostoma bicolor",
+          "No. coll'd.": 4,
+          "Cat. #": "UT"
+        },
+        {
+          "No.": 4,
+          "Species": "Nocomis leptocheilus",
+          "No. coll'd.": 9,
+          "Cat. #": "UT"
+        },
+        {
+          "No.": 5,
+          "Species": "Clinostomus funduloides",
+          "No. coll'd.": 2,
+          "Cat. #": ""
+        }
+      ]
+    },
+    "text": "D. Day 6/3/75"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "TRANSCRIPTION NOTES": "Form type: NCSM Aquatic/Marine Field Data Sheet (both pages). All text legible and clearly associated with fields. Some numeric values (e.g., field number, latitude/longitude, stream dimensions) are written above printed lines as per the form's layout. The 'TIME' field contains a single time range.",
+  "page_1": {
+    "DATE": "02 Oct 1980",
+    "TIME": "1215-1400",
+    "FIELD#": "WCS-1624",
+    "REGIONAL DATA": {
+      "freshwater": {
+        "STATE": "FL",
+        "COUNTY": "Indian River Co.",
+        "DRAINAGE": "Indian River Lagoon"
+      },
+      "marine": {
+        "STATE": "",
+        "COUNTY": "",
+        "OCEAN_REGION": "",
+        "CONSTITUENT": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "Eau Gallie area, mouth of 'Canal C-1' into Indian River",
+      "LAT/LONG": "28.15836° / 80.62530°",
+      "METHOD CAPTURE": "Backpack electrofisher",
+      "STREAM WIDTH": "3.5 m",
+      "MAX DEPTH": "0.6 m",
+      "CURRENT": "sluggish",
+      "SALINITY": "slight"
+    },
+    "ECOLOGICAL DATA": {
+      "HABITAT": "Brackish canal mouth, muddy banks with moderate amount of vegetation. Mostly bare sandy-mud bottom. Water color opaque brown.",
+      "COLLECTORS": "R. H. Robins, D. C. Taphorn, J. Burcham, S. Hill."
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC.": "(See over)"
+  },
+  "page_2": {
+    "ADD. NOTES/SPECIES LISTS ETC.": "Species List:"
+  }
+}

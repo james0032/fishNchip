@@ -1,0 +1,106 @@
+```json
+{
+    "TRANSCRIPTION NOTES": {
+        "page_1": "Identified as NCSM Aquatic/Marine Field Data Sheet. Writing is clear and legible. All text is associated with printed fields. The 'SALINITY:' field appears to have 'fresh' written on it.",
+        "page_2": "Identified as a species list card. Title 'Starnes Fish Collection (cont.)' appears to be pre-printed. Handwritten entries are a numbered list with 'Species', 'Number', and 'Notes' headings. Writing is clear and legible. All entries are associated with the list.",
+        "page_3": "Identified as a species list card. Title 'Starnes Fish Collection (cont.)' appears to be pre-printed. Handwritten entries are a numbered list with 'Species', 'Number', and 'Notes' headings. Writing is clear and legible. All entries are associated with the list.",
+        "page_4": "Identified as a free-form notes page. Writing is primarily along the top half of the page, not aligned to any pre-printed form. The text 'FISHES - 13 MAY 1998' appears to be a title/date header. The rest is a numbered list of actions and observations. Some words ('station', 'NCFS') are less clear but inferred from context. The bottom has a distinct note about a 'Pink Shrimp Trap'.",
+        "page_5": "Identified as a free-form notes page. Contains handwritten text, a rough sketch/diagram labeled 'Pot 2' with a depth note, and a table of numbers at the bottom. The text 'Fishes - 29 May 1998' appears to be a title/date header. The main note about fish and the trap is clear. The sketch and table are transcribed as part of the 'text' field, as their structure is not standard. The word after 'trap' (possibly 'line' or 'site') is uncertain."
+    },
+    "page_1": {
+        "DATE": "26 Mar 1998",
+        "TIME": "1100",
+        "FIELD#": "WCS-1508",
+        "REGIONAL DATA": {
+            "freshwater": {
+                "DRAINAGE": "Nashville Basin (Middle Cumberland)"
+            },
+            "marine": {
+                "OCEAN-REGION": "",
+                "CONSTITUENT": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "COUNTRY": "USA",
+            "STATE": "TN",
+            "COUNTY": "Davidson",
+            "LOCALITY": "Mill Creek at I-24\n~8 mi. SSE Nashville",
+            "HABITAT": "small-low gradient stream",
+            "LAT/LONG": "36.07165N / 85.96328W",
+            "METHOD CAPTURE": "backpack electrofisher",
+            "STREAM WIDTH": "1-3 m",
+            "MAX DEPTH": "0.15 m",
+            "CURRENT": "sluggish",
+            "SALINITY": "fresh"
+        },
+        "ECOLOGICAL DATA": {
+            "SUBSTRATE": "gravel, sand, mud",
+            "VEGETATION": "",
+            "ENVIRONS": "",
+            "TEMP_AIR": "17 C",
+            "TEMP_WATER": "11 C",
+            "COLOR_CLARITY": "",
+            "pH": "",
+            "OTHER": ""
+        },
+        "ACC.#": "",
+        "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    },
+    "page_2": {
+        "title": "Starnes Fish Collection (cont.)",
+        "species_list": [
+            {
+                "Number": "1",
+                "Species": "Lepomis cyanellus",
+                "Notes": ""
+            },
+            {
+                "Number": "2",
+                "Species": "Noturus miurus",
+                "Notes": ""
+            },
+            {
+                "Number": "3",
+                "Species": "Notropis boops",
+                "Notes": ""
+            },
+            {
+                "Number": "4",
+                "Species": "Etheostoma caeruleum",
+                "Notes": ""
+            },
+            {
+                "Number": "5",
+                "Species": "Campostoma anomalum",
+                "Notes": ""
+            }
+        ]
+    },
+    "page_3": {
+        "title": "Starnes Fish Collection (cont.)",
+        "species_list": [
+            {
+                "Number": "6",
+                "Species": "Pimephales notatus",
+                "Notes": ""
+            },
+            {
+                "Number": "7",
+                "Species": "Etheostoma nigrum",
+                "Notes": ""
+            },
+            {
+                "Number": "8",
+                "Species": "Semotilus atromaculatus",
+                "Notes": ""
+            }
+        ]
+    },
+    "page_4": {
+        "text": "FISHES - 13 MAY 1998\n1. Put in at station NCFS WCS-1514\n2. Fished 1st site at 1215\n3. 2nd site at 1300\n4. 3rd site 1350\n5. Ended station at 1430\nPink Shrimp Trap at same locality - 2 hr. set"
+    },
+    "page_5": {
+        "text": "Fishes - 29 May 1998\nBackpack electrofish at shrimp pot trap ? (site) 1230-1330.\nPot 2\n(Here, a rough sketch/diagram is drawn, resembling a container with wavy lines inside, possibly indicating water. Text next to it reads: 'depth ~1 ft')\n16 - 7 - 9 - 5"
+    }
+}
+```

@@ -1,0 +1,76 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: NCSM Aquatic/Marine Field Data Sheet. Some values were difficult to decipher due to handwriting style, particularly coordinates and locality description. Some text written above or between lines (e.g. near basin and counties) integrated into field values. Certain words or abbreviations may be partial or unclear (e.g. 'bpi' for method capture, 'mud' for current).",
+    "page_2": "Form type: NCSM Aquatic/Marine Field Data Sheet, additional notes and species counts. Species names mostly legible but some abbreviated; numbers are assumed to be counts or voucher specimen identifiers. Handwriting is uneven but largely readable."
+  },
+
+  "page_1": {
+    "DATE": "17 July 2009",
+    "TIME": "1300 - 1330",
+    "FIELD#": "WCS-2726",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "Rio Cañas",
+        "BASIN (entering sea)": "Mafilde",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Municipio Ponce",
+      "MAP SHEET": "(Calle la Pomcona)",
+      "LOCALITY": "Rio Cañas Rt PR 123 0.5 mi S int. w/ave Prince de Leon ^ on NW side of Ponce",
+      "LAT": "18.0247 N",
+      "LONG": "66.6469 W",
+      "OTHER COORDS": "GPS 18° 0' 01\" 29.14\" / 66° 38' 29.55\" (from Google)",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Same as 2720",
+      "METHOD CAPTURE": "2 bpi shocker",
+      "DEPTH CAPTURE": "To 1 m",
+      "PRESERVATIVE": "Form de eth"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland cre",
+      "ELEV.": "15-20",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "0.5 m",
+      "CURRENT": "mud",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "x chabut cre",
+      "TIDE": "",
+      "BOTTOM TYPE": "cobble, gravel, sand, veget.",
+      "VEGETATION": "filament algae",
+      "SHORE TYPE": "riparian"
+    },
+    "ACC.#": "12344",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "Gates Nassau Sta #28D Site appears very enriched"
+  },
+  "page_2": {
+    "species": [
+      {"name": "Aguaruna", "notes": "common"},
+      {"name": "Anarcos", "notes": "few"},
+      {"name": "Gatsumi", "notes": "\"\""},
+      {"name": "Sigadin", "notes": "common"},
+      {"name": "Electris sp.", "notes": "1"}
+    ],
+    "Vial/tag#5": "C29-68 - Sigadin",
+    "Photo": {
+      "Aguaruna": "78 / 94",
+      "": "58 / 73",
+      "": "3 / 84",
+      "Electris": "115 / 139"
+    }
+  }
+}

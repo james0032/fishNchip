@@ -1,0 +1,92 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a North Carolina State Museum of Natural Sciences Aquatic/Marine Field Data Sheet. Some handwriting is difficult to read, especially locality and habitat notes. Some species names on page 2 are not completely legible and may be subject to interpretation (e.g., Pom. Crocro, Awawns, Gabonovon). Crossed-out sections have been omitted per instructions. Locations and continuation lines have been interpreted to the best of my ability.",
+  "page_1": {
+    "FORM_TYPE": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "21 July 2009",
+    "TIME": "1630-1715",
+    "FIELD#": "WCS-2736",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "Rio Yagüez",
+        "BASIN (entering sea)": "Rio Yagüez",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "Puerto Rico",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Mayaguez",
+      "MAP SHEET": "",
+      "LOCALITY": "*-tris cusp^ along S side of PR hwy 106/357 and Tris Caseras highway \nRt. 406, R. Yagüez \n1.8 km ENE (ctr. Mayaguez)",
+      "LAT": "",
+      "LONG": "",
+      "OTHER COORDS": "18.2687° N 67.1152° W",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "see 2720",
+      "METHOD CAPTURE": "2 bp shocker",
+      "DEPTH CAPTURE": "1 m",
+      "PRESERVATIVE": "Ethanol"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "wood upland sand & small tris",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "clear, easily roiled",
+      "TEMP.": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "rubble cobble silt sand bottom gravel",
+      "VEGETATION": "",
+      "SHORE TYPE": "riparian woods"
+    },
+    "ACC.#": "12344",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "Clog s. lt"
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "name": "Anguilla",
+        "count": "",
+        "notes": "Comm"
+      },
+      {
+        "name": "Agonostomus",
+        "count": "",
+        "notes": "abund."
+      },
+      {
+        "name": "Pom. Crocro",
+        "count": "",
+        "notes": "common"
+      },
+      {
+        "name": "Awawns",
+        "count": "",
+        "notes": "\"\""
+      },
+      {
+        "name": "Gabonovon",
+        "count": "",
+        "notes": "\"\""
+      },
+      {
+        "name": "Sicydium",
+        "count": "",
+        "notes": "\"\" (mostly small juvs.)"
+      }
+    ],
+    "text": "Viol/Tog #15\nF04-723 Sicydium sp.\n1 - eel (whole) in invert ethanol bottle"
+  }
+}

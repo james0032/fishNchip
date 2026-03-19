@@ -1,0 +1,57 @@
+{
+  "page_1": {
+    "form_type": "W.C. STARNES COLLECTIONS",
+    "Coll. Act.#": "502",
+    "Continent": "N. Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "BROAD - CONGAREE",
+    "ST": "N.C.",
+    "Co": "POLK",
+    "Locality": "N. FK PACOLET RIVER, 1/4 mi below intersection of US 76 & N.C. 108",
+    "Date": "12/11/75",
+    "Time": "",
+    "Coll'rs": "WELS",
+    "Method": "SEINE",
+    "H2O Temp": "44°",
+    "Current": "strong",
+    "Width": "25-40'",
+    "Depth": "0.5-2.5'",
+    "Color": "",
+    "Substrate": "sand, gravel, cobble",
+    "Veget.": "-",
+    "Environs": "wood, park",
+    "Comments": "Thallosinium assoc. w/ part. sandy substrate. Visited Charleston Museum - notes on original card."
+  },
+  "page_2": {
+    "form_type": "Collection Data card",
+    "header": {
+      "System": "Broad - Congaree",
+      "Date": "12/11/75",
+      "Collection #": "502",
+      "Locality": "N. FK. Pacolet R., 1/4 mi. below intersection of US 76 & N.C. 108",
+      "Co.": "Polk",
+      "St.": "N.C.",
+      "Depth": ".5 - 2.5",
+      "Width": "25 - 40'",
+      "Current": "strong",
+      "Shore": "wood/park",
+      "Temp": "44°",
+      "Substrate": "cobble, gravel and sand",
+      "Collectors": "WCS, LDR"
+    },
+    "collection_data": [],
+    "text": "Thallosinium assoc. w/ part sandy substrate"
+  },
+  "page_3": {
+    "form_type": "Free-form notes",
+    "text": "12/11/75\nReached Givhans Ferry St. Park about 2300.\nToo late to enter, camped 200 yds down along timberline trail across Hy. from park entrance (Big Bamboo)\n12/12 Reached Charleston Museum about 1000. Met Al Sanders; went thru uncataloged USC material; got E. Jenkins loan boxes. Left resume for job and talked it up. Left museum about 1500 - went to Grice Marine Lab & Marine Museum. Bill ? on sabbatical at USNM. Paid up opposite. 1700 ate at Bowen Island off Hy 171 between Charleston & Folly Beach!\n1830 - stop for gas.\nDr. Joseph - Director\nDr. Burrell - head of mus.\nMiss Rindes\nMiss Margaret\nRalph Massenburg\n4/6/83"
+  },
+  "TRANSCRIPTION NOTES": [
+    "Form types: page_1 = W.C. STARNES COLLECTIONS card; page_2 = collection data card with header and empty species table; page_3 = free-form notes.",
+    "Many handwritten entries were faint or partially overwritten. Spelling and capitalization reflect what was legible.",
+    "page_1: Time field appeared blank; any faint numbers were not clearly attributable, so not transcribed. Coll'rs read as 'WELS' though unsure if initials; retained as written. 'Thallosinium' spelling uncertain; could be 'Thalassinium'—kept as closest reading.",
+    "page_2: 'Collectors' read as 'WCS, LDR' but the second set of initials is uncertain (could be LBR). 'Shore wood/park' taken from the line that looked like 'Shore' on the form. Table for species list had no legible entries.",
+    "page_3: Several words difficult to read; best interpretations used. Especially uncertain phrases include 'loan boxes', 'Bill ?', and some surnames (Rindes/Margaret/Massenburg). Times and locations such as 'Bowen Island' and 'Hy 171' inferred from handwriting but may contain minor spelling variations."
+  ]
+}

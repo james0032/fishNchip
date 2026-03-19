@@ -1,0 +1,136 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a NCSM Aquatic/Marine Field Data Sheet. Some handwritten entries are difficult to read due to overlapping text, rushed script, and abbreviations. Some field values, such as locality details and some river subbasins, are partially overwritten and ambiguous. Page 2 is a free-form species list, with a couple of unclear species entries due to handwriting. Some species abbreviations and counts are ambiguous. The 'text' on page 2 contains a few notes with hard-to-read words, and some comments are not associated with a particular species.",
+  "page_1": {
+    "DATE": "7 Jun 2014",
+    "TIME": "1350-1430 / 1530-1630",
+    "FIELD#": "WCS-3068 (No WCS #)",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Chesapeake",
+        "BASIN (entering sea)": "Chesapeake",
+        "RIVER SUBBASINS": "Rappahannock / Rapidan",
+        "COUNTRY": "USA",
+        "ST/PROV.": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Orange",
+      "MAP SHEET": "~300m above Zoar Rd (SR-611)",
+      "LOCALITY": "Mine Run at Raccoon Ford (21.7 SSE of Burchill), just SSE of Burchill, ~21 mi WNW of Fredericksburg",
+      "LAT": "38.34098 N",
+      "LONG": "77.85771 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "See 3059",
+      "METHOD CAPTURE": "BP Shocker",
+      "DEPTH CAPTURE": "To 1.5",
+      "PRESERVATIVE": "Formol"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large piedmont creek",
+      "(small/large stream, upland/lowland, swamp, beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "12 m",
+      "MAX DEPTH": "To 1.5",
+      "CURRENT": "mod/sluggish",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "sand, gravel, rubble, some boulder",
+      "VEGETATION": "",
+      "SHORE TYPE": "wooded"
+    },
+    "ACC.#": "13644",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "name": "Anguilla",
+        "count": "",
+        "notes": "Common"
+      },
+      {
+        "name": "Lux. Cornutus",
+        "count": "",
+        "notes": "Few"
+      },
+      {
+        "name": "Campostoma",
+        "count": "",
+        "notes": "?!"
+      },
+      {
+        "name": "Noc. leptocephalus",
+        "count": "",
+        "notes": "few"
+      },
+      {
+        "name": "Notr. americanus",
+        "count": "",
+        "notes": "\""
+      },
+      {
+        "name": "R. cataractae",
+        "count": "",
+        "notes": "few"
+      },
+      {
+        "name": "R. atratulus",
+        "count": "",
+        "notes": "few"
+      },
+      {
+        "name": "Semi. Corporalis",
+        "count": "",
+        "notes": "few"
+      },
+      {
+        "name": "Cat. commersoni",
+        "count": "1-2",
+        "notes": ""
+      },
+      {
+        "name": "aths z",
+        "count": "",
+        "notes": "few"
+      },
+      {
+        "name": "A. rostris",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "L. auratus",
+        "count": "",
+        "notes": "Common"
+      },
+      {
+        "name": "L. macro.",
+        "count": "",
+        "notes": "few"
+      },
+      {
+        "name": "L. cyanellum",
+        "count": "",
+        "notes": "\""
+      },
+      {
+        "name": "E. Olmstedi",
+        "count": "",
+        "notes": "few"
+      }
+    ],
+    "text": "Not accepted per dist. in Jenkins & Burkhard. N. procne = few. NR"
+  }
+}

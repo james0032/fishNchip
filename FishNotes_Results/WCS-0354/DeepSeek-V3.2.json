@@ -1,0 +1,118 @@
+```json
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form identified as 'NCSM Aquatic/Marine Field Data Sheet'. Text is handwritten, generally clear. Several fields were left blank.",
+    "page_2": "Form identified as 'NCSM Aquatic/Marine Field Data Sheet' continuation. 'Species collected...' section is a typed and handwritten species list. Legibility is good."
+  },
+  "page_1": {
+    "DATE": "8 DEC 2003",
+    "TIME": "1400-1530",
+    "FIELD#": "WCS-5939",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "DRAINAGE": "",
+        "RIVER": "New River",
+        "CRK/BR": "Fox Crk"
+      },
+      "MARINE": {
+        "OCEAN": "",
+        "BAY": "",
+        "ISLAND": ""
+      }
+    },
+    "LOCALE DATA / COLLECTING INFORMATION": {
+      "STATE / DISTRICT": "NC",
+      "COUNTY": "ASHE",
+      "LOCALITY": "Fox Creek at confluence with New River, on NC Hwy 88",
+      "COORDINATES": {
+        "LAT (N)": "36.43220°",
+        "LONG (W)": "81.43460°"
+      },
+      "COLL'RS": "W. C. Starnes"
+    },
+    "ECOLOGICAL DATA": {
+      "METHOD CAPTURE": "backpack electrofisher",
+      "STREAM WIDTH (m)": "",
+      "MAX DEPTH (m)": "1.5",
+      "SALINITY (qual.)": "fresh",
+      "CURRENT": "slow",
+      "BOTTOM": "sand & rock",
+      "VEGETATION": "none"
+    },
+    "ACC#": "",
+    "ADD. NOTES / SPECIES LISTS ETC.": "see reverse"
+  },
+  "page_2": {
+    "ADDITIONAL NOTES / SPECIES LISTS": {
+      "text": "Species collected:",
+      "species_list": [
+        {
+          "number": "1",
+          "name": "Lepomis cyanellus",
+          "notes": ""
+        },
+        {
+          "number": "2",
+          "name": "Lepomis gulosus",
+          "notes": ""
+        },
+        {
+          "number": "3",
+          "name": "Lepomis macrochirus",
+          "notes": ""
+        },
+        {
+          "number": "4",
+          "name": "Ambloplites rupestris",
+          "notes": ""
+        },
+        {
+          "number": "5",
+          "name": "Micropterus dolomieu",
+          "notes": ""
+        },
+        {
+          "number": "6",
+          "name": "Campostoma anomalum",
+          "notes": ""
+        },
+        {
+          "number": "7",
+          "name": "Exoglossum maxillingua",
+          "notes": ""
+        },
+        {
+          "number": "8",
+          "name": "Semotilus atromaculatus",
+          "notes": ""
+        },
+        {
+          "number": "9",
+          "name": "Nocomis leptocephalus",
+          "notes": ""
+        },
+        {
+          "number": "10",
+          "name": "Rhinichthys cataractae",
+          "notes": ""
+        },
+        {
+          "number": "11",
+          "name": "Rhinichthys atratulus",
+          "notes": ""
+        },
+        {
+          "number": "12",
+          "name": "Etheostoma flabellare",
+          "notes": ""
+        },
+        {
+          "number": "13",
+          "name": "Cottus bairdi",
+          "notes": "6 spec. (15-42 mm)"
+        }
+      ]
+    }
+  }
+}
+```

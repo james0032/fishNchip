@@ -1,0 +1,104 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: Uncertain reading of BASIN (entered as 'Matilde'); MAP SHEET scribble read as '6b' but could be different; locality text overlapped sections and was starred—transcribed as one string; PRESERVATIVE abbreviated 'form. eth.'; METHOD CAPTURE '2 bp shocker' is a best reading. LAT/LONG values approximate to five decimal places based on legible text. Bottom type and vegetation partly overwritten. Page 2: Species names (Aguation, Husoos, Gasumin, Sigatin, Electris sp.) have uncertain spelling; vial/tag entry 'Sigydini' uncertain; photo code '?/84' is unclear.",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "17 July 2009",
+    "TIME": "1300 - 1330",
+    "FIELD#": "WCS-2726",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "Rio Cañas",
+        "BASIN (entering sea)": "Matilde",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Municipio Ponce",
+      "MAP SHEET": "6b",
+      "LOCALITY": "0.5 mi S int. w/ ave Prince de Leon, Rio Cañas at Rt + PR 123 + on nw side of ponce",
+      "LAT": "18.0247° N",
+      "LONG": "66.6408° W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Same as 2720",
+      "METHOD CAPTURE": "2 bp shocker",
+      "DEPTH CAPTURE": "To 1 m",
+      "PRESERVATIVE": "form. eth."
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland creek",
+      "ELEV.": "",
+      "STREAM WIDTH": "15-20",
+      "MAX DEPTH": "0.5 m",
+      "CURRENT": "mod",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "cobbles, gravel, sand, veget.",
+      "VEGETATION": "filamentous algae",
+      "SHORE TYPE": "riparian"
+    },
+    "ACC.#": "12344",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "See NCSM stats #28D. Site appears very enriched"
+  },
+  "page_2": {
+    "form_type": "Free-form species and vials notes",
+    "species_list": [
+      {
+        "species": "Aguation",
+        "notes": "common"
+      },
+      {
+        "species": "Husoos",
+        "notes": "few"
+      },
+      {
+        "species": "Gasumin",
+        "notes": "\"\""
+      },
+      {
+        "species": "Sigatin",
+        "notes": "common"
+      },
+      {
+        "species": "Electris sp.",
+        "notes": "1"
+      }
+    ],
+    "vial_tag_numbers": [
+      {
+        "tag": "C 29-68",
+        "notes": "Sigydini"
+      }
+    ],
+    "photo_references": [
+      {
+        "species": "Aguation",
+        "codes": [
+          "78/94",
+          "52/73",
+          "?/84"
+        ]
+      },
+      {
+        "species": "Electris",
+        "codes": [
+          "115/139"
+        ]
+      }
+    ]
+  }
+}

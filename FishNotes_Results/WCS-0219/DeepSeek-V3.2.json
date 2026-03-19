@@ -1,0 +1,93 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1 is a 'NCSM Aquatic/Marine Field Data Sheet' form, largely structured but with some free-form notes at the bottom.",
+    "Page 2 appears to be a 'Species list or tally' on a pre-printed card with columns for 'No.', 'Species', 'Count', and 'Notes'. The writing is clear and the structure is straightforward.",
+    "Page 3 is primarily 'Free-form notes' on ruled paper. The text includes a mix of biological observations, coordinates, and measurements. There is no apparent form structure, so all text is transcribed as a single string."
+  ],
+  "page_1": {
+    "DATE": "12 AUG 2015",
+    "TIME": "0830-1100",
+    "FIELD#": "WCS-1440",
+    "REGIONAL DATA": {
+      "Freshwater": {
+        "BASIN": "",
+        "DRAINAGE": "Lake Ontario",
+        "SUB-DRAINAGE": "",
+        "STREAM / WATERBODY": "Henderson Harbor"
+      },
+      "Marine": {
+        "REGION": "",
+        "SUB-REGION": "",
+        "BAY / ESTUARY / HARBOR": "",
+        "SUB-BAY / INLET": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "Boat launch cove, E side of harbor, S of Rte. 3 bridge",
+      "COUNTRY": "USA",
+      "STATE": "NY",
+      "COUNTY": "Jefferson Co.",
+      "LAT/LONG": "43.87443° N / 76.19758° W",
+      "METHOD CAPTURE": "seine: 30ft long x 4ft deep, 1/4\" mesh",
+      "SPEC. METHOD": "angled and pulled around small cove - v. shallow"
+    },
+    "ECOLOGICAL DATA": {
+      "WEATHER": "clear",
+      "H2O TEMP": "23 C",
+      "pH": "",
+      "CONDUCTIVITY": "",
+      "O2": "",
+      "WATER COLOR": "",
+      "CLARITY": "",
+      "STREAM WIDTH (m)": "~15",
+      "MAX DEPTH (m)": "1.5",
+      "CURRENT": "sluggish",
+      "SALINITY": "fresh (v. slight brackish?)",
+      "SUBSTRATE": "fine sand/silt; small cobble on jetty",
+      "VEGETATION": "algae on jetty; submergent macroalgae (Nitella)",
+      "ENVIRONS": "residential boat launch; wooded hillside",
+      "ECOZONE/HABITAT": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC.": {
+      "text": "Very few fish. Did not do shoreline along Rt. 3 bridge."
+    }
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "No.": "1",
+        "Species": "Lepomis gibbosus",
+        "Count": "7",
+        "Notes": ""
+      },
+      {
+        "No.": "2",
+        "Species": "Fundulus diaphanus",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "No.": "3",
+        "Species": "Gambusia holbrooki",
+        "Count": "14",
+        "Notes": ""
+      },
+      {
+        "No.": "4",
+        "Species": "Perca flavescens",
+        "Count": "3",
+        "Notes": "2 juv; 1 adult"
+      },
+      {
+        "No.": "5",
+        "Species": "Micropterus salmoides",
+        "Count": "1",
+        "Notes": ""
+      }
+    ]
+  },
+  "page_3": {
+    "text": "Field# WCS-1440 (continued)\nHenderson Harbor, Jefferson Co., NY\n13 AUG 2015\nMorning - partly cloudy\nDid some light seine hauls around small cove S of bridge - again, very few fish.\nWater temp: 24 C\nCoord: start 43.87432°N, 76.19761°W\nend 43.87412°N, 76.19734°W\nFound 2 more L. gibbosus and 1 more G. holbrooki.\nObservations: Large school of adult Menidia beryllina (Tidewater Silverside) in very shallow water along jetty - did not capture.\nPossible T. tinca in deeper channel? Saw flashes but could not confirm.\nNoted abundant aquatic snails (Physidae) on submerged vegetation."
+  }
+}

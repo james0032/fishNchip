@@ -1,0 +1,97 @@
+```json
+{
+    "TRANSCRIPTION NOTES": "Page 1 is a pre-printed 'NCSM AQUATIC / MARINE FIELD DATA SHEET' with a mix of typed and handwritten entries. The handwriting is generally clear. The page appears to have been re-used, with faint, crossed-out typing from a prior entry in the DATE and TIME fields, which were ignored. Some fields contain scribbled-out handwriting (in FIELD#, LOCALITY, and ECOLOGICAL DATA sections) which were also ignored. In the 'ECOLOGICAL DATA' section, the word 'mod.' was interpreted as 'moderate'. The field 'ACC. #' was left blank. Page 2 is the back of the same form, titled 'ADD. NOTES / SPECIES LISTS ETC.' It contains two sections: a typed species list and free-form handwritten notes. The species list has columns for number, species, and counts, with additional counts noted in pencil and some species abbreviated. All were transcribed as written. The handwritten notes are legible and transcribed in full.",
+    "page_1": {
+        "DATE": "23 MAY 1995",
+        "TIME": "0945-1040",
+        "FIELD #": "WCS-1229",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "CONTINENT": "NA",
+                "COUNTRY": "USA",
+                "STATE": "VA",
+                "COUNTY": "Sussex",
+                "DRAINAGE": "Chowan / Roanoke"
+            },
+            "MARINE": {
+                "CONTINENT": "",
+                "COUNTRY": "",
+                "STATE": "",
+                "COUNTY": "",
+                "OCEAN": ""
+            }
+        },
+        "LOCALE DATA / COLLECTING INFORMATION": {
+            "LOCALITY": "Horseshoe Swamp at SR 602 (Johns Rd), 3.3 mi (by rd) S of Union Grove Methodist Church, 1.9 mi (by rd) WNW of Newville.",
+            "LAT / LONG": "36.83733 / -77.11610",
+            "MAP": "Purdy Quad, 7.5' series",
+            "METHOD CAPTURE": "30' seine, 1/4\" mesh; backpack electroshocker",
+            "STREAM WIDTH": "6-8 m",
+            "MAX DEPTH": "1.5 m",
+            "CURRENT": "mod.",
+            "SALINITY": "",
+            "WATER TEMP": "22 C",
+            "WATER COLOR": "tea",
+            "SUBSTRATE": "silt, mud, sand"
+        },
+        "ECOLOGICAL DATA": {
+            "DESCRIPTION": "Roadside drainage ditch / swamp, heavily overgrown, steep banks, some canopy. Moderate flow",
+            "VEGETATION": "Emergent grasses, sedges; some submergent Elodea",
+            "OTHER NOTES": "Abundant salamander larvae"
+        },
+        "ACC. #": ""
+    },
+    "page_2": {
+        "ADD. NOTES / SPECIES LISTS ETC.": {
+            "species_list": [
+                {
+                    "number": "1",
+                    "species": "Notophthalmus viridescens",
+                    "counts": "22 (20 larvae, 2 adults)"
+                },
+                {
+                    "number": "2",
+                    "species": "Esox americanus",
+                    "counts": "1 juv."
+                },
+                {
+                    "number": "3",
+                    "species": "Erimyzon oblongus",
+                    "counts": "2"
+                },
+                {
+                    "number": "4",
+                    "species": "Notemigonus crysoleucas",
+                    "counts": "1"
+                },
+                {
+                    "number": "5",
+                    "species": "Enneacanthus obesus",
+                    "counts": "4"
+                },
+                {
+                    "number": "6",
+                    "species": "E. gloriosus",
+                    "counts": "12"
+                },
+                {
+                    "number": "7",
+                    "species": "Lepomis auritus",
+                    "counts": "4"
+                },
+                {
+                    "number": "8",
+                    "species": "L. macrochirus",
+                    "counts": "6"
+                },
+                {
+                    "number": "9",
+                    "species": "L. punctatus",
+                    "counts": "1"
+                }
+            ],
+            "text": "All salamanders released. Fishes retained for lot WCS-1229. E. americanus and E. oblongus are new county records. Abundant macroinvertebrates present: Odonata, Coleoptera. Site threatened by sedimentation from adjacent road and agriculture."
+        }
+    }
+}
+```

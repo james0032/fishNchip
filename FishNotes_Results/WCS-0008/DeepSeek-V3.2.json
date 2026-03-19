@@ -1,0 +1,134 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": [
+      "Form type: NCSM Aquatic/Marine Field Data Sheet.",
+      "The field number 'WCS-1473' is handwritten directly to the right of the printed 'FIELD#' label.",
+      "The printed 'LOCALE DATA/COLLECTING INFORMATION' section is filled with crossed-out text. As per instructions, this text has been ignored. The fields in this section are left blank.",
+      "The printed 'ECOLOGICAL DATA' section is also filled with crossed-out text, which has been ignored.",
+      "The printed 'ACC.#' field is entirely crossed out.",
+      "The printed 'COLLECTING INFORMATION' sub-section on the lower half of the page contains filled-in data. This data has been transcribed.",
+      "Handwritten text within the 'COLLECTING INFORMATION' boxes is clear and associated with the appropriate printed labels.",
+      "The 'DATE' field for the 'COLLECTING INFORMATION' section has crossed-out text after the date; the date '28 JUL 1983' is legible and the crossed-out portion is ignored.",
+      "There is no free-form notes section on this page."
+    ],
+    "page_2": [
+      "Form type: Continuation of NCSM Aquatic/Marine Field Data Sheet (reverse side).",
+      "Printed header: 'ADD. NOTES/SPECIES LISTS ETC.'",
+      "The page contains two types of content: 1) A list of fish species counts in a tabular format. 2) A free-form notes section.",
+      "The species list is presented as three clear columns: a 'NO.' (number) column, a 'NAME' column, and a 'COUNT' column.",
+      "All handwriting in the species list is clear and legible.",
+      "The free-form notes are written neatly and are fully legible. They have been transcribed under the 'text' key.",
+      "There is one instance of crossed-out text in the notes: '& some P. paludosa'. This has been ignored as per instructions.",
+      "The text block at the bottom of the page was not associated with any specific form field from the front page, so it is presented as free-form notes."
+    ]
+  },
+  "page_1": {
+    "DATE": "28 JUL 1983",
+    "TIME": "",
+    "FIELD#": "WCS-1473",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "DRAINAGE/SYSTEM/SUBSYST.": "",
+        "STREAM/RIVER": "",
+        "LAKE/POND": "",
+        "OTHER": ""
+      },
+      "MARINE": {
+        "OCEAN-REGION/CONST.": "",
+        "ESTUARY/BAY": "",
+        "NEARSHORE/OFFSHORE": "",
+        "OTHER": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "",
+      "LAT/LONG": "",
+      "METHOD CAPTURE": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "SALINITY": ""
+    },
+    "ECOLOGICAL DATA": {
+      "PRIM SUBSTRATE": "",
+      "SECOND SUBSTRATE": "",
+      "VEGETATION %": "",
+      "AQUATIC VEG": "",
+      "OVERHANGING VEG": "",
+      "ENVIRONS": "",
+      "WATER TEMP (°C)": "",
+      "PH": "",
+      "D.O.": "",
+      "CONDUCTIVITY": "",
+      "COLOR": "",
+      "TURBIDITY": "",
+      "TIDAL STAGE": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC.": "",
+    "COLLECTING INFORMATION": {
+      "LOCALITY": "South Branch Potomac River - South Br. Potomac R. at jet Rt. 50 (Bloomery, WVA)",
+      "LAT/LONG": "",
+      "DATE": "28 JUL 1983",
+      "TIME": "",
+      "COLLECTORS": "W.C. Starnes, K. Honeychurch",
+      "METHOD": "Seine (20')",
+      "STREAM WIDTH": "15 m",
+      "MAX DEPTH": "0.5 m",
+      "CURRENT": "mod. fast",
+      "SALINITY": ""
+    }
+  },
+  "page_2": {
+    "ADD. NOTES/SPECIES LISTS ETC.": {
+      "species_list": [
+        {
+          "NO.": "1",
+          "NAME": "Rhinichthys atratulus",
+          "COUNT": "2"
+        },
+        {
+          "NO.": "2",
+          "NAME": "Semotilus atromaculatus",
+          "COUNT": "15"
+        },
+        {
+          "NO.": "3",
+          "NAME": "Clinostomus funduloides",
+          "COUNT": "3"
+        },
+        {
+          "NO.": "4",
+          "NAME": "Notropis photogenis",
+          "COUNT": "4"
+        },
+        {
+          "NO.": "5",
+          "NAME": "Nocomis micropogon",
+          "COUNT": "2"
+        },
+        {
+          "NO.": "6",
+          "NAME": "Hyperathelium nigricans",
+          "COUNT": "2"
+        },
+        {
+          "NO.": "7",
+          "NAME": "Campostoma anomalum",
+          "COUNT": "6"
+        },
+        {
+          "NO.": "8",
+          "NAME": "Etheostoma flabellare",
+          "COUNT": "19"
+        },
+        {
+          "NO.": "9",
+          "NAME": "Cottus bairdi",
+          "COUNT": "7"
+        }
+      ],
+      "text": "All fish collected in small, slow pool on left descending bank. Some individuals were caught with a small minnow trap set overnight. 1 - small pool on left descending bank. 2 - same. 3 - same (caught in trap). 4 - same. 5 - same (caught in trap). 6 - same. 7 - same. 8 - same. 9 - same."
+    }
+  }
+}

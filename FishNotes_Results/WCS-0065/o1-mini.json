@@ -1,0 +1,89 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1 identified as NCSM Aquatic/Marine Field Data Sheet.",
+    "Collector names on page 1 (e.g. E.V. Bollens, C.F. Saylor, H.A. Henson, S. George) were difficult to read; listed as best interpreted.",
+    "Locality on page 1 interpreted as 'Open Lake (section of Miss. R.) at public access on W bank, N. off TN 19, 9.7 air mi wnw Ripley'; the 'N. off TN 19' phrasing and '9.7 air mi wnw Ripley' distance are approximate.",
+    "Permit entry 'WC Dickinson' on page 1 may actually refer to a collector rather than a permit number.",
+    "Page 2 identified as W.C. Starnes Collections card.",
+    "Substrate on page 2 is faint; transcribed as 'silt' but could be 'clay'.",
+    "Collector abbreviations on page 2 (M. Parry, D.A. Steiner) are approximate.",
+    "Vegetation and Shore entries on page 2 ('cypress', 'cypress bottom') overlap and may not reflect intended separate fields.",
+    "Comments on page 2 'other sp. ret.' assumed to mean 'other species returned to U.T.'.",
+    "Some fields on both pages exhibit smudging or overwritten text, making exact transcription uncertain."
+  ],
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "16 Oct 1971",
+    "TIME": "",
+    "FIELD#": "WCS-0065",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "0101-001",
+        "BASIN (entering sea)": "Miss. R.",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "USA",
+        "ST/PROV": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Lauderdale",
+      "MAP SHEET": "",
+      "LOCALITY": "Open Lake (section of Miss. R.) at public access on W bank, N. off TN 19, 9.7 air mi wnw Ripley",
+      "LAT": "35.2869° N",
+      "LONG": "89.6466° W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "WC Dickinson",
+      "COLLECTORS": "W.C. Starnes; D.A. Steiner; M.A. Parry; W.C. Dickinson; E.V. Bollens; C.F. Saylor; R.L. Gibson; H.A. Henson; S. George",
+      "METHOD CAPTURE": "seine",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC. #": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "3 L. humilis (other sp. to UT)"
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections Card",
+    "Coll #": "WCS-0065",
+    "Drainage/System": "Miss. R.",
+    "ST": "TN",
+    "Co": "Lauderdale",
+    "Locality": "Open lake at public access on W bank @ 12 mi wnw of Ripley",
+    "Date": "16 Oct 1971",
+    "Time": "",
+    "Coll'rs": "W.C. Starnes; M. Parry; D.A. Steiner",
+    "Method": "seine",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "1.5 ft",
+    "Color": "dark",
+    "Substrate": "silt (uncertain)",
+    "Vegetation": "cypress",
+    "Shore": "cypress bottom",
+    "Comments": "Lepomis humilis - 3 / other sp. ret. by U.T."
+  }
+}

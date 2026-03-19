@@ -1,0 +1,51 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form Type: Species list card. 'Seveir' seems to be a misspelling of 'Sevier'. Some uncertainty in the abbreviation 'W Prong L. Pigeon R.' interpreted as tributary W Prong Little Pigeon River.",
+    "page_2": "Form Type: W.C. Starnes Collections card. Some overwriting in Method field, finalized as 'Seine'. Some slight ambiguity in handwritten text but overall legible. 'Seveir' seems to be a misspelling of 'Sevier'. Note that '26 Apr' and '1975' are written separately. Comments section handwritten and slightly difficult but legible."
+  },
+  "page_1": {
+    "header": {
+      "location": "TENNESSEE/FRENCH BROAD/LITTLE PIGEON",
+      "Coll#": "354"
+    },
+    "site": {
+      "Road Prong": "(trib. W Prong L. Pigeon R.) @ 1/2 mi above mouth, @ 7 air mi S Gatlinburg, GSMNP, Seveir Co., Tn.",
+      "date": "26 Apr. 1975",
+      "collectors": "W. & L. Starnes"
+    },
+    "species_list": [
+      {
+        "number": "01",
+        "species": "Salvelinus fontinalis",
+        "count": "1"
+      }
+    ],
+    "det": "Det WCS 1975",
+    "stamp": "/CHISESNNELL"
+  },
+  "page_2": {
+    "W. C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "0354",
+      "Continent": "N. Am.",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "Tenn./Fr. Brd./L. Pigeon",
+      "Ocean-Region/Const.": "",
+      "ST": "TN",
+      "Co": "Seveir",
+      "Locality": "Road Prong @ 1/2 mi above confl. W. Prong Little Pigeon R. @ 7 air mi S Gatlinburg (GSMNP)",
+      "Date": "26 Apr 1975",
+      "Time": "",
+      "Coll'rs": "W. & L. S.",
+      "Method": "Seine",
+      "H2O Temp": "~ 55°",
+      "Current": "constant",
+      "Width": "6-10",
+      "Depth": ".5-2",
+      "Color": "clear",
+      "Substrate": "boulder, sand",
+      "Veget.": "",
+      "Environs": "montain veget.; rocky shade",
+      "Comments": "taken in pool about 100' above upstream Chimney Trail crossing. 1 - Salvelinus fontinalis"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "page_1": {
+    "W.C. STARNES COLLECTIONS": "",
+    "Coll#": "228",
+    "Drainage/System": "mc",
+    "St": "mc",
+    "Co": "Mecklenburg",
+    "Locality": "Lake Wylie",
+    "Date": "9/4/66",
+    "Time": "",
+    "Coll'rs": "Maderck",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "f91 - 1973",
+    "species list attached": true
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "legibility_issues": "Handwriting for 'Coll'rs', 'Method', and some column fields was faint or partially unclear.",
+      "uncertainties": "Collector's name read as 'Maderck' but might be 'Maderick' or similar; The abbreviation 'mc' for Drainage/System and St is assumed correct.",
+      "form_type": "W.C. Starnes Collections card"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "page_1": {
+    "header": {
+      "Title": "UMPQUA/S UMPQUA",
+      "Coll#": "1400",
+      "Locality": "South Umpqua, R. 1/4 mi below (W) I-5, Douglas Co., Ore.",
+      "Date": "27 June 1981",
+      "Collectors": "W & L Starnes, C. Gilbert, G. Burgess",
+      "Det": "Det WCS 12/81"
+    },
+    "species_list": [
+      {
+        "no": "01",
+        "name": "Ptychocheilus umpquae",
+        "count": "13",
+        "notes": "(2 UT)"
+      },
+      {
+        "no": "02",
+        "name": "Rhinichthys evermanni",
+        "count": "10",
+        "notes": "(1 \")"
+      },
+      {
+        "no": "03",
+        "name": "Catostomus macrocheilus",
+        "count": "6 juv",
+        "notes": ""
+      },
+      {
+        "no": "04",
+        "name": "Cottus perplexus",
+        "count": "22",
+        "notes": "(4 UT)"
+      }
+    ]
+  },
+  "page_2": {
+    "form_type": "W. C. STARNES COLLECTIONS",
+    "Coll. Act.#": "1400",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Umpqua/",
+    "Ocean-Region/Const.": "S. Umpqua",
+    "ST": "Ore.",
+    "Co": "Douglas",
+    "Locality": "South Umpqua R - 1/4 mi below I-5",
+    "Date": "27 June 1981",
+    "Time": "1530-1700",
+    "Coll'rs": "W. & L. S., C. Gilbert, G. Burgess",
+    "Method": "25' seine",
+    "H2O Temp": "~65°",
+    "Current": "fast",
+    "Width": "100'+",
+    "Depth": "1-4'",
+    "Color": "murky",
+    "Substrate": "boulder-cobble, bed rock",
+    "Veget.": "Elodea in pools",
+    "Environs": "ripar. brush, conif. forest",
+    "Comments": "R. evermanni from fast water w/ large cobbles — many addl spms ret by CBG"
+  },
+  "TRANSCRIPTION NOTES": "Page 1: typed species list card. A crossed-out string before the date was ignored. Item 02 uses a ditto mark to indicate the same note as above; transcribed literally as (1 \"). 'Det WCS 12/81' recorded as 'Det'. Page 2: W. C. Starnes Collections card. Some handwriting was difficult to read; especially the final clause in Comments, interpreted as 'many addl spms ret by CBG' (likely 'many additional specimens retained by CBG'). Abbreviations preserved as written."
+}

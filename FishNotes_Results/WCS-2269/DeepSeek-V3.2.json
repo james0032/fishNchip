@@ -1,0 +1,102 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a structured 'NCSM Aquatic/Marine Field Data Sheet' with handwritten entries. The handwriting is generally clear. The word in the 'HABITAT' field is ambiguous, possibly 'stream' or 'bank' with an unclear ending. The 'SUBSTRATE' entry is a single letter, likely 'R' for rock or rubble. The field '#OF SITES' contains a handwritten fraction '3/4', which has been transcribed as written. Page 2 is the reverse of the same form, used for free-form notes and species lists. The top section is labeled 'ADDITIONAL NOTES / SPECIES LISTS ETC.', but it was left blank. The main body contains a handwritten species list in a table format with columns for '#', 'Species', '# Collected', and 'notes'. The heading 'INVERTEBRATES - STREAM FISH COLLECTION' appears to be written across the top of this table. The final entry 'Chironomidae' appears to be written below the table lines, but its column alignment is uncertain; it has been included as the last item in the list with an empty '#' field.",
+  "page_1": {
+    "DATE": "6 JUN 2012",
+    "TIME": "0930-1130",
+    "FIELD #": "WCS-6135",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "DRAINAGE": "Catawba",
+        "SYSTEM": "South Fork Catawba R.",
+        "SUB SYSTEM": "Henry Fork"
+      },
+      "MARINE": {
+        "CONTINENT": "",
+        "OCEAN/SEA": "",
+        "REGION": "",
+        "COUNTRY": "",
+        "STATE/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "Upstream of SR 1931 bridge (Boger City Rd.) to confluence with unnamed trib. to S.Fk. Catawba",
+      "LAT/LONG": "35.52320, -81.26857 / 35.52500, -81.26999",
+      "METHOD CAPTURE": "Backpack electrofisher",
+      "COLLECTORS": "Snyder, Haponski, & Stephens",
+      "ENVIRONMENT": "Pool/riffle",
+      "HABITAT": "stream?",
+      "SUBSTRATE": "R",
+      "VEGETATION": "",
+      "COVER": "rocks",
+      "# OF SITES": "3/4",
+      "STREAM WIDTH": "3-4 m",
+      "MAX DEPTH": ".3 m",
+      "CURRENT": "mod-fast",
+      "COLOR": "",
+      "TEMP": "22.5 C",
+      "SALINITY": "",
+      "PH": "",
+      "O2": "",
+      "OTHER": ""
+    },
+    "ECOLOGICAL DATA": {
+      "ASSOCIATED SPECIES": "",
+      "FEEDING/OTHER NOTES": ""
+    },
+    "ACC. #": ""
+  },
+  "page_2": {
+    "ADDITIONAL NOTES / SPECIES LISTS ETC.": "",
+    "text": "INVERTEBRATES - STREAM FISH COLLECTION",
+    "species_list": [
+      {
+        "#": "1",
+        "Species": "Cambaridae",
+        "# Collected": "1",
+        "notes": ""
+      },
+      {
+        "#": "2",
+        "Species": "Ephemeroptera",
+        "# Collected": "10",
+        "notes": ""
+      },
+      {
+        "#": "3",
+        "Species": "Plecoptera",
+        "# Collected": "1",
+        "notes": ""
+      },
+      {
+        "#": "4",
+        "Species": "Coleoptera",
+        "# Collected": "3",
+        "notes": ""
+      },
+      {
+        "#": "5",
+        "Species": "Megaloptera (Corydalus)",
+        "# Collected": "2",
+        "notes": ""
+      },
+      {
+        "#": "6",
+        "Species": "Trichoptera",
+        "# Collected": "10",
+        "notes": ""
+      },
+      {
+        "#": "7",
+        "Species": "Diptera",
+        "# Collected": "10",
+        "notes": ""
+      },
+      {
+        "#": "",
+        "Species": "Chironomidae",
+        "# Collected": "",
+        "notes": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "page_1": {
+    "header": {
+      "Drainage": "KLAMATH (lower)",
+      "Coll#": "1394"
+    },
+    "Locality": "Spencer Cr. @ 4 mi above Klamath R. @ 15 air mi W Klamath Falls, Klamath Co., Ore.",
+    "Date": "21 June 1981",
+    "Collectors": "W & L Starnes",
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Lampetra lethophaga?",
+        "count": "1",
+        "notes": "185 mm TL, teeth mod. well-dev., gut non-func.(?), but buccal 14% of TL (?:) (found dead)"
+      },
+      {
+        "number": "02",
+        "name": "Salmo gairdneri",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "03",
+        "name": "Rhinichthys osculus",
+        "count": "33",
+        "notes": ""
+      },
+      {
+        "number": "04",
+        "name": "Catostomus rimiculus",
+        "count": "1",
+        "notes": "Det WCS 8/81"
+      },
+      {
+        "number": "05",
+        "name": "Gasterosteus aculeatus",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "06",
+        "name": "Cottus klamathensis?",
+        "count": "1",
+        "notes": ""
+      }
+    ]
+  },
+  "page_2": {
+    "form_type": "W. C. STARNES COLLECTIONS",
+    "Coll. Act.#": "1394",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Klamath",
+    "Ocean-Region/Const.": "",
+    "ST": "Ore.",
+    "Co": "Klamath",
+    "Locality": "Spencer C.- 4 mi above confluence w/ Klamath R. @ 15 air mi W Klamath Falls",
+    "Date": "21 June 1981",
+    "Time": "",
+    "Coll'rs": "W.+L.S.",
+    "Method": "sein",
+    "H2O Temp": "60°",
+    "Current": "mod.",
+    "Width": "12-15'",
+    "Depth": "1-4'",
+    "Color": "Clear",
+    "Substrate": "silt, sand, debris",
+    "Veget.": "thick marginal, mats",
+    "Environs": "rip. bush, meadow, conf. frst.",
+    "Comments": ""
+  },
+  "TRANSCRIPTION NOTES": [
+    "Page 1 is a typed species list card; page 2 is a W. C. Starnes Collections card.",
+    "Species 03 count appears as '33' (a preceding dot may be a printing artifact).",
+    "Species 01 notes include uncertain punctuation '(?:)' as printed.",
+    "On page 2, 'Method' appears as 'sein' on the card; it likely means 'seine' but was transcribed as written.",
+    "Environs abbreviation 'conf. frst.' interpreted as 'coniferous forest'; exact letters somewhat unclear.",
+    "Date on page 2 shows '21 June' written near the locality line with '1981' on the Date field; combined as '21 June 1981'.",
+    "Collectors written as 'W.+L.S.' (no spaces) on page 2; page 1 lists 'W & L Starnes'."
+  ]
+}

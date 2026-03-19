@@ -1,0 +1,94 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a W.C. Starnes Collections card. The handwritten collection act number appears overwritten and ambiguous (printed 0289 but overwritten to 0389). Several scientific names in the Comments field are difficult to read (e.g. Notropis athiannis, N. anglostomus, Erimyzon succutta, Ectalurus catus). Page 2 is a species list card with an unclear ‘Collection #’ scribble (appears as 4466 but also shows other scribbles at top right). Many species names on page 2 are hard to decipher (Notropis communique athianna, Erimyzon succutta obliqua). The depth field includes a foot‐symbol (' .5-3′').",
+  "page_1": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll. Act.#": "0389",
+    "Continent": "N. Am",
+    "Country": "U.S.A.",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "Neuse",
+    "ST": "N.C.",
+    "Co": "PITT",
+    "Locality": "SWIFT CR AT CO RD 1923",
+    "Date": "6/28/75",
+    "Time": "",
+    "Coll'rs": "WCS, LDB, J.F. McCormick",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "mod",
+    "Width": "40-60",
+    "Depth": "0.5-3",
+    "Color": "",
+    "Substrate": "SAND",
+    "Veget.": "",
+    "Environs": "WOODED",
+    "Comments": "Lepomis auritus - abundant - not retained\nNotropis athiannis 7 -1\nN. anglostomus 20 -2\nN. amensus 1 -3\nHybognathus nuchalis 4 -3\nErimyzon succutta 4\nEctalurus catus 1 -4\nEthostoma olmstedi !"
+  },
+  "page_2": {
+    "form_type": "Species list card",
+    "System": "Neuse",
+    "Date": "6/28/75",
+    "Collection #": "4466",
+    "Locality": "Swift Creek at Co. Rd 1923",
+    "Co": "Pitt",
+    "St.": "N.C.",
+    "Depth": ".5-3'",
+    "Width": "40-60",
+    "Current": "mod.",
+    "Shore": "wooded",
+    "Temp": "",
+    "Substrate": "sand",
+    "Collectors": "WCS, LDB, J.F. McCormick",
+    "Collection Data": [
+      {
+        "No.": "1",
+        "Species": "Notropis communique athianna",
+        "No. coll'd.": "7",
+        "Cat. #": "1"
+      },
+      {
+        "No.": "2",
+        "Species": "N. amblostomus",
+        "No. coll'd.": "20",
+        "Cat. #": "2"
+      },
+      {
+        "No.": "3",
+        "Species": "N. amensus",
+        "No. coll'd.": "1",
+        "Cat. #": "3"
+      },
+      {
+        "No.": "4",
+        "Species": "Hybognathus nuchalis",
+        "No. coll'd.": "4",
+        "Cat. #": ""
+      },
+      {
+        "No.": "5",
+        "Species": "Erimyzon succutta obliqua",
+        "No. coll'd.": "4",
+        "Cat. #": ""
+      },
+      {
+        "No.": "6",
+        "Species": "Ectalurus catus",
+        "No. coll'd.": "1",
+        "Cat. #": "4"
+      },
+      {
+        "No.": "8",
+        "Species": "Lepomis auritus *",
+        "No. coll'd.": "2",
+        "Cat. #": ""
+      },
+      {
+        "No.": "7",
+        "Species": "Etheostoma olmstedi",
+        "No. coll'd.": "1",
+        "Cat. #": ""
+      }
+    ],
+    "Notes": "* Lepomis auritus extremely abundant; not retained in bridge pool."
+  }
+}

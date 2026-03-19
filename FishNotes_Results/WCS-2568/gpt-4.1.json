@@ -1,0 +1,61 @@
+{
+  "TRANSCRIPTION NOTES": "Some handwritten sections, especially under 'BASIN (entering sea)', 'RIVER SUBBASINS', and the locality description, are difficult to decipher, but I've made my best attempt. Names and shorthand are interpreted as written. The field data sheet is an NCSM Aquatic/Marine Field Data Sheet on page 1; page 2 contains only a short note. Text was transcribed exactly as written; ambiguous field label breaks were maintained. The collectors' names are challenging to read but appear as 'W.C. Starnes & K.D. Ahmann'.",
+  "page_1": {
+    "FORM TYPE": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "26 July 2006",
+    "TIME": "1800 - 1910",
+    "FIELD#": "WCS-2568",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "L. Pontchartrain",
+        "RIVER SUBBASINS": "Tangipahoa",
+        "COUNTRY": "USA",
+        "ST./PROV.": "MS"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Pike",
+      "MAP SHEET": "",
+      "LOCALITY": "Tangipahoa R. at Martin Rd, 4.6 air mi. WSW ctr. McComb",
+      "LAT": "31.2252 N",
+      "LONG": "90.5300 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "MS DWF",
+      "COLLECTORS": "W.C. Starnes & K.D. Ahmann",
+      "METHOD CAPTURE": "12' Seine",
+      "DEPTH CAPTURED": "1 cm",
+      "PRESERVATIVE": "Form / ethanol"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small pond / Coastal plain, Tannic-stained stream",
+      "(small/ large stream, upland/lowland, swamp, beach, etc.)": "",
+      "ELEV.": "80-90",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "2 m",
+      "CURRENT": "slg",
+      "COLOR": "tannic",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "sand, silt",
+      "VEGETATION": "none",
+      "SHORE TYPE": "wooded"
+    },
+    "ACC.#": "11979",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "Fishes sparse; only a few L. megalotis; released. (perhaps affected by downstream impoundment?) All sp. retained"
+  },
+  "page_2": {
+    "text": "all sp. rel'd"
+  }
+}

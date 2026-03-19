@@ -1,0 +1,119 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: Form is 'NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET.' Some handwritten text is difficult to read, particularly locality details and collector names; best interpretations given. Crossed out field numbers ignored. Page 2: Appears to be a W.C. Starnes collection/species tally card. Difficult handwriting in places; species name 'S. socialis' is unclear and could be another taxon, but looks most like that. Ambiguity in the continuation of the locality description. Page 3: Mostly blank W.C. Starnes card; nothing else provided. The faint text at the bottom is unreadable.",
+  "page_1": {
+    "HEAD": {
+      "Institution": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES",
+      "Form": "AQUATIC/MARINE FIELD DATA SHEET"
+    },
+    "DATE": "10 Jan 1987",
+    "TIME": "1200-1400",
+    "FIELD#": "WCS-096",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "(Barren Bank)",
+      "LOCALITY": "Tutuila I., offshore reef about 5 km S Pago Pago",
+      "LAT": "14.3393 S",
+      "LONG": "170.6600 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Samoa 0887",
+      "COLLECTORS": "WC + LB Starnes, R.C. Wass, Selwy",
+      "METHOD CAPTURE": "Spear",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "W.C. Starnes system card": {
+      "Continent": "",
+      "Country": "Am. Samoa",
+      "Drainage/System/Subsyst.": "",
+      "Ocean-Region/Const.": "",
+      "ST": "",
+      "Co": "",
+      "Locality": "Tutuila Island, Barren Bank, ca. 2.8 mi S east from Pago Pago harbor",
+      "Date": "",
+      "Time": "",
+      "Coll'rs": "W.C. Starnes et als. R. Wass",
+      "Method": "Spear",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Color": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Environs": "",
+      "Comments": "",
+      "Coords": {
+        "LAT": "14.3340",
+        "LONG": "170.6600"
+      }
+    },
+    "species_list": [
+      {
+        "No.": "",
+        "Species": "Small parupis, S. socialis (uncertain)",
+        "Cat#": ""
+      },
+      {
+        "No.": "",
+        "Species": "L. abbreviatus, juvenile",
+        "Cat#": ""
+      }
+    ]
+  },
+  "page_3": {
+    "W.C. Starnes card": {
+      "Drainage/System": "",
+      "Country": "",
+      "Locality": "",
+      "Coll'rs": "",
+      "Date": "",
+      "Time": "",
+      "Method": "",
+      "H2O Temp": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Comments": "",
+      "Species": [],
+      "No.": "",
+      "Cat#": ""
+    },
+    "text": ""
+  }
+}

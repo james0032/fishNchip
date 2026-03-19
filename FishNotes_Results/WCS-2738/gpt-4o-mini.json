@@ -1,0 +1,63 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Some fields had crossed-out text and unclear handwriting. The locality details were lengthy. The structured form is a field data sheet for aquatic/marine surveys from the North Carolina State Museum of Natural Sciences.",
+    "page_2": "The second page contains less structured notes about specific species with some ambiguity in the names and notes recorded."
+  },
+  "page_1": {
+    "DATE": "22 Jul 2000",
+    "TIME": "1120-1145",
+    "FIELD#": "WCS-2738",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "Anasco",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "Puerto Rico",
+        "ST/PROV": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "MUN.": "Los Monios",
+      "COUNTIES": "Los Monios",
+      "MAP SHEET": "",
+      "LOCALITY": "Rio Cuyaguán off P.R. Rt. 397\n3.8 mi. WSW Los Monios",
+      "LAT": "18.281 N",
+      "LONG": "67.6455 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Some on 2720",
+      "METHOD CAPTURE": "2 lb seine",
+      "DEPTH CAPTURE": "0.5 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small/large stream, upland/lowland, swamp, beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": "",
+      "ACC.#": "",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  },
+  "page_2": {
+    "text": "Vial/Tag #\nF41 - Syciidum sp large\nF42-50 - S. punctatum? (blue smelt)\nF51 - S. sp. = large\nF52 - S punct. ? 07\nF53-58 - S ?\nF54-63 - S. ? 3 ?\nF64-81 - S. sp. ?\nG1 - G9 11"
+  }
+}

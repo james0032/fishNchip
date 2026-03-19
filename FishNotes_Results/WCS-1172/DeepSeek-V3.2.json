@@ -1,0 +1,68 @@
+```json
+{
+    "TRANSCRIPTION NOTES": {
+        "page_1_notes": [
+            "Form identified as 'NCSM Aquatic/Marine Field Data Sheet' (version from instructions).",
+            "Most fields are clear, but 'STREAM NAME' has two possible readings due to handwriting: could be 'E. side of creek' or 'E. side of river'. The word after 'E. side of' is likely 'creek'.",
+            "Field 'TRIBUTARY TO' is difficult to read. The first word might be 'Big' or 'Bog'. Subsequent text is illegible. Marked as illegible.",
+            "Field 'CURRENT' is ambiguous: the handwritten word could be 'moderate', 'sluggish', or a similar term. Transcription reflects best guess based on common entries and letter shapes.",
+            "Field 'SUBSTRATE' is difficult to read. The first word might be 'boulders' or 'bowlder' (archaic). The rest of the entry is unclear. Marked as illegible."
+        ],
+        "page_2_notes": [
+            "Form identified as 'NCSM Aquatic/Marine Field Data Sheet' continuation page (back).",
+            "The page is titled 'N.C.S.M. Aquatic & Marine Field Data Sheet' and section header 'ADD. NOTES / SPECIES LISTS / ETC.' is present.",
+            "Content is free-form notes. Handwriting is generally clear but contains corrections and insertions. All crossed-out text has been omitted.",
+            "Ambiguous abbreviation 'co.' likely stands for 'County'.",
+            "Ambiguous abbreviation 'sp.' likely stands for 'species'."
+        ]
+    },
+    "page_1": {
+        "DATE": "12 Apr 1983",
+        "TIME": "0930-1300",
+        "FIELD #": "WCS-1918",
+        "REGIONAL DATA": {
+            "MARINE": {
+                "OCEAN-REGION/CONST.": "",
+                "SUB-REGION": "",
+                "ISLAND/SHOAL GROUP": "",
+                "BAY/SOUND/SEA": "",
+                "OPEN COAST": "",
+                "SALINITY": ""
+            },
+            "FRESH": {
+                "CONTINENT": "No. America",
+                "COUNTRY": "U.S.A.",
+                "STATE": "Tennessee",
+                "DRAINAGE": "Cumberland",
+                "SYSTEM": "Caney Fork",
+                "SUB SYSTEM": "Collins R."
+            }
+        },
+        "LOCALE DATA / COLLECTING INFORMATION": {
+            "COUNTY": "White Co.",
+            "LOCALITY": "Collins River at the old Collins River Fish Hatchery,\nE. side of creek, ca. 1.6 mi. S of intersection of Co. rds 1 & 8.",
+            "STREAM NAME": "E. side of creek",
+            "TRIBUTARY TO": "[[illegible]]",
+            "MAP REF.": "Doyle 7.5' quad",
+            "LAT-LONG": "35.79135 / -85.51855",
+            "ALTITUDE": "1050 ft"
+        },
+        "ECOLOGICAL DATA": {
+            "METHOD/CAPTURE": "Seine, 15'",
+            "H2O TEMP": "18 C",
+            "STREAM WIDTH": "12 m",
+            "MAX DEPTH": "1.25 m",
+            "CURRENT": "moderate",
+            "COLOR": "clear",
+            "SUBSTRATE": "[[illegible]]",
+            "VEGETATION": "",
+            "ENVIRONS": "stream",
+            "SALINITY": ""
+        },
+        "ACC.": ""
+    },
+    "page_2": {
+        "text": "N.C.S.M. Aquatic & Marine Field Data Sheet\nADD. NOTES / SPECIES LISTS / ETC.\nWhite Co., Tennessee. Collins River at the old Collins River Fish Hatchery, E. side of creek, ca. 1.6 mi. S of intersection of Co. rds 1 & 8. On the Doyle 7.5' quad. 12 Apr 1983, 0930-1300, W.C. Starnes, P. Rakes, J.R. Shute. Small to medium size stream, clear, moderate flow. 12m wide, 1.25m max depth. Seine, 15' & kick seine.\nSpecies List:\nLuxilus chrysocephalus - 2\nLythrurus ardens - 1\nNotropis telescopus - 1\nPimephales notatus - 1\nCampostoma anomalum - 20+\nEtheostoma nigrum - 8\nPercina caprodes - 1\nCollected 1 sp. of Gammarus."
+    }
+}
+```

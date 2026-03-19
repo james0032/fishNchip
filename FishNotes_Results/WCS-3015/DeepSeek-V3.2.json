@@ -1,0 +1,224 @@
+```json
+{
+    "TRANSCRIPTION NOTES": [
+        "Page 1 is a structured NCSM Aquatic/Marine Field Data Sheet.",
+        "Some fields contain text that extends into margins or is written in a small hand.",
+        "The 'DATE' field has an overwritten month; 'Aug' is clearly written over 'May'. The final reading is '25 Aug 1978'.",
+        "The 'TIME' field contains two intervals: '0945-1200 / 1300-1545'.",
+        "In 'LOCALITY', the text 'near Rudd Creek' is written below the main line.",
+        "In 'LAT/LONG (start/end)', there are two coordinate pairs. The end coordinates are written very close to each other; interpreted as '37°36'13''N 77°08'56''W' and '37°35'36''N 77°07'44''W'. The 'W' in the second longitude is slightly ambiguous but consistent with context.",
+        "In 'METHOD CAPTURE', 'seine' is written below '30 feet' on the line.",
+        "'STREAM WIDTH / MAX DEPTH' has values '5 m' and '0.6 m' written above the lines.",
+        "The 'CURRENT' field has 'mod.' written, likely an abbreviation for 'moderate'.",
+        "The form type for page 1 is identified as 'NCSM Aquatic/Marine Field Data Sheet'.",
+        "Pages 2-6 are species list cards with identical printed headers.",
+        "On Page 2, the first entry (No. 1) has '2 - ?' in the 'Number' column, with the second digit being a scribble. The species name appears to be 'Etheostoma flabellare'. The note contains '?' after 'males' and 'females'.",
+        "On Page 3, entry No. 8 has '2 / 5' in the 'Number' column.",
+        "On Page 4, the 'Name' for entry No. 14 contains an abbreviation; transcribed as 'Semotilus atromaculatus' as that is the standard species name.",
+        "On Page 5, entry No. 19 'Notropis procne' has '2 / 2' in the 'Number' column.",
+        "Handwriting on species cards is generally clear but occasionally uses abbreviations or symbols."
+    ],
+    "page_1": {
+        "FIELD DATA SHEET (Aquatic/Marine)": {
+            "DATE": "25 Aug 1978",
+            "TIME": "0945-1200 / 1300-1545",
+            "FIELD #": "WCS-1030",
+            "REGIONAL DATA": {
+                "Freshwater": {
+                    "STATE": "Virginia",
+                    "DRAINAGE (system/unit)": "James",
+                    "LOCALITY": "Rapidan River (main stem)\nnear Rudd Creek"
+                },
+                "Marine": {
+                    "OCEAN/SEA": "",
+                    "REGION": "",
+                    "LOCALITY": ""
+                }
+            },
+            "LOCALE DATA/COLLECTING INFORMATION": {
+                "LAT/LONG (start/end)": "37°36'13\"N 77°08'56\"W / 37°35'36\"N 77°07'44\"W",
+                "SITE #": "8",
+                "H2O TEMP": "22°C",
+                "AIR TEMP": "",
+                "METHOD CAPTURE": "seine 30 feet",
+                "METHOD PRES": "",
+                "STREAM WIDTH / MAX DEPTH": "5 m / 0.6 m",
+                "CURRENT": "mod.",
+                "SALINITY": ""
+            },
+            "ECOLOGICAL DATA": {
+                "CLARITY": "clear",
+                "COLOR": "",
+                "pH": "",
+                "SUBSTRATE": "gravel, rocks, silt",
+                "VEGETATION": "algae, Potamogeton",
+                "ENVIRONS (bank cover, etc.)": "trees, pasture",
+                "ASSOC. FAUNA": "crayfish"
+            },
+            "ACC. #": "",
+            "ADD. NOTES/SPECIES LISTS ETC.": "see cards for species list & data"
+        }
+    },
+    "page_2": {
+        "Name": "VA: Madison Co. Rapidan R., US 15",
+        "Date": "25 Aug 1978",
+        "Field #": "1030",
+        "Species List": [
+            {
+                "No.": "1",
+                "Number": "2 - ?",
+                "Name": "Etheostoma flabellare",
+                "Notes": "males? females? 1 34 mm, 1 29 mm"
+            },
+            {
+                "No.": "2",
+                "Number": "4",
+                "Name": "Etheostoma podostemone",
+                "Notes": "1 male 36 mm, others smaller"
+            },
+            {
+                "No.": "3",
+                "Number": "2",
+                "Name": "Etheostoma olmstedi",
+                "Notes": ""
+            },
+            {
+                "No.": "4",
+                "Number": "5",
+                "Name": "Percina peltata",
+                "Notes": "3 males"
+            },
+            {
+                "No.": "5",
+                "Number": "1",
+                "Name": "Cottus bairdi",
+                "Notes": ""
+            }
+        ]
+    },
+    "page_3": {
+        "Name": "VA: Madison Co. Rapidan R., US 15",
+        "Date": "25 Aug 1978",
+        "Field #": "1030",
+        "Species List": [
+            {
+                "No.": "6",
+                "Number": "3",
+                "Name": "Noturus insignis",
+                "Notes": "1 78 mm"
+            },
+            {
+                "No.": "7",
+                "Number": "7",
+                "Name": "Notropis analostanus",
+                "Notes": ""
+            },
+            {
+                "No.": "8",
+                "Number": "2 / 5",
+                "Name": "Notropis ardens",
+                "Notes": ""
+            },
+            {
+                "No.": "9",
+                "Number": "1",
+                "Name": "Rhinichthys atratulus",
+                "Notes": ""
+            },
+            {
+                "No.": "10",
+                "Number": "1",
+                "Name": "Exoglossum maxillingua",
+                "Notes": ""
+            }
+        ]
+    },
+    "page_4": {
+        "Name": "VA: Madison Co. Rapidan R., US 15",
+        "Date": "25 Aug 1978",
+        "Field #": "1030",
+        "Species List": [
+            {
+                "No.": "11",
+                "Number": "2",
+                "Name": "Nocomis micropogon",
+                "Notes": "both young"
+            },
+            {
+                "No.": "12",
+                "Number": "1",
+                "Name": "Hybognathus regius",
+                "Notes": ""
+            },
+            {
+                "No.": "13",
+                "Number": "7",
+                "Name": "Campostoma anomalum",
+                "Notes": ""
+            },
+            {
+                "No.": "14",
+                "Number": "1",
+                "Name": "Semotilus atromaculatus",
+                "Notes": ""
+            },
+            {
+                "No.": "15",
+                "Number": "2",
+                "Name": "Catostomus commersoni",
+                "Notes": ""
+            }
+        ]
+    },
+    "page_5": {
+        "Name": "VA: Madison Co. Rapidan R., US 15",
+        "Date": "25 Aug 1978",
+        "Field #": "1030",
+        "Species List": [
+            {
+                "No.": "16",
+                "Number": "2",
+                "Name": "Erimyzon oblongus",
+                "Notes": ""
+            },
+            {
+                "No.": "17",
+                "Number": "4",
+                "Name": "Lepomis gibbosus",
+                "Notes": ""
+            },
+            {
+                "No.": "18",
+                "Number": "2",
+                "Name": "Micropterus dolomieui",
+                "Notes": ""
+            },
+            {
+                "No.": "19",
+                "Number": "2 / 2",
+                "Name": "Notropis procne",
+                "Notes": ""
+            },
+            {
+                "No.": "20",
+                "Number": "2",
+                "Name": "Hyperithelium nigricans",
+                "Notes": ""
+            }
+        ]
+    },
+    "page_6": {
+        "Name": "VA: Madison Co. Rapidan R., US 15",
+        "Date": "25 Aug 1978",
+        "Field #": "1030",
+        "Species List": [
+            {
+                "No.": "21",
+                "Number": "3",
+                "Name": "Labidesthes sicculus",
+                "Notes": ""
+            }
+        ]
+    }
+}
+```

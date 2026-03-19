@@ -1,0 +1,62 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: NCSM Aquatic/Marine Field Data Sheet. Some handwriting unclear or ambiguous, particularly in the localities and collector names. Text on locality line was broken across multiple parts of the line, carefully combined. 'method capture' crossed out and replaced handwritten. 'current' abbreviation unclear but read as 'mod'. 'vegetation' abbreviation unclear. 'color' may say 'murky'.",
+    "page_2": "Form type: Free-form notes, presumably species list/tally with counts and remarks. Handwriting is generally legible though many species names are abbreviated or use initials, possibly scientific names. Some species counts have '+' signs indicating approximate or more than count. Some species have 'ret.' or 'vet.' which likely mean 'retired' or 'veteran' or similar; meaning unclear. 'spent' and '?. 1 darter seen' notes also included."
+  },
+  "page_1": {
+    "DATE": "30 Apr 2013",
+    "TIME": "0946-1045",
+    "FIELD#": "WCS-2408",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "0060-013",
+        "BASIN (entering sea)": "Pee Dee",
+        "RIVER SUBBASINS": "Uwharrie",
+        "COUNTRY": "USA",
+        "ST./PROV.": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": "Ecol. Assessment Team * Envir. Serv. Sec."
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Montgomery",
+      "MAP SHEET": "",
+      "LOCALITY": "Uwharrie R., 1/4 mi reach above NC 109,\nCa. 8.5 air mi NW Troy",
+      "LAT": "35.4327 N",
+      "LONG": "80.0140 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NC 0599",
+      "COLLECTORS": "W.C. Starnes, Jim Swing, VF Stancil",
+      "METHOD CAPTURE": "boat seine",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small Piedmont river",
+      "ELEV.": "",
+      "STREAM WIDTH": "30 m",
+      "MAX DEPTH": "3 m +",
+      "CURRENT": "mod.",
+      "COLOR": "murky",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "bedrock / sandy silt",
+      "VEGETATION": "native fds",
+      "SHORE TYPE": "wooded"
+    },
+    "ACC.#": "11363",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "text": "7/14/04\nL. osseus - 30 +\nD. capandarium - 1 DOB\nN. leptocephalus - 1 u/k\nEvi. olivagus (juv) - 1 net\nM. collapsom - 30 + net\nspent & scant. sp. - 200 +\nA. catus - 1 vet.\nA. brunneus - 20 + (1 vet.)\nAmbloplites - 3-4 ret.\nL. amitus - common\nL. macroch. - few\nL. microloph. - common\nM. dolomieu - 15 + (2-3 ret.)\nM. salmoides - few\nP. nigromac - \"\n? 1 darter seen"
+  }
+}

@@ -1,0 +1,119 @@
+{
+    "TRANSCRIPTION NOTES": [
+        "Page 1 is a structured 'NCSM Aquatic/Marine Field Data Sheet' with fields like DATE, FIELD#, and LOCALE DATA. It is largely pre-printed with handwritten entries. Legibility is good. 'COUNTRY' value is 'Tanzania', which is a pre-printed field value (not handwritten).",
+        "Page 2 is a 'Species list card'. It has pre-printed columns for NUMBER, SCIENTIFIC NAME, COUNT, and NOTES. The list is handwritten. Legibility is mostly good. The handwritten number '5.' was partly smeared but clearly intended as '5'. The second scientific name on the list is abbreviated; transcribed exactly as 'D. aequipinnatus'.",
+        "Page 3 is a 'W.C. Starnes Collections card'. It is a pre-printed summary card with many fields. Handwritten entries are clear. The 'Coll. Act.#' is 'WCS-16484', which matches the 'FIELD#' from page 1. Many fields have been filled with single lines or abbreviations. 'ST' field appears blank but may have a very faint mark; transcribed as empty string."
+    ],
+    "page_1": {
+        "NCSM AQUATIC/MARINE FIELD DATA SHEET": {
+            "COUNTRY": "Tanzania",
+            "STATE": "Morogoro Region",
+            "DATE": "10-11 SEP 1995",
+            "TIME": "0900-1300",
+            "FIELD#": "WCS-16484",
+            "REGIONAL DATA": {
+                "FRESHWATER": {
+                    "DRAINAGE": "Ruvu System, Ngerengere River",
+                    "SUBDRAINAGE": "Mandera R., Mandera Pond"
+                },
+                "MARINE": {
+                    "OCEAN-REGION": "",
+                    "SECTION": ""
+                }
+            },
+            "LOCALE DATA / COLLECTING INFORMATION": {
+                "LOCALITY": "Mandera Pond, a small, isolated pond in bed of Mandera R., ca. 1.0 mi downstream of bridge on Morogoro road, ca. 20 km W of Morogoro on the road to Kilosa, Morogoro Region",
+                "LAT/LONG": "-06.86747 / 037.53493",
+                "METHOD CAPTURE": "seine, 3.7 m",
+                "GEAR NUMBER/SPECS": "2",
+                "STREAM WIDTH": "4-8",
+                "MAX DEPTH": "0.5",
+                "CURRENT": "sluggish",
+                "TEMP": "27",
+                "PH": "",
+                "CONDUCTIVITY": "",
+                "DISSOLVED OXYGEN": "",
+                "TURBIDITY": "",
+                "COLOR": "",
+                "SUBSTRATE": "mud, silt",
+                "VEGETATION": "some grasses",
+                "SALINITY": "fresh",
+                "TIDAL ZONE": "",
+                "TIDE STAGE": "",
+                "WAVE EXPOSURE": "",
+                "OTHER ENVIRONS": "open canopy, full sun"
+            },
+            "ECOLOGICAL DATA": {
+                "HABITAT": "small, shallow, turbid pond",
+                "ASSOCIATES": "",
+                "LIFE HISTORY/MIGRATION DATA": "",
+                "FOOD": "",
+                "PARASITES": "",
+                "BEHAVIOR": "",
+                "REPRODUCTIVE DATA": "",
+                "ADDITIONAL OBSERVATIONS": ""
+            },
+            "ACC.#": "",
+            "ADD. NOTES/SPECIES LISTS ETC. (ON BACK)": "see species list, 1 card"
+        }
+    },
+    "page_2": {
+        "Species List Card": [
+            {
+                "NUMBER": "1.",
+                "SCIENTIFIC NAME": "Oreochromis urolepis",
+                "COUNT": "19",
+                "NOTES": "all 30-90 mm SL"
+            },
+            {
+                "NUMBER": "2.",
+                "SCIENTIFIC NAME": "D. aequipinnatus",
+                "COUNT": "1",
+                "NOTES": "145 mm SL"
+            },
+            {
+                "NUMBER": "3.",
+                "SCIENTIFIC NAME": "Chiloglanis sp.",
+                "COUNT": "1",
+                "NOTES": "65 mm SL"
+            },
+            {
+                "NUMBER": "4.",
+                "SCIENTIFIC NAME": "Clarias gariepinus",
+                "COUNT": "3",
+                "NOTES": "125-140 mm SL"
+            },
+            {
+                "NUMBER": "5.",
+                "SCIENTIFIC NAME": "Xenopus muelleri",
+                "COUNT": "2",
+                "NOTES": ""
+            }
+        ]
+    },
+    "page_3": {
+        "W.C. Starnes Collections Card": {
+            "Coll. Act.#": "WCS-16484",
+            "Continent": "Africa",
+            "Country": "Tanzania",
+            "Drainage/System/Subsyst.": "Ruvu System, Ngerengere R., Mandera R.",
+            "Ocean-Region/Const.": "",
+            "ST": "",
+            "Co": "Morogoro Region",
+            "Locality": "Mandera Pond, ca. 20 km W of Morogoro on road to Kilosa",
+            "Date": "10-11 SEP 1995",
+            "Time": "0900-1300",
+            "Coll'rs": "Rodenburg, Starnes",
+            "Method": "seine, 3.7 m",
+            "H2O Temp": "27",
+            "Current": "sluggish",
+            "Width": "4-8",
+            "Depth": "0.5",
+            "Color": "",
+            "Substrate": "mud, silt",
+            "Veget.": "some grasses",
+            "Environs": "open canopy",
+            "Comments": "small, isolated pond in bed of Mandera R."
+        }
+    }
+}

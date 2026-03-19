@@ -1,0 +1,53 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a 'NCSM Aquatic/Marine Field Data Sheet' form, filled in by hand. Text is generally legible. The following specific notes apply: The handwriting for some entries is slightly stylized, particularly the 'g' in 'grab sample'. The text under 'METHOD CAPTURE' spans the line; 'seine' is on the line, with '15 m' above it. The writing for 'SALINITY: slight' is slightly smudged but legible. 'WATER TEMP (°C)' is written but appears to have been overwritten, potentially crossed out; the overwriting is ignored per rules. The text 'Grab sample' is written below the line for 'METHOD CAPTURE' but is clearly part of that field. 'SPECIES LIST ETC.' field is empty. Page 2 is a handwritten species list/tally on the back of the same form. It is a free-form note, so it is captured under a 'text' key. The writing is clear but informal. The first line 'NCSM 1237' is likely a collection number referenced from the front. The phrase '1 - 2 m depth' is transcribed as written.",
+  "page_1": {
+    "DATE": "8 JUL 1993",
+    "TIME": "1030-1300",
+    "FIELD#": "WCS-0195",
+    "REGIONAL DATA": {
+      "freshwater": {
+        "DRAINAGE / SYSTEM / SUB-SYSTEM": "Cape Fear",
+        "STREAM / POND / LAKE NAME": "Rocky River",
+        "TOWN / CITY": "Siler City",
+        "COUNTY": "Chatham",
+        "STATE": "NC",
+        "DISTANCE / DIRECTION FROM TOWN / CITY": "3.7 mi S"
+      },
+      "marine": {
+        "OCEAN / REGION / CONSTITUENT": "",
+        "LOCALITY NAME": "",
+        "NEAREST TOWN / CITY": "",
+        "COUNTY": "",
+        "STATE": "",
+        "DISTANCE / DIRECTION FROM TOWN / CITY": ""
+      }
+    },
+    "LOCALE DATA / COLLECTING INFORMATION": {
+      "LOCALITY": "Rocky River at SR 1912 (Wade Rd.) on S side of Siler City (site 5).",
+      "LATITUDE / LONGITUDE": "35.69848 / -79.44947",
+      "METHOD CAPTURE": "15 m seine Grab sample",
+      "STREAM WIDTH": "12-15 m",
+      "MAX. DEPTH": "0.7 m",
+      "CURRENT": "slow",
+      "SALINITY": "slight",
+      "WATER TEMP (°C)": "",
+      "SECCHI DISC TRANSPARENCY": "",
+      "pH": "",
+      "DISSOLVED OXYGEN": ""
+    },
+    "ECOLOGICAL DATA": {
+      "COLOR": "clear, tea stained",
+      "BOTTOM TYPE (SUBSTRATE)": "sandy, silty, with boulders & rubble",
+      "VEGETATION": "sparse",
+      "AQUATIC": "Ludwigia, Potamogeton",
+      "EMERGENT": "",
+      "SURROUNDING": "pasture, mature hardwoods",
+      "REMARKS": "Large pool above highway bridge."
+    },
+    "ACC.#": "",
+    "ADD. NOTES / SPECIES LIST ETC.": ""
+  },
+  "page_2": {
+    "text": "NCSM 1237\n\nLepomis auritus - 5 (40-75 mm)\nL. macrochirus - 9 (30-105)\nL. gulosus - 2 (90, 125 mm)\nPomoxis nigromaculatus - 6 (40-55)\nAmeiurus natalis - 2 (100, 110)\nNoturus insignis - 12 (50-70)\nNocomis leptocephalus - 7 (70-120)\nSemotilus atromaculatus - 3 (80-110)\nNotropis chalybaeus - 2 (40, 45) - juv.\nFundulus olivaceus - 14 (40-65)\nGambusia affinis - 30+\nEtheostoma olmstedi - 1 (45)\n(1 - 2 m depth)"
+  }
+}

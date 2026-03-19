@@ -1,0 +1,99 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1 identified as NCSM Aquatic/Marine Field Data Sheet.",
+    "Basin spelling 'Guanajibo' is uncertain based on handwritten text.",
+    "Method capture '2' bp. Shocker' transcribed as seen; interpretation uncertain.",
+    "Depth capture '0.2 m' and preservative 'ethanol' assumed from handwriting.",
+    "Elevation vs. stream width fields were ambiguous; assigned '2-3 m' to STREAM WIDTH, left ELEV. blank.",
+    "Additional notes 'NCSM st # 356 / 6-7- (Kristin)' transcribed from scribbles under ADD. NOTES.",
+    "Page 2 species list is free-form; species names and counts transcribed exactly but spelling uncertain: 'Xiphophoros', 'Agonostrum', 'Gasteronous', 'Sicyclius'.",
+    "Vial/Reg numbers include 'E-05', 'E-44', and an additional line 'E-25 Blue pundatum ?'; last species name uncertain."
+  ],
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "21 Jul 2009",
+    "TIME": "1055-1110",
+    "FIELD#": "WCS-2734",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Guanajibo",
+          "RIVER SUBBASINS": ""
+        },
+        "COUNTRY": "Puerto Rico",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Mun. San Germán",
+      "MAP SHEET": "",
+      "LOCALITY": "Rio Hoconuco at P.R. Rt 358, 2.8 air mi WNW San Germán",
+      "LAT": "18.1180",
+      "LONG": "67.0627",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Same as 2720",
+      "METHOD CAPTURE": "2' bp. Shocker",
+      "DEPTH CAPTURE": "0.2 m",
+      "PRESERVATIVE": "ethanol"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland stream",
+      "ELEV.": "",
+      "STREAM WIDTH": "2-3 m",
+      "MAX DEPTH": "0.5 m",
+      "CURRENT": "mod.",
+      "COLOR": "clear",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "1234",
+    "ADD. NOTES/SPECIES LISTS ETC.": "NCSM st # 356 / 6-7- (Kristin)"
+  },
+  "page_2": {
+    "form_type": "Free-form species list and vial/reg numbers",
+    "species_list": [
+      {
+        "species": "Xiphophoros",
+        "count": "1 vial",
+        "notes": ""
+      },
+      {
+        "species": "Agonostrum",
+        "count": "common",
+        "notes": "(3 retal)"
+      },
+      {
+        "species": "Gasteronous",
+        "count": "1 retal",
+        "notes": ""
+      },
+      {
+        "species": "Sicyclius",
+        "count": "40+",
+        "notes": ""
+      }
+    ],
+    "vial_reg_numbers": [
+      {
+        "vial_reg": "E-05",
+        "species": "Sicyclius sp"
+      },
+      {
+        "vial_reg": "E-44",
+        "species": ""
+      }
+    ],
+    "additional_text": "E-25 Blue pundatum ?"
+  }
+}

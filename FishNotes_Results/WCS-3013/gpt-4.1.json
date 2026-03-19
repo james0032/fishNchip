@@ -1,0 +1,63 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet. Some handwriting was difficult to decipher, especially species names and collector names. In 'OCEAN SUBBASIN', a word was partially overwritten and ignored. The locality description was complex with lots of text above and below lines; I matched content as closely as possible to printed fields. Some abbreviations (e.g., 'EF' for electrofishing, 'mt' for meters) have been transcribed as written. One handwritten field on page 2 was unclear—species names especially, with best guesses used. If these are critical, further expert check may be needed.",
+  "page_1": {
+    "Form Type": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "Sept. 2013",
+    "TIME": "1215-1350",
+    "FIELD#": "WCS-3013",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Chesapeake Bay",
+          "RIVER SUBBASINS": "Potomac"
+        },
+        "COUNTRY": "USA",
+        "ST./PROV.": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Prince William",
+      "MAP SHEET": "W & E",
+      "LOCALITY": "Powells Ck, lower tidal reach E of CSX RR bridge, on am. ENE Dumfries 36-381F",
+      "LAT": "38.58925 - 38.58745 N",
+      "LONG": "77.26485 - 77.26247",
+      "OTHER COORDS": "",
+      "Vessel": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "VDGIF",
+      "COLLECTORS": "See 3010",
+      "METHOD CAPTURE": "EF boat",
+      "DEPTH CAPTURE TO": "2m",
+      "PRESERVATIVE": "ethl.",
+      "Additional Notes": "photos - 34-45; waypoints - 28 + 29"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large tidal creek, east bound", 
+      "(small/large stream, upland/lowland, swamp, beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "2 m",
+      "CURRENT": "slug.",
+      "COLOR": "mud.",
+      "TEMP": "",
+      "SALINITY": "low med. high",
+      "TIDE": "",
+      "BOTTOM TYPE": "silt sand etc",
+      "VEGETATION": "downland SAV, Ty., devil, some catstail, musfoil, etc.",
+      "SHORE-TYPE": "wooded"
+    },
+    "ACC.#": "12926",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "text": "Same as 3010 except: No Hybogn., E. simus, M. sax. Plus Channa - 3 (1 caught) E. olmstedi - 3 ret'd, others. Fund. diaphan - abundant."
+  }
+}

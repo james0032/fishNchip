@@ -1,0 +1,86 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "7 Aug 1989",
+    "TIME": "",
+    "FIELD#": "WCS-0017",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Miss.",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "Ohio/Cumb; Big S. Fk",
+        "COUNTRY": "USA",
+        "ST/PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Pickett",
+      "MAP SHEET": "",
+      "LOCALITY": "Rock Cr. at TN 154 ca 13 air mi NE Jamestown",
+      "LAT": "36.5735 N",
+      "LONG": "84.7866 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, R.W. Rowland",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "(small/ large stream, upland/lowland, swamp; beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP.": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll#": "0017",
+    "Drainage/System": "Cumb./",
+    "St/Co.": "Pickett",
+    "Locality": "Rock Cr. - TN 154",
+    "Date": "7 Aug '89",
+    "Time": "",
+    "Coll'rs": "WCS, Rowland",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "b (species list attached)"
+  },
+  "TRANSCRIPTION NOTES": [
+    "Form types: Page 1 is an NCSM Aquatic/Marine Field Data Sheet; Page 2 is a W.C. Starnes Collections card.",
+    "Date appears clearly as 7 Aug 1989 on page 1; a verification note 'v 11/14/89' is written near the top right of page 1 but has no field and was not entered into a field.",
+    "RIVER SUBBASINS entry was written across two lines with a caret; transcribed as 'Ohio/Cumb; Big S. Fk'.",
+    "Collectors read as 'W.C. Starnes, R.W. Rowland' on page 1 and 'WCS, Rowland' on page 2; initials expanded only where written.",
+    "Coordinates on page 1 read as '36.5735 N' and '84.7866 W'; last digit of longitude is somewhat faint and could possibly be '5' instead of '6'.",
+    "There is a penciled oval note near the freshwater section on page 1 that looks like '0101- ?0'; it was not associated with any specific field and is not transcribed into a field.",
+    "Page 2 Coll# is written unclearly; only '0017' was legible with certainty; any trailing characters were omitted."
+  ]
+}

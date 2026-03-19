@@ -1,0 +1,77 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is the standard NCSM Aquatic/Marine Field Data Sheet. Page 2 is a W.C. Starnes Collections card. Some collector names and a few lowercase letters (especially in lowercase 'g') were somewhat difficult to read, but best interpretation was applied. On Page 1, the number of meters for 'DEPTH CAPTURE' and the name 'C.C. Swift' were slightly ambiguous due to overlapping/handwriting. 'GH Burgess' was best interpretation for the last collector. The numbers in locality and coordinates overline each other, but appear to read as given. Salinity, current, and bottom/substrate type are inferred as blank; they appeared only as field labels, not in handwriting.",
+  "page_1": {
+    "Form": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "4 Aug 1979",
+    "TIME": "0900-1200",
+    "FIELD#": "WCS-1113",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Atlantic",
+        "OCEAN SUBBASIN": "Gulf of Maine",
+        "COUNTRY (if coastal collection)": "USA",
+        "ST./PROV.": "MN"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Hancock",
+      "MAP SHEET": "",
+      "LOCALITY": "Gulf of Maine, off Mount Desert Is, 3-5 T2 Q8 mi E of Seal Harbor",
+      "LAT": "44.2820 N",
+      "LONG": "68.0696 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "n/a",
+      "COLLECTORS": "WC & CB Starnes, CC Swift, GH Burgess et al.",
+      "METHOD CAPTURE": "angling",
+      "DEPTH CAPTURE": "40-50 m",
+      "PRESERVATIVE": "",
+      "ECOLOGICAL DATA": {
+        "GENERAL HABITAT": "",
+        "ELEV.": "",
+        "STREAM WIDTH": "",
+        "MAX DEPTH": "",
+        "CURRENT": "",
+        "COLOR": "",
+        "TEMP": "",
+        "SALINITY": "",
+        "TIDE": "",
+        "BOTTOM TYPE": "",
+        "VEGETATION": "",
+        "SHORE TYPE": ""
+      }
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS CARD": {
+      "Coll#": "1113",
+      "Drainage/System": "W.N. Atlantic O. St Mc Co Hancock",
+      "Locality": "Gulf of Maine - 3 mi. E. Seal Harbor",
+      "Date": "4 Aug 1979",
+      "Time": "0900-1200",
+      "Coll'rs": "W.C. & L.B. S., C. Swift, G. Burgess et al.",
+      "Method": "drop and jigs",
+      "H2O Temp.": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "130'",
+      "Color": "blue",
+      "Substrate": "rocky?",
+      "Veget.": "",
+      "Shore": "",
+      "Comments": "Cat, dogfish (species list attached)"
+    }
+  }
+}

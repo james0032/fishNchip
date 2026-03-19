@@ -1,0 +1,160 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 form type identified as W.C. Starnes Collections card. Ocean-Region/Const. field unreadable and left blank. Current field on page 1 illegible, left blank. Vegetation field on page 1 appears to read 'terrestrial' but was difficult to decipher. Comments field on page 1 spans two handwritten lines; combined with a slash. Page 2 form type identified as NCSM Aquatic/Marine Field Data Sheet. Handwritten LOCALITY text on page 2 was messy and may contain errors. FIELD# handwritten as 'WCS-1/266' but likely means 'WCS-1266'. ADD. NOTES/SPECIES LISTS ETC. on page 2 heavily scribbled and only best interpretation included. Page 3 and 4 are typed species lists. Juvenile notation for species 05 captured as notes.",
+  "page_1": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll. Act.#": "1266",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Everglades",
+    "Ocean-Region/Const.": "",
+    "ST": "Fla.",
+    "Co": "Palm Beach",
+    "Locality": "N-S Canal just above Hillsboro Canal (Broward Co. line) S end of Military Trail, West Boca Raton",
+    "Date": "20 Aug 1980",
+    "Time": "",
+    "Coll'rs": "W & L. Starnes, J. Taylor & S. Dial (FAD)",
+    "Method": "seine",
+    "H2O Temp": "85",
+    "Current": "",
+    "Width": "50-75",
+    "Depth": "1-6",
+    "Color": "dark",
+    "Substrate": "sand, rocks, concrete",
+    "Veget.": "terrestrial",
+    "Environs": "spillway pool, high sandy banks w/ bushes",
+    "Comments": "26.3284 N 80.1288 W Agonostomus from below spillway - black water / fast water"
+  },
+  "page_2": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "20 Aug 1980",
+    "TIME": "",
+    "FIELD#": "WCS-1/266",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "Fla. Minor",
+        "RIVER SUBBASINS": "coastal/Hillsboro R (007.1-015)",
+        "COUNTRY": "USA",
+        "ST/PROV.": "FL"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Palm Beach",
+      "MAP SHEET": "",
+      "LOCALITY": "North-south Canal by S Military Trail, 200 m N of Broward Co. line opposite below water control structure ca 60 ft N Hillsboro Canal, in SW Boca Raton (Boca Raton)",
+      "LAT": "",
+      "LONG": "",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W C S Starnes, L B Starnes, J. Taylor, S. Dial",
+      "METHOD CAPTURE": "12' seine",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "just N of Degraded Lakes area",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "but the timing of this SE of Military Tr. ended ca 1000 ft S with Boca Raton Canal N of SW 18th Ave"
+  },
+  "page_3": {
+    "form_type": "Species list card",
+    "header": {
+      "Region": "EVERGLADES (Palm Beach Co., Fla.)",
+      "Coll#": "1266",
+      "Locality": "North-south canal just above Hillsborough Canal, (=Broward Co. line) S of end of Military Trail, in SW Boca Raton, Palm Beach Co., Fla.",
+      "Date": "20 Aug. 1980",
+      "Collectors": "J. Taylor, S. Dial, W. & L. Starnes"
+    },
+    "species": [
+      {
+        "number": "01",
+        "name": "Gambusia affinis",
+        "count": "6",
+        "notes": ""
+      },
+      {
+        "number": "02",
+        "name": "Heterandria formosa",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "03",
+        "name": "Labidesthes sicculus",
+        "count": "9",
+        "notes": ""
+      },
+      {
+        "number": "04",
+        "name": "Menidia berylinna",
+        "count": "126",
+        "notes": ""
+      },
+      {
+        "number": "05",
+        "name": "Centropomus undecimalis",
+        "count": "1",
+        "notes": "juv"
+      },
+      {
+        "number": "06",
+        "name": "Lepomis macrochirus",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "07",
+        "name": "Diapterus plumieri",
+        "count": "3",
+        "notes": ""
+      }
+    ]
+  },
+  "page_4": {
+    "form_type": "Species list continuation",
+    "Coll#": "1266 (cont'd)",
+    "species": [
+      {
+        "number": "08",
+        "name": "Eucinostomus argenteus",
+        "count": "19",
+        "notes": ""
+      },
+      {
+        "number": "09",
+        "name": "Agonostomus monticola",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "10",
+        "name": "Lophogobius cyprinoides",
+        "count": "1",
+        "notes": ""
+      }
+    ],
+    "Det.": "WCS 1/81"
+  }
+}

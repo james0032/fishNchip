@@ -1,0 +1,88 @@
+{
+  "TRANSCRIPTION NOTES": "The first page appears to be an NCSM Aquatic/Marine Field Data Sheet. Some text is smudged or illegible, particularly in the areas of locality and collector names. The second page is a W.C. Starnes Collections card. Handwriting was challenging in some areas.",
+  "page_1": {
+    "DATE": "2 Jul 1983",
+    "TIME": "1600",
+    "FIELD#": "LCS-0784",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "San Antonio Bay",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "Gulf Coast"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": ""
+      },
+      "COUNTRY": "USA",
+      "ST/PROV": "TX"
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Kerr",
+      "MAP SHEET": "",
+      "LOCALITY": "Bumble Bee Creek at TX 39 ca. 5 mi W Ingram",
+      "LAT": "30.6704",
+      "LONG": "-99.3615",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "TX P&W",
+      "COLLECTORS": "W.C. Starnes + C.B. Starnes",
+      "METHOD CAPTURE": "Seine",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small/ large stream, upland/lowland, swamp; beach, etc.)",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Date": "2/7/84",
+    "Time": "16:00",
+    "Locality": "Bumble Bee Creek at TX 39",
+    "Method": "Seine",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Vege.": "",
+    "Species": [
+      {
+        "No.": "2",
+        "Species": "Campostoma anomalum",
+        "Cat#": ""
+      },
+      {
+        "No.": "3",
+        "Species": "Etheostoma foridum",
+        "Cat#": ""
+      }
+    ],
+    "Herp": [
+      {
+        "Species": "Bufo punctatus",
+        "No.": "1"
+      }
+    ],
+    "Coll.": "W.C. Starnes",
+    "ACC.#": "",
+    "Comments": ""
+  }
+}

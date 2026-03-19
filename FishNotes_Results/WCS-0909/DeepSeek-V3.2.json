@@ -1,0 +1,94 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+      "issues": [
+        "Some text in FIELD# looks smudged; could be 'WCS-1011' but '1's are uncertain.",
+        "LAT/LONG values are clearly marked as 'start' and 'end', but the specific coordinates for 'end' are slightly faint.",
+        "LOCALITY text is densely written and wraps around the lines; transcribed as seen.",
+        "'METHOD CAPTURE' text is written on the line, above it, and below it; incorporated all visible text."
+      ]
+    },
+    "page_2": {
+      "form_type": "W.C. Starnes Collections card",
+      "issues": [
+        "'Coll. Act.#' may be 'WCS-1011' but the second half is faint, following same assumption as page 1.",
+        "'Drainage/System/Subsyst.' has a line connecting the two written sections, so combined them as a single field value.",
+        "The handwriting on this card is small and occasionally cramped, especially in the 'LOCALITY' field."
+      ]
+    }
+  },
+  "page_1": {
+    "DATE": "24 JUL 1991",
+    "TIME": "0830-1100",
+    "FIELD#": "WCS-1011",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "STREAM RIVER": "",
+        "LAKE-POND-RESERVOIR": "",
+        "MARSH": "",
+        "OTHER (DESCRIBE)": ""
+      },
+      "MARINE": {
+        "OCEAN": "X",
+        "COASTAL LAGOON": "",
+        "ESTUARY": "",
+        "BAY SOUND": ""
+      },
+      "LAND": ""
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTRY": "Bahamas",
+      "ISLAND/STATE": "Mayaguana",
+      "COUNTY/PROVINCE": "",
+      "LOCALITY": "off Abraham Bay at mouth of a small creek leading into lagoon about 2 miles S of Abraham Bay Settlement",
+      "LAT/LONG": "22.395 N, -73.018 W / 22.394 N, -73.016 W",
+      "METHOD CAPTURE": "21.3m seine (6.1m X 1.2m) / 10 ft minnow seine"
+    },
+    "ECOLOGICAL DATA": {
+      "STREAM WIDTH": "12m",
+      "MAX DEPTH": "1.4m",
+      "CURRENT": "sluggish",
+      "BOTTOM SUBSTRATE": "silt & sand",
+      "SALINITY": "slight",
+      "SALINITY AT DEPTH": "",
+      "CLARITY": "clear",
+      "COLOR": "blue",
+      "VEGETATION": "Sparse",
+      "INORGANIC COVER": "",
+      "WATER TEMP": "29.5 deg C",
+      "PH": "",
+      "DISSOLVED O2": "",
+      "WEATHER": "",
+      "ENVIRONMENTAL REMARKS": "",
+      "ASSOCIATED FAUNA": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC.": {
+      "text": "Species List: 1) Gambusia sp. - 1 male (specimen)"
+    }
+  },
+  "page_2": {
+    "Coll. Act.#": "WCS-1011",
+    "Continent": "N.A.",
+    "Country": "Bahamas",
+    "Drainage/System/Subsyst.": "Mayaguana Isl. S of Abraham Bay Settlement, small creek leading to lagoon",
+    "Ocean-Region/Const.": "",
+    "ST": "",
+    "Co": "",
+    "Locality": "off Abraham Bay at mouth of a small creek leading into lagoon about 2 miles S of Abraham Bay Settlement",
+    "Date": "24 Jul 1991",
+    "Time": "0830-1100",
+    "Coll'rs": "W.C. Starnes",
+    "Method": "seine (6.1m X 1.2m)",
+    "H2O Temp": "29.5 deg C",
+    "Current": "sluggish",
+    "Width": "12m",
+    "Depth": "1.4m",
+    "Color": "blue",
+    "Substrate": "silt & sand",
+    "Veget.": "Sparse",
+    "Environs": "clear, slight salinity",
+    "Comments": "Gambusia sp., male"
+  }
+}

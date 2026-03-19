@@ -1,0 +1,115 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+      "notes": [
+        "Field number 'WCS-1996' is written clearly.",
+        "Date '17 Oct 1990' is written clearly.",
+        "Time field is blank.",
+        "REGIONAL DATA fields are mostly blank. 'State' has 'NC' written, likely for North Carolina.",
+        "LOCALE DATA fields: 'LOCALITY' text is written across both lines. 'LAT/LONG' values are filled in with two coordinates separated by a dash; transcribed as ' / '. 'U.S.G.S. QUAD' is blank.",
+        "COLLECTING INFORMATION fields: 'METHOD CAPTURE' has handwritten 'Seine' above and '16 ft' below the line; transcribed as a single string. 'STREAM WIDTH / MAX DEPTH' has '4.5' and '0.4' written above the respective lines; transcribed as a single string. 'CURRENT' has 'fast' written. 'SALINITY' has 'slight' written. Other fields ('H2O TEMP', etc.) are blank.",
+        "ECOLOGICAL DATA: Most fields blank. 'HABITAT' has a checkmark next to 'River'.",
+        "ACC.# field is blank.",
+        "ADD. NOTES: Some handwriting at the bottom that appears to be notes. The text 'Rapid & run habitat' is written next to the 'ADD. NOTES' label and extends to the bottom of the page. Another line appears to read 'Saw small sunfish - not captured'. A third line is very faint, possibly '3 sunfish species?'.",
+        "No species list on this page."
+      ]
+    },
+    "page_2": {
+      "form_type": "Species list card or tally",
+      "notes": [
+        "Page appears to be a species list. There is a handwritten header: 'Starnes WCS-1996 17 Oct 1990 Trib. to Lake Fontana Swain Co., NC'.",
+        "The list is structured with two main columns: one for species names and one for numbers (counts).",
+        "Species names are handwritten and sometimes abbreviated. Some names are followed by question marks, indicating uncertainty by the recorder. These have been transcribed exactly.",
+        "Counts are mostly numeric figures. The first entry '2' may correspond to the number of species listed? It is treated as a count for the first species line.",
+        "Legibility is generally good, but some species names are uncertain: 'Luxilus ? cerasinus?' and 'Notropis ? leuciodus' have question marks in the original. 'Semotilus a. atromaculatus' appears to have a subspecies abbreviation.",
+        "The last line reads '8 species' which is likely a summary. It is included in the list as a separate entry.",
+        "No other structured form fields are present on this page."
+      ]
+    }
+  },
+  "page_1": {
+    "DATE": "17 Oct 1990",
+    "TIME": "",
+    "FIELD#": "WCS-1996",
+    "REGIONAL_DATA": {
+      "CONTINENT": "",
+      "COUNTRY": "",
+      "STATE": "NC",
+      "DRAINAGE SYSTEM": "",
+      "SUB-DRAINAGE": "",
+      "OCEAN_REGION_CONST": "",
+      "SUB-REGION_CONST": "",
+      "OCEAN ZONE": "",
+      "SUBZONE": ""
+    },
+    "LOCALE_DATA": {
+      "LOCALITY": "Trib. to Lake Fontana, Swain Co., NC",
+      "LAT_LONG": "35.45697 / -83.80455",
+      "USGS_QUAD": "",
+      "COLLECTING_INFORMATION": {
+        "METHOD_CAPTURE": "Seine 16 ft",
+        "STREAM_WIDTH_MAX_DEPTH": "4.5 / 0.4",
+        "CURRENT": "fast",
+        "SALINITY": "slight",
+        "H2O_TEMP": "",
+        "AIR_TEMP": "",
+        "CLOUD_COVER": "",
+        "WATER_CLARITY": ""
+      }
+    },
+    "ECOLOGICAL_DATA": {
+      "SUBSTRATE": "",
+      "VEGETATION": "",
+      "HABITAT": "River",
+      "POLLUTION": "",
+      "ENVIRONS": "",
+      "COMMENTS": ""
+    },
+    "ACC": "",
+    "ADD_NOTES_SPECIES_LISTS_ETC": {
+      "text": "Rapid & run habitat Saw small sunfish - not captured 3 sunfish species?"
+    }
+  },
+  "page_2": {
+    "header": "Starnes WCS-1996 17 Oct 1990 Trib. to Lake Fontana Swain Co., NC",
+    "species_list": [
+      {
+        "number": "2",
+        "name": "Luxilus ? cerasinus?"
+      },
+      {
+        "number": "17",
+        "name": "Rhinichthys a. cataractae"
+      },
+      {
+        "number": "18",
+        "name": "Semotilus a. atromaculatus"
+      },
+      {
+        "number": "8",
+        "name": "Campostoma a. anomalum"
+      },
+      {
+        "number": "9",
+        "name": "Notropis ? leuciodus"
+      },
+      {
+        "number": "10",
+        "name": "Nocomis leptocephalus"
+      },
+      {
+        "number": "4",
+        "name": "Etheostoma flabellare"
+      },
+      {
+        "number": "1",
+        "name": "Etheostoma rufilineatum?"
+      },
+      {
+        "number": "8",
+        "name": "species"
+      }
+    ]
+  }
+}

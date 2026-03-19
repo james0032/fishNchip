@@ -1,0 +1,40 @@
+{
+  "page_1": {
+    "type": "Species list card",
+    "heading": "TENNESSEE/CLINCH",
+    "Coll#": "517",
+    "locality": "Clinch R.-(Norris Reservoir) at Cove Cr. embayment, Campbell Co., Tn.",
+    "date": "9 Dec 1975",
+    "collectors": "TVA",
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Stizostedion vitreum",
+        "count": "1",
+        "notes": ""
+      }
+    ]
+  },
+  "page_2": {
+    "form": "W.C. STARNES COLLECTIONS",
+    "Coll#": "517",
+    "Drainage/System": "Tenn./Clinch",
+    "St": "Tn.",
+    "Co": "Campbell",
+    "Locality": "Clinch R. (Norris Res.) - Cove C. embayment",
+    "Date": "9 Dec 1975",
+    "Time": "",
+    "Coll'rs": "TVA",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "Ayb 12/75 - walleye - (species list attached)"
+  },
+  "TRANSCRIPTION NOTES": "Page 1 is a typed species list card; Page 2 is a W.C. Starnes Collections card. Some handwritten text was hard to read: in Comments on page 2, the first word may read 'Ayb' (uncertain letters) followed by '12/75 - walleye -'. A check mark appears near 'Coll# 517' on page 2 and was ignored. A small scribble appears at the lower right of page 1 and was not transcribed. Locality abbreviations were preserved as written: 'Cove Cr.' on page 1 and 'Cove C.' on page 2."
+}

@@ -1,0 +1,128 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1 identified as W.C. Starnes Collections card.",
+    "Page 2 identified as a field collection sheet with species tally.",
+    "Uncertain reading of the 'Current' field on both pages (appears as 'SLUG' on page 1, 'slw' or 'slg' on page 2).",
+    "The initial in 'I. gyrinus' could be ambiguous (looks like I but might be a stylized 1).",
+    "Aphrododerus count on page 1 appears as '2?' but transcribed as '2'.",
+    "On page 2, Erimyzon count is '2+ pr YOY' and has been included exactly.",
+    "Spelling/spacing of species such as 'E. lissoni' vs 'Elassoma' varied between pages; transcribed literally.",
+    "The handwritten '23' at the bottom of page 2 appears to be a total and is not associated with a particular field, so it was omitted.",
+    "Field 'Ocean-Region/Const.' on page 1 contains 'NEUSE'; 'Drainage/System/Subsyst.' was left blank."
+  ],
+  "page_1": {
+    "Coll. Act.#": "0395",
+    "Continent": "N.Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "NEUSE",
+    "ST": "N.C.",
+    "Co": "PITT",
+    "Locality": "CLAYROOT SWAMP AT CO RD 1925",
+    "Date": "6/24/75",
+    "Time": "",
+    "Coll'rs": "WCS / LOB",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "SLUG",
+    "Width": "30+",
+    "Depth": "6+",
+    "Color": "",
+    "Substrate": "MUD / DETRITUS",
+    "Veget.": "",
+    "Environs": "OLD CHANNEL / WOODS",
+    "Comments": "S. stream high",
+    "SpeciesList": [
+      {
+        "Species": "Dorosoma cepedianum",
+        "Count": "2"
+      },
+      {
+        "Species": "Anguilla",
+        "Count": "5+"
+      },
+      {
+        "Species": "I. gyrinus",
+        "Count": "2"
+      },
+      {
+        "Species": "Aphrododerus",
+        "Count": "2"
+      },
+      {
+        "Species": "Gambusia",
+        "Count": "many"
+      },
+      {
+        "Species": "Erimyzon",
+        "Count": "many"
+      },
+      {
+        "Species": "Elassoma",
+        "Count": "4"
+      },
+      {
+        "Species": "E. serriflorum",
+        "Count": "3"
+      },
+      {
+        "Species": "L. macrochirus",
+        "Count": "5+"
+      }
+    ]
+  },
+  "page_2": {
+    "System": "Neuse",
+    "Date": "6/24/75",
+    "Collection #": "26610",
+    "Locality": "Clayroot Swamp at C.R.D. 1925",
+    "Co": "Pitt",
+    "St": "N.C.",
+    "Depth": "6+",
+    "Width": "30+",
+    "Current": "slw",
+    "Shore": "channel/woods",
+    "Temp": "",
+    "Substrate": "mud / detritus",
+    "Collectors": "WCS, LOB",
+    "Stream Notes": "stream high",
+    "SpeciesList": [
+      {
+        "Species": "Dorosoma cepedianum",
+        "No. coll'd": "2"
+      },
+      {
+        "Species": "Anguilla",
+        "No. coll'd": "5+"
+      },
+      {
+        "Species": "I. gyrinus",
+        "No. coll'd": "2"
+      },
+      {
+        "Species": "Aphrododerus",
+        "No. coll'd": "2"
+      },
+      {
+        "Species": "Gambusia",
+        "No. coll'd": "many"
+      },
+      {
+        "Species": "Erimyzon",
+        "No. coll'd": "2+ pr YOY"
+      },
+      {
+        "Species": "E. lissoni",
+        "No. coll'd": "4"
+      },
+      {
+        "Species": "E. serriflorum",
+        "No. coll'd": "3"
+      },
+      {
+        "Species": "L. macrochirus",
+        "No. coll'd": "5+"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "TRANSCRIPTION NOTES": "The document includes a combination of forms and free-form notes. Some fields had unclear handwriting or crossed-out text, which has been omitted. Specimens collected were not fully legible in some areas.",
+  "page_1": {
+    "Coll.#": "1193",
+    "Drainage/System": "St. T. Co. Bradley",
+    "locality": "Conasauga R. at TN 74, 13 mi. SSE",
+    "Date": "19 Dec 1980",
+    "Time": "1430-1700",
+    "Coll'rs": "W.C. Starnes, J. Wogetowitz",
+    "Method": "12' seine",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "56",
+    "Depth": "1.5",
+    "Color": "",
+    "Substrate": "gravel, rock",
+    "Veget.": "",
+    "Comments": "Recent element on N bank (over)",
+    "Latitude": "34.9964",
+    "Longitude": "84.7753"
+  },
+  "page_2": {
+    "text": "P. antillas - just past riffle area in humid land. E. stigmatismus - mid. conv. grand area slightly beyond opening peak?? P. cf. calomansi - intensely red, scarlet D. band - perhaps approaching opening color."
+  },
+  "page_3": {
+    "DATE": "19 Apr 1980",
+    "TIME": "1430-1700",
+    "FIELD#": "WCS-1193",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Cohutta",
+        "Basin (entering sea)": "",
+        "RIVER SUBBASINS": "Conasauga"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Bradley",
+      "MAP SHEET": "",
+      "LOCALITY": "Conasauga R. at TN 74, 13 mi SSE of Ctr. Cleveland",
+      "LAT": "34.9964",
+      "LONG": "84.7753",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, L.B. Starnes, J. Wogetowitz",
+      "METHOD CAPTURE": "12' seine",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small/ large stream, upland/lowland, swamp, beach, etc.)",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": "",
+      "ACC.#": "2176",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  }
+}

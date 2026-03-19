@@ -1,0 +1,136 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "14 Jun 1978",
+    "TIME": "1100-1300",
+    "FIELD#": "WCS-0913",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      OmahaNotes: "??",
+      "LOCALITY": "Tutuila Is., south shore, W of Pago Pago\nFagalu",
+      "LAT": "14.26 33",
+      "LONG": "170.6800",
+      "OTHER COORDS": "",
+      "VESSEL": "SZ",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "See 0847",
+      "COLLECTORS": "WC RL B Starn",
+      "METHOD CAPTURE": "angling; handnets",
+      "DEPTH CAPTURE": "1 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Drainage/System": "Pacific O.",
+    "W.C. STARNES": "-0913",
+    "Coll.#": "WTP/SM -??",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "E. Tutuila I. S shore - Fagalu",
+    "Date": "6/14/78",
+    "Time": "1100-1300",
+    "Coll'rs": "W. H. S.",
+    "Method": "angl. hand net",
+    "H2O Temp.": "~85°",
+    "Current": "tidal",
+    "Width": "",
+    "Depth": "1-3",
+    "Color": "",
+    "Substrate": "rocky",
+    "Veget.": "",
+    "Environs": "",
+    "Shore": "coral rubble beach",
+    "Comments": "",
+    "species_list": [],
+    "text": "14.2917 / 170 6818"
+  },
+  "page_3": {
+    "form_type": "Species list card (handwritten, faint)",
+    "species_list": [
+      {
+        "name": "eel",
+        "notes": "key"
+      },
+      {
+        "name": "Acanthurus trilineata",
+        "notes": ""
+      },
+      {
+        "name": "Salarias fasciatus",
+        "notes": ""
+      },
+      {
+        "name": "Eviota or Trimma sp.",
+        "notes": "small gobie"
+      }
+    ]
+  },
+  "page_4": {
+    "form_type": "Species list card",
+    "header": "0913x",
+    "species_list": [
+      {
+        "name": "eel",
+        "notes": "key (key out)"
+      },
+      {
+        "name": "Acanthurus trilineata",
+        "notes": ""
+      },
+      {
+        "name": "Salarias faciatus",
+        "notes": ""
+      },
+      {
+        "name": "Eviota or Trimma sp.",
+        "notes": "small gobie"
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": [
+    "Overall form types: Page 1 = NCSM Aquatic/Marine Field Data Sheet; Page 2 = W.C. Starnes Collections card; Pages 3–4 = species list cards (page 3 is very faint), page 4 is a clearer rewrite.",
+    "Page 1 DATE appears to read '14 Jun 1978'; month was partly overwritten and could be misread. Page 2 confirms 6/14/78.",
+    "Page 1 LAT appears as '14.26 33' (spacing suggests '14.2633' but spacing retained exactly). LONG appears as '170.6800'.",
+    "Page 1 locality handwriting interpreted as 'Tutuila Is., south shore, W of Pago Pago' and 'Fagalu' on the second line; placement and punctuation reproduced as written.",
+    "Page 1 'Vessel' looks like 'SZ' and 'Collectors' reads 'WC RL B Starn'—initials hard to decipher; likely initials of multiple collectors.",
+    "Page 2 'Coll.#' after 'WTP/SM' has unreadable suffix ('-??'). 'Coll'rs' letters uncertain; recorded as 'W. H. S.'",
+    "Page 2 bottom numbers '14.2917' and '170 6818' were written without labels; captured under 'text'.",
+    "Species spellings preserved as written, including possible misspellings: 'Acanthurus trilineata' (likely triostegus) and 'Salarias faciatus' on page 4.",
+    "Page 3 writing is extremely faint; readings may contain errors, especially species epithets and spacing."
+  ]
+}

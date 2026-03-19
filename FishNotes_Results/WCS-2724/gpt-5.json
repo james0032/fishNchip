@@ -1,0 +1,102 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "7 July 2009",
+    "TIME": "945-1015",
+    "FIELD#": "WCS-2724",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Inabon (uncertain)"
+        },
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "Puerto Rico",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Municipio Ponce",
+      "MAP SHEET": "",
+      "LOCALITY": "Río Inabón at #14 on NE side ^ of Coto Channel, 6.2 mi mark NE sta. Ponce (parts uncertain)",
+      "LAT": "18.0499",
+      "LONG": "66.5547",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "same as 2720",
+      "METHOD CAPTURE": "2 bp backpack shocker",
+      "DEPTH CAPTURE": "to 0.5 m",
+      "PRESERVATIVE": "formalin + ethanol"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "small lowland creek w/ riffles/pools",
+      "(small/ large stream, upland/lowland, swamp, beach, etc.)": "",
+      "ELEV.": "10-15",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "2 m",
+      "CURRENT": "mod",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "cobble, gravel, mud/clay",
+      "VEGETATION": "",
+      "SHORE TYPE": "grass land"
+    },
+    "ACC.#": "12344",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "NCSU site #25A"
+  },
+  "page_2": {
+    "notes_type": "Free-form species/collection notes",
+    "species_summary": [
+      {
+        "taxon": "Agonostomus",
+        "notes": "abundant"
+      },
+      {
+        "taxon": "Awaous",
+        "notes": "common"
+      },
+      {
+        "taxon": "Gobiomorus",
+        "notes": "few"
+      },
+      {
+        "taxon": "Sicydium",
+        "notes": "abund. (2-3 spp?)"
+      },
+      {
+        "taxon": "Tilapine?",
+        "notes": "yoy - 1"
+      }
+    ],
+    "Vial/Tag #5": [
+      "B-66-77 — w/ Sicydium",
+      "B-78 — blue phenotype ? — 2",
+      "B-79 — slight blue — 2",
+      "B-80-81 — Sicydium sp.",
+      "C-01-23 — Sicydium sp.",
+      "C-24 — Awaous",
+      "C-25-27 — Sicydium",
+      "C-28 — Gobiomorus"
+    ],
+    "Photos": [
+      "Sicydium sp. — 4312-4426 — tag C-01 (range and tag uncertain)",
+      "Bluish (not punctatum?) — 4427-4444 — tag uncertain",
+      "Awaous — tag C-24 (numbers unclear)",
+      "Sicydium — small blue (non punctatum?) — tag C-27",
+      "Gobiomorus — tag C-28",
+      "+1 Agonostomus (note on margin)"
+    ]
+  },
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet. Several items were difficult to read due to handwriting: the 'PRINCIPAL DRAINAGE: BASIN (entering sea)' looks like 'Inabon' but could refer to the Caribbean Sea; marked as uncertain. LOCALITY second line contains words that appear to be 'of Coto Channel, 6.2 mi mark NE sta. Ponce', but 'Channel' and 'sta.' are uncertain; caret indicates continuation from the first line. Coordinates were read as LAT 18.0499 and LONG 66.5547, but the last digit of longitude is uncertain. Collectors appears to read 'same as 2720'. Method capture reads '2 bp backpack shocker' (interpreting '2 bp' and the word 'shocker' written below). Preservative written as 'formalin + ethanol' though the exact spelling is unclear. In ECOLOGICAL DATA, current likely 'mod'; bottom type reads 'cobble, gravel, mud/clay'; shore type 'grass land'. ACC.# read as 12344. Add. notes read as 'NCSU site #25A' (institution and site number uncertain).\nPage 2 consists of free-form notes. Species names are interpreted as Agonostomus, Awaous, Gobiomorus, Sicydium, and Tilapine? Counts/abundance terms ('abundant', 'common', 'few') are as written. The 'Vial/Tag #5' section is listed line-by-line; some entries use ditto marks indicating Sicydium sp. The 'Photos' section contains ranges like '4312-4426' and '4427-4444' that were hard to read; tags (e.g., C-01, C-24, C-27, C-28) are included where legible but may be uncertain. Some marginal notes such as '+1 Agonostomus' were added to the Photos list to ensure content retention."
+}

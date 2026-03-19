@@ -1,0 +1,140 @@
+{
+  "page_1": {
+    "Coll.#": "0396",
+    "Drainage/System": "Neuse",
+    "St.": "N.C.",
+    "Co": "Lenoir",
+    "Locality": "Neuse R. at Rt. 1002 S. La Grange",
+    "Date": "29 June 1975",
+    "Time": "",
+    "Coll'rs": "W.C.S.",
+    "Method": "seine, No. CW",
+    "H2O Temp": "",
+    "Current": "mod.",
+    "Width": "200'",
+    "Depth": "5-3'",
+    "Substrate": "sand",
+    "Veget.": "",
+    "Color": "acid tan",
+    "Shore": "dark bottom",
+    "Comments": "2 10 ins Sp. lost away on old full nets"
+  },
+  "page_2": {
+    "System": "Neuse",
+    "Date": "6/29/75",
+    "Collection #": "NU-3",
+    "Locality": "Neuse River at Rt. 1002",
+    "Co.": "Lenoir",
+    "St.": "N.C.",
+    "Depth": "5-3'",
+    "Width": "200'",
+    "Current": "mod.",
+    "Shore": "wood",
+    "Temp": "",
+    "Substrate": "sand",
+    "Collectors": "LDB, WCS",
+    "Collection Data": {
+      "Species": [
+        {
+          "No.": 1,
+          "Species": "Hybognathus nuchalis",
+          "No. coll'd.": 39,
+          "Cat. #": ""
+        },
+        {
+          "No.": 2,
+          "Species": "Notropis amblops",
+          "No. coll'd.": 35,
+          "Cat. #": ""
+        },
+        {
+          "No.": 3,
+          "Species": "N. amoena",
+          "No. coll'd.": 1,
+          "Cat. #": ""
+        },
+        {
+          "No.": 4,
+          "Species": "N. perse",
+          "No. coll'd.": 1,
+          "Cat. #": ""
+        },
+        {
+          "No.": 5,
+          "Species": "Morone saxatilis",
+          "No. coll'd.": 1,
+          "Cat. #": "(juv.)"
+        },
+        {
+          "No.": 6,
+          "Species": "Ictiobus puntatus",
+          "No. coll'd.": 2,
+          "Cat. #": "(\" \")"
+        },
+        {
+          "No.": 7,
+          "Species": "Noturus insignis",
+          "No. coll'd.": 3,
+          "Cat. #": ""
+        },
+        {
+          "No.": 8,
+          "Species": "Strongulus marinus",
+          "No. coll'd.": 1,
+          "Cat. #": "(juv.)"
+        },
+        {
+          "No.": 9,
+          "Species": "Percina peltata",
+          "No. coll'd.": 5,
+          "Cat. #": ""
+        },
+        {
+          "No.": 10,
+          "Species": "Etheostoma olmstedi",
+          "No. coll'd.": 23,
+          "Cat. #": ""
+        },
+        {
+          "No.": 11,
+          "Species": "E. vitreum",
+          "No. coll'd.": 39,
+          "Cat. #": ""
+        },
+        {
+          "No.": 12,
+          "Species": "Elassoma zonatum",
+          "No. coll'd.": 1,
+          "Cat. #": ""
+        },
+        {
+          "No.": 13,
+          "Species": "Paralithrypn lethostigma",
+          "No. coll'd.": 1,
+          "Cat. #": ""
+        }
+      ]
+    },
+    "Dt. WCS": "7/14/75",
+    "Bottom right corner note": "2/6/83"
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1": [
+      "Uncertainty in abbreviation of 'ins' in Comments",
+      "H2O Temp field is blank; no temperature value provided",
+      "Veget. field is blank",
+      "Time field is blank",
+      "Some words in comments are difficult, e.g., 'Sp. lost away on old full nets'"
+    ],
+    "page_2": [
+      "Some species names have slight ambiguity due to handwriting (e.g., 'Strongulus' may be a misspelling or a rare genus name)",
+      "Cat. # column sometimes contains notes like (jv.) or (juv.) but no catalog numbers",
+      "Temp field is blank",
+      "Handwriting legibility varies but transcription is best approximation"
+    ],
+    "Form Types": {
+      "page_1": "W.C. Starnes Collections card",
+      "page_2": "Species list card and collection data form"
+    }
+  }
+}

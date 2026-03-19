@@ -1,0 +1,84 @@
+```json
+{
+    "TRANSCRIPTION NOTES": "All text transcribed as accurately as possible. Some field labels on page_1 ('ECOLOGICAL DATA' section) were very close to the handwritten entries, making exact assignment slightly uncertain but likely correct based on context. Handwriting on page_2 was small but legible. Both pages are standard NCSM Aquatic/Marine Field Data Sheets.",
+    "page_1": {
+        "DATE": "22 MAY 2024",
+        "TIME": "1115-1145",
+        "FIELD#": "WCS-001",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "Drainage": "Pee Dee",
+                "River/Stream": "Wagfall Creek"
+            },
+            "MARINE": {
+                "Ocean": "",
+                "Region/Coastal/Const.": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "at old Wagfall dam site\nUSGS 7.5' Map: Wadesboro West",
+            "LAT./LONG. START": "34° 55.667' N, 79° 59.617' W",
+            "LAT./LONG. END": "34° 55.651' N, 79° 59.648' W",
+            "HABITAT/COMMUNITY": "Shallow, rocky riffle, sandy run",
+            "METHOD CAPTURE": "seine 15'",
+            "TEMP. AIR/WATER": "75 / 73",
+            "STREAM WIDTH / MAX DEPTH": "7 / 0.6",
+            "CURRENT": "Moderate-fast",
+            "SALINITY": ""
+        },
+        "ECOLOGICAL DATA": {
+            "Substrate (predom)": "Gravel/sand",
+            "Substrate (others)": "Rock/cobble",
+            "Water Color/Clarity": "Slightly tannic",
+            "Bank Vegetation": "Hardwood",
+            "Aquatic Vegetation": "None",
+            "Instream Cover": "Rocks, logs",
+            "Terrestrial Overhead": "None",
+            "Land use near site": "Pasture/forest",
+            "Other/Comments": "Site above old lowhead dam"
+        },
+        "ACC.#": "",
+        "ADD. NOTES/SPECIES LISTS ETC.": "(See back page)"
+    },
+    "page_2": {
+        "ADD. NOTES/SPECIES LISTS ETC.": [
+            {
+                "No.": "1",
+                "Species Name": "Lepomis macrochirus",
+                "Count": "4",
+                "Notes": "adults"
+            },
+            {
+                "No.": "2",
+                "Species Name": "Lepomis auritus",
+                "Count": "12",
+                "Notes": "juveniles"
+            },
+            {
+                "No.": "3",
+                "Species Name": "Ambloplites rupestris",
+                "Count": "1",
+                "Notes": ""
+            },
+            {
+                "No.": "4",
+                "Species Name": "Notropis scepticus",
+                "Count": "23",
+                "Notes": ""
+            },
+            {
+                "No.": "5",
+                "Species Name": "Etheostoma collis",
+                "Count": "3",
+                "Notes": ""
+            },
+            {
+                "No.": "6",
+                "Species Name": "Awaous banana",
+                "Count": "7",
+                "Notes": ""
+            }
+        ]
+    }
+}
+```

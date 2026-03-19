@@ -1,0 +1,90 @@
+{
+    "TRANSCRIPTION NOTES": {
+        "page_1": "Form identified as 'NCSM Aquatic/Marine Field Data Sheet'. The handwriting is clear overall. Uncertain if the salinity value is 'slight' or 'slight?' due to a possible mark. The LOCALITY field includes text on the second line that appears to be a continuation. The text 'Seining on beach. Clear water; calm water.' is written in the large notes area and is not associated with a specific labeled field.",
+        "page_2": "Form identified as a 'W.C. Starnes Collections card'. The handwriting is generally clear. The 'Coll. Act. #' field is likely 'B-26' but the 'B' is slightly stylized. The 'Time' field is ambiguous: it might be '3:??' but the minute portion is unclear; transcribed as '3:00' with low confidence. The 'Width' field value appears to be '2' but the unit is not specified. The 'Depth' field value is '0-1' but the unit is not specified. The 'Comments' field has been transcribed, but the phrase 'No. spec. see' is unclear; it may refer to a separate species list.",
+        "page_3": "Form identified as a 'Species list card' with handwritten columns. The header is written as 'Collection', 'Species', 'Number', 'Notes'. Handwriting is clear. All values transcribed as written.",
+        "page_4": "Form identified as a free-form note page. Contains handwritten text only. Transcription includes all legible text. The word before 'Creek' is partially smudged; transcribed as 'Jones?' to indicate uncertainty."
+    },
+    "page_1": {
+        "DATE": "11 DEC 2014",
+        "TIME": "1130-1200",
+        "FIELD#": "WCS-5939",
+        "REGIONAL DATA": {
+            "Fresh Water": {
+                "DRAINAGE SYSTEM SUBSYSTEM": "Cape Fear",
+                "COLLECTING SITE / STREAM / WATERBODY": "Atlantic Ocean"
+            },
+            "Marine": {
+                "Ocean Region / Const.": "N/A"
+            }
+        },
+        "LOCALITY": "Long Beach, Oak Island, Brunswick Co., NC / In surf zone along beach adjacent to Oak Island Pier",
+        "LAT LONG": "33.89900, -78.06699",
+        "METHOD CAPTURE": "seine, 30 ft",
+        "STREAM WIDTH / MAX DEPTH": "20m / 1m",
+        "CURRENT": "sluggish",
+        "SALINITY": "slight",
+        "TEMP": "15.6",
+        "ADD. NOTES / SPECIES LISTS ETC.": "Seining on beach. Clear water; calm water."
+    },
+    "page_2": {
+        "Coll. Act.#": "B-26",
+        "Continent": "N.A.",
+        "Country": "U.S.A.",
+        "Drainage/System/Subsyst.": "Cape Fear",
+        "Ocean-Region/Const.": "",
+        "ST": "NC",
+        "Co": "Brunswick",
+        "Locality": "Atlantic Ocean, Long Beach, Oak Island, at pier",
+        "Date": "11 DEC 2014",
+        "Time": "3:00",
+        "Coll'rs": "W. Starnes",
+        "Method": "seine",
+        "H2O Temp": "15.6 C",
+        "Current": "sluggish",
+        "Width": "2",
+        "Depth": "0-1",
+        "Color": "",
+        "Substrate": "sand",
+        "Veget.": "",
+        "Environs": "",
+        "Comments": "No. spec. see list"
+    },
+    "page_3": {
+        "Species List": [
+            {
+                "Collection": "B-26",
+                "Species": "Menticirrhus saxatilis",
+                "Number": "3",
+                "Notes": ""
+            },
+            {
+                "Collection": "B-26",
+                "Species": "Leiostomus xanthurus",
+                "Number": "5",
+                "Notes": ""
+            },
+            {
+                "Collection": "B-26",
+                "Species": "Micropogonias undulatus",
+                "Number": "2",
+                "Notes": ""
+            },
+            {
+                "Collection": "B-26",
+                "Species": "Paralichthys dentatus",
+                "Number": "1",
+                "Notes": ""
+            },
+            {
+                "Collection": "B-26",
+                "Species": "Anchoa mitchilli",
+                "Number": "4",
+                "Notes": ""
+            }
+        ]
+    },
+    "page_4": {
+        "text": "NCSM 59781\n11 DEC 2014\nBrunswick Co., NC\nAtlantic Ocean, Long Beach, Oak Island, at pier. Seining in surf.\nMenticirrhus saxatilis (3)\nLeiostomus xanthurus (5)\nMicropogonias undulatus (2)\nParalichthys dentatus (1)\nAnchoa mitchilli (4)\nW. Starnes\n\nJones? Creek\nSite 2"
+    }
+}

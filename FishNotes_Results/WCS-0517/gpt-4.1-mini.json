@@ -1,0 +1,45 @@
+{
+  "page_1": {
+    "TENNESSEE/CLINCH": {
+      "Coll#": "517",
+      "Locality": "Clinch R.-(Norris Reservoir) at Cove Cr. embayment, Campbell Co., Tn.",
+      "Date": "9 Dec 1975",
+      "Coll'r": "TVA",
+      "Species List": [
+        {
+          "Number": "01",
+          "Name": "Stizostedion vitreum",
+          "Count": "1"
+        }
+      ]
+    }
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll.#": "517",
+      "Drainage/System": "Tenn. / Clinch",
+      "ST": "Tn.",
+      "Co.": "Campbell",
+      "Locality": "Clinch R. (Norris Res.) - Cove Cr. embayment",
+      "Date": "9 Dec 1975",
+      "Time": "",
+      "Coll'rs": "TVA",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Color": "",
+      "Shore": "",
+      "Comments": "Aged 12/75 - walleye -",
+      "Species list attached": true
+    }
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: Species list card with locality and species count. 'Stizostedion vitreum' spelling checked but uncertain if meant as 'Stizostedion vitreum' or another variant.",
+    "page_2": "Form type: W.C. Starnes Collections card. Handwritten text for 'Comments' field faint but interpreted as 'Aged 12/75 - walleye -'. No entries for Time, Method, H2O Temp, Current, Width, Depth, Substrate, Veget., Color, Shore fields. The species list is noted as attached, no species listed here.",
+    "General": "Both pages are related to the same collection event (#517) on 9 Dec 1975 at Clinch River Norris Reservoir Cove Creek embayment, Campbell Co., Tennessee. TVA is the collector."
+  }
+}

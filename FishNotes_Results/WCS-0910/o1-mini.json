@@ -1,0 +1,102 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 form type: NCSM Aquatic/Marine Field Data Sheet. ECOLOGICAL DATA entries on page 1 were partly illegible; genus spelling and the arrow annotation uncertain. Page 2 form type: W.C. Starnes Collections card. 'Coll.#' combined -0910 and 15; 'Comments' text partly illegible, inferred 'Purchased @ Pago Pago'. Free‐form notes at bottom of page 2 included line breaks. Page 3 free‐form note lightly penciled and faint: genus/spelling uncertain. Page 4 species list card: many species names and counts have question marks or uncertain spelling (e.g. Caranx ianobis?, P? b? unreadable).",
+  "page_1": {
+    "DATE": "12 Jun 1978",
+    "TIME": "night",
+    "FIELD#": "LCS-0910",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I., off Taema Bank 5 more km S of island (No further data - purchased at Pago Pago fish market)",
+      "LAT": "6° 41.3536\"",
+      "LONG": "170.6666W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Comm. Fisherman",
+      "METHOD CAPTURE": "hand line (night)",
+      "DEPTH CAPTURE": "60-90 m",
+      "PRESERVATIVE": "",
+      "ECOLOGICAL DATA": "1- Neoscopelus pacificus -> unknown; 1- triggerfish",
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": "",
+      "ACC.#": "2176",
+      "ADD. NOTES/SPECIES LISTS ETC.": "see back"
+    }
+  },
+  "page_2": {
+    "Drainage/System": "Pacific O.",
+    "Coll.#": "-0910-15",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "Tutuila I. Fish Market Pago Pago",
+    "Date": "6/12/78",
+    "Time": "",
+    "Coll'rs": "",
+    "Method": "angling",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Shore": "",
+    "Comments": "purchased @ Pago Pago",
+    "text": "Reported caught off Taema bank 5 kms S of Tutuila\nSage cardinalfish-like spm. from 3-400' depth\n= Neoscopelus pacificus\nObs. by Starnes & Marthencu 1982"
+  },
+  "page_3": {
+    "text": "Canthidermis maculatus -1 (best frag?)"
+  },
+  "page_4": {
+    "species_list": [
+      { "species": "Eel", "count": "", "notes": "?" },
+      { "species": "Mugil vaigiensis", "count": "", "notes": "" },
+      { "species": "M. seheli", "count": "", "notes": "(small scales)" },
+      { "species": "Flammeo sammara", "count": "", "notes": "" },
+      { "species": "Apogon lateralis", "count": "", "notes": "" },
+      { "species": "A. sp.?", "count": "4", "notes": "vert. bars" },
+      { "species": "Cheilodipterus quinquelineatus", "count": "", "notes": "" },
+      { "species": "Lutjanus monostigmus", "count": "", "notes": "" },
+      { "species": "L. fulvus", "count": "", "notes": "" },
+      { "species": "Siganus spinus", "count": "", "notes": "?" },
+      { "species": "Caranx ianobis", "count": "", "notes": "?" },
+      { "species": "Scomberoides lysan", "count": "1", "notes": "" },
+      { "species": "Eupomacentrus albifasciatus", "count": "", "notes": "" },
+      { "species": "Goby", "count": "", "notes": "" },
+      { "species": "Mulloidichthys flavolineatus", "count": "", "notes": "" },
+      { "species": "P? b?", "count": "", "notes": "(cant read)" },
+      { "species": "Gerres oyena", "count": "", "notes": "" },
+      { "species": "Bothus pantherinus", "count": "", "notes": "(count)" },
+      { "species": "Surgeon", "count": "", "notes": "?" },
+      { "species": "Petroscirtes mitratus", "count": "1-?", "notes": "blenning" }
+    ]
+  }
+}

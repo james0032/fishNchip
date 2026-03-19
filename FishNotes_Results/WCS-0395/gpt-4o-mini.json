@@ -1,0 +1,113 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Handwriting is mostly legible, but some species counts and a few details are ambiguous due to a fade. The form type identified as W.C. Starnes Collections card.",
+    "page_2": "The species list is legible, but there are notes on species counts that are not clearly associated with specific forms. The form type identified as Species list card."
+  },
+  "page_1": {
+    "Coll. Act.#": "0395",
+    "Continent": "N.Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Neuse",
+    "Ocean-Region/Const.": "",
+    "ST": "N.C.",
+    "Co": "PITT",
+    "Locality": "CLAYROOT SWAMP AT COR 1925",
+    "Date": "6/28/75",
+    "Time": "",
+    "Coll'rs": "WCS/LOB",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "sluggish",
+    "Width": "30+",
+    "Depth": "6+",
+    "Color": "",
+    "Substrate": "MUD/DETritus",
+    "Veget.": "",
+    "Environs": "OLD CHANNEL/WOODS",
+    "Comments": {
+      "S-REAM": "HIGH",
+      "Orosoma capalanum": "2",
+      "Anguilla": "5+",
+      "D.T. cyprinus": "",
+      "Apohalodon": "0",
+      "C. carolinas": "many",
+      "E. erythrozon": "",
+      "F. flosnoi": "4",
+      "E. siriferum": "3",
+      "L. macrochirus": "5+"
+    }
+  },
+  "page_2": {
+    "System": "Neuse",
+    "Date": "6/29/25",
+    "Collection #": "N-10",
+    "Locality": "CLAYROOT SWAMP at COR 1925",
+    "Co": "PITT",
+    "St": "WCS",
+    "Depth": "6 ft",
+    "Width": "30+",
+    "Current": "sluggish",
+    "Shore": "",
+    "Temp": "",
+    "Substrate": "mud/detritus",
+    "Collectors": "WCS, LOB",
+    "Collection Data": "",
+    "Species list": [
+      {
+        "No": "1",
+        "Species": "Doromone capilari",
+        "No. coll'd": "2",
+        "Cat. #": ""
+      },
+      {
+        "No": "2",
+        "Species": "Anguilla",
+        "No. coll'd": "5+",
+        "Cat. #": ""
+      },
+      {
+        "No": "3",
+        "Species": "D.T. cyprinus",
+        "No. coll'd": "0",
+        "Cat. #": ""
+      },
+      {
+        "No": "4",
+        "Species": "Aphadodon",
+        "No. coll'd": "0",
+        "Cat. #": ""
+      },
+      {
+        "No": "5",
+        "Species": "C. carolinas",
+        "No. coll'd": "many",
+        "Cat. #": "many"
+      },
+      {
+        "No": "6",
+        "Species": "E. erythrozon",
+        "No. coll'd": "2+",
+        "Cat. #": ""
+      },
+      {
+        "No": "7",
+        "Species": "F. flosnoi",
+        "No. coll'd": "4",
+        "Cat. #": ""
+      },
+      {
+        "No": "8",
+        "Species": "E. siriferum",
+        "No. coll'd": "3",
+        "Cat. #": ""
+      },
+      {
+        "No": "9",
+        "Species": "L. macrochirus",
+        "No. coll'd": "5+",
+        "Cat. #": "23"
+      }
+    ],
+    "text": ""
+  }
+}

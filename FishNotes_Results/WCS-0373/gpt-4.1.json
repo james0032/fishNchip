@@ -1,0 +1,26 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: Handwritten notes with some words difficult to decipher — uncertain about 'myomeres', 'taraenia lingual lamina', and the word 'biblae'. Page 2: W.C. Starnes Collections card; handwriting legible, but some characters (such as city name 'Lenoir City', possibly written as 'Lenoi City') or collector initials 'W.C.S.' could be misread, and the genus/species in 'Ichthyomyzon castaneus (ave)' is difficult to confirm due to handwriting. Crossed-out collection number ignored as instructed.",
+  "page_1": {
+    "text": "myomeres = 54\ntaraenia lingual lamina - weakly biblae\nCircum bicanalis: 8\nT.L./buccal = 14.0"
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "2373",
+      "Drainage/System": "Tenn./L.Tenn. StTw. Co. Loudon",
+      "Locality": "Little Tennessee R. W. side, Tollson I.\nC. 9 mi S. Lenoir City",
+      "Date": "8 Jun 1978",
+      "Time": "",
+      "Coll'rs": "W.C.S.",
+      "Method": "dipnet",
+      "H2O Temp": "",
+      "Current": "mod.",
+      "Width": "300'",
+      "Depth": "1-3'",
+      "Color": "",
+      "Substrate": "gravel-sand",
+      "Veget.": "",
+      "Environs": "",
+      "Comments": "Ichthyomyzon castaneus? (ave)\n(species list attached)"
+    }
+  }
+}

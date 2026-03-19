@@ -1,0 +1,82 @@
+{
+  "TRANSCRIPTION NOTES": "Handwriting is generally clear and printed, with some values abbreviated. Some fields are left blank, and no crossed-out text observed. Page 1 is a structured NCSM Aquatic/Marine Field Data Sheet. Page 2 is a species list/tally card. The following specific transcription notes apply: Page 1, LOCALE DATA: In LOCALITY, 'Co.' is transcribed as the handwritten abbreviation; the text appears clearly as 'Craven Co.'. WATER BODY is handwritten as 'Brices Cr.'. DATE field uses 'Oct', which is fully transcribed as 'October'. TIME field is split into '1400-1700' and '1430-1600' separated by a slash as per the rule. METHOD CAPTURE includes a caret (^) to '3 m seine', which is transcribed as a single field 'seine - 3 m'. DEPTH field reads '1.0-1.5 m'. VEGETATION: 'none' is written above the line. ECOLOGICAL DATA: ALLOTYPE HABITAT has 'backwater slough' written under it. ACC.# appears as 'ACC. 2011-001'. Page 2: Species list card with three columns: 'Number', 'Species', and 'Number of Specimens'. All entries are clear. The 'Number' column contains numbers from 1 to 5. The 'Species' column contains full scientific names, including 'Campostoma anomalu'. This appears to be a variant/misspelling of 'Campostoma anomalum', but is transcribed as written. 'Number of Specimens' column values are transcribed exactly as numerals. Form type for each page is noted below.",
+  "page_1": {
+    "FORM TYPE": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "10 October 2010",
+    "TIME": "1400-1700 / 1430-1600",
+    "FIELD#": "WCS-",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "DRAINAGE": "Trent R.",
+        "RIVER": "Brices Cr.",
+        "TRIB. TO": "Trent R.",
+        "LAT/LONG": "35.07550 -77.01952 / 35.07588 -77.01932"
+      },
+      "MARINE": {
+        "OCEAN/SEA": "",
+        "BAY/ESTUARY": "",
+        "NEAREST MARINE REF.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTRY": "USA",
+      "STATE": "NC",
+      "CO.": "Craven Co.",
+      "LOCALITY": "Brices Creek crossing at\nTaberna Way, New Bern",
+      "WATER BODY": "Brices Cr.",
+      "SPECIFIC SITE": "small creek at downstream side of bridge"
+    },
+    "METHOD CAPTURE": "seine - 3 m",
+    "STREAM WIDTH": "",
+    "MAX DEPTH": "1.0-1.5 m",
+    "CURRENT": "slow",
+    "SALINITY": "",
+    "BOTTOM SUBSTRATE": "silt, detritus, some sand",
+    "VEGETATION": "none",
+    "WATER QUALITY": {
+      "CLARITY": "murky",
+      "COLOR": "",
+      "TEMPERATURE": "22 C",
+      "pH": "",
+      "CONDUCTIVITY": ""
+    },
+    "ECOLOGICAL DATA": {
+      "AQUATIC LIFE": "small cyprinids, centrarchids",
+      "ALLOTYPE HABITAT": "backwater slough",
+      "NOTES": ""
+    },
+    "ACC. #": "ACC. 2011-001",
+    "COLL'RS": "W.C. Starnes",
+    "ADD. NOTES/SPECIES LISTS ETC.": "back"
+  },
+  "page_2": {
+    "FORM TYPE": "Species List Card",
+    "species_list": [
+      {
+        "Number": "1",
+        "Species": "Lepomis macrochirus",
+        "Number of Specimens": "4"
+      },
+      {
+        "Number": "2",
+        "Species": "Lepomis auritus",
+        "Number of Specimens": "12"
+      },
+      {
+        "Number": "3",
+        "Species": "Notropis petersoni",
+        "Number of Specimens": "22"
+      },
+      {
+        "Number": "4",
+        "Species": "Campostoma anomalu",
+        "Number of Specimens": "3"
+      },
+      {
+        "Number": "5",
+        "Species": "Ameiurus nebulosus",
+        "Number of Specimens": "1"
+      }
+    ]
+  }
+}

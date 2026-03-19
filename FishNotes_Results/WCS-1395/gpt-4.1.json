@@ -1,0 +1,96 @@
+{
+  "TRANSCRIPTION NOTES": "Both pages are from W.C. Starnes fish collection forms (typed and handwritten). All fields and species list entries are legible. Some handwritten text includes abbreviations (e.g., \"juvs\" for juveniles) and cross-outs; these were ignored per instruction. No ambiguous characters; all field labels clearly match form type. Comments section contains some caret (^) indicating continuation of text, which has been merged as directed.",
+  "page_1": {
+    "header": {
+      "COLLECTION NAME": "KLAMATH (lower)",
+      "Coll#": "1395"
+    },
+    "locality_date": {
+      "Locality": "Klamath R. (Big Bend Reservoir) & lower Spencer Cr., Klamath Co., Ore.",
+      "Date": "21 June 1981",
+      "Collectors": "W & L Starnes"
+    },
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Gila bicolor",
+        "site": "(lake)",
+        "count": "9",
+        "notes": "(2 UT)"
+      },
+      {
+        "number": "02",
+        "name": "G. coerulea",
+        "site": "( \" )",
+        "count": "53",
+        "notes": "(10 \")"
+      },
+      {
+        "number": "03",
+        "name": "Pimephales promelas",
+        "site": "( \" )",
+        "count": "15",
+        "notes": "(tub. males)"
+      },
+      {
+        "number": "04",
+        "name": "Rhinichthys osculus",
+        "site": "(creek)",
+        "count": "6",
+        "notes": ""
+      },
+      {
+        "number": "05",
+        "name": "Catostomus rimiculus (3 juvs from creek, 10 fry -lake)",
+        "site": "",
+        "count": "13",
+        "notes": ""
+      },
+      {
+        "number": "06",
+        "name": "Cottus klamathensis",
+        "site": "",
+        "count": "26 juvs.",
+        "notes": ""
+      }
+    ],
+    "determination": {
+      "Det": "WCS",
+      "Date": "12/81"
+    }
+  },
+  "page_2": {
+    "header": {
+      "W.C. STARNES COLLECTIONS": "",
+      "Coll. Act.#": "1395"
+    },
+    "system_info": {
+      "Continent": "N. Am.",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "Klamath",
+      "Ocean-Region/Const.": ""
+    },
+    "locality_info": {
+      "ST": "Ore.",
+      "Co": "Klamath",
+      "Locality": "Klamath R. (Big Bend Res.) + lower Spencer Cr.",
+      "Date": "21/6/81",
+      "Time": "",
+      "Coll'rs": "W. & L.S."
+    },
+    "sample_info": {
+      "Method": "1/2 in seine",
+      "H2O Temp": "25°",
+      "Current": "mod.",
+      "Width": "12–15",
+      "Depth": "1–3'",
+      "Color": "clear–muddy"
+    },
+    "site_conditions": {
+      "Substrate": "mud (res.), rubble (creek)",
+      "Veget.": "thick submerg't",
+      "Environs": "rip bush, conif. forest; -- lakeside grass"
+    },
+    "comments": "chubs & pimephale from lake (also found outhse) ^ bigger suckers from creek"
+  }
+}

@@ -1,0 +1,72 @@
+```json
+{
+    "TRANSCRIPTION NOTES": "Page 1 is a structured 'NCSM Aquatic/Marine Field Data Sheet' form. The handwriting is generally legible. Uncertainties: The text in the 'STREAM WIDTH / MAX DEPTH' field is written above the line and the unit 'm' is ambiguous—it could be 'mt' for meters. The 'FISH SPECIES' and 'NUMBER' entries in the species list are clear, but the 'NOTES' for species #6 are written in a small, rushed hand; the reading 'YOY' (young-of-year) is likely but not absolutely certain. The text under 'ADD. NOTES / SPECIES LISTS ETC.' appears to be a continuation of the species list and is transcribed accordingly. Some printed labels on the form are partially cut off in the provided view (e.g., parts of 'FRESHWATER' and 'MARINE' section headers), but the context is clear.",
+    "page_1": {
+        "DATE": "7 JUN 2002",
+        "TIME": "1200",
+        "FIELD#": "WCS-12990",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "DRAINAGE/SYSTEM/SUBSYST.": "Roanoke Drainage"
+            },
+            "MARINE": {
+                "OCEAN-REGION/CONST.": ""
+            }
+        },
+        "LOCALE DATA / COLLECTING INFORMATION": {
+            "CONTINENT": "N. America",
+            "COUNTRY": "USA",
+            "ST": "NC",
+            "COUNTY": "Stokes",
+            "LOCALITY": "Dan River, below dam at Townes Reservoir (off NC 89) 2.5 mi. SSW Walnut Cove",
+            "LAT/LONG": "36.26639 / -80.19114"
+        },
+        "ECOLOGICAL DATA": {
+            "METHOD CAPTURE": "seine 20' (various) + angling",
+            "STREAM WIDTH / MAX DEPTH": "30 m / 0.5 m",
+            "CURRENT": "slow",
+            "SALINITY": "",
+            "SUBSTRATE": "muddy sand",
+            "VEGETATION": "sparse grasses",
+            "H2O TEMP": "21",
+            "OTHER": ""
+        },
+        "ACC.#": "",
+        "ADD. NOTES / SPECIES LISTS ETC.": {
+            "text": "SEE BACK FOR SPECIES LIST",
+            "species_list": [
+                {
+                    "FISH SPECIES": "Lepomis gulosus",
+                    "NUMBER": "8",
+                    "NOTES": ""
+                },
+                {
+                    "FISH SPECIES": "Lepomis auritus",
+                    "NUMBER": "6",
+                    "NOTES": ""
+                },
+                {
+                    "FISH SPECIES": "Lepomis cyanellus",
+                    "NUMBER": "2",
+                    "NOTES": ""
+                },
+                {
+                    "FISH SPECIES": "Micropterus salmoides",
+                    "NUMBER": "10",
+                    "NOTES": ""
+                },
+                {
+                    "FISH SPECIES": "Ameiurus natalis",
+                    "NUMBER": "2",
+                    "NOTES": ""
+                },
+                {
+                    "FISH SPECIES": "Etheostoma flabellare",
+                    "NUMBER": "8",
+                    "NOTES": "YOY?"
+                }
+            ]
+        }
+    }
+}
+```

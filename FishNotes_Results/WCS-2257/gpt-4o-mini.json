@@ -1,0 +1,62 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "legibility_issues": "Some handwriting was difficult to read, particularly in the methodology and notes sections."
+  },
+  "page_1": {
+    "DATE": "1 Apr 2001",
+    "TIME": "1645-1715",
+    "FIELD#": "WCS-2257",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Miss.",
+        "BASIN (entering sea)": "Miss.",
+        "RIVER SUBBASINS": "French Broad",
+        "COUNTRY": "USA",
+        "ST.PROV": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST.PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Madison",
+      "MAP SHEET": "",
+      "LOCALITY": "Spring Creek in Hot Springs 100 m above NC 209 (Bridge St.) crossing",
+      "LAT": "35.8925",
+      "LONG": "-82.8125",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NC-0599",
+      "COLLECTORS": "W.C. Starnes, M.E. Raley",
+      "METHOD CAPTURE": "seine",
+      "DEPTH CAPTURE": "1 ft",
+      "PRESERVATIVE": "",
+      "ECOLOGICAL DATA": {
+        "GENERAL HABITAT": "large upland creek",
+        "ELEV": "10 m",
+        "STREAM WIDTH": "",
+        "MAX DEPTH": "1.5",
+        "CURRENT": "fast",
+        "COLOR": "",
+        "TEMP": "",
+        "SALINITY": "",
+        "TIDE": "",
+        "BOTTOM TYPE": "large to small rocks",
+        "VEGETATION": "",
+        "SHORE TYPE": "",
+        "ACC.#": "7410",
+        "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+      }
+    }
+  },
+  "page_2": {
+    "text": "Rep. of ace spp. Voodandi extant rathers w/except.\n1 - rathorse Seen (sp.?)"
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "NCSM Aquatic/Marine Field Data Sheet. Handwriting legible but some text crossed out and excluded. No values for several sections. Locality field contains continuation. DATE partially crossed out but inferred.",
+    "page_2": "W.C. Starnes Collections card with handwritten species list. Some handwritten notes difficult to read but mostly legible. Some species names abbreviated or scientific.",
+    "form_types": {
+      "page_1": "NCSM Aquatic/Marine Field Data Sheet",
+      "page_2": "W.C. Starnes Collections Card with Species List"
+    }
+  },
+  "page_1": {
+    "DATE": "ca. 1974-1977",
+    "TIME": "",
+    "FIELD#": "WCS-6924",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      },
+      "PRINCIPAL DRAINAGE": "",
+      "BASIN (entering sea)": "",
+      "RIVER SUBBASINS": "",
+      "COUNTRY": "",
+      "ST./PROV.": ""
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "same data as 6923",
+      "LAT": "",
+      "LONG": "",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "",
+      "METHOD CAPTURE": "seine"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "SHORE TYPE": "",
+      "ACC.#": ""
+    },
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Drainage/System": "Pacific O.",
+    "W. C. Starnes": "WCS-6924",
+    "Coll. Act.#": "WCS-UM-28",
+    "Continent": "",
+    "Country": "",
+    "Co./St.": "Am. Som. Scott Field Maine Poath (sic)",
+    "Locality": "rubus estate",
+    "Date": "6/1974",
+    "Coll'rs": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Method": "seine",
+    "H2O Temp": "",
+    "Color": "",
+    "Vegte": "",
+    "Shore": "",
+    "Environs": "",
+    "Comments": "*Gift 6/26/78",
+    "Species": [
+      {
+        "No. spns.": "1",
+        "species": "Entomacrodus striatus"
+      },
+      {
+        "No. spns.": "1",
+        "species": "Acanthemurus inornatus"
+      },
+      {
+        "No. spns.": "2",
+        "species": "A. microfuscus"
+      },
+      {
+        "No. spns.": "1",
+        "species": "A. roris"
+      },
+      {
+        "No. spns.": "1",
+        "species": "Ctenochaetus binotatus"
+      },
+      {
+        "No. spns.": "1",
+        "species": "C. striatus"
+      },
+      {
+        "No. spns.": "1",
+        "species": "Antennarius nummifer"
+      },
+      {
+        "No. spns.": "XX",
+        "species": "Atherina wilsoni"
+      },
+      {
+        "No. spns.": "1",
+        "species": "Belone platyura"
+      },
+      {
+        "No. spns.": "2",
+        "species": "Ambassis mjoegris (unclear spelling; probably Ambassis mjoefseni or mjoegris)"
+      },
+      {
+        "No. spns.": "2",
+        "species": "Archamia fuitata (unclear spelling; possibly Archamia fuitata or fruitata)"
+      },
+      {
+        "No. spns.": "2",
+        "species": "Hemiplectomous versitus"
+      },
+      {
+        "No. spns.": "1",
+        "species": "Hemiplectomous inornatus"
+      },
+      {
+        "No. spns.": "1",
+        "species": "Labroides dimidiatus"
+      },
+      {
+        "No. spns.": "1",
+        "species": "Atlanticus saltlens (unclear, possibly Atlanticus saltensis or saltlens)"
+      },
+      {
+        "No. spns.": "1",
+        "species": "Asplontus temnatus"
+      }
+    ]
+  }
+}

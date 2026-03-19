@@ -1,0 +1,185 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is the NCSM Aquatic/Marine Field Data Sheet; some handwritten notes were difficult to associate precisely with fields (e.g. the scribbles near TIME and FIELD# were not clearly labeled, so were not included as field entries). The ecological data line had overlapping scribbles for ELEV., STREAM WIDTH, CURRENT, etc.; values were assigned as best as possible. Page 2 is free‐form species and PIT‐tag notes; some species names (e.g. second entry) and counts were ambiguous and transcribed literally. Tag IDs and weights on some PIT‐tag entries were faint in spots; sex symbols were transcribed where legible.",
+  "page_1": {
+    "DATE": "11 May 2005",
+    "TIME": "1130-1345",
+    "FIELD#": "WCS-2518",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Pee Dee",
+        "RIVER SUBBASINS": "Little",
+        "COUNTRY": "USA",
+        "ST./PROV.": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Montgomery",
+      "MAP SHEET": "",
+      "LOCALITY": "Little R. immediately below Smitherman Dam & just above Sander Rd, ca. 2.5 air mi ESE of Troy",
+      "LAT": "35.3538°",
+      "LONG": "-79.8538°",
+      "OTHER COORDS": "NC 1062",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, J.P. Ferranti, B.H. Tracey (R.E. Jenkins, W.H. Dixon)",
+      "METHOD CAPTURE": "boat shock",
+      "DEPTH CAPTURE": "1-2'",
+      "PRESERVATIVE": "formalin"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small piedmont river",
+      "ELEV.": "ave. 40-60",
+      "STREAM WIDTH": "45'",
+      "MAX DEPTH": "",
+      "CURRENT": "fast-slog mod.",
+      "COLOR": "turbid",
+      "TEMP": "17-8 C",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "gravel-silt, bedrock",
+      "VEGETATION": "",
+      "SHORE TYPE": "rip: trees etc."
+    },
+    "ACC.#": "11769",
+    "ADD. NOTES/SPECIES LISTS ETC.": "* rain note before"
+  },
+  "page_2": {
+    "species_observations": [
+      {
+        "species": "L. cosslei",
+        "notes": "4-5 obs."
+      },
+      {
+        "species": "L. collapsum",
+        "notes": "common n/p?"
+      },
+      {
+        "species": "Mox. sp. 'Carolina'",
+        "count": "9",
+        "notes": "1 retained, 8 sp"
+      },
+      {
+        "species": "Scar t. sp.",
+        "notes": "abundant, 1 juv. retained"
+      },
+      {
+        "species": "Catostomus",
+        "count": "1 retained",
+        "notes": "prob. several present?"
+      },
+      {
+        "species": "Erimyzon oblongus",
+        "count": "1 retained"
+      },
+      {
+        "species": "Gambusia holbrooki",
+        "count": "1 obs."
+      },
+      {
+        "species": "L. acutus",
+        "notes": "Several obs."
+      },
+      {
+        "species": "L. cyanellus",
+        "notes": "Several obs."
+      },
+      {
+        "species": "L. macrochirus",
+        "notes": "Several obs. ✓"
+      },
+      {
+        "species": "L. microlophus",
+        "notes": "Several obs. ✓"
+      },
+      {
+        "species": "M. salmoides",
+        "notes": "few"
+      }
+    ],
+    "pit_tag_notes": "PIT tags & rel'd & fin-clipped",
+    "pit_tag_data": [
+      {
+        "sample": "2518-1",
+        "treatment": "Preserved (not clipped)",
+        "tag_id": "",
+        "FL": "470",
+        "SL": "378",
+        "Weight": "1980 gr",
+        "sex": ""
+      },
+      {
+        "sample": "2518-2",
+        "tag_id": "45090BH43",
+        "FL": "519",
+        "SL": "415",
+        "Weight": "1510",
+        "sex": ""
+      },
+      {
+        "sample": "2518-3",
+        "tag_id": "454850269",
+        "FL": "547",
+        "SL": "427",
+        "Weight": "1560",
+        "sex": "♀"
+      },
+      {
+        "sample": "2518-4",
+        "tag_id": "454988277C",
+        "FL": "573",
+        "SL": "387",
+        "Weight": "1300",
+        "sex": "♂"
+      },
+      {
+        "sample": "2518-5",
+        "tag_id": "45482C12LF",
+        "FL": "515",
+        "SL": "417",
+        "Weight": "1210",
+        "sex": "♀"
+      },
+      {
+        "sample": "2518-6",
+        "tag_id": "4549345D4B",
+        "FL": "520",
+        "SL": "444",
+        "Weight": "1540",
+        "sex": "♂"
+      },
+      {
+        "sample": "2518-7",
+        "tag_id": "454972624D",
+        "FL": "524",
+        "SL": "421",
+        "Weight": "1920",
+        "sex": "♀"
+      },
+      {
+        "sample": "2518-8",
+        "tag_id": "454B54493A",
+        "FL": "528",
+        "SL": "419",
+        "Weight": "1720",
+        "sex": "♂"
+      },
+      {
+        "sample": "2518-9",
+        "tag_id": "454949301B",
+        "FL": "481",
+        "SL": "381",
+        "Weight": "1440",
+        "sex": "♂"
+      }
+    ]
+  }
+}

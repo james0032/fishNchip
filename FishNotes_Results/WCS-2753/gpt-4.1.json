@@ -1,0 +1,117 @@
+{
+  "TRANSCRIPTION NOTES": "Most handwritten fields were legible, but some entries were difficult to interpret due to handwriting style. Key concerns: Some species names (especially abbreviations) on Page 2 may be estimated from context as the handwriting is stylized and rushed. 'Shot-in' may also read 'Shut-in' or similar. Field 'at Locn' has a caret, included entirety as LOCALITY. Ecological data notes required line reading; attempted to preserve the intent. Several abbreviations (e.g., 'com', 'frew', 'cf', etc.)—transcribed as written. The form type on page 1 is 'NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET'. Page 2 is a free-form field notes and species tally page.",
+  "page_1": {
+    "FORM_TYPE": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "29 Aug 2009",
+    "TIME": "1230 / 1206",
+    "FIELD#": "WCS-2753",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Miss",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "Big Laurel / Fr. Broad",
+        "COUNTRY": "USA",
+        "ST./PROV.": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Madison",
+      "MAP SHEET": "(SR1303)",
+      "LOCALITY": "Shut-in Cr. at lower Shut-in Cr. Rd (2nd crossing)\nN off US 25/70 2.6 air mi NW Hot Springs",
+      "LAT": "35.9138",
+      "LONG": "82.8665",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NC 1062",
+      "COLLECTORS": "see 2751",
+      "METHOD CAPTURE": "bp Shockr",
+      "DEPTH CAPTURE": "0.5 m",
+      "PRESERVATIVE": "EtOH",
+      "594 SECS": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small semi montane creek",
+      "ELEV.": "",
+      "STREAM WIDTH": "2-4m",
+      "MAX DEPTH": "to 1m",
+      "CURRENT": "fast",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "bouldery, rubbly, sand, silt",
+      "VEGETATION": "",
+      "SHORE TYPE": "roadside + trip. vegt."
+    },
+    "ACC.#": "12347",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "species": "Cyp. galacta",
+        "count": "",
+        "notes": "com"
+      },
+      {
+        "species": "Campostoma",
+        "count": "",
+        "notes": "comm"
+      },
+      {
+        "species": "Noc. micro.",
+        "count": "11",
+        "notes": "(1 large ad?)"
+      },
+      {
+        "species": "Notro. leuciodus",
+        "count": "",
+        "notes": "few"
+      },
+      {
+        "species": "H. regius",
+        "count": "2-3",
+        "notes": ""
+      },
+      {
+        "species": "Mox. duquesnei?",
+        "count": "1",
+        "notes": "ret'd"
+      },
+      {
+        "species": "M. dolomieu",
+        "count": "",
+        "notes": "comm"
+      },
+      {
+        "species": "E. rof.",
+        "count": "",
+        "notes": "few"
+      },
+      {
+        "species": "E. cf flab",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "species": "E. blennioides",
+        "count": "",
+        "notes": "few"
+      },
+      {
+        "species": "Cottus carolinae",
+        "count": "",
+        "notes": "few (low abundance) concentrated on habitat, possibly near top of range in south."
+      }
+    ]
+  }
+}

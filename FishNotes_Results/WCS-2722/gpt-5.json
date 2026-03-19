@@ -1,0 +1,93 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "16 July 2009",
+    "TIME": "0830-0900",
+    "FIELD#": "WCS-2722",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Fajardo",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "Puerto Rico",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Fajardo (Municipio)",
+      "MAP SHEET": "0.25 air mi",
+      "LOCALITY": "Quebrada Juan Diego off PR 976 at Calle las Guabas; vicin.: [illegible]; 5.1 air mi SW Fajardo. 18 16'35.94\" - 65 42'59.79\". * road crossing ~0.2 mi between PR 976 & Calle las Guabas is not named on Google maps",
+      "LAT": "18.2763 N",
+      "LONG": "65.7167 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Same as 2720",
+      "METHOD CAPTURE": "bp shocker",
+      "DEPTH CAPTURE": "to 0.5 m",
+      "PRESERVATIVE": "ethanol"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "small upland stream",
+      "ELEV.": "",
+      "STREAM WIDTH": "2-4 m",
+      "MAX DEPTH": "0.5 m",
+      "CURRENT": "mod.",
+      "COLOR": "clear",
+      "TEMP.": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "cobble/pebble/gravel",
+      "VEGETATION": "",
+      "SHORE TYPE": "rip. trees"
+    },
+    "ACC.#": "17344",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "NCSU Stn 7A. * road crossing between PR 976 + Calle las Guabas (name not shown on Google maps)."
+  },
+  "page_2": {
+    "form_type": "Free-form species list/notes",
+    "species_list": [
+      {
+        "name": "Anguilla",
+        "count": "",
+        "notes": "common"
+      },
+      {
+        "name": "Agonostomus",
+        "count": "",
+        "notes": "(few red?)"
+      },
+      {
+        "name": "Awaous",
+        "count": "1",
+        "notes": "adult"
+      },
+      {
+        "name": "Eleotris",
+        "count": "1",
+        "notes": "adult"
+      },
+      {
+        "name": "Sicydium",
+        "count": "~47",
+        "notes": ""
+      }
+    ],
+    "DNA vials/tags": [
+      "Tag A71-81 — Sicydium spp.",
+      "B1-B36 — [illegible]",
+      "B37 — Eleotris",
+      "B38 — Awaous"
+    ],
+    "text": "1 large Sicydium photoed — 88/106 SL/TL. 1 small Sicydium — 54/65 B-?7."
+  },
+  "TRANSCRIPTION NOTES": "Overall legibility fair; many handwritten entries are cramped or overwritten. Page 1 is the NCSM Aquatic/Marine Field Data Sheet. DATE read as 16 July 2009. County 'Fajardo' has 'Municipio' written above. LOCALITY contains several overwritten lines; the portion after 'vicin.:' is unclear and left as '[illegible]'. The degrees-minutes-seconds coordinates written on the locality line were included verbatim; the LAT/LONG fields contain decimals '18.2763 N' and '65.7167 W'. 'Method capture' reads 'bp' with 'shocker' written below—interpreted as 'bp shocker'. 'Preservative' appears to read 'ethanol'; there may be an earlier, partially written word before it. ACC.# interpreted as 17344, but final digit could be ambiguous. 'Shore type' reads 'rip. trees'. Page 2 is free-form notes. Species names are legible; counts for Anguilla and Agonostomus were not provided. The Agonostomus note in parentheses is uncertain. 'Sicydium' count interpreted as '~47'. DNA vial/tag lines read as: 'Tag A71-81 — Sicydium spp.'; 'B1-B36 — [illegible/unclear]'; 'B37 — Eleotris'; 'B38 — Awaous'. Final measurement lines include two Sicydium with lengths '88/106 SL/TL' and '54/65', tag number for the latter uncertain (looks like 'B-?7'). Some marginal notes on page 1 about the road crossing and Google Maps name were added to Locality and Add. Notes fields."
+}

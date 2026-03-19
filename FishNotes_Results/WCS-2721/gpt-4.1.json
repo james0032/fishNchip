@@ -1,0 +1,105 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a 'NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET' with both printed and handwritten content. All handwriting was legible except minor ambiguities in collector's field (name unclear, possibly 'Sam'). Some handwritten numbers and coordinates are small and slightly unclear (LAT/LONG line). Page 2 is a free-form species tally and DNA vial/tag record, all handwriting was moderately legible but scientific names may have minor spelling uncertainties (Sicydium? Gobioninae?).",
+  "page_1": {
+    "AQUATIC/MARINE FIELD DATA SHEET": {
+      "DATE": "15 July 2009",
+      "TIME": "1545-1636",
+      "FIELD#": "WCS-2721",
+      "REGIONAL DATA": {
+        "FOR FRESHWATER ONLY": {
+          "CONTINENT": "",
+          "PRINCIPAL DRAINAGE": {
+            "BASIN (entering sea)": "Rio Espiritu Santo",
+            "RIVER SUBBASINS": ""
+          },
+          "COUNTRY": "Puerto Rico",
+          "ST/PROV.": ""
+        },
+        "FOR MARINE ONLY": {
+          "OCEAN": "",
+          "OCEAN SUBBASIN": "",
+          "COUNTRY (if coastal collection)": "",
+          "ST/PROV.": ""
+        }
+      },
+      "LOCALE DATA/COLLECTING INFORMATION": {
+        "COUNTIES": "Municipio & Rio Grande",
+        "MAP SHEET": "",
+        "LOCALITY": "Rio Espiritu Santo at BR Rt 186 - 1 air mi S El Verde, 3 air mi SSE Rio Grande (town)",
+        "LAT": "18.3497 N",
+        "LONG": "65.8276 W",
+        "OTHER COORDS": "",
+        "VESSEL": "",
+        "CRUISE": "",
+        "STA#": "",
+        "PERMIT": "",
+        "COLLECTORS": "Same as 2720",
+        "METHOD CAPTURE": "2 bp shocker",
+        "DEPTH CAPTURE": "to 1m",
+        "PRESERVATIVE": "some 95% ethanol"
+      },
+      "ECOLOGICAL DATA": {
+        "GENERAL HABITAT": "large high gradient creek",
+        "ELEV.": "20-60'",
+        "STREAM WIDTH": "2 m",
+        "MAX DEPTH": "2 m",
+        "CURRENT": "mod/slight",
+        "COLOR": "dingy",
+        "TEMP": "",
+        "SALINITY": "",
+        "TIDE": "",
+        "BOTTOM TYPE": "bedrock, boulder, pebble",
+        "VEGETATION": "",
+        "SHORE TYPE": "ripar. forest"
+      },
+      "ACC.#": "12364",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  },
+  "page_2": {
+    "species_tally": [
+      {
+        "name": "Anguilla",
+        "count": "few",
+        "notes": "4/ka"
+      },
+      {
+        "name": "Agonostomus",
+        "count": "1",
+        "notes": "net'd"
+      },
+      {
+        "name": "Gobioninae",
+        "count": "2",
+        "notes": "net'd"
+      },
+      {
+        "name": "Sicydium sp",
+        "count": "47",
+        "notes": "net'd"
+      }
+    ],
+    "DNA_vials_tags": [
+      {
+        "code": "A-48",
+        "notes": ""
+      },
+      {
+        "code": "A-48-52",
+        "notes": "Sicydium"
+      },
+      {
+        "code": "A-53",
+        "notes": "smaller blue Sicydium"
+      },
+      {
+        "code": "A-54-69",
+        "notes": "Sicydium"
+      },
+      {
+        "code": "A-70",
+        "notes": "Gobioninae"
+      }
+    ]
+  }
+}

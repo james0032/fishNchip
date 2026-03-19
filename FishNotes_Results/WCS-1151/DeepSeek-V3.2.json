@@ -1,0 +1,44 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 appears to be a standard aquatic field data sheet with handwritten entries. The text is generally legible. The 'DATE' field uses an ambiguous slash that could be read as either a '1' or a '7' (i.e., 22 MAY 79). The writer's '4' and '9' are similar, making the second digit in 'FIELD#' ambiguous (WCS-9444 or WCS-9441?). The text 'TROUT CREEK' is written clearly next to 'STREAM' and is transcribed accordingly. Some fields (e.g., LAT/LONG, CURRENT, TIDE) have clear entries. The phrase 'NOTES on back' is transcribed verbatim as it appears in the 'ADD. NOTES/SPECIES LISTS ETC.' section. The 'ACC.#' field appears to be blank.",
+  "page_1": {
+    "DATE": "22 MAY 79",
+    "TIME": "1400-1700",
+    "FIELD#": "WCS-9441",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "STATE": "NC",
+        "COUNTY": "BUNCOMBE",
+        "DRAINAGE": "French Broad Riv.",
+        "STREAM": "TROUT CREEK"
+      },
+      "MARINE": {
+        "STATE": "",
+        "COUNTY": "",
+        "DRAINAGE": "",
+        "STREAM": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "TROUT CREEK AT FRENCH BROAD RIVER\nABOUT .75 MI NW OF BENT CREEK P.O.",
+      "LAT/LONG": "35.4895 N, 82.6050 W",
+      "METHOD CAPTURE": "SEINE"
+    },
+    "ECOLOGICAL DATA": {
+      "STREAM WIDTH / MAX DEPTH": "15M  / 0.5M",
+      "CURRENT": "fast",
+      "TIDE": "",
+      "SALINITY": "fresh",
+      "TEMP": "19 deg. C",
+      "COLOR": "",
+      "CLARITY": "clear",
+      "pH": "",
+      "SUBSTRATE": "mud, gravel",
+      "BOTTOM": "mud, gravel",
+      "VEGETATION": "some aquatic",
+      "HABITAT": "pool",
+      "COLLECTING AGENCY": "NCSM"
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC.": "NOTES on back"
+  }
+}

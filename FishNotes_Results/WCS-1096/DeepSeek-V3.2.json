@@ -1,0 +1,64 @@
+```json
+{
+    "TRANSCRIPTION NOTES": {
+        "page_1": {
+            "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+            "issues": [
+                "The DATE field has a smudged year; reads '4 Aug 199-' with the last digit unclear, possibly '4'.",
+                "The word 'mud' written above 'WIDTH' on the line for 'STREAM WIDTH / MAX DEPTH' is associated with the substrate but not connected to a printed field.",
+                "'5-6 m/t' written above the 'STREAM WIDTH / MAX DEPTH' line; transcribed as part of that field.",
+                "The text near 'SALINITY' includes a word, possibly 'clear', written above the line; transcribed as part of the field.",
+                "Handwritten 'backpack' appears below the printed 'METHOD CAPTURE' line; transcribed as part of the field.",
+                "Text in 'ECOLOGICAL DATA' section is very light and partially overwritten; transcribed to the best ability."
+            ]
+        },
+        "page_2": {
+            "form_type": "Species list with notes",
+            "issues": [
+                "The page is primarily a typed species list. No significant legibility issues."
+            ]
+        }
+    },
+    "page_1": {
+        "DATE": "4 Aug 199-",
+        "TIME": "1100-1500",
+        "FIELD#": "WCS-4047",
+        "REGIONAL DATA": {
+            "OCEAN": "",
+            "OCEAN_REGION_CONST": "",
+            "CONTINENT": "N. America",
+            "COUNTRY": "USA",
+            "STATE": "NC",
+            "COUNTY": "Dare",
+            "DRAINAGE_SYSTEM": "Roanoke River Sys.",
+            "FRESHWATER_SUB": "Albemarle Sound"
+        },
+        "LOCALE DATA_COLLECTING INFORMATION": {
+            "LOCALITY": "Wine Mill Creek and trib., ca 0.8 km S of Albemarle Sound on SW shore.",
+            "LATITUDE_LONGITUDE": "36.04794N, 76.01430W",
+            "METHOD CAPTURE": "backpack electrofisher",
+            "STREAM WIDTH / MAX DEPTH": "5-6 m/t",
+            "CURRENT": "sluggish",
+            "SALINITY": "slight",
+            "BOTTOM": "mud, silt",
+            "VEGETATION": "Sparse submerged aquatics (Potamogeton, etc.). Dense brush and scattered hardwoods on banks.",
+            "AQUATIC_VEGETATION": "Potamogeton"
+        },
+        "ECOLOGICAL DATA": {
+            "AIR_TEMP": "30-33",
+            "WATER_TEMP": "27.0",
+            "pH": "",
+            "DO": "7.2",
+            "CONDUCTIVITY": "145",
+            "CLOUD_COVER": "clear",
+            "WIND_DIRECTION": "",
+            "WEATHER": ""
+        },
+        "ACC.": "#",
+        "ADD_NOTES_SPECIES_LISTS_ETC": "All fish released after identification and enumeration."
+    },
+    "page_2": {
+        "text": "WCS-4047  4 Aug 199-   Dare Co., NC   Wine Mill Creek\n\n1. Lepomis auritus - 3\n2. Lepomis macrochirus - 12\n3. Lepomis gulosus - 8\n4. Lepomis microlophus - 1\n5. Micropterus salmoides - 2 (juv.)\n6. Enneacanthus gloriosus - 15\n7. Etheostoma olmstedi - 22\n8. Fundulus heteroclitus - 5\n9. Gambusia holbrooki - 31\n10. Menidia beryllina - 4"
+    }
+}
+```

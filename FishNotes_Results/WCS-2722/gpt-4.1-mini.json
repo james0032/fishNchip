@@ -1,0 +1,111 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+      "notes": [
+        "Some handwritten text was difficult to read due to crossings out and overwriting; interpreted to best ability.",
+        "Handwritten locality crosses two preprinted lines and includes corrections and additions.",
+        "Depth Capture field had overlapping text and measurements; both 'to 0.5 m' and 'formel ethand' (possibly 'formaldehyde ethanol') noted.",
+        "Some ecological data fields contain abbreviations like 'mshl.' for marsh, 'rip.' for riparian, 'acc.#' number identified clearly as 12344.",
+        "Additional notes at bottom mostly about a road commuting and location details near calle las Gauchas."
+      ]
+    },
+    "page_2": {
+      "form_type": "Free-form species and tag data",
+      "notes": [
+        "Species names handwritten with counts, some abbreviated tags and unclear abbreviations (e.g. 'Azoradon', unclear if exact name).",
+        "Numbers and notes scattered, some text illegible or partially cross-out.",
+        "Tag list includes numbers, species names (e.g. 'Sicyadium'), and counts.",
+        "Last lines contain some measurements or counts related to large and small Sicyadium but somewhat indistinct."
+      ]
+    }
+  },
+  "page_1": {
+    "DATE": "16 July 2009",
+    "TIME": "0830-0900",
+    "FIELD#": "WCS-2722",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Fajardo",
+          "RIVER SUBBASINS": ""
+        },
+        "COUNTRY": "Puerto Rico",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Fajardo",
+      "MAP SHEET": "0.25 sq mi",
+      "LOCALITY": "Quebrada Juan Diego at RT 976, Calle Las Gauchas, 5.1 air mi SW Fajardo",
+      "LAT": "18.2763 N / 18.2763 N",
+      "LONG": "65.7168 W / 65.7168 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Same as 2720",
+      "METHOD CAPTURE": "2 bp shocker\nto 0.5 m\nformel ethand"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "small upland stream",
+      "ELEV.": "2-4 m",
+      "STREAM WIDTH": "0.5 m",
+      "MAX DEPTH": "",
+      "CURRENT": "mshl.",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "cobble / rubble + gravel",
+      "VEGETATION": "",
+      "SHORE TYPE": "rip. trees etc"
+    },
+    "ACC.#": "12344",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "NCSU Sta 7A\n* road commuting 0.2 mi between Rt 976 & Calle las Gauchas\nis not named on Google maps"
+  },
+  "page_2": {
+    "Species list or tally": [
+      {
+        "name": "Anquilla",
+        "count": "common",
+        "notes": "1/16"
+      },
+      {
+        "name": "Azoradon",
+        "count": "11",
+        "notes": "(from redds)"
+      },
+      {
+        "name": "Alwaron",
+        "count": "1",
+        "notes": "rabet"
+      },
+      {
+        "name": "Eleotris",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "Sicyadium",
+        "count": "47",
+        "notes": ""
+      }
+    ],
+    "DATA Vials/tags": {
+      "Tag A71-81": "Sicyadium spp.",
+      "B1-B36": "n 11",
+      "B37": "Eleotris",
+      "B38": "Alwaron"
+    },
+    "Additional notes": "1 large Sicyadium photoad - 88/106\n1 small Sicyadium photoad - SL/TL 54/65 B-27"
+  }
+}

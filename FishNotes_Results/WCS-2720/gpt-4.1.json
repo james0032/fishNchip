@@ -1,0 +1,88 @@
+{
+  "TRANSCRIPTION NOTES": "Some of the handwritten text, especially species names and collectors' names, is difficult to read due to cursive/abbreviations. 'Aguanostoma' may be an error for 'Agonostoma'; 'Sicydium' appears in several places but overlaps/corrections made reading difficult. Some fields were left blank on the form. Parenthetical or marginal notes (e.g. 'PR DNR to NCSU', 'torrential', 'possible tissue samples') were included where contextually relevant but may be partially ambiguous. This is a North Carolina State Museum Aquatic/Marine Field Data Sheet on page 1, page 2 is a species tally and field/lab notes.",
+  "page_1": {
+    "FORM_TYPE": "AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "15 July 2009",
+    "TIME": "1130-1200",
+    "FIELD#": "WCS-2720",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "Rio Grande",
+        "RIVER SUBBASINS": "de Loiza",
+        "COUNTRY": "Puerto Rico",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "7. Municipio Canovanas",
+      "MAP SHEET": "Canovanas off rd",
+      "LOCALITY": "Rio Canovanas off RT 185",
+      "LAT": "18.316 N",
+      "LONG": "65.8985 W",
+      "OTHER COORDS": "",
+      "Vessel": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "PR DNR to NCSU",
+      "COLLECTORS": "W.C. Starnes, G.M. Hogue, P.B. Cooney, S. N. Buttarmore",
+      "METHOD CAPTURE": "2 bp, shocker",
+      "DEPTH CAPTURE": "to 1m",
+      "PRESERVATIVE": "formal EtOH"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large high gradient creek",
+      "ELEV.": "20-30'",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "2 m",
+      "CURRENT": "torrential",
+      "COLOR": "8/10",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "bedrock, boulder, cobble, gravel, sand/silt",
+      "VEGETATION": "algae",
+      "SHORE TYPE": "riparian, trees"
+    },
+    "ACC.#": "12344",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "NCSU site #1E"
+  },
+  "page_2": {
+    "species_tally": [
+      {"name": "Anguilla", "count": "3-4"},
+      {"name": "Aguanostoma", "count": "20-30"},
+      {"name": "Awaous", "count": "1-2"},
+      {"name": "Gobioninus", "count": "3-4"},
+      {"name": "Sicydium spp.", "count": "Extremely abundant"},
+      {"name": "Atya / Macrobrachium", "count": ""},
+      {"name": "Xiphocaris", "count": "abundant"},
+      {"name": "Red-claw crayfish", "count": ""},
+      {"name": "Snails", "count": ""}
+    ],
+    "additional_notes": [
+      "Fruit",
+      "A-1 - A-37",
+      "Electric blue-green sheen to bi, parodontom (e.g., A-23 & A-24)",
+      "tissue samples"
+    ],
+    "dna_vials_tags": [
+      {"tag": "A-1-2", "species": "Aguanostoma"},
+      {"tag": "A-3-4", "species": "Gobioninus"},
+      {"tag": "A-5", "species": "Awaous"},
+      {"tag": "A-6-16", "species": "large Sicydium"},
+      {"tag": "17-26", "species": "small Sicydium"},
+      {"tag": "27-37", "species": "large Sicydium"},
+      {"tag": "35", "species": "small Sicydium"},
+      {"tag": "36-37", "species": "Anguilla"},
+      {"tag": "38-46", "species": "large Sicydium"},
+      {"tag": "47-", "species": "1 pinostomus & C. blue"}
+    ]
+  }
+}

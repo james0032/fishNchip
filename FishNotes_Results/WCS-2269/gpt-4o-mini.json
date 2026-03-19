@@ -1,0 +1,59 @@
+{
+  "TRANSCRIPTION NOTES": "Form identified as NCSM Aquatic/Marine Field Data Sheet. Some handwriting was difficult to read, particularly in the locality and habitat descriptions. Specified Latin names might have spelling variations.",
+  "page_1": {
+    "DATE": "13 Apr 2001",
+    "TIME": "1130-1215",
+    "FIELD#": "WCS-2269",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "N/S",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "Red",
+        "COUNTRY": "USA",
+        "ST/PROV": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Robertson",
+      "MAP SHEET": "",
+      "LOCALITY": "Cane Creek at Hachery Rd, 1.1 mi SW Greensville",
+      "LAT": "36.4208 N",
+      "LONG": "86.8214 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "L. Starnes, M. Raley",
+      "METHOD CAPTURE": "seine",
+      "DEPTH CAPTURE": "0.3 m",
+      "PRESERVATIVE": "formal"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland stream & tiny trib",
+      "ELEV": "774'",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "7410",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "text": "Carpenter - Cane Creek.\nPhoxinus sp. - Small trib. only\nRhinichthys sp. - \" \"\nSemotilus sp. - \" \"\nNoturus exilis - Cane C.\nFundulus sp. - \" \"\nE. squamiceps - Cane C. & trib."
+  }
+}

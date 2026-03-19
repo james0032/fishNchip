@@ -1,0 +1,44 @@
+{
+  "page_1": {
+    "header": "MISSISSIPPI R. (La.)/THOMPSONS CR.",
+    "Coll#": "699",
+    "Locality": "Alexander Cr. 3 mi S St. Francisville at abandoned La.-Ark. RR trestle, West Feliciana Par., La.",
+    "Date": "21 Oct 1975.",
+    "Collectors": "J.V. Conner, T. Obrien",
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Ethesstoma asprigene",
+        "count": "17",
+        "notes": ""
+      }
+    ],
+    "Det": "WCS 1/81"
+  },
+  "page_2": {
+    "W. C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "* 699",
+      "Continent": "N. Am.",
+      "Country": "USA.",
+      "Drainage/System/Subsyst.": "Miss. R /",
+      "Ocean-Region/Const.": "Thompson G.",
+      "ST": "La.",
+      "Co": "West Feliciana",
+      "Locality": "Alexander C. - 3 mi S St. Francisville at abandoned La.-Ark. R.R. trestle",
+      "Date": "* 21 Oct 1975",
+      "Time": "",
+      "Coll'rs": "J.V. Conner, T. O'brien",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Color": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Environs": "",
+      "Comments": "* Ag's - 1976 - Gift J.V. Conner (JVC # 734); 17 - Etheostoma asprigene"
+    }
+  },
+  "TRANSCRIPTION NOTES": "Form types: page_1 is a typed collection/species list card; page_2 is a W.C. Starnes Collections card. Several handwriting ambiguities: On page_1 the species was typed as 'Ethesstoma asprigene' (sic) and was transcribed exactly; page_2 lists 'Etheostoma asprigene'. Collector 'T. Obrien/O'brien' appears with and without an apostrophe; transcribed as written on each page. The 'Ocean-Region/Const.' entry on page_2 appears to read 'Thompson G.'; this may be 'Thompsons Cr.' but the handwriting was unclear. In the 'Date' field on page_2, '1975' is on the line with '* 21 Oct' written above; combined as '* 21 Oct 1975'. The 'Comments' line on page_2 begins with '* Ag's - 1976 - Gift ...'; the exact word 'Ag's' is uncertain. Minor legibility issues with some letters in 'Alexander C.' and the abbreviation for 'RR trestle'."
+}

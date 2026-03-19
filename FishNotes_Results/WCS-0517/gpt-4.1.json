@@ -1,0 +1,39 @@
+{
+  "TRANSCRIPTION NOTES": "Everything was legible. Handwritten notes were clear and readable. Page 1: Species list card. Page 2: W. C. Starnes Collections card.",
+  "page_1": {
+    "Location": "TENNESSEE/CLINCH",
+    "Coll#": "517",
+    "Locality": "Clinch R.-(Norris Reservoir) at Cove Cr. embayment, Campbell Co., Tn.",
+    "Date": "9 Dec 1975",
+    "Coll'rs": "TVA",
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Stizostedion vitreum",
+        "count": "1"
+      }
+    ]
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "517",
+      "Drainage/System": "Tenn. / Clinch",
+      "St": "Tn.",
+      "Co": "Campbell",
+      "Locality": "Clinch R. (Norris Res.) - Cove C. embayment",
+      "Date": "9 Dec 1975",
+      "Time": "",
+      "Coll'rs": "TVA",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Color": "",
+      "Shore": "",
+      "Comments": "Apr 8 12/75 - walleye-1 (species list attached)"
+    }
+  }
+}

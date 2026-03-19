@@ -1,0 +1,120 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "9 Nov 2011",
+    "TIME": "1730-1800",
+    "FIELD#": "WCS-2969",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Miss/Ohio",
+        "RIVER SUBBASINS": "Tenn/Lttle",
+        "COUNTRY": "USA",
+        "ST./PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Blount",
+      "MAP SHEET": "",
+      "LOCALITY": "Little R. shoal area 50-150 m below US 411/TN 35, ENE; 5.3 air mi., ESE of Maryville",
+      "LAT": "35.7865",
+      "LONG": "83.8832",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "TWRA 1189",
+      "COLLECTORS": "See 2967",
+      "METHOD CAPTURE": "bp shocker / 12' seine",
+      "DEPTH CAPTURE": "to 1 m+",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland river",
+      "ELEV.": "",
+      "STREAM WIDTH": "25-50 m",
+      "MAX DEPTH": "2 m",
+      "CURRENT": "very",
+      "COLOR": "muddy",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "small rubble, cobble; + large gravel/sand/silt",
+      "VEGETATION": "",
+      "SHORE TYPE": "Rip- wood + stone"
+    },
+    "ACC.#": "12642",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "up: < 1 ft. - collecting somewhat difficult"
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "name": "Lagetra appendix",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "Campostoma",
+        "count": "",
+        "notes": "common"
+      },
+      {
+        "name": "Hyb. on'cops",
+        "count": "",
+        "notes": "few"
+      },
+      {
+        "name": "Notropis leucida",
+        "count": "11",
+        "notes": ""
+      },
+      {
+        "name": "N. telescopus",
+        "count": "10",
+        "notes": ""
+      },
+      {
+        "name": "others?",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Hypentelium nigricans",
+        "count": "",
+        "notes": "few"
+      },
+      {
+        "name": "Not- alutherus",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "name": "Ctts carolinae",
+        "count": "",
+        "notes": "few"
+      },
+      {
+        "name": "Eth. jessiae",
+        "count": "",
+        "notes": "few"
+      },
+      {
+        "name": "Eth. ruf.",
+        "count": "",
+        "notes": "com"
+      },
+      {
+        "name": "Eth. Smotem",
+        "count": "",
+        "notes": "few"
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": "Page 1 is the 'NCSM Aquatic/Marine Field Data Sheet'; page 2 is a handwritten species list. Several items were difficult to read due to handwriting and overwriting. FIELD# on the line looked crossed out, but '2969' appears at the top; recorded as 'WCS-2969'. Locality contained abbreviations and overwriting; transcribed as 'Little R. shoal area 50-150 m below US 411/TN 35, ENE; 5.3 air mi., ESE of Maryville'. LAT/LONG digits partly unclear; read as 35.7865 and 83.8832. METHOD CAPTURE reads 'bp shocker' and '12' seine'. 'DEPTH CAPTURE' reads 'to 1 m+'. 'CURRENT' appears to read 'very' (likely very strong). 'SHORE TYPE' text is uncertain; looks like 'Rip- wood + stone'. ACC.# appears to be 12642, final digit uncertain. Bottom note interpreted as 'up: < 1 ft. - collecting somewhat difficult'. On page 2, species names were transcribed literally, including abbreviations and possible misspellings; several are uncertain (e.g., 'Lagetra appendix', 'Hyb. on'cops', 'Not- alutherus', 'Ctts carolinae', 'Eth. Smotem'). Counts/notes such as 'few', 'common', and numerals are as written."
+}

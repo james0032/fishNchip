@@ -1,0 +1,86 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1 is an NCSM Aquatic/Marine Field Data Sheet. Handwriting is mostly legible, except a few ambiguous words in RIVER SUBBASINS and BASIN. Collector signatures slightly hard to read—interpreted as W.C. & L.B. Starnes, A.E. Bryan.",
+    "Page 2 is a W.C. Starnes Collections card. Handwriting is fairly dense and small but mostly legible; some fields have ambiguous abbreviations (e.g., 'f' in 'fast' and 'sub/culc' in Substrate).",
+    "Page 3 appears to have no substantive content beyond a handwritten number at the top ('rt 628') and traces of bleed-through text from the opposite side; the page is otherwise blank."
+  ],
+  "page_1": {
+    "FORM_TYPE": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "20 Oct 1979",
+    "TIME": "",
+    "FIELD#": "WCS-1151",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Tenn.",
+        "BASIN (entering sea)": "T. R.",
+        "RIVER SUBBASINS": "N. Fk. / Clinch",
+        "COUNTRY": "USA",
+        "ST./PROV.": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALE NUMBER": "001-149",
+      "COUNTIES": "Scott",
+      "MAP SHEET": "",
+      "LOCALITY": "Copper Ck. by Rt 627, 3.0 rd. mi. E Rt 665 jct., 2.3 od. mi. NNW Gate City",
+      "LAT": "36.6693 N",
+      "LONG": "82.5482 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. & L.B. Starnes, A.E. Bryan",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "FORM_TYPE": "W.C. STARNES COLLECTIONS card",
+    "Coll#": "1151",
+    "Drainage/System": "Tenn. R. / Clinch",
+    "St.": "VA",
+    "Co.": "Scott",
+    "Locality": "Copper Ck. by Rt. 627, 3.0 rd. mi. above (E) jct. Rt. 665, 2.3 od. mi. NNW Gate City",
+    "Date": "20 Oct. 1979",
+    "Time": "1900-2100",
+    "Coll'rs": "W.C. Starnes, A. Bryan",
+    "Method": "12' seine",
+    "H2O Temp.": "",
+    "Current": "fast",
+    "Width": "30'",
+    "Depth": "1-3'",
+    "Color": "",
+    "Substrate": "gravel, sand, rubble",
+    "Veget.": "juster",
+    "Environs": "",
+    "Comments": "Nothonotus (Etheostoma) & 2-day kettle solution, 1 debris, stream rubble, out sand gravel w/ cattle around. (species list attached)"
+  },
+  "page_3": {
+    "text": "rt 628"
+  }
+}

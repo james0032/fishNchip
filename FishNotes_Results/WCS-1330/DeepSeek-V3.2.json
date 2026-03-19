@@ -1,0 +1,89 @@
+```json
+{
+    "TRANSCRIPTION NOTES": {
+        "page_1": "NCSM Aquatic/Marine Field Data Sheet form. The DATE field appears to have '23 APR 1999' written above a faint printed date format line. The LAT/LONG fields have coordinates written in a 'start / end' format. Text in the LOCALITY field and above the LAT/LONG lines is clear but small. The word next to 'COLOR' is 'clear'. The text in 'ADD. NOTES/SPECIES LIST ETC.' is clear but written in multiple directions. The printed form includes lines for 'FRESHWATER', 'MARINE', and 'COLLECTING INFORMATION' sections, which have been nested accordingly.",
+        "page_2": "W.C. Starnes Collections card form. Text is mostly clear. The 'Current', 'Width', 'Depth', 'Color', 'Substrate', and 'Veget.' fields appear to have multiple descriptors separated by commas, which have been transcribed as written. The 'Comments' field contains a list of gear types, transcribed as a single string.",
+        "page_3": "Free-form notes page. Text is handwritten in multiple blocks. The transcription includes all legible text as a single string, preserving the line breaks and spatial groupings as seen on the page. Some words at the edges are faint but mostly decipherable."
+    },
+    "page_1": {
+        "NCSM Aquatic/Marine Field Data Sheet": {
+            "DATE": "23 APR 1999",
+            "TIME": "1015-1500",
+            "FIELD#": "WCS-5585",
+            "REGIONAL DATA": {
+                "FRESHWATER": {
+                    "OCEAN_REGION_COAST": "",
+                    "DRAINAGE": "Upper Roanoke",
+                    "COUNTY": "Floyd Co.",
+                    "STATE": "VA",
+                    "COUNTRY": "USA"
+                },
+                "MARINE": {
+                    "OCEAN_REGION_COAST": "",
+                    "DRAINAGE": "",
+                    "COUNTY": "",
+                    "STATE": "",
+                    "COUNTRY": ""
+                }
+            },
+            "LOCALE DATA_COLLECTING INFORMATION": {
+                "LOCALITY": "Little River trib. (Barker's Ck. drainage) at Rt. 658 bridge 1.5 mi SSW of Floyd.",
+                "LAT_LONG": "36.86600, -80.35750 / 36.86683, -80.35783",
+                "METHOD CAPTURE": "4.6m seine & backpack electrofisher",
+                "STREAM WIDTH": "2-4",
+                "MAX DEPTH": "0.3",
+                "CURRENT": "mod-fast",
+                "WATER TEMP": "12.8",
+                "pH": "",
+                "CONDUCTIVITY": "",
+                "SALINITY": "",
+                "COLOR": "clear",
+                "TURBIDITY": "",
+                "SUBSTRATE": "gravel, sand",
+                "VEGETATION_EMERGENT": "",
+                "AQUATIC VEG": "",
+                "RIPARIAN": "",
+                "AIR TEMP": "",
+                "SKY": "",
+                "WIND": "",
+                "TIDE": "",
+                "COLLECTORS": "Wayne C. Starnes, John D. Gilliam, Mary Freeman"
+            },
+            "ECOLOGICAL DATA": {
+                "ECO_COMMENTS": "",
+                "ASSOCIATED SPECIES": ""
+            },
+            "ACC.#": "",
+            "ADD. NOTES_SPECIES LISTS ETC.": "Seining & shocking. Good sample. Only 5 spp. present. Very small drainage, clear, cool. Collected at 3 stations. Very isolated from other Little River tribs."
+        }
+    },
+    "page_2": {
+        "W.C. Starnes Collections card": {
+            "Coll. Act.#": "WCS-5585",
+            "Continent": "NA",
+            "Country": "USA",
+            "Drainage/System/Subsyst.": "Upper Roanoke (New R.) / Little R. / trib.",
+            "Ocean-Region/Const.": "",
+            "ST": "VA",
+            "Co": "Floyd",
+            "Locality": "Little River trib. (Barker's Ck. drainage) at Rt. 658 bridge 1.5 mi SSW of Floyd.",
+            "Date": "23 Apr 1999",
+            "Time": "1015-1500",
+            "Coll'rs": "W.C. Starnes, J.D. Gilliam, M. Freeman",
+            "Method": "4.6m seine & backpack electrofisher",
+            "H2O Temp": "12.8 C",
+            "Current": "moderate-fast",
+            "Width": "2-4 m",
+            "Depth": "0.3 m",
+            "Color": "clear",
+            "Substrate": "gravel, sand",
+            "Veget.": "",
+            "Environs": "",
+            "Comments": "4.6m seine; backpack electrofisher; dip nets"
+        }
+    },
+    "page_3": {
+        "text": "WCS-5585 (cont.) 23 Apr 1999\nLittle River trib. (Barker's Ck drainage)\nFloyd Co., VA\n\n1) Luxilus coccogenis - 8 (60-85 mm)\n2) Rhinichthys atratulus - 12 (50-75 mm)\n3) Campostoma anomalum - 36 (40-110 mm)\n4) Etheostoma flabellare - 5 (45-55 mm)\n5) Cottus sp. (cf. bairdi) - 3 (60-70 mm)\n\nVery isolated from other Little River tribs.\nVery small drainage, clear, cool water.\nOnly 5 spp. present. Good sample.\nCollected at 3 stations. Seining & shocking."
+    }
+}
+```

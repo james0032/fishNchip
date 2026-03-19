@@ -1,0 +1,120 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+      "uncertainties": [
+        "Continent: 'N. Am.' assumed abbreviation for North America.",
+        "PRINCIPAL DRAINAGE BASIN: 'Miss.' assumed abbreviation for Mississippi.",
+        "RIVER SUBBASINS: 'ohio/ Tenn' with additional 'L. Tenn Italiu' written below; uncertain of exact meaning.",
+        "COUNTRY: 'USA' is clear.",
+        "ST/PROV: 'TN' assumed Tennessee.",
+        "Counties: 'Monroe' handwritten.",
+        "Locality: 'Tellico R. at Millsaps Rd, 9.8 oi mi NNE Tellico Plains' with unclear spacing, 'oi' presumed to be 'mi' or 'mi' (possibly misspelled 'mi').",
+        "Latitude and Longitude: LAT '35 50.13 N', LONG '84 27.67 W' presumably degrees and decimal minutes.",
+        "COLLECTORS: 'W.C. Starnes, D.A. Ethier, U.Tn. Ich. Class' presumably 'Ichthyology Class'.",
+        "METHOD CAPTURE: 'Seine' with a scribble around is clear.",
+        "GENERAL HABITAT: 'Small upland river'.",
+        "ACC.#: '2176'.",
+        "ADD. NOTES/SPECIES LISTS ETC. on back: '* Pre-impoundment coll.' with pre-impoundment and coll. presumably collection abbreviated.",
+        "Additional handwritten notes: 'data update 1/1/16' with unclear meaning—to be included as is."
+      ]
+    },
+    "page_2": {
+      "form_type": "W.C. Starnes Collections card",
+      "uncertainties": [
+        "Coll#: '057.V' with unclear significance of '.V'.",
+        "Drainage/System: 'Tenn. / Little Tenn.'.",
+        "St. Co.: 'Monroe'.",
+        "Locality: 'Tellico R. 9.8 mi N.E. Tellico Plains'.",
+        "Date: 'July / Aug. 1972' with two months or uncertain dating.",
+        "Time: blank.",
+        "Coll'rs: 'WCS, Etier, U.T. Ich. Class'; 'Etier' assumed 'Ethier' from first page.",
+        "Method: 'seine'.",
+        "H2O Temp, Current, Width, Depth, Substrate, Veget, Color, Shore: all blank.",
+        "Comments: '9- E; 3 mal extracted from large coll.' with 'E' and 'mal' uncertain but probably 'E' = number of individuals, 'mal' = male."
+      ]
+    },
+    "page_3": "",
+    "page_4": "",
+    "page_5": "",
+    "page_6": "",
+    "page_7": "",
+    "page_8": "",
+    "page_9": "",
+    "page_10": ""
+  },
+  "page_1": {
+    "DATE": "1 Jul 1972",
+    "TIME": "",
+    "FIELD#": "WCS-0057",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Miss.",
+        "RIVER SUBBASINS": "ohio/ Tenn / L. Tenn Italiu",
+        "COUNTRY": "USA",
+        "ST/PROV": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Monroe",
+      "MAP SHEET": "",
+      "LOCALITY": "Tellico R. at Millsaps Rd, 9.8 oi mi NNE Tellico Plains",
+      "LAT": "35 50.13 N",
+      "LONG": "84 27.67 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, D.A. Ethier, U.Tn. Ich. Class",
+      "METHOD CAPTURE": "Seine",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland river",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "* Pre-impoundment coll.",
+    "HANDWRITTEN NOTES": "data update 1/1/16"
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "057.V",
+      "Drainage/System": "Tenn. / Little Tenn.",
+      "St. Co.": "Monroe",
+      "Locality": "Tellico R. 9.8 mi N.E. Tellico Plains",
+      "Date": "July / Aug. 1972",
+      "Time": "",
+      "Coll'rs": "WCS, Etier, U.T. Ich. Class",
+      "Method": "seine",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Color": "",
+      "Shore": "",
+      "Comments": "9- E; 3 mal extracted from large coll."
+    }
+  }
+}

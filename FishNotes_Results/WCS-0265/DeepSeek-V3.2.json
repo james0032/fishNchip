@@ -1,0 +1,48 @@
+```json
+{
+    "TRANSCRIPTION NOTES": "This PDF contains two distinct pages from a wildlife biologist's field data. Page 1 is an 'NCSM Aquatic/Marine Field Data Sheet' (Front) form, fully completed with handwritten entries. Page 2 appears to be a reverse/back side of the same form, but it is almost entirely blank; only a faint 'NCSM Aquatic/Marine Field Data Sheet' header is visible at the top and there are no other markings, notes, or species lists present. All handwriting on page 1 is legible and clearly associated with form fields. No ambiguous text or uncertainty in reading.",
+    "page_1": {
+        "DATE": "3 MAY 2007",
+        "TIME": "0830-1100",
+        "FIELD#": "WCS-5553",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "COUNTY": "Carteret",
+                "ST": "NC",
+                "DRAINAGE": "N/A",
+                "SYSTEM": "",
+                "SUBSYSTEM": ""
+            },
+            "MARINE": {
+                "REGION": "Core Sound",
+                "SUBSYSTEM": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "Shallow Bay at W end of Core Creek Bridge, east side of Hwy 101. Small isolated pool on north shore of bay, 15 m E of hwy.",
+            "LAT/LONG": "34.80700 / 34.80700",
+            "METHOD CAPTURE": "Seine, 10'"
+        },
+        "ECOLOGICAL DATA": {
+            "WATER": {
+                "TEMP (C)": "23.0",
+                "CURRENT": "Sluggish",
+                "COLOR/CLARITY": "Brown/clear",
+                "SALINITY": "Slight"
+            },
+            "STRM CHAR": {
+                "STREAM WIDTH (m)": "10",
+                "MAX DEPTH (m)": "0.25"
+            },
+            "SUBSTRATE": "Mud, shell, some gravel",
+            "VEGETATION": "Some aquatic macrophytes",
+            "ENVIRONS": "Open marsh"
+        },
+        "ACC.#": "",
+        "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    },
+    "page_2": {
+        "text": ""
+    }
+}
+```

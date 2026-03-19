@@ -1,0 +1,62 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Some handwritten text is smudged or ambiguous, especially in the LOCALE DATA/COLLECTING INFORMATION section. The name of the river sub-basin is handwritten but not clearly legible. The vessel and cruise fields are left blank.",
+    "page_2": "Some text is unclear, and the numbering is non-sequential in the species list. It includes species names and counts but also has associated notes that are not dot-separated."
+  },
+  "page_1": {
+    "DATE": "5 July 2009",
+    "TIME": "1130-1200",
+    "FIELD#": "WCS-2720",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "Río Grande",
+        "BASIN (entering sea)": "Loiza",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "Puerto Rico",
+        "ST.PROV": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST.PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Municipio Canóvanas",
+      "MAP SHEET": "Canóvanas",
+      "LOCALITY": "Río Grande, 5 Canóvanas, RT 185",
+      "LAT": "18.3760",
+      "LONG": "-65.8885 w",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "PR DNR to NCSU",
+      "COLLECTORS": "W.C. Starnes, G.M. Haynes, P.B. Cooney",
+      "METHOD CAPTURE": "2 b/p",
+      "DEPTH CAPTURE": "to 1 m",
+      "PRESERVATIVE": "",
+      "ECOLOGICAL DATA": {
+        "GENERAL HABITAT": "large high gradient creek (small/large stream, upland/lowland, swamp, beach, etc.)",
+        "ELEV": "20-30",
+        "STREAM WIDTH": "",
+        "MAX DEPTH": "2 m",
+        "CURRENT": "",
+        "COLOR": "",
+        "TEMP": "",
+        "SALINITY": "",
+        "TIDE": "",
+        "BOTTOM TYPE": "sand, gravel",
+        "VEGETATION": "algae",
+        "SHORE TYPE": "riparian, sandy"
+      },
+      "ACC.#": "12344",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  },
+  "page_2": {
+    "text": "Anguilla - 3-4\nAguantón - 20-30\nAwa - 1-2\nGobomoró - 3-4\nSicyogobius spp. Extremely Abundant\n\nTranscript notes include:\n Atyo - Macrobrachium\n\nElectric blue-green seen to be panadotrum (e.g. A-23 & A-24)\n\nDNA vials/tags\nA-1-2 - Aguastormus\nA-3-4 - Gobomorous\nA-5 - Awana\nA-6-16 - large Sicyogobius\n17-26 - small\n27-37 - large\n35 - small\n36-37 - Anguilla\n38-48 - large Sicyogobius\n47 - Pinosternon & Clathura"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "TRANSCRIPTION NOTES": "The forms were mostly legible, but there were a few unclear handwriting elements, and some crossed-out text was ignored. The first page includes a North Carolina State Museum of Natural Sciences Aquatic/Marine Field Data Sheet, while the second page is a W.C. Starnes Collections card.",
+  "page_1": {
+    "DATE": "16 Oct 1971",
+    "TIME": "",
+    "FIELD#": "WCS-0065",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "616-001",
+        "BASIN (entering sea)": "Miss. R.",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "USA.",
+        "ST/PROV": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Loudon",
+      "MAP SHEET": "",
+      "LOCALITY": "Open Lake (location of Miss. R.) at public access on w bank, N off TN 191.",
+      "LAT": "35.2861",
+      "LONG": "-87.6966",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "WC Dickinson",
+      "COLLECTORS": "W.C. Starnes, D.F. Starnes, M.A. Perry, J.C. Dickson, F.V. Dwyer, C.T. Sargent, R. Robinson, T.M. Murphy, R. St. George",
+      "METHOD CAPTURE": "Seine",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small/large stream, upland/lowland, swamp; beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Coll. Act.#": "115/8/0065",
+    "Drainage/System": "Miss. R.",
+    "ST": "TN",
+    "Co": "Loudon",
+    "Locality": "Open Lake at public access on w bank @ 12 m W of Ripley.",
+    "Date": "16. 08. 1971.",
+    "Time": "",
+    "Coll'rs": "W.C. Starnes, D.F. Starnes, M.A. Perry, H.C. Dickson",
+    "Method": "Seine",
+    "H2O Temp": "",
+    "Current": "Sluggish",
+    "Width": "",
+    "Depth": "1.5 ft.",
+    "Substrate": "Sand",
+    "Veget.": "",
+    "Color": "",
+    "Comments": "Lepomis humilis - 3 / other sp. not. (species list attached)",
+    "text": ""
+  }
+}

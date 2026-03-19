@@ -1,0 +1,42 @@
+{
+  "page_1": {
+    "form_type": "Species list card",
+    "header": "SANTEE/WATEREE/CATAWBA",
+    "Coll#": "1351",
+    "locality_line": "Catawba R. S Old Fort, McDowell Co., N.C. 21 May 1979. R. Bryant",
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Moxostoma rupiscartes",
+        "count": "5",
+        "notes": "Det WCS 4/81"
+      }
+    ]
+  },
+  "page_2": {
+    "form": "W. C. STARNES COLLECTIONS",
+    "Coll. Act.#": "1351",
+    "Continent": "N. Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Santee/",
+    "Ocean-Region/Const.": "Wateree/ Catawba",
+    "ST": "N.C.",
+    "Co": "McDowell",
+    "Locality": "Catawba R.- S Old Fort",
+    "Date": "21 May 1979",
+    "Time": "",
+    "Coll'rs": "R. Bryant",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "Agd 4/28/81 5 - Moxostoma rupiscartes",
+    "Footer": "Collection Lists Filed Separately by Drainage/System, Ocean-Region/Const., or Continent/Country/ST. (Territorials)."
+  },
+  "TRANSCRIPTION NOTES": "Page 1 is a typed species list card. The locality line is free-form text without printed labels; it was captured as a single string. Species appears as 'Moxostoma rupiscartes'; spacing on the original makes the 'c' and 'a' slightly hard to read. 'Det WCS 4/81' placed as a note for the species. Page 2 is a W. C. Starnes Collections card. Writing under 'Drainage/System/Subsyst.' and 'Ocean-Region/Const.' spans the hierarchical path 'Santee/ Wateree/ Catawba'; it straddles both fields, transcribed exactly as positioned. The date had '21 May' written with '1979' on the line; combined as '21 May 1979'. The comments line reads 'Agd 4/28/81 5 - Moxostoma rupiscartes' (likely 'Aged'); abbreviation preserved as written. 'Locality' includes 'Catawba R.- S Old Fort'; the 'S' before Old Fort is ambiguous but was transcribed literally."
+}

@@ -1,0 +1,116 @@
+{
+  "page_1": {
+    "OHIO/GREEN": "",
+    "Coll#": "851",
+    "Locality": "Allen Cr. at US 127 7 mi SW Liberty, Casey Co., Ky.",
+    "Date": "23 Oct 1977.",
+    "Coll'rs": "W. & L. Starnes.",
+    "Species List": [
+      {
+        "No": "01",
+        "Species": "Campostoma anomalum",
+        "Count": "2",
+        "Notes": "d/c"
+      },
+      {
+        "No": "02",
+        "Species": "Notropis ardens",
+        "Count": "3",
+        "Notes": "\""
+      },
+      {
+        "No": "03",
+        "Species": "N. cornutus",
+        "Count": "1",
+        "Notes": "\""
+      },
+      {
+        "No": "04",
+        "Species": "Fundulus catenatus",
+        "Count": "13",
+        "Notes": ""
+      },
+      {
+        "No": "05",
+        "Species": "Etheostoma barbouri",
+        "Count": "2",
+        "Notes": ""
+      },
+      {
+        "No": "06",
+        "Species": "E. bellum",
+        "Count": "4",
+        "Notes": ""
+      },
+      {
+        "No": "07",
+        "Species": "E. caeruleum",
+        "Count": "3",
+        "Notes": "d/c"
+      },
+      {
+        "No": "08",
+        "Species": "E. flabellare",
+        "Count": "10",
+        "Notes": ""
+      },
+      {
+        "No": "09",
+        "Species": "E. spectabile",
+        "Count": "1",
+        "Notes": "d/c"
+      }
+    ],
+    "Det WCS": "6/81"
+  },
+  "page_2": {
+    "System": "Ohio/Green Co. Casey Ky.",
+    "St#": "7 rd.",
+    "W.C. STARNES": "",
+    "Date": "10/22/77",
+    "Time": "16:15:00",
+    "Coll#": "40462-8",
+    "Locality": "Allen Creek at US 127 7 mi. SW of Liberty",
+    "Coll'rs": "W. & L.S.",
+    "Method": "seine",
+    "H2O Temp": "55°",
+    "Current": "mod. slg.",
+    "Width": "10-15",
+    "Depth": "5-3",
+    "Substrate": "chrt, slate",
+    "Veget.": "7",
+    "Shore": "bush. grass.",
+    "Species": "",
+    "Cat#": ""
+  },
+  "page_3": {
+    "W. C. STARNES COLLECTIONS": "",
+    "Coll. Act.#": "851",
+    "Continent": "N. AM",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "OHIO/GREEN",
+    "ST": "KY",
+    "Co": "CASEY",
+    "Locality": "ALLEN CR AT US 127 7rd mi SW of Liberty",
+    "Date": "10/22/77",
+    "Time": "16-1700",
+    "Coll'rs": "W & L S",
+    "Method": "seine mod/slug",
+    "H2O Temp": "55°",
+    "Current": "",
+    "Width": "10-15'",
+    "Depth": "5-3",
+    "Color": "",
+    "Substrate": "CHRT, SLATE",
+    "Veget.": "",
+    "Environs": "BRUSH , GRASS",
+    "Comments": ""
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: Species list card with locality and collector info. Quotation marks used for repeated counts in species list: transcription preserves this.",
+    "page_2": "Form type: W.C. Starnes summary card. Text is handwritten with moderate legibility. 'mod. slg.' interpreted as 'moderate sluggish' current though abbreviations retained as is. Time read as '16:15:00' though the '15' was a bit unclear.",
+    "page_3": "Form type: W.C. Starnes Collections card. Some handwritten words had minor smearing or non-standard abbreviations (e.g. '7rd mi' for '7 mile'), but all were transcribed as written. Text 'mod/slug' interpreted for method 'seine' with moderate sluggish abbreviation.",
+    "General": "No major illegibility or crossed-out text. Quotes and transcription of special characters like degrees and ticks faithfully retained."
+  }
+}

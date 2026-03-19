@@ -1,0 +1,92 @@
+{
+  "TRANSCRIPTION NOTES": "Fields were mostly clear, but there were some areas with minor legibility issues due to ink smudging. Identified three different form types: Species List, Field Data Sheet, and W.C. Starnes Collections card.",
+  "page_1": {
+    "Drainage/System": "Peedee/Rocky R.",
+    "Locality": "Goose Cr. - Rt. 1524 @ 4 mi E US 74, 0.7 mi S Mecklenburg Co. line, Union Co., N.C.",
+    "Date": "4 July 1979",
+    "Coll'rs": "W. & L. Starnes",
+    "text": "",
+    "species": [
+      {
+        "number": "01",
+        "name": "Clinostomus funduloides",
+        "count": "8"
+      },
+      {
+        "number": "02",
+        "name": "Nocomis leptocephalus",
+        "count": "4"
+      },
+      {
+        "number": "03",
+        "name": "Hybopsis hypsinotus",
+        "count": "42"
+      },
+      {
+        "number": "04",
+        "name": "Notropis alborus",
+        "count": "5"
+      },
+      {
+        "number": "05",
+        "name": "N. altipinnis",
+        "count": "18"
+      },
+      {
+        "number": "06",
+        "name": "N. analostanus",
+        "count": "6"
+      },
+      {
+        "number": "07",
+        "name": "N. chiliticus",
+        "count": "10"
+      },
+      {
+        "number": "08",
+        "name": "Lepomis auritus",
+        "count": "4"
+      }
+    ]
+  },
+  "page_2": {
+    "Drainage/System": "Peedee/Rocky R.",
+    "text": "",
+    "species": [
+      {
+        "number": "09",
+        "name": "Lepomis macrochir",
+        "count": "1"
+      },
+      {
+        "number": "10",
+        "name": "Etheostoma flabellare",
+        "count": "6"
+      },
+      {
+        "number": "11",
+        "name": "E. olmstedi",
+        "count": "23"
+      }
+    ]
+  },
+  "page_3": {
+    "Drainage/System": "Peedee/Rocky St. N.C. Co. Unions",
+    "Locality": "Goose Cr. - Rt. 1524 @ 4 mi E US 74, 0.7 mi S Mecklenburg Co. line",
+    "Date": "4 July 1979",
+    "Coll'rs": "W. & L. Starnes",
+    "Method": "Alive",
+    "H2O Temp": "",
+    "Current": "moderate",
+    "Width": "15'",
+    "Depth": "1-2'",
+    "Substrate": "sand, gravel, rubble",
+    "Veget.": "Clear",
+    "Color": "clean shore",
+    "Comments": "1-Native",
+    "text": "(species list attached)"
+  },
+  "page_4": {
+    "text": "Help: cat. 29 Nov 2000\nNerodia sipedon NCSM 61634"
+  }
+}

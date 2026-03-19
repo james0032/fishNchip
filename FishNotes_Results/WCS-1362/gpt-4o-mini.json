@@ -1,0 +1,41 @@
+{
+  "TRANSCRIPTION NOTES": "Both pages are W.C. Starnes Collections cards. The date is written as '23 Sept 1978' and '23 Sept' is referenced on both cards. 'H2O Temp' and other fields appear blank or are not specified. The species name appears consistently on both cards, but one card mentions 'Etheostoma rufilineatum' and another 'Etheostoma rufilineatum' with a count of '12.' Each card could arguably refer to the same sample, but as they are formatted as separate records, both are included. Legibility issues minimal; all entries are clear.",
+  "page_1": {
+    "Coll #": "1362",
+    "Region": "Tennessee / French Broad",
+    "Locale": {
+      "Locality": "Laurel Cr. & Big Laurel Cr. S of Belva, Madison Co, N.C.",
+      "Date": "23 Sept 1978",
+      "Coll'rs": "R. Bryant"
+    },
+    "Species List": [
+      {
+        "Count": "12",
+        "Species": "Etheostoma rufilineatum",
+        "Notes": ""
+      }
+    ],
+    "text": "Det RTB"
+  },
+  "page_2": {
+    "Coll. Act.#": "1362",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "ST": "N.C.",
+    "Co": "Madison",
+    "Locality": "Laurel G. - Big Laurel G. S",
+    "Date": "23 Sept 1978",
+    "Coll'rs": "R. Bryant, M. Ryker, J. Betts",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "12 - Etheostoma rufilineatum",
+    "text": "Agl - 5/10/81"
+  }
+}

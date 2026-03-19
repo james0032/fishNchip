@@ -1,0 +1,51 @@
+{
+    "TRANSCRIPTION NOTES": "Form appears to be a multi-use form for biological surveys. Most fields are blank or contain very minimal pencil markings. Legibility is good. The handwritten information is very limited and unclear. Page 1 form type: Generic biological survey field sheet with sections for date, location, environmental data, and methods. Page 2 form type: Free-form notes page with faint grid lines and a pre-printed title 'Page 2 of 2'.",
+    "page_1": {
+        "date": "18/ 7/2 ",
+        "time": "",
+        "field_number": "",
+        "regional_data": {
+            "continent": "",
+            "country": "",
+            "state": "",
+            "region": "",
+            "drainage_/system": "",
+            "ocean_region_constituent": "",
+            "locality": "",
+            "elevation": "",
+            "latitude": "",
+            "longitude": "",
+            "utm_grid": ""
+        },
+        "locale_data_collecting_information": {
+            "locality": "",
+            "collectors": "",
+            "method_of_capture": "",
+            "other_data": ""
+        },
+        "ecological_data": {
+            "air_temperature": "",
+            "water_temperature": "",
+            "water_color": "",
+            "substrate": "",
+            "current": "",
+            "depth": "",
+            "ph": "",
+            "salinity": "",
+            "dissolved_o2": "",
+            "turbidity": "",
+            "water_body": "",
+            "flow": "",
+            "width": "",
+            "weather": "",
+            "aquatic_vegetation": "",
+            "surrounding_vegetation": "",
+            "habitat_comments": ""
+        },
+        "accession_number": "",
+        "additional_notes_species_lists_etc": "C l. 1?   a /"
+    },
+    "page_2": {
+        "text": "Page 2 of 2"
+    }
+}

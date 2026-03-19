@@ -1,0 +1,86 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+      "uncertain_fields": [
+        "PRINCIPAL DRAINAGE: '0101-190' is unclear if number or code",
+        "BASIN (entering sea): 'Miss -' might be abbreviation",
+        "RIVER SUBBASINS: 'Ohio / Tenns / Red' uncertain if three subbasins or parts of a name",
+        "COUNTIES: 'Robertson' handwriting slightly unclear but plausible",
+        "LOCALITY": "Difficult to distinguish some words; transcribed as 'Carr Co at Hackney Rd, 1.1 mi SW Greensboro N and small mt. air'",
+        "COLLECTORS: 'UC NS Robyn' - unclear if initials or names",
+        "METHOD CAPTURE: '6' Seine' written with a small ' in front representing feet?",
+        "DEPTH CAPTURE: 'to 0.3 m.' - partially inferred units",
+        "PRESERVATIVE: 'formol ethonal' - spelling approximated from handwriting",
+        "GENERAL HABITAT: 'Small upland stream & tiny trib' transcribed as is, 'trib' likely short for tributary",
+        "ELEVATION: '774' unclear if unit"
+      ]
+    },
+    "page_2": {
+      "form_type": "Free-form notes",
+      "uncertain_fields": [
+        "Several species names partially abbreviated or unclear (e.g. 'Rhinichthys', 'Noturus exilis', 'E. squamosiger')",
+        "Locations abbreviated as 'Carr Co.', 'Carr C.'",
+        "Some dash marks and arrows which may indicate relation"
+      ],
+      "unassociated_text": "The second page contains handwritten notes that seem related to species found in 'Carr Co.' with indications of habitat or sample site restriction (e.g. small tributary)."
+    }
+  },
+  "page_1": {
+    "DATE": "13 Apr 2001",
+    "TIME": "1130-1215",
+    "FIELD#": "WCS-2269 = MER-2001-13",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "0101-190",
+        "BASIN (entering sea)": "Miss -",
+        "RIVER SUBBASINS": "Ohio / Tenns / Red",
+        "COUNTRY": "USA",
+        "ST./PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Robertson",
+      "LOCALITY": "Carr Co at Hackney Rd, 1.1 mi SW Greensboro N and small mt. air",
+      "GPS": {
+        "LAT": "36.4208 N",
+        "LONG": "86.8214 W",
+        "OTHER COORDS": ""
+      },
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Tukra 1189",
+      "COLLECTORS": "UC NS Robyn",
+      "METHOD CAPTURE": "6' Seine",
+      "DEPTH CAPTURE": "to 0.3 m.",
+      "PRESERVATIVE": "formol ethonal"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland stream & tiny trib",
+      "ELEV.": "774",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "7410",
+    "ADD. NOTES/SPECIES LISTS ETC. on back →": ""
+  },
+  "page_2": {
+    "text": "Composition - Carr Co.\n\nRhinichthys from small trib only\nSenost. Wes\nNoturus exilis Carr C. →\nFundulus Carr C.\n\nE. squamosiger from Carr C. & trib"
+  }
+}

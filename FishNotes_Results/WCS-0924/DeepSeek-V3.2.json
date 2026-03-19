@@ -1,0 +1,107 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1 is a pre-printed NCSM Aquatic/Marine Field Data Sheet. Most handwriting is legible, though some ink is faint.",
+    "Page 2 is the back of the form, titled 'ADD. NOTES/SPECIES LISTS ETC.' Contains a handwritten species list and notes. Handwriting is legible but small; some text may be partially obscured or abbreviated.",
+    "DATE and TIME fields on page 1 appear to have multiple overlapping entries. The final, uncrossed values have been transcribed."
+  ],
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "HEADING": "AQUATIC/MARINE FIELD DATA SHEET NORTH CAROLINA STATE MUSEUM OF NATURAL HISTORY RALEIGH, N.C. 27611-1708",
+    "DATE": "9 AUG 2018",
+    "TIME": "1515-1615",
+    "FIELD#": "WCS-20165",
+    "REGIONAL DATA": {
+      "freshwater": {
+        "DRAINAGE": "MISSISSIPPI",
+        "SYSTEM / SUBSYSTEM": "CUMBERLAND / "
+      },
+      "marine": {
+        "OCEAN": "",
+        "REGION": "",
+        "SUBREGION": ""
+      }
+    },
+    "LOCALE DATA / COLLECTING INFORMATION": {
+      "LOCALITY": "Cumberland R. trib., off Rt 61, just S of jct with Rt 90 / (trib. at about RM 25.5)",
+      "LAT/LONG": "36.85190°N 084.34757°W / 36.84702°N 084.34533°W",
+      "METHOD CAPTURE": "backpack electrofisher / seine (25 ft 1/8 in mesh) / seine (6 ft) - in trib",
+      "STREAM WIDTH": "3.5 m",
+      "MAX DEPTH": "0.2 m",
+      "CURRENT": "moderate",
+      "SALINITY": "",
+      "SUBSTRATE": "gravel cobble",
+      "VEGETATION": "none"
+    },
+    "ECOLOGICAL DATA": {
+      "WATER TEMP": "18.5 °C",
+      "AIR TEMP": "21.5 °C",
+      "D.O. / pH / COND": "",
+      "TURBIDITY": "clear"
+    },
+    "ACC.#": "2018-00000",
+    "COLLECTORS": "W. Starnes, D. Neely, B. Kuhajda",
+    "WEATHER": ""
+  },
+  "page_2": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet (reverse - notes and species list)",
+    "ADD. NOTES/SPECIES LISTS ETC.": {
+      "text": "Site at mouth of trib. Small pool formed by road crossing. Mainstream Cumb R very polluted-looking: brown, muddy, many diapers & trash. Trib clear, flowing over cobble. Several fish kills observed. Fish all captured in trib.",
+      "species_list": [
+        {
+          "number": "1",
+          "name": "Nocomis micropogon",
+          "count": "9",
+          "notes": "juvs"
+        },
+        {
+          "number": "2",
+          "name": "Campostoma anomalum",
+          "count": "3",
+          "notes": ""
+        },
+        {
+          "number": "3",
+          "name": "Cyprinella spiloptera",
+          "count": "4",
+          "notes": ""
+        },
+        {
+          "number": "4",
+          "name": "Luxilus chrysocephalus",
+          "count": "16",
+          "notes": "juvs"
+        },
+        {
+          "number": "5",
+          "name": "Lythrurus fasciolaris",
+          "count": "8",
+          "notes": "juvs"
+        },
+        {
+          "number": "6",
+          "name": "Notropis rubellus",
+          "count": "1",
+          "notes": "juv"
+        },
+        {
+          "number": "7",
+          "name": "Catostomus commersonii",
+          "count": "2",
+          "notes": ""
+        },
+        {
+          "number": "8",
+          "name": "Etheostoma caeruleum",
+          "count": "3",
+          "notes": "juv"
+        },
+        {
+          "number": "9",
+          "name": "Percina caprodes",
+          "count": "2",
+          "notes": ""
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "page_1": {
+    "form_type": "W.C. STARNES COLLECTIONS",
+    "Coll#.": "228",
+    "Drainage/System": "",
+    "St": "NC",
+    "Co": "Mecklenburg",
+    "Locality": "Lake Wylie",
+    "Date": "9/4/66",
+    "Time": "",
+    "Coll'rs": "Hendrick",
+    "Method": "",
+    "H2O Temp.": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "9/4-1973",
+    "text": "(species list attached)"
+  },
+  "TRANSCRIPTION NOTES": "Form type identified as a W.C. Starnes Collections card. Some handwriting is faint; several fields were left blank on the card and are represented by empty strings. Uncertain readings: Locality appears to read 'Lake Wylie' (the final letters are not perfectly clear). Collector name under 'Coll'rs' is hard to decipher; best reading is 'Hendrick' but could be a similar surname. County appears to be 'Mecklenburg' though the final letters are not crisp. Comments line shows '9/4-1973' faintly; included as written even though the Date field reads 9/4/66. No other information present on the page."
+}

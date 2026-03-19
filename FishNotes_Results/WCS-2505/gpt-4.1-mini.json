@@ -1,0 +1,179 @@
+{
+  "page_1": {
+    "DATE": "23 Oct 2004",
+    "TIME": "1645-1745",
+    "FIELD#": "WCS-2505",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Amer",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Cape Fear",
+          "RIVER SUBBASINS": "Deep"
+        },
+        "COUNTRY": "USA",
+        "ST./PROV.": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Randolph",
+      "MAP SHEET": "",
+      "LOCALITY": "Fork Cr. at Riverside Rd, 4.2 air mi Robbins",
+      "LAT": "35.5210",
+      "LONG": "79.6799",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NC-0597",
+      "COLLECTORS": "S.W. 2503",
+      "METHOD CAPTURE": "2' seine",
+      "DEPTH CAPTURE": "To 1 m",
+      "PRESERVATIVE": "formalin"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "mod. Piedmont creek",
+      "ELEV.": "",
+      "STREAM WIDTH": "24-26",
+      "MAX DEPTH": "4 ft",
+      "CURRENT": "mod.",
+      "COLOR": "slight peach",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "gr. bedrock, gravel, sandy silt",
+      "VEGETATION": "",
+      "SHORE TYPE": "wooded",
+      "ACC.#": "11547",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  },
+  "page_2": {
+    "text": "Jenkins took formal-preserve species to Roanoke College (to return later to RESM).\nNoc. leptoceps. - common\nN. hudsonius - common\nN. procne? - few some retail is ethanol\nN. scepticus - common\nN. albus - \"\"\nMox. yoy -> 8 to RESJ - coll. 5, mac. 1, pap. 7  1/27/15 writing mscn info for RES for catalog\nScart. sp. - 2\nE. elongus - 3\nA. soyannus - 1-2 [unclear] n/Nc\nL. aemtus - common\nE. olmstedi - common\nP. crossea - few\nget from Jenkins\n#s Nos. ?"
+  },
+  "page_3": {
+    "Survey": "NC",
+    "Drainage": "Cape Fear",
+    "Coll. No.": "1",
+    "Locality": "Fork Creek, Riverside Rd bridge (SSR 2873) to Deep R. RM 1.37-1.52, 6.55 air mi NNE ctr Robbins",
+    "County": "Randolph",
+    "Quadrangle": "Bennett",
+    "Elevation": "",
+    "Water": "clear",
+    "Flow": "N",
+    "Width": "25-40'",
+    "Vegetation": "much SA area; Gr & Gr + Sm (Co runs riffles)",
+    "Bottom": "lithe silt",
+    "Current": "70-80% pool",
+    "Shore": "wooded",
+    "Distance from shore": "",
+    "Temperature": {
+      "Air": "",
+      "Water": ""
+    },
+    "Time": "",
+    "Weather": "all cloud",
+    "Depth of Capture": "to ~ 3'",
+    "Depth of Water": "to ~ 4'",
+    "Method of Capture": "12' seine [WCS 2505]",
+    "Date": "23 Oct 2004",
+    "Collected by": "Jenkins, W.C., Starnes, B.H.T., Tracy",
+    "Orig. preserv.": "form (suckers); procne-like; etoh",
+    "Time": "1645 - 1745",
+    "General notes": "sampled ~250 m, s HJ abu, mostly below the bridge.\nI fell in, banged knees, as Redneck truck passed on bridge.\nRelatively easy seining compared to other places in area. mostly shallow stream. Clean \"flat\" (shallow) pools.\nStream is Deep R trib at DR RM 58.87: down Highfalls Dam, Below Ramsuer Dam.",
+    "Bridge is": "RM 1.51.\nnext bridge upstr. is RM 3.61",
+    "Suckers": [
+      {
+        "species": "Erimyzon oblongus",
+        "count": "2 yg",
+        "notes": "SL rel. 68.01/83.2 54.23/67.0"
+      },
+      {
+        "species": "Moxostoma collapsum",
+        "count": "5 yg",
+        "notes": "SL TL 69.90 66.68 73.40 76.11 74.85 89.1 84.0 92.3 95.8? 89.56"
+      },
+      {
+        "species": "M. macrolepidotum",
+        "count": "1 yg",
+        "notes": "72.94 90.7"
+      },
+      {
+        "species": "M. papillossum",
+        "count": "7 yg",
+        "notes": "67.13 62.39 55.1 57.95 54.27 54.38 48.94 84.0 78.2 69.1 71.3 67.1 68.5 61.2"
+      },
+      {
+        "species": "Scartomyzon braesius",
+        "count": "2 yg",
+        "notes": "53.17 58.54 66.0 72.9"
+      }
+    ],
+    "see p.2 for distinguishing characters": "",
+    "species listed lower left": "Nocomis leptocephalus\nLutrinia aletolus\nNotropis procne\nN. hudsonius\nAphredoderus sayanus\nFundulus rathbuni",
+    "species listed lower right": "Lepomis auritus\nL. macrochirus\nEtheostoma olmstedi\nPercina crassa",
+    "notes diagram": "reddish distribution intensity tails\nmost colored (all spp) least"
+  },
+  "page_4": {
+    "REJ 1971, p.2 of 2": {
+      "Species descriptions": {
+        "braes (Erimyzon) bottom substr. shapes life history": {
+          "general": "bottom substr. + d d s to deep-\nusually moderate currents,\nrnmoderate S &\n1st sib formed, pools",
+          "mod to small": "",
+          "largest (3.5-4 in long)": "",
+          "overlapping isolated stained dark histone spots": "",
+          "not scale": ""
+        },
+        "macrolepidotum": {
+          "characters": "elongate blunt (scoots) large",
+          "body form": "large",
+          "tail (lobate)": "3 RF rayed: S/T tail",
+          "body": "wall developed patch + tail",
+          "stain spots": "wall developed patches + tail",
+          "other": "typical moderate size, typical con. cond., well developed narrow dark concentric bands darkly",
+          "life history": "silt to mod concern"
+        },
+        "papillossum": {
+          "characters": "elongate + overlapping slender mod to small",
+          "body": "wall developed, did tail strip - dark multiple size 1",
+          "other": "mod long 30 mm, tail 20-30 mm",
+          "life history": "silt to mod concern",
+          "substrate": "silt,leave silt"
+        },
+        "collapseum": {
+          "life history": "bottom (abundant) saddle striped",
+          "body form": "elongate + deep",
+          "body size": "large",
+          "spots": "large spots s s ss in formalin",
+          "body stripes": "lat stripes",
+          "dark stripes": "DF in many",
+          "tail": "lat stripes",
+          "overall": "good form",
+          "colored spots": "over all 3/6 each other",
+          "tail": "hard black/darks saddle",
+          "substrate": "silt coarse",
+          "substrate note": "no collarsium",
+          "notes": "1 less dark tail"
+        },
+        "general notes": "As in collasium\nVery red about as red as C\nAll whitish = all distinct\n3 scapalinus but very silt\nno scapalinus"
+      }
+    }
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Page is a North Carolina State Museum of Natural Sciences aquatic/marine field data sheet filled primarily by hand; some words hard to read but mostly legible.",
+    "page_2": "Page contains handwritten notes with species abbreviations and common descriptors; some abbreviations and species codes unclear, e.g. 'Mox. yoy' and 'REJ'.",
+    "page_3": "Page is a detailed survey note with species counts and measurements; some abbreviations like 'yg' (young), 'SL', and 'TL' (standard and total length) are used. Handwritten notes scattered, some contextual words hard to discern.",
+    "page_4": "Page contains taxonomic and morphological notes on species; handwriting dense and technical. Some words hard to read, especially scientific and anatomical terms.",
+    "Form types identified": {
+      "page_1": "NCSM Aquatic/Marine Field Data Sheet",
+      "page_2": "Free-form handwritten notes/species observations",
+      "page_3": "Species list card with detailed survey notes",
+      "page_4": "Handwritten species morphological descriptions and annotations"
+    }
+  }
+}

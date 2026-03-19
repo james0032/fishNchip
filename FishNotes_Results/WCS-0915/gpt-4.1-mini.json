@@ -1,0 +1,260 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "NCSM Aquatic/Marine Field Data Sheet. Some handwritten text smudges and overwriting especially in Locality and Coordinates sections. 'Permit' is abbreviated as 'Sem' which may be unclear. 'Method capture' has text above and below the line, some uncertainty around capitalization and spacing. 'LAT' and 'LONG' have two values separated with slashes; 'S' appears to relate to latitude but unclear. General habitat and other ecological fields were left blank.",
+    "page_2": "W.C. Starnes Collections card. Some handwritten abbreviations and unclear words - 'Method' partially smudged, as is the 'Substrate' and 'Veget' fields. Shore type 'boulder rocks' is clear. Coordinates written in decimal lat/long. The card type is clear but some smudging and unclear strokes.",
+    "page_3": "Handwritten species list card for fish species. Some species names and counts uncertain due to handwriting, such as 'Gat?' before Plectorhinchus, 'sand gobies??' with question marks. Some species names with question marks indicating uncertainty by the writer.",
+    "page_4": "Typed species list, legible. No significant issues."
+  },
+  "page_1": {
+    "DATE": "15-17 Jun 1978",
+    "TIME": "",
+    "FIELD#": "WCS-0915 7/15/78",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I, north shore, Fagasa Bay (w shore)",
+      "LAT": "14.2580 S / 14.2580 S",
+      "LONG": "170.7220 W",
+      "OTHER COORDS": "",
+      "VESSEL": "51",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Sem 0897",
+      "COLLECTORS": "W.C. & L.B. Starnes",
+      "METHOD CAPTURE": "angling / hand nets / transplant / collecting visits over 3 days",
+      "DEPTH CAPTURE": "to 5 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Drainage/System": "Pacific O",
+    "W.C. STARNES": "0915",
+    "Coll#": "78",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "Tutuila I., N. shore, Fagasa Bay",
+    "Date": "6/15-7/18",
+    "Time": "12-1700",
+    "Coll'rs": "W.S. & L.S.",
+    "Method": "hand net, angle",
+    "H2O Temp": "85",
+    "Current": "tidal",
+    "Width": "",
+    "Depth": "1-6",
+    "Substrate": "coral, live rock - coral",
+    "Veget.": "",
+    "Shore": "boulders rocks",
+    "Comments": "much live coral",
+    "Coordinates": {
+      "LAT": "14.2872",
+      "LONG": "170.7247"
+    }
+  },
+  "page_3": {
+    "Species List": [
+      {
+        "Species": "Etomacrodus striatus",
+        "Count": "1",
+        "Note": ""
+      },
+      {
+        "Species": "Alticus saliens",
+        "Count": "2",
+        "Note": ""
+      },
+      {
+        "Species": "sand gobies",
+        "Count": "",
+        "Note": "??"
+      },
+      {
+        "Species": "Adioryx microstomus",
+        "Count": "",
+        "Note": "?"
+      },
+      {
+        "Species": "Flammeo sammara",
+        "Count": "",
+        "Note": "?"
+      },
+      {
+        "Species": "Dendrochirus brachypterus",
+        "Count": "",
+        "Note": ""
+      },
+      {
+        "Species": "Cephalopholis urodela",
+        "Count": "",
+        "Note": ""
+      },
+      {
+        "Species": "Epinephelus hexagonata",
+        "Count": "",
+        "Note": ""
+      },
+      {
+        "Species": "Apogon novemfasciatus",
+        "Count": "",
+        "Note": ""
+      },
+      {
+        "Species": "Gat?",
+        "Count": "",
+        "Note": ""
+      },
+      {
+        "Species": "Plectorhinchus",
+        "Count": "",
+        "Note": ""
+      },
+      {
+        "Species": "Chaetodon auriga",
+        "Count": "",
+        "Note": "black dorsal spot"
+      },
+      {
+        "Species": "Chaetodon citrinellus",
+        "Count": "",
+        "Note": ""
+      },
+      {
+        "Species": "Megaprotodon strigangulus",
+        "Count": "",
+        "Note": ""
+      },
+      {
+        "Species": "Glyphidodontops glaucu",
+        "Count": "",
+        "Note": ""
+      },
+      {
+        "Species": "G. leucopomus",
+        "Count": "",
+        "Note": ""
+      },
+      {
+        "Species": "Eupomacentrus albofasciatus",
+        "Count": "",
+        "Note": ""
+      },
+      {
+        "Species": "Cirrhites pinnulatus",
+        "Count": "",
+        "Note": ""
+      },
+      {
+        "Species": "Paracirrhites forsteri",
+        "Count": "",
+        "Note": ""
+      },
+      {
+        "Species": "Abudefduf sordidus",
+        "Count": "",
+        "Note": ""
+      },
+      {
+        "Species": "Thalassoma quinquevittata",
+        "Count": "",
+        "Note": ""
+      },
+      {
+        "Species": "Halichoeres marginatus",
+        "Count": "",
+        "Note": ""
+      },
+      {
+        "Species": "H. centiquadrus",
+        "Count": "",
+        "Note": "small b & w"
+      },
+      {
+        "Species": "Rhinecanthus aculeatus",
+        "Count": "",
+        "Note": ""
+      },
+      {
+        "Species": "Canthigaster solandri",
+        "Count": "3",
+        "Note": ""
+      },
+      {
+        "Species": "Oxymena canthus longirostris",
+        "Count": "",
+        "Note": ""
+      },
+      {
+        "Species": "Valenciennea striata",
+        "Count": "",
+        "Note": ""
+      },
+      {
+        "Species": "Plesiops coeruleolineatus or P. corallicola",
+        "Count": "",
+        "Note": ""
+      }
+    ]
+  },
+  "page_4": {
+    "Species List": [
+      {"Species": "Etomacrodus striatus", "Count": "1"},
+      {"Species": "Alticus saliens", "Count": "2"},
+      {"Species": "sand gobies", "Count": "??"},
+      {"Species": "Adioryx microstomus", "Count": ""},
+      {"Species": "Flammeo sammara", "Count": "?"},
+      {"Species": "Dendrochirus brachypterus", "Count": ""},
+      {"Species": "Cephalopholis urodela", "Count": ""},
+      {"Species": "Epinephelus hexagonata", "Count": ""},
+      {"Species": "Apogon novemfasciatus", "Count": ""},
+      {"Species": "Gat?", "Count": ""},
+      {"Species": "Plectorhinchus", "Count": ""},
+      {"Species": "Chaetodon auriga (black dorsal spot)", "Count": ""},
+      {"Species": "Chaetodon citrinellus", "Count": ""},
+      {"Species": "Megaprotodon strigangulus", "Count": ""},
+      {"Species": "Glyphidodontops glaucu", "Count": ""},
+      {"Species": "G. leucopomus", "Count": ""},
+      {"Species": "Eupomacentrus albofasciatus", "Count": ""},
+      {"Species": "Cirrhites pinnulatus", "Count": ""},
+      {"Species": "Paracirrhites forsteri", "Count": ""},
+      {"Species": "Abudefduf sordidus", "Count": ""},
+      {"Species": "Thalassoma quinquevittata", "Count": ""},
+      {"Species": "Halichoeres marginatus", "Count": ""},
+      {"Species": "H. centiquadrus (small b & w)", "Count": ""},
+      {"Species": "Rhinecanthus aculeatus", "Count": ""},
+      {"Species": "Canthigaster solandri (3)", "Count": "3"},
+      {"Species": "Oxymena canthus longirostris", "Count": ""},
+      {"Species": "Valenciennea striata", "Count": ""},
+      {"Species": "Plesiops coeruleolineatus or P. corallicola", "Count": ""}
+    ]
+  }
+}

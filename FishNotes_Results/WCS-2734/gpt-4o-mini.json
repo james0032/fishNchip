@@ -1,0 +1,63 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Handwriting is mostly legible, but some words are unclear. Some fields were left blank.",
+    "page_2": "Second page contains lists and some unclear handwriting. Referenced species may be difficult to read."
+  },
+  "page_1": {
+    "DATE": "21 Jul 2008",
+    "TIME": "1055-1110",
+    "FIELD#": "WCS-2734",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "Guamaigüe",
+        "BASIN (entering sea)": "Guamaigüe",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "Puerto Rico",
+        "ST.PROV": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST.PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "Muni.": "",
+      "COUNTIES": "San Germán",
+      "MAP SHEET": "",
+      "LOCALITY": "Río Hecabuco at P.R. Rt. 358, 2.8 ai",
+      "LAT": "18.1180",
+      "LONG": "67.0627",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Samoas 2720",
+      "METHOD CAPTURE": "seine",
+      "DEPTH CAPTURE": "0.2 m",
+      "PRESERVATIVE": "",
+      "ECOLOGICAL DATA": {
+        "GENERAL HABITAT": "small upland stream",
+        "ELEV": "2.3 m",
+        "STREAM WIDTH": "",
+        "MAX DEPTH": "0.5 m",
+        "CURRENT": "mod.",
+        "COLOR": "clean",
+        "TEMP": "",
+        "SALINITY": "",
+        "TIDE": "",
+        "BOTTOM TYPE": "small rock, gravel",
+        "VEGETATION": "",
+        "SHORE TYPE": ""
+      },
+      "ACC.#": "1234",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  },
+  "page_2": {
+    "text": "Species List\n\nXiphophorus = 1 Red\nAguostomus = common (3 red?)\nGoodeopsis = 1 ratio\nSicyopterus = 40+\n\nTag #5\nE.05 - Sicyopterus sp.\nE.44\n\nE-25 - Blue punctatum"
+  }
+}

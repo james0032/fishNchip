@@ -1,0 +1,77 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "15 May 1970",
+    "TIME": "",
+    "FIELD#": "WCS-0043",
+    "REGIONAL DATA": {
+      "FOR FRESHWARE ONLY": {
+        "CONTINENT": "N. Am",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Miss.",
+        "RIVER SUBBASINS": "Tenn / Little",
+        "COUNTRY": "USA",
+        "ST/PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Blount",
+      "MAP SHEET": "",
+      "LOCALITY": "Little R. - Walland by Old Walland Hy; 8.4 mi mi E Maryville",
+      "LAT": "35.7371 N",
+      "LONG": "83.825 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, D.A. Etnier, R.L. Bradford",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll#": "0043 v",
+    "Drainage/System": "Tenn/Little",
+    "St": "Tn",
+    "Co": "Blount",
+    "Locality": "Little R. - Walland",
+    "Date": "15 May 1970",
+    "Time": "",
+    "Coll'rs": "W.C. Starnes; R.L. Bradford; G. Kuehne",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "P. burtoni - 1",
+    "text": "(species list attached)"
+  },
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet; page 2 is a W.C. Starnes Collections card. Several handwritten items were difficult to read: (1) RIVER SUBBASINS looked like “Tenn / Little” but handwriting was faint; (2) LOCALITY contained shorthand that appears to read “Little R. - Walland by Old Walland Hy; 8.4 mi mi E Maryville”; exact wording of “Hy” and punctuation uncertain; (3) Coordinates interpreted as 35.7371 N and 83.825 W; final digit(s) of longitude were hard to confirm; (4) COLLECTORS on page 1 read as “W.C. Starnes, D.A. Etnier, R.L. Bradford”; there may be an additional small name to the right that was not legible; (5) Page 2 collectors appear to read “W.C. Starnes; R.L. Bradford; G. Kuehne,” but the spelling of Kuehne is uncertain. A circled number “6101-163” appears near the ST/PROV line on page 1 without a specific field; it was not assigned to a field. Stray marginal notes such as dates or editorial marks were ignored."
+}

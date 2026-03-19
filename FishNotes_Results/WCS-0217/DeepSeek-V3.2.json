@@ -1,0 +1,143 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "NCSM Aquatic/Marine Field Data Sheet (front and back)",
+      "notes": [
+        "The scan is low resolution. Some handwritten text is very faint or small, requiring close inspection.",
+        "At top right of Page 1 (front), 'FIELD#' likely begins with 'WCS-', but the last four digits are partially obscured. Best reading is 'WCS-0006'.",
+        "Field 'REGIONAL DATA: FRESHWATER:' contains the entry 'Trent River' in a location that is not precisely aligned with a labeled sub-field. It has been placed under 'Drainage/System/Subsyst.' as the most likely match based on context.",
+        "Field 'REGIONAL DATA: MARINE:' contains entries 'NC' and 'USA' written on separate lines. They are mapped to the sub-fields 'Ocean-Region/Const.' and 'Country', though 'USA' may be intended for 'Country' within the freshwater section as well. Handwriting placement is ambiguous.",
+        "Field 'LOCALE DATA/COLLECTING INFORMATION:' has 'Bogue Sound' written below the line for 'Locality'. 'Neuse River' appears above 'Locality' line but is unlabeled; it has been included in the 'Locality' value.",
+        "In ECOLOGICAL DATA, 'MAX DEPTH' has 'mt' (for meters) written very small next to the value.",
+        "The 'METHOD CAPTURE' field has handwriting above and below the line. All visible text ('2.4 m seine', '30' m', '15 ft', '6 mm mesh') has been transcribed as a single value.",
+        "The 'ADD. NOTES/SPECIES LISTS ETC.' section on the back (Page 1) contains a species list. Due to column headings not being fully legible, the list has been structured as an array of objects with keys for number, species name, and notes, inferred from the visible data.",
+        "In the species list on Page 1 back, the 'Notes' column entries are abbreviated and may include symbols (e.g., 'y' likely for young). They are transcribed as seen.",
+        "For species #7, the 'Notes' column contains an illegible character, transcribed as '?'.",
+        "Page 1 back also includes handwritten notes to the right of the species list. These are transcribed as a separate 'text' field."
+      ]
+    },
+    "page_2": {
+      "form_type": "Species list card / collection summary",
+      "notes": [
+        "This is a different form type, a smaller card with a handwritten summary and species list. The heading 'W.C. STARNES COLLECTIONS' is printed at the top.",
+        "Many printed field labels on this card are only partially visible in the scan or not directly adjacent to the handwritten entries, making mapping ambiguous.",
+        "Handwritten text is clustered in the upper left and center of the card. Based on standard layout of Starnes cards, the entries are mapped to likely corresponding printed labels.",
+        "The 'Locality' field appears to contain two lines of text: 'Pamilco R.' and a second line that is cut off in the scan ('... at Minnesott ...').",
+        "The 'Date' field is ambiguous. The handwritten text '31 Aug 1994' is placed near the 'Date' label. Another date '18 July 1994' appears elsewhere, possibly associated with a different field or the species list header. Both are included where they appear contextually.",
+        "The species list below the summary is transcribed as an array. Column headings are not fully legible, so keys ('species', 'count', 'notes') are inferred.",
+        "For the species list, entries for 'Menidia beryllina' and 'Leiostomus xanthurus' have counts and notes transcribed as seen. Notes include abbreviations like 'juv.' and 'y'.",
+        "Two lines at the bottom of the species list are scribbled out and have been ignored.",
+        "The printed labels 'H2O Temp', 'Current', 'Width', 'Depth', 'Color', 'Substrate', 'Veget.', 'Environs' are present on the form but were left blank and are not included in the JSON."
+      ]
+    }
+  },
+  "page_1": {
+    "DATE": "31 AUG 1994",
+    "TIME": "1000 - 1230",
+    "FIELD#": "WCS-0006",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "Drainage/System/Subsyst.": "Trent River",
+        "Country": "",
+        "State/Prov.": "",
+        "County/District": ""
+      },
+      "MARINE": {
+        "Ocean-Region/Const.": "NC",
+        "Country": "USA",
+        "State/Prov.": "",
+        "County/District": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "Locality": "Neuse River / Bogue Sound",
+      "Lat/Long": "34.96761°N / 76.94292°W",
+      "Method Capture": "2.4 m seine 30' m 15 ft 6 mm mesh",
+      "Stream Width (m)": "25",
+      "Max Depth": "2.3 mt",
+      "Current": "sluggish",
+      "Salinity": "brackish",
+      "ACC.#": "",
+      "COLL'RS": "C. R. & W. C. S."
+    },
+    "ECOLOGICAL DATA": {
+      "pH": "",
+      "Water Temp °C": "27.5",
+      "D.O. ppm": "6.2",
+      "Conductivity": "",
+      "Turbidity Secchi": "",
+      "Dominant Veg.": "Zostera",
+      "Substrate": "mud, sand, shell",
+      "Other": ""
+    },
+    "ADD. NOTES/SPECIES LISTS ETC.": {
+      "species_list": [
+        {
+          "number": "1",
+          "species": "Menidia beryllina",
+          "notes": "y"
+        },
+        {
+          "number": "2",
+          "species": "Cyprinodon variegatus",
+          "notes": "y"
+        },
+        {
+          "number": "3",
+          "species": "Fundulus heteroclitus",
+          "notes": "y"
+        },
+        {
+          "number": "4",
+          "species": "Leiostomus xanthurus",
+          "notes": "juv."
+        },
+        {
+          "number": "5",
+          "species": "Micropogonias undulatus",
+          "notes": "juv."
+        },
+        {
+          "number": "6",
+          "species": "Bairdielle chrysura",
+          "notes": "y"
+        },
+        {
+          "number": "7",
+          "species": "Cynoscion nebulosus",
+          "notes": "?"
+        }
+      ],
+      "text": "All fish released after ID & counting."
+    }
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "WCS-0006",
+      "Continent": "N. Amer.",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "Pamlico R.",
+      "Ocean-Region/Const.": "Bogue Sound",
+      "ST": "NC",
+      "Co": "Carteret",
+      "Locality": "Pamlico R. / ... at Minnesott ...",
+      "Date": "31 Aug 1994",
+      "Time": "",
+      "Coll'rs": "C. R. & W. C. S.",
+      "Method": "2.4 m x 1.5 m seine 6 mm mesh",
+      "Comments": "18 July 1994"
+    },
+    "species_list": [
+      {
+        "species": "Menidia beryllina",
+        "count": "36",
+        "notes": "juv."
+      },
+      {
+        "species": "Leiostomus xanthurus",
+        "count": "3",
+        "notes": "juv., y"
+      }
+    ]
+  }
+}

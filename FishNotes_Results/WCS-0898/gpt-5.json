@@ -1,0 +1,103 @@
+{
+  "page_1": {
+    "form_type": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES — AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "7 Jun 1978",
+    "TIME": "1900-2000",
+    "FIELD#": "WCS-0898",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Amer. Samoa",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "S. shore,",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I., Pago Pago Harbor at Utulei (behind Rainmaker Hotel)",
+      "SI LAT": "",
+      "LONG": "",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C.S.",
+      "METHOD CAPTURE": "angling",
+      "DEPTH CAPTURE": "to 5m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "(small/ large stream, upland/lowland, swamp; beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. STARNES Collections card",
+    "Drainage/System": "Pacific O.",
+    "Collector": "W.C. STARNES",
+    "Coll.#": "0898; WTP/sm.-2",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "S. shore, Pago Pago Bay at Utulei behind Rainmaker Hotel",
+    "Date": "6/7/78",
+    "Time": "19-2000",
+    "Coll'rs": "W.C.S.",
+    "Method": "angling",
+    "H2O Temp": "85°",
+    "Current": "tide",
+    "Width": "",
+    "Depth": "1-1.5'",
+    "Color": "",
+    "Substrate": "rocky",
+    "Veget.": "",
+    "Shore": "rock only",
+    "Comments": "- Jack in larg. open cont."
+  },
+  "page_3": {
+    "text": "Cheilodipterus macrodon\nCaranx sexfasciatus\nAdioyx/Adiorx diadema (black dorsal)\nA. tiere?\nFlammeo sammara"
+  },
+  "page_4": {
+    "header": "0898x",
+    "species_list": [
+      {
+        "species": "Cheilodipterus macrodon"
+      },
+      {
+        "species": "Caranx sexfasciatus"
+      },
+      {
+        "species": "Adiorx diadema"
+      },
+      {
+        "species": "A. tiere?"
+      },
+      {
+        "species": "Flammeo sammara"
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": "- Page 1 is the NCSM Aquatic/Marine Field Data Sheet. Many fields left blank on the original; only handwritten entries were transcribed. Latitude/Longitude values were present but too faint/unclear to read with confidence, so left blank. 'COLLECTORS' interpreted as 'W.C.S.' based on handwriting and confirmation from the card on page 2.\n- Page 2 is a W.C. Starnes collections summary card. The top-right contains both the collection number and what appears to be an internal code ('WTP/sm.-2'); recorded together in the Coll.# field. Some printed fields (e.g., Color) were present but had no entries.\n- Page 3 is a faint, free-form note page with species names; legibility was poor. Genus of 'Adiorx/Adioyx' and spelling of 'Flammeo sammara' are uncertain; transcribed as they appear. Note '(black dorsal)' after diadema retained.\n- Page 4 is a handwritten species list card headed '0898x'. Species names copied exactly as written; several names may use historical/variant spellings (e.g., 'Adiorx diadema', 'Flammeo sammara').\n- Date appears as 7 Jun 1978 on page 1; the card on page 2 shows 6/7/78 (U.S. format), consistent with 7 June 1978. Time recorded as 1900–2000 (19-2000 on the card)."
+}

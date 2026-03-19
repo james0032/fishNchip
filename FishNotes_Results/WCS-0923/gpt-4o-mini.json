@@ -1,0 +1,133 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type identified as NCSM Aquatic/Marine Field Data Sheet. Some characters were unclear or smudged.",
+    "page_2": "Form type identified as W.C. Starnes Collections card. Some scribbled text and legibility issues in handwriting.",
+    "page_3": "Form type is a species list card. Some text was crossed out.",
+    "page_4": "Form type is a species list card. Some text was unclear.",
+    "page_5": "Form type is a species list card. Some text is handwritten and difficult to read."
+  },
+  "page_1": {
+    "DATE": "Feb 1977",
+    "TIME": "",
+    "FIELD#": "WCS-0923",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I area, various localities",
+      "LAT": "14.2350 S",
+      "LONG": "170.6666 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "R.C. Wass et al.",
+      "METHOD CAPTURE": "V.",
+      "DEPTH CAPTURE": "V.",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small/large stream, upland/lowland, swamp; beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": "",
+      "ACC.#": "2176",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": "Misc. Fish. agid for rc Wass 7/20/78"
+    }
+  },
+  "page_2": {
+    "Coll.": "WCS-0923",
+    "Co.": "Am. Samoa",
+    "Locality": "Tutuila I area, various localities",
+    "Date": "",
+    "Time": "",
+    "Collectors": "W.C. Starnes",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "",
+    "Species": [
+      {
+        "No.": 1,
+        "Species": "Labroides sp. (ex.",
+        "No. coll'd.": 1,
+        "Cat. #": ""
+      },
+      {
+        "No.": 1,
+        "Species": "Macropharyngodon melaciris",
+        "No. coll'd.": 1,
+        "Cat. #": ""
+      },
+      {
+        "No.": 1,
+        "Species": "Labropsis sp. 'B'",
+        "No. coll'd.": 1,
+        "Cat. #": ""
+      },
+      {
+        "No.": 1,
+        "Species": "Zanclus Canescens",
+        "No. coll'd.": 1,
+        "Cat. #": ""
+      },
+      {
+        "No.": 1,
+        "Species": "Ostracion relagris",
+        "No. coll'd.": 1,
+        "Cat. #": ""
+      },
+      {
+        "No.": 1,
+        "Species": "Cephalopholis n sp.",
+        "No. coll'd.": 1,
+        "Cat. #": ""
+      }
+    ]
+  },
+  "page_3": {
+    "No.": "",
+    "Species": [],
+    "text": "Bag II\nPempheris mangola (1)\nParupeneus trifasciatus (2)\nRabula fuscomacula (1)\nPara porcus cephalo punctatus (1)\nGymnothorax monos tignus (1)\nChromis cauricus (2)\nCephalopholis (n.sp?) ash Randall\nChormis lond (1)\nC. ambonensis (1)\nC. ukelei (1)"
+  },
+  "page_4": {
+    "No.": "",
+    "Species": [],
+    "text": "System\nData\nCollection #\nLocality\nDepth\nWidth\nCurrent\nTemp\nSubstrate\nCollectors\nCollection Data\nBag II\nNo.\nSpecies"
+  },
+  "page_5": {
+    "No.": "",
+    "Species": [],
+    "text": "System\nData\nCollection #\nLocality\nDepth\nWidth\nCurrent\nTemp\nSubstrate\nCollectors\nCollection Data\nBag II\nNo.\nSpecies\n"
+  }
+}

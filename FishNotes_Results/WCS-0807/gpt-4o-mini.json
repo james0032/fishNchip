@@ -1,0 +1,54 @@
+{
+  "TRANSCRIPTION NOTES": "The document is a species list card by W.C. Starnes. Some handwriting was difficult to read perfectly due to smudging. The locality field and collector information had some missing details.",
+  "page_1": {
+    "Coll. Act.#": "CO/VG-1",
+    "Continent": "",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Clark Co. Washington St. V.",
+    "Ocean-Region/Const.": "",
+    "ST": "WA",
+    "Co": "",
+    "Locality": "Virginia R. Colville by U. S. 15",
+    "Date": "18 Jul 1977",
+    "Time": "2000",
+    "Coll'rs": "W.C. STARNES",
+    "Method": "",
+    "H2O Temp": "75",
+    "Current": "",
+    "Width": "2.5",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "",
+    "Species List": [
+      {
+        "No": 40,
+        "Species": "Lepidomeda mollispinis",
+        "Cat#": "(3-UT)"
+      },
+      {
+        "No": 67,
+        "Species": "Rhinichthys osculus",
+        "Cat#": "(5- m)"
+      },
+      {
+        "No": 11,
+        "Species": "Catostomus clarki",
+        "Cat#": "(2- m)"
+      },
+      {
+        "No": 19,
+        "Species": "C. latipinnis",
+        "Cat#": "(3- m)"
+      }
+    ],
+    "Herp": [
+      {
+        "Species": "Bufo m. microscapus"
+      }
+    ],
+    "text": ""
+  }
+}

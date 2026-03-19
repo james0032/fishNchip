@@ -1,0 +1,61 @@
+{
+  "TRANSCRIPTION NOTES": "Some handwriting is cramped and has cross-outs, especially in the LOCALE DATA/COLLECTING INFORMATION section on page 1 (locality, map sheet, and notes at bottom of the page), but I have transcribed all legible content as best as possible. Letters and numbers in collector names and locations are in cursive and nearly overwritten in some places; there is heavy crossing out in the Locality field. I have ignored scribbled-out text as instructed. Species name 'Dormitator' is clear. Form on page 1 is the 'NCSM Aquatic/Marine Field Data Sheet'; page 2 is a handwritten species vial/tag list.",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "25 July 2009",
+    "TIME": "",
+    "FIELD#": "WCS-2744",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "Rio Piedras *(or Rio Puerto Nuevo)*",
+        "BASIN (entering sea)": "Rio Piedras",
+        "RIVER SUBBASINS": "Rio Piedras",
+        "COUNTRY": "Puerto Rico",
+        "ST/PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Mun: San Juan",
+      "MAP SHEET": "***",
+      "LOCALITY": "This to Rio Piedras entry Puerto Nuevo near Calle Matadero and PR Rt 22, in W-central San Juan",
+      "LAT": "18.4719",
+      "LONG": "66.6975",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Augustin Engman, Martin Perales",
+      "METHOD CAPTURE": "bp shadower",
+      "DEPTH CAPTURE": "?",
+      "PRESERVATIVE": "Ethanol"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "lower reach of coastal river (some photo'd)",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "1.5 ppt",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "**There is question in the collectors' minds as to the precise name Dormitator (some photo'd) - 4 spms, possible Puerto Nuevo/1 watershed",
+    "freeform_notes": "tournamous portion is named 'Canal Puerto Nuevo' on the map."
+  },
+  "page_2": {
+    "Vial/tag #s": "H33-36 - Dormitator"
+  }
+}

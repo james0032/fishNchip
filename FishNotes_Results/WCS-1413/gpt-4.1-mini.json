@@ -1,0 +1,67 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: Species list card. Typed text, fully legible.",
+    "page_2": "Form type: W.C. Starnes Collections card. Handwritten text with some crossed-out words ignored as per instructions. Some abbreviations and shorthand used (N. Am., Wa., King, G. for G.), legible except 'seine' was corrected from 'seim' based on context.",
+    "page_3": "Form type: Free-form handwritten notes. Some uncertainty about 'Mylochieilaas' which may be misspelled or shorthand. Text interpreted as best as possible, with question marks provided in the original. 'Oronette' uncertain but included as written.",
+    "General": "No significant smearing or overwriting except as noted above. No fields left ambiguous; all provided text included."
+  },
+  "page_1": {
+    "PUGET SOUND/L. WASHINGTON": {
+      "Coll#": "1413",
+      "Location": "Lake Washington at Sandy Point & Swamp Creek, King Co., Wash.",
+      "Date": "3 July 1981",
+      "Collectors": "W & L Starnes",
+      "Species": [
+        {
+          "number": "01",
+          "name": "Oncorhynchus kisutch",
+          "count": "1"
+        },
+        {
+          "number": "02",
+          "name": "O. tshawytscha",
+          "count": "1"
+        },
+        {
+          "number": "03",
+          "name": "Gasterosteus aculeatus",
+          "count": "1"
+        },
+        {
+          "number": "04",
+          "name": "Cottus asper",
+          "count": "22"
+        }
+      ],
+      "Det": "WCS 8/81"
+    }
+  },
+  "page_2": {
+    "W. C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "1413",
+      "Continent": "N. Am.",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "Puget Sound L. Wash.",
+      "Ocean-Region/Const.": "",
+      "ST": "Wa.",
+      "Co": "King",
+      "Locality": "Lake Washington - Sandy Pt. & Swamp Cr.",
+      "Date": "3 July 1981",
+      "Time": "1800 / 2000",
+      "Coll'rs": "W. & L. S.",
+      "Method": "seine 25'",
+      "H2O Temp": "~65°",
+      "Current": "",
+      "Width": "",
+      "Depth": "1-4'",
+      "Color": "clear",
+      "Substrate": "grey rubble rip-rap",
+      "Veget.": "some algae",
+      "Environs": "grass, riprap, bush",
+      "Comments": "Seining very difficult due to rubble & clarity. Nite seining got no better results. (over)"
+    }
+  },
+  "page_3": {
+    "text": "Mylochieilaas - apparently in deeper water ??\nAlso seined trib. to Swamp Cr.:\nOronette\nSalmon smolts & Salmo sp. - N/R"
+  }
+}

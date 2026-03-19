@@ -1,0 +1,53 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Identified form type as W.C. Starnes Collections card.",
+    "Locality text 'Virgin R. below Cobblells by mts. 15' is partially illegible; transcription uncertain.",
+    "Handwritten 'Current' looks like 'strong'.",
+    "Vegetation field appears blank; nearby scribble was illegible.",
+    "Shore appears to read 'bank'.",
+    "Cat# entries include parentheses and quotation marks (e.g. '(5- )'); exact punctuation preserved but meaning unclear.",
+    "Time is '?000' with the leading digit unclear."
+  ],
+  "page_1": {
+    "form_type": "W.C. Starnes Collections card",
+    "System": "Clark Co./Washington St. Wash.",
+    "Date": "7/1/71",
+    "Time": "?000",
+    "Coll#": "CO/WC-1",
+    "Locality": "Virgin R. below Cobblells by mts. 15",
+    "Coll'rs": "W.C.S.",
+    "Method": "seine",
+    "H2O Temp": "75",
+    "Current": "strong",
+    "Width": "25.50",
+    "Depth": "1.2",
+    "Substrate": "cobble sand clay",
+    "Veget.": "",
+    "Shore": "bank",
+    "Species": [
+      {
+        "No.": "40",
+        "Species": "Lepidomeda mollispinis",
+        "Cat#": "(3-UT)"
+      },
+      {
+        "No.": "67",
+        "Species": "Rhinichthys osculus",
+        "Cat#": "(5- \")"
+      },
+      {
+        "No.": "11",
+        "Species": "Catostomus clarki",
+        "Cat#": "(2- \")"
+      },
+      {
+        "No.": "19",
+        "Species": "C. latipinnis",
+        "Cat#": "(3- \")"
+      }
+    ],
+    "Herp": [
+      "Bufo m. microscaphus"
+    ]
+  }
+}

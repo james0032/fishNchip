@@ -1,0 +1,104 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a filled North Carolina State Museum of Natural Sciences Aquatic/Marine Field Data Sheet. The handwriting in some fields is difficult to interpret, especially in the LOCALITY, COLLECTORS, and other free-form fields, as well as some personal or location names. There are some overwritten or ambiguous labels and numbers. The second page consists of a species list and vial/tag numbers; the handwritten species names and some abbreviations (such as 'P. coco', 'Sicydium', etc.) could have alternate spellings but are given as closely transcribed as possible. There is minor ambiguity in a few scientific names and numbers, but all fields are represented with the best possible fidelity to the handwritten text.",
+  "page_1": {
+    "FORM_TYPE": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "17 July 2009",
+    "TIME": "1530-1550",
+    "FIELD#": "WCS-2727",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Tallaboa",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "Puerto Rico",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Municipio Peñuelas",
+      "MAP SHEET": "0.2 am min near end of Calle C",
+      "LOCALITY": "Rio Tallaboa PR 132 Output to Fallabon Alta, 6.7 mi NW Ponce",
+      "LAT": "18.0536 N",
+      "LONG": "66.7055 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Sarm a 2720",
+      "METHOD CAPTURE": "2 bp, shocker",
+      "DEPTH CAPTURE": "to 1m",
+      "PRESERVATIVE": "ETOH"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland creek",
+      "ELEV.": "10-15",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "1m",
+      "CURRENT": "fast",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "Large cobble, boulder",
+      "VEGETATION": "",
+      "SHORE TYPE": "grossly incised channel",
+      "COLOR": "Clear"
+    },
+    "ACC.#": "12347",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "NCSM - 294"
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "name": "Anguilla",
+        "count": "3-4",
+        "notes": "N/R"
+      },
+      {
+        "name": "Hypostomus",
+        "count": "",
+        "notes": "comm"
+      },
+      {
+        "name": "Awaous",
+        "count": "",
+        "notes": "\"\" (common)"
+      },
+      {
+        "name": "Gobiomorus",
+        "count": "",
+        "notes": "\"\" (common)"
+      },
+      {
+        "name": "Sicydium",
+        "count": "",
+        "notes": "\"\""
+      },
+      {
+        "name": "Pim. coco",
+        "count": "",
+        "notes": "few"
+      }
+    ],
+    "Vial/tag #s": [
+      {
+        "id": "C72-74",
+        "species": "P. coco"
+      },
+      {
+        "id": "C75-80",
+        "species": "Sicydium sp"
+      },
+      {
+        "id": "D-01-13",
+        "species": "Sicydium sp"
+      }
+    ]
+  }
+}

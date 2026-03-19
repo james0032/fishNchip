@@ -1,0 +1,80 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a W.C. Starnes Collections card. Some handwriting is faint or ambiguous: the Substrate field was read as “cobble-gravel” but could be slightly different; Veget. field ‘potat.’ is unclear. The Comments species names (Madtom, H. insignis) are assumed but uncertain. Page 2 is free-form cursive notes with many illegible words (e.g. pre-spawning aggregation, N. photogramie, E. jessica, pro-larvae); text is transcribed as best as possible but large uncertainties remain. Page 3 is an NCSM Aquatic/Marine Field Data Sheet; the River Subbasins entry (“this branch of Little”) and the ADD. NOTES on back are very difficult to read and likely contain multiple misreadings.",
+  "page_1": {
+    "Coll#": "1191",
+    "Drainage/System": "Tenn./Little",
+    "St.": "TN",
+    "Co.": "Blount",
+    "Locality": "Little R. – US 411, 5.6 mi E. Maryville",
+    "Date": "11 Apr. 1980",
+    "Time": "2100-2230",
+    "Coll'rs": "W.C.S., L.B. Starnes, J.L. Harris, A.E. Bogan",
+    "Method": "12' seine",
+    "H2O Temp": "59°",
+    "Current": "fast",
+    "Width": "16'",
+    "Depth": "1-2'",
+    "Substrate": "cobble-gravel",
+    "Veget.": "potat.",
+    "Color": "dingy",
+    "Shore": "pasture-bank",
+    "Comments": "- Madtom seemingly more abundant after #2136 / - H. insignis ? in very shallow (3\") riffle (species list attached)"
+  },
+  "page_2": {
+    "text": "is apparent pre-spawning aggregation vegetation\n1 ♀♀ tibia in deeper riffle medial midstream\n- N. photogramie in 1 riffle area\n• Nuptial E. jessica still in gravel-sand run below riffle\n* appended pro-larvae picked up in amber sample midstream riffle"
+  },
+  "page_3": {
+    "DATE": "11 Apr 1980",
+    "TIME": "2100-2230",
+    "FIELD#": "WCS-1191",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "Continent": "N. Am.",
+        "Principal Drainage": {
+          "Basin (entering sea)": "Miss.",
+          "River Subbasins": "this branch of Little"
+        },
+        "Country": "USA",
+        "ST/PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "Ocean": "",
+        "Ocean Subbasin": "",
+        "Country (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "Counties": "Blount",
+      "Map Sheet": "",
+      "Locality": "Little R. at US411 5 air mi ctr Maryville",
+      "Lat": "35.785° N",
+      "Long": "83.882° W",
+      "Other Coords": "",
+      "Vessel": "",
+      "Cruise": "",
+      "Sta#": "",
+      "Permit": "",
+      "Collectors": "W C Starnes, L B Starnes, J L Harris, A E Bogan, C E Bogan",
+      "Method Capture": "12' seine",
+      "Depth Capture": "to 2'",
+      "Preservative": ""
+    },
+    "ECOLOGICAL DATA": {
+      "General Habitat": "Small upland river",
+      "Elev.": "",
+      "Stream Width": "",
+      "Max Depth": "",
+      "Current": "",
+      "Color": "",
+      "Temp": "",
+      "Salinity": "",
+      "Tide": "",
+      "Bottom Type": "",
+      "Vegetation": "",
+      "Shore Type": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "marcing sampling for N. diethua for H2O col. study"
+  }
+}

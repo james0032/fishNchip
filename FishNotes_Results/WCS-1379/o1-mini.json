@@ -1,0 +1,56 @@
+{
+  "TRANSCRIPTION NOTES": "- Page 1 is a species list card (typed), Page 2 is a W. C. Starnes Collections card (handwritten).  \n- On page 2, \"Environs\" handwriting is ambiguous; transcribed as \"field, shelf, grass riparian veget.\"  \n- \"Ocean-Region/Const.\" on page 2 appears to read \"Pit/7\".  \n- Method on page 2 reads \"12' seine\" (transcribed as \"12\' seine\").  \n- H2O Temp on page 2 is handwritten \"62°\".  ",
+  "page_1": {
+    "Form Type": "Species list card",
+    "Drainage/System": "SACREMENTO/PIT",
+    "Coll#": "1379",
+    "Locality": "Hat Creek 1/4 mi above Cal 299 @ 10 mi W Fall River Mills, Shasta Co., Cal.",
+    "Date": "17 June 1981",
+    "Collectors": "W & L Starnes",
+    "Species List": [
+      {
+        "No": "01",
+        "Species": "Lampetra lethophaga ?",
+        "Count": "0.5",
+        "Notes": "ammocoetes"
+      },
+      {
+        "No": "02",
+        "Species": "Catostomus occidentalis",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "No": "03",
+        "Species": "Cottus klamathensis",
+        "Count": "26",
+        "Notes": "19 juv"
+      }
+    ],
+    "Determination": "Det WCS 12/81"
+  },
+  "page_2": {
+    "Form Type": "W. C. Starnes Collections",
+    "Coll. Act.#": "1379",
+    "Continent": "N.Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Sacramento/Pit",
+    "Ocean-Region/Const.": "Pit/7",
+    "ST": "Cal.",
+    "Co": "Shasta",
+    "Locality": "Hat Cr. 1/4 mi above Cal. 299 @ 10 mi W Fall R. Mills",
+    "Date": "17 Jun 1981",
+    "Time": "",
+    "Coll'rs": "W. + L. S.",
+    "Method": "12' seine",
+    "H2O Temp": "62°",
+    "Current": "fast",
+    "Width": "40-50",
+    "Depth": "2-5+",
+    "Color": "clear",
+    "Substrate": "gravel-sand, boulder",
+    "Veget.": "varied submerged",
+    "Environs": "field, shelf, grass riparian veget.",
+    "Comments": "Cottus from veget."
+  }
+}

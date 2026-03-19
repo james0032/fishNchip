@@ -1,0 +1,51 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1 is a W.C. Starnes Collections card.",
+    "Page 1 Coll'rs field read as 'W & LS' but the exact initials are uncertain.",
+    "Page 2 appears to be the reverse side with a skeletal Collection Data form; Shore term 'wood/marsh' is uncertain.",
+    "Page 2 Collectors field ends 'WCS, LDB and' with no continuation—uncertain if another name was intended.",
+    "Page 3 is free-form travel and museum notes; several lines ('Met Al Sardine…' and 'Left museum…') contain handwritten words that are illegible or only partially clear.",
+    "Page 3 signature lines ('Miss Rinder', 'Miss Margaret', 'Ralph Massenburg') have uncertain spellings."
+  ],
+  "page_1": {
+    "Coll. Act.#": "502",
+    "Continent": "N. AM",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "BROAD - CONGAREE",
+    "ST": "N.C.",
+    "Co.": "POLK",
+    "Locality": "N. FK PACOLET RIVER, 1/4 mi BELOW INTERSECTION OF US 76 & N.C. 108",
+    "Date": "12/11/75",
+    "Time": "1100-1830",
+    "Coll'rs": "W & LS",
+    "Method": "SEINE",
+    "H2O Temp": "44°",
+    "Current": "strong",
+    "Width": "25-40'",
+    "Depth": "0.5-2.5'",
+    "Color": "",
+    "Substrate": "SAND, GRAVEL, COBBLE",
+    "Veget.": "",
+    "Environs": "WOOD, PARK",
+    "Comments": "THALLASINUM ASSOC. W/ PART. SANDY SUBSTRATE\nVISITED CHARLESTON MUSEUM - NOTES ON ORIGINAL CARD."
+  },
+  "page_2": {
+    "System": "Broad-Congaree",
+    "Date": "12/11/75",
+    "Collection #": "502",
+    "Locality": "N. Fk Pacolet R. 1/4 mi. below intersection of US #76 & N.C. 108",
+    "Co.": "Polk",
+    "St.": "N.C.",
+    "Depth": "0.5-2.5",
+    "Width": "25-40",
+    "Current": "strong",
+    "Shore": "wood/marsh",
+    "Temp": "44°",
+    "Substrate": "cobble, gravel, sand",
+    "Collectors": "WCS, LDB and",
+    "Collection Data": []
+  },
+  "page_3": {
+    "text": "12/11/75\nReched Givhans Ferry St. Park about 2300.\nToo late to enter, camped 200 yds down along timber trail across Hwy. from park entrance.\n(Big Bamboo)\n12/12:\nReched Charleston Museum about 1000.\nMet Al Sardine, went thru uncataloged USC material. Got E. fishbusiness for bloom. Left resume for job and talked it up.\nLeft museum about 1500 & went to Seiv Mamus Sale & Marine Room. John Bill Gardner on sabbath at USNM. Paid up application.\n1700 - ate at Boone's Island off Hwy 17 between Charleston & Folly Beach.\n1830 - Left for Gas.\nDr. Joseph - Director\nDr. Burrell - head of survey\nMiss Rinder\nMiss Margaret\nRalph Massenburg\n4/6/83"
+  }
+}

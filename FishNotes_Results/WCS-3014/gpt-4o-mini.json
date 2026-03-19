@@ -1,0 +1,64 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "The form type is 'NCSM Aquatic/Marine Field Data Sheet'. Some handwriting is unclear in certain fields (e.g., locality and notes). Some crossed-out text ignored. Incomplete values noted.",
+    "page_2": "The form type remains confirmed as 'NCSM Aquatic/Marine Field Data Sheet'. Handwriting is mostly legible, with minor ambiguities in specific species names."
+  },
+  "page_1": {
+    "DATE": "4 Sep 2013",
+    "TIME": "13:15-13:45 / 14:15-15:15",
+    "FIELD#": "WCS-3014",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "Chopawamsic Bay",
+        "RIVER SUBBASINS": "Potomac",
+        "COUNTRY": "USA",
+        "ST/PROV": "VA-MD"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Prince William, Charles",
+      "MAP SHEET": "",
+      "LOCALITY": "Potomac R. W Shore",
+      "photos": "460-92",
+      "waypoints": "30+31",
+      "LAT": "38.55101",
+      "LONG": "-77.27548",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "VDGIF",
+      "COLLECTORS": "S. 3010",
+      "METHOD CAPTURE": "EF Boat",
+      "DEPTH CAPTURE": "to 2 m",
+      "PRESERVATIVE": "",
+      "ECOLOGICAL DATA": {
+        "GENERAL HABITAT": "large tidal river (small/larg stream, upland/lowland, swamp, beach, etc.)",
+        "ELEV": "1.8 mi",
+        "STREAM WIDTH": "",
+        "MAX DEPTH": "",
+        "CURRENTS": "lg",
+        "COLOR": "Furisid",
+        "TEMP": "",
+        "SALINITY": "slight",
+        "TIDE": "",
+        "BOTTOM TYPE": "sand/silt",
+        "VEGETATION": "scattered/pdg",
+        "SHORE TYPE": ""
+      },
+      "ACC.#": "12926",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": "Ars of SAV Beds 214+215 in report of Hunter et al 2009"
+    }
+  },
+  "page_2": {
+    "text": "Some as 3616\nExcept.\nNo Channa, Hybids, Erimyzon\n$ M. Sagi, E. olmstedi\nPlus\n- F. diaphanus - abundant."
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a NCSM Aquatic/Marine Field Data Sheet. Legibility issues: Some handwritten portions are overwritten, and some collector or method details are hard to read. '2 bp Shock' in METHOD CAPTURE likely refers to '2 backpack shockers'. Some crossed-out and scribbled-out notes in 'LOCALITY' and species list have been omitted. Page 2 is a species tally and notes sheet; certain species and numbers are hard to decipher due to handwriting. Some names (esp. 'Azanestro'/? 'Syicidini') may contain uncertainty due to handwriting.",
+  "page_1": {
+    "DATE": "24 July 2009",
+    "TIME": "1020-1100",
+    "FIELD#": "WCS-2739",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "Rio Grande de",
+        "BASIN (entering sea)": "Manati",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "Puerto Rico",
+        "ST/PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Mun. Ciales",
+      "MAP SHEET": "",
+      "LOCALITY": "Rio Cialitos, near PR 149 jet, 1 in Ciales (trip to Rio Manati) ~100 m above mouth",
+      "LAT": "18.3918 N",
+      "LONG": "66.9701 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Same as 2720",
+      "METHOD CAPTURE": "2 bp Shock",
+      "DEPTH CAPTURE": "0.63 m",
+      "PRESERVATIVE": "formalin ether"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland creek",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "Small/large rubble cobble gravel, sand/silt",
+      "VEGETATION": "n",
+      "SHORE TYPE": "incised, grassy"
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "NCSU sta# 42J"
+  },
+  "page_2": {
+    "species_tally": [
+      {
+        "name": "Anguilla",
+        "count": "4-5",
+        "notes": "n le"
+      },
+      {
+        "name": "Azanestro",
+        "count": "",
+        "notes": "Common (w 2 ret'd)"
+      },
+      {
+        "name": "Lepomis auritus",
+        "count": "2-3",
+        "notes": "juv stable"
+      },
+      {
+        "name": "Tilapia",
+        "count": "1",
+        "notes": "juv, ret'd"
+      },
+      {
+        "name": "Gobonina",
+        "count": "",
+        "notes": "Common (few juv)"
+      },
+      {
+        "name": "Awaous",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Sicydium",
+        "count": "",
+        "notes": "50 ret'd"
+      }
+    ],
+    "notes": "Vial/tag #3\nG-10-G-50 - Syicidini 80 (1st 1-3 possibly punctatum)\nG-5# - tilapia juv.\nG30 n possible ? punctatum."
+  }
+}

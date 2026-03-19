@@ -1,0 +1,48 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: All text was typed, so legibility was not an issue. One species name ('Prosopium williamsoni') includes a question mark, which was retained. 'tub.' was transcribed as seen; possibly shorthand for 'tuberculate'. Form type: species list card. Page 2: Some abbreviated words ('Coll'rs', 'Environs'), but all were clear. Handwritten text was mostly legible, with some stylized letters but unambiguous. Form type: W.C. Starnes Collections card.",
+  "page_1": {
+    "Header": "GREAT BASIN/LAHONTAN/CARSON  Coll# 1373",
+    "Locality": "Carson R. by Cal. 89 just E Markleeville, Alpine Co., Cal.",
+    "Date": "13 June 1981",
+    "Collectors": "W & L Starnes",
+    "Species_List": [
+      {
+        "number": "01",
+        "name": "Prosopium williamsoni ?",
+        "count": "2",
+        "notes": "fry"
+      },
+      {
+        "number": "02",
+        "name": "Catostomus platyrhynchus",
+        "count": "1",
+        "notes": "tub. male"
+      }
+    ],
+    "Det.": "WCS 8/81"
+  },
+  "page_2": {
+    "Header": "W. C. STARNES COLLECTIONS",
+    "Coll. Act.#": "1373",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Great Basin/",
+    "Ocean-Region/Const.": "Lahontan/Carson",
+    "ST": "Cal.",
+    "Co": "Alpine",
+    "Locality": "Carson R. by Cal 89 just E Markleeville",
+    "Date": "13 June 1981",
+    "Time": "",
+    "Coll'rs": "W. & L. S.",
+    "Method": "seine 12'",
+    "H2O Temp": "~50",
+    "Current": "mod.",
+    "Width": "40'",
+    "Depth": "1-3'",
+    "Color": "Clear",
+    "Substrate": "boulder-cobble",
+    "Veget.": "",
+    "Environs": "ripp. trees - brush, pasture",
+    "Comments": "Seine from deep pool area."
+  }
+}

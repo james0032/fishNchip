@@ -1,0 +1,144 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1: Form is the NCSM Aquatic/Marine Field Data Sheet. Some handwritten names and certain handwritten habitat/vegetation/species terms were difficult to read due to handwriting style: 'Pied...' (Pee Dee?), 'Uwharrie', 'Jim Sw...' (possibly Jim Swing), 'scar...' (sandy?), species/vegetation names. Some field continuation lines were used, all content was retained. Everything else was legible.",
+    "Page 2: Handwritten species list. In some cases, the species name abbreviations or counts (e.g., abbreviated genus/species) were difficult to decipher fully, as well as some notes (e.g., 'n/r', 'vet.', 'ret.', common/rare'). All content has been transcribed as closely as possible. An entry with '? / 1 darter sp.' is as written."
+  ],
+  "page_1": {
+    "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES": "",
+    "AQUATIC/MARINE FIELD DATA SHEET": "",
+    "DATE": "30 Apr 2013",
+    "TIME": "0946 - 1045",
+    "FIELD#": "WCS-2408",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Pee Dee",
+        "RIVER SUBBASINS": "Uwharrie",
+        "COUNTRY": "USA",
+        "ST/PROV.": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Montgomery",
+      "MAP SHEET": "",
+      "LOCALITY": "Uwharrie R., 1/4 mi reach above NC 109, Ca. 8.5 air mi NW Troy",
+      "LAT": "35.4327",
+      "LONG": "80.0176",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NC 0599",
+      "COLLECTORS": "W.C. Starnes, Jim Swing, V.F. Stancil",
+      "METHOD CAPTURE": "boat shock",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small Piedmont river",
+      "ELEV.": "",
+      "STREAM WIDTH": "30 m",
+      "MAX DEPTH": "3 m",
+      "CURRENT": "mod.",
+      "COLOR": "muddy",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "beds rock, sandy silt",
+      "VEGETATION": "Justia (sp?) s.p.e.",
+      "SHORE TYPE": "wooded"
+    },
+    "ACC.#": "11383",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "Ecol. Assessment Team * Env. Serv. Sec."
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "name": "L. osseus",
+        "count": "30+",
+        "notes": ""
+      },
+      {
+        "name": "D. cepedianum",
+        "count": "1",
+        "notes": "DOB"
+      },
+      {
+        "name": "N. leptocephalus",
+        "count": "1",
+        "notes": "n/c"
+      },
+      {
+        "name": "E. oblongus (juv.)",
+        "count": "1",
+        "notes": "ret"
+      },
+      {
+        "name": "M. collgysum",
+        "count": "30+",
+        "notes": "n/r"
+      },
+      {
+        "name": "Scart. sp.",
+        "count": "200+",
+        "notes": ""
+      },
+      {
+        "name": "A. catus",
+        "count": "1",
+        "notes": "vet."
+      },
+      {
+        "name": "A. brunneus",
+        "count": "20+",
+        "notes": "(1 ret.)"
+      },
+      {
+        "name": "Ambloplites",
+        "count": "3-4",
+        "notes": "ret."
+      },
+      {
+        "name": "L. auritus",
+        "count": "",
+        "notes": "common"
+      },
+      {
+        "name": "L. macrochirus",
+        "count": "",
+        "notes": "few"
+      },
+      {
+        "name": "L. microlophus",
+        "count": "",
+        "notes": "$ common"
+      },
+      {
+        "name": "M. dolomieu",
+        "count": "15+",
+        "notes": "(2-3 ret+)"
+      },
+      {
+        "name": "M. salmoides",
+        "count": "",
+        "notes": "few"
+      },
+      {
+        "name": "P. nigromaculatus",
+        "count": "",
+        "notes": "\"\""
+      },
+      {
+        "name": "",
+        "count": "",
+        "notes": "? 1 darter sp."
+      }
+    ]
+  }
+}

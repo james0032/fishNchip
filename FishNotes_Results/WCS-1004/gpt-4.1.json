@@ -1,0 +1,52 @@
+{
+  "TRANSCRIPTION NOTES": "Both pages are largely typewritten or written in clear print. There were no significant legibility issues, but the abbreviation 'Mn.' is read as Minnesota. The date is written in two styles: '30 June 1964' and '30 / June / 1964'. Both pages reference the same collection—form 1 is a species list card, form 2 is a W.C. Starnes Collections card. On the species list, '2 cleared & stain' and '2 cleared' likely refer to clearing and staining techniques for fish specimens. For ambiguous fields ('Great Lakes/L Superior?'), punctuation and questioning is preserved as written.",
+  "page_1": {
+    "Form Type": "Species list card",
+    "Header": {
+      "GREAT LAKES/L SUPERIOR?": "",
+      "Coll#": "1004"
+    },
+    "Location Information": {
+      "Location": "Spruce Lake (T61 R12 S18/19), St. Louis Co., Minn.",
+      "Date": "30 June 1964.",
+      "Collector": "Mn. Dept. Consv."
+    },
+    "Species List": [
+      {
+        "Number": "01",
+        "Species": "Notropis heterolepis",
+        "Count": "15",
+        "Notes": "2 cleared & stain"
+      }
+    ],
+    "Other notes": {
+      "Det": "WCS 4/81"
+    }
+  },
+  "page_2": {
+    "Form Type": "W. C. Starnes Collections card",
+    "W. C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "1004",
+      "Continent": "N. Am.",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "Great Lakes/ (L. Superior?)",
+      "Ocean-Region/Const.": "",
+      "ST": "Minn.",
+      "Co": "St. Louis",
+      "Locality": "Spruce Lake (T61 R12 S18/19)",
+      "Date": "30 / June / 1964",
+      "Time": "",
+      "Coll'rs": "Mn. Dept. Consv.",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Color": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Environs": "",
+      "Comments": "Aq'd - 1978 - U.T. (orig. U. Minn. 19747)\n15- Notropis heterolepis (2 cleared)"
+    }
+  }
+}

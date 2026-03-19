@@ -1,0 +1,217 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type identified as 'NCSM Aquatic/Marine Field Data Sheet'. Some field values were unclear or difficult to read.",
+    "page_2": "Form type identified as 'W.C. Starnes Collections card'. Some handwriting was difficult and values may be approximate.",
+    "page_3": "Form type identified as 'Species list card'. Some names were unclear or abbreviated.",
+    "page_4": "Form type identified as 'Species list card'."
+  },
+  "page_1": {
+    "DATE": "15 Jun 1978",
+    "TIME": "",
+    "FIELD#": "WCS-0915",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Oman, Samran",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutelina I, North Shore, Fagasa Bay",
+      "LAT": "14.2850",
+      "LONG": "170.9220",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "San 0897",
+      "COLLECTORS": "W.C. & L.B. Starnes",
+      "METHOD CAPTURE": "angling",
+      "DEPTH CAPTURE": "to 6m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small/large stream, upland/lowland, swamp; beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Drainage/System": "Pacific O.",
+    "W.C. STARNES": "0915",
+    "Co": "Oman, Samran",
+    "St": "",
+    "Locality": "Tutelina I, North Shore, Fagasa Bay",
+    "Date": "6/15/78",
+    "Time": "12:00",
+    "Coll'rs": "W.C. & L.B. Starnes",
+    "Method": "angling",
+    "H2O Temp": "85",
+    "Current": "",
+    "Width": "",
+    "Depth": "1-6",
+    "Substrate": "coralline rock",
+    "Veget": "",
+    "Shore": "bottom type",
+    "Comments": ""
+  },
+  "page_3": [
+    {
+      "No. Spns.": "",
+      "Species": "Etomacrodus striatus",
+      "Notes": "?"
+    },
+    {
+      "No. Spns.": "2",
+      "Species": "Alticus saliens",
+      "Notes": ""
+    },
+    {
+      "No. Spns.": "",
+      "Species": "sand gobies",
+      "Notes": "??"
+    },
+    {
+      "No. Spns.": "",
+      "Species": "Adioryx microstomus",
+      "Notes": ""
+    },
+    {
+      "No. Spns.": "",
+      "Species": "Flammea sammarra",
+      "Notes": "?"
+    },
+    {
+      "No. Spns.": "",
+      "Species": "Dendrochirus brachypterus",
+      "Notes": ""
+    },
+    {
+      "No. Spns.": "",
+      "Species": "Cephalopholis urdelus",
+      "Notes": ""
+    },
+    {
+      "No. Spns.": "",
+      "Species": "Epinephelus hexagonata",
+      "Notes": ""
+    },
+    {
+      "No. Spns.": "",
+      "Species": "Apogon nouveasciatus",
+      "Notes": ""
+    },
+    {
+      "No. Spns.": "",
+      "Species": "Gat? Plectorhinchus",
+      "Notes": ""
+    },
+    {
+      "No. Spns.": "",
+      "Species": "Chaetodon auriga",
+      "Notes": "black dorsal spot"
+    },
+    {
+      "No. Spns.": "",
+      "Species": "Chaetodon citrinellus",
+      "Notes": ""
+    },
+    {
+      "No. Spns.": "",
+      "Species": "Megaprotodon strigangulus",
+      "Notes": ""
+    },
+    {
+      "No. Spns.": "",
+      "Species": "Glyphidodon donops glaucus",
+      "Notes": ""
+    },
+    {
+      "No. Spns.": "",
+      "Species": "G. leucopomos",
+      "Notes": ""
+    },
+    {
+      "No. Spns.": "",
+      "Species": "Eupomacentrus albogasciatus",
+      "Notes": ""
+    },
+    {
+      "No. Spns.": "",
+      "Species": "Cirrhitops pinnulatus",
+      "Notes": ""
+    },
+    {
+      "No. Spns.": "",
+      "Species": "Para cirrhitest forsteri",
+      "Notes": ""
+    },
+    {
+      "No. Spns.": "",
+      "Species": "Abudefduf sordidus",
+      "Notes": ""
+    },
+    {
+      "No. Spns.": "",
+      "Species": "Thalassema quinquevittata",
+      "Notes": ""
+    }
+  ],
+  "page_4": [
+    {
+      "No. Spns.": "",
+      "Species": "Halichoeres marginatus",
+      "Notes": ""
+    },
+    {
+      "No. Spns.": "",
+      "Species": "H. centigadus",
+      "Notes": "small b/w"
+    },
+    {
+      "No. Spns.": "",
+      "Species": "Rhinecanthus aculeatus",
+      "Notes": ""
+    },
+    {
+      "No. Spns.": "3",
+      "Species": "Canthigaster solanderi",
+      "Notes": ""
+    },
+    {
+      "No. Spns.": "",
+      "Species": "Oxycheilinus longirostris",
+      "Notes": ""
+    },
+    {
+      "No. Spns.": "",
+      "Species": "Valenciennea striata",
+      "Notes": ""
+    },
+    {
+      "No. Spns.": "",
+      "Species": "Plesiops coeruleolineatus or P. coralliicola",
+      "Notes": ""
+    }
+  ]
+}

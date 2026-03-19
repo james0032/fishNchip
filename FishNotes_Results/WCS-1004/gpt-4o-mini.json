@@ -1,0 +1,57 @@
+{
+  "TRANSCRIPTION NOTES": "The handwriting was mostly legible but some characters were ambiguous, particularly the date and some abbreviations. The form type identified is 'W.C. Starnes Collections card'. The word 'June' was written as 'u̶n̶e̶' with a possible smudge on the first line.",
+  "page_1": {
+    "Coll. Act.#": "1004",
+    "Continent": "N.Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Great Lakes / L. Superior?",
+    "Ocean-Region/Const.": "",
+    "ST": "Minn.",
+    "Co": "St. Louis",
+    "Locality": "Spruce Lake (T61 R12 S18/19)",
+    "Date": "30 June 1964.",
+    "Time": "",
+    "Coll'rs": "Mn. Dept. Conserv.",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "Det WCS 4/81",
+    "Species List": [
+      {
+        "Num": "01",
+        "Name": "Notropis heterolepis",
+        "Count": "15",
+        "Notes": "(2 cleared & stain)"
+      }
+    ]
+  },
+  "page_2": {
+    "Coll. Act.#": "1004",
+    "Continent": "N.Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Great Lakes / L. Superior?",
+    "Ocean-Region/Const.": "",
+    "ST": "Minn.",
+    "Co": "St. Louis",
+    "Locality": "Spruce Lake (T61 R12 S18/19)",
+    "Date": "30 June 1964.",
+    "Time": "",
+    "Coll'rs": "Mn. Dept. Conserv.",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "Aged - 1978 - U.T. (orig. U. Minn. 1977)\n13 - Notropis heterolepis (2 Cleared)"
+  }
+}

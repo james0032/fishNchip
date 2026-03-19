@@ -1,0 +1,103 @@
+{
+  "TRANSCRIPTION NOTES": "Overall legibility is good, but some handwritten text is faded or in tight spaces. Page 1 is a pre-printed 'NCSM Aquatic/Marine Field Data Sheet', with text in the right margin. Page 2 is primarily a species list card (pre-printed 'Species') with an additional note above it; the 'Species' table has printed headers for 'Name', '#', and 'Notes'.",
+  "page_1": {
+    "NCSM Aquatic/Marine Field Data Sheet": {
+      "DATE": "23 MAY 1989",
+      "TIME": "0800 - 1030",
+      "FIELD#": "WCS-3904",
+      "REGIONAL DATA": {
+        "FRESH WATER": {
+          "DRAINAGE": "New",
+          "STREAM": "South R. (White Oak Cr.-Cape Fear River)"
+        },
+        "MARINE": {
+          "REGION": "",
+          "SUB-REGION": ""
+        }
+      },
+      "LOCALE DATA/COLLECTING INFORMATION": {
+        "CONTINENT": "N. America",
+        "COUNTRY": "USA",
+        "STATE": "N.C.",
+        "COUNTY": "Johnston",
+        "LOCALITY": "Smithfield, SR 2015, 2.7 mi E. of jet. NC 50",
+        "LAT/LONG": "35.49875°N / 35.49850°N",
+        "WATER BODY": "",
+        "NEAREST TOWN": "",
+        "METHOD CAPTURE": "seine 20 ft",
+        "STREAM WIDTH": "~12m",
+        "MAX DEPTH": "",
+        "CURRENT": "sluggish",
+        "SALINITY": "",
+        "WATER TEMP": "27°C",
+        "CONDUCTIVITY": "",
+        "PH": "",
+        "OTHER": ""
+      },
+      "ECOLOGICAL DATA": {
+        "DOM. SUBSTRATE": "silt",
+        "SUB. VEGET": "Floating: none Emergent: scattered SAV",
+        "EMER VEG": "",
+        "AQUATIC VEGET": "",
+        "OVERHANGING VEG": "none",
+        "BANK COMPOSITION": "",
+        "WATER COLOR": "",
+        "CATCH": "",
+        "FLOW/LEVEL": "",
+        "OTHER": ""
+      },
+      "ACC#": "1989-0622",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": "See Starnes Collections card."
+    },
+    "Right Margin Notes": {
+      "text": "WCS-3904 NCSM 1989-0622"
+    }
+  },
+  "page_2": {
+    "Pre-Page Note": {
+      "text": "Pyrrhulina sp. ? - not collected - seen along shore"
+    },
+    "Species": [
+      {
+        "Name": "Semotilus atromaculatus",
+        "#": "1",
+        "Notes": ""
+      },
+      {
+        "Name": "Notropis chrosomus",
+        "#": "14",
+        "Notes": "F-10, M-4"
+      },
+      {
+        "Name": "Notropis leuciodus",
+        "#": "8",
+        "Notes": "F-6, M-2"
+      },
+      {
+        "Name": "Notropis lutipinnis",
+        "#": "2",
+        "Notes": ""
+      },
+      {
+        "Name": "Pimephales vigilax",
+        "#": "3",
+        "Notes": ""
+      },
+      {
+        "Name": "Ameiurus natalis",
+        "#": "2",
+        "Notes": "juv."
+      },
+      {
+        "Name": "Gambusia affinis",
+        "#": "15",
+        "Notes": "F-10, M-5"
+      },
+      {
+        "Name": "Fundulus olivaceus",
+        "#": "12",
+        "Notes": "F-7, M-5"
+      }
+    ]
+  }
+}

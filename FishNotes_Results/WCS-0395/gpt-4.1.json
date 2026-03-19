@@ -1,0 +1,100 @@
+{
+  "TRANSCRIPTION NOTES": "Both pages are W.C. Starnes collection cards and species list sheets. Names such as 'Doorosoma cepedianum', 'Anguilla', and several genera/species are handwritten and in some cases partially abbreviated. The species 'Aphrododerus' entries were not accompanied by a count on page 2, which was entered as empty. The abbreviation for 'E. s.' under species is interpreted as 'E. serrifloum' per page 1. General legibility is good; the only uncertainties are with species epithets due to handwriting and possible abbreviations. Page 2 uses ditto marks and continuation lines: these are interpreted based on context. Page 2 notes 'many many' for Gambusia, which is transcribed as written. Page 2's 'stream high' note is placed under 'Comments'.",
+  "page_1": {
+    "Form_Type": "W.C. Starnes Collections card",
+    "Coll. Act.#": "395",
+    "Continent": "N. AM",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "NEUSE",
+    "ST": "N. C.",
+    "Co": "PITT",
+    "Locality": "CLAYROOT SWAMP AT CO RD 1925",
+    "Date": "6/29/75",
+    "Time": "",
+    "Coll'rs": "WCS/LOB",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "SLUG",
+    "Width": "30+",
+    "Depth": "6+",
+    "Color": "",
+    "Substrate": "MUD / DETRITUS",
+    "Veget.": "",
+    "Environs": "OLD CHANNEL / WOODS",
+    "Comments": "S-TEAM HIGH\nDorosoma cepedianum 2\nAnguilla 5+\nF. gyrinus 2\nAphrododerus 2\nGambusia many\nErimyzon 2\nElassoma 4\nE. serrifloum 3\nL. macrochirus 5+"
+  },
+  "page_2": {
+    "System": "Neuse",
+    "Date": "6/29/75",
+    "Collection #": "WCS 395",
+    "Locality": "Clayroot Swamp at C.R. 1925",
+    "Co.": "Pitt",
+    "St.": "NC",
+    "Depth": "6+",
+    "Width": "30+",
+    "Current": "slug",
+    "Shore": "Chan/woods",
+    "Temp": "",
+    "Substrate": "mud/detritus",
+    "Collectors": "WCS, LOB",
+    "Comments": "stream high.",
+    "Collection Data": [
+      {
+        "No.": "",
+        "Species": "Dorosoma cepidianum",
+        "No. coll'd.": "2",
+        "Cat. #": ""
+      },
+      {
+        "No.": "",
+        "Species": "Anguilla",
+        "No. coll'd.": "5+",
+        "Cat. #": ""
+      },
+      {
+        "No.": "",
+        "Species": "F. M. gyrinus",
+        "No. coll'd.": "2",
+        "Cat. #": ""
+      },
+      {
+        "No.": "",
+        "Species": "Aphrododerus",
+        "No. coll'd.": "",
+        "Cat. #": ""
+      },
+      {
+        "No.": "",
+        "Species": "Gambusia",
+        "No. coll'd.": "many many",
+        "Cat. #": ""
+      },
+      {
+        "No.": "",
+        "Species": "Erimyzon",
+        "No. coll'd.": "2+ yoy",
+        "Cat. #": ""
+      },
+      {
+        "No.": "",
+        "Species": "Elassoma",
+        "No. coll'd.": "4",
+        "Cat. #": ""
+      },
+      {
+        "No.": "",
+        "Species": "E. serrifloum",
+        "No. coll'd.": "3",
+        "Cat. #": ""
+      },
+      {
+        "No.": "",
+        "Species": "L. macrochirus",
+        "No. coll'd.": "5+",
+        "Cat. #": ""
+      }
+    ],
+    "text": "23\n2/6/83"
+  }
+}

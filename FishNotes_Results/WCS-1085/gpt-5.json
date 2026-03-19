@@ -1,0 +1,137 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "6 Jul 1979",
+    "TIME": "",
+    "FIELD#": "WCS-1085",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Pee Dee",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "Waccamaw",
+        "COUNTRY": "USA",
+        "ST./PROV.": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Columbus",
+      "MAP SHEET": "",
+      "LOCALITY": "Lake Waccamaw, S shore 0.2-0.5 mi E spillway dam ca 12 mi ESE Whiteville",
+      "LAT": "34°.2594 N",
+      "LONG": "78°.5138 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. & L.B. Starnes, R. & P. Shute, D. Lindquist",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. STARNES COLLECTIONS card",
+    "Coll#": "1085",
+    "Drainage/System": "Peedee/Waccamaw",
+    "ST": "N.C.",
+    "Co": "Columbus",
+    "Locality": "Lake Waccamaw, S. shore, 0.2 - 0.5 mi E of dam",
+    "Date": "7/6/79",
+    "Time": "1430-1630",
+    "Coll'rs": "W.C. & L.B. Starnes, R. & P. Shute, Lindquist",
+    "Method": "seines",
+    "H2O Temp": "86°",
+    "Current": "0",
+    "Wid'th": "XS mi",
+    "Depth": "1-2",
+    "Substrate": "sand",
+    "Veget.": "maiden cane",
+    "Color": "acid stain",
+    "Shore": "pine - cypress",
+    "Comments": "from beer can - 1/2 mi E of dam (species list attached)"
+  },
+  "page_3": {
+    "form_type": "Species list card",
+    "header": {
+      "Drainage": "PEEDEE/WACCAMAW R.",
+      "Coll#": "1085",
+      "Locality": "Lake Waccamaw - S shore, ¼ to ½ mi E of dam, Columbus Co., N.C.",
+      "Date": "6 July 1979",
+      "Collectors": "W. & L. Starnes, R. & P. Shute, D. Lindquist."
+    },
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Notropis petersoni",
+        "count": "6",
+        "notes": ""
+      },
+      {
+        "number": "02",
+        "name": "Noturus gyrinus",
+        "count": "3",
+        "notes": "in (beer cans)"
+      },
+      {
+        "number": "03",
+        "name": "Noturus sp. (broadtail)",
+        "count": "1",
+        "notes": "( \" )"
+      },
+      {
+        "number": "04",
+        "name": "Fundulus waccamensis",
+        "count": "6",
+        "notes": ""
+      },
+      {
+        "number": "05",
+        "name": "Menidia extensa",
+        "count": "51",
+        "notes": "(10 - UT)"
+      },
+      {
+        "number": "06",
+        "name": "Etheostoma perlongum",
+        "count": "1",
+        "notes": "LLS=54, A=II-10, nape part naked"
+      }
+    ],
+    "footer": "Det WCS 12/79"
+  },
+  "TRANSCRIPTION NOTES": [
+    "Page 1 form identified as NCSM Aquatic/Marine Field Data Sheet; pages 2 and 3 are W.C. Starnes Collections card and a typed species list card, respectively.",
+    "Page 1: The coordinates were written with degree symbols and decimals; transcribed as “34°.2594 N” and “78°.5138 W”.",
+    "Page 1: In the REGIONAL DATA section, 'COUNTRY' appears handwritten as 'USA'.",
+    "Page 1: A large circled number '0060-009' appears near the left margin without an associated field; not entered into any field.",
+    "Page 2: Some handwritten items were difficult to read. 'Wid'th' field looks like 'XS mi'; exact characters uncertain.",
+    "Page 2: 'Method' appears to read 'seines', but handwriting is cursive and could be singular; recorded as 'seines'.",
+    "Page 2: The beginning of the 'Comments' line is illegible; only the readable portion 'from beer can - 1/2 mi E of dam (species list attached)' was transcribed.",
+    "Page 2: One collector’s initial may be 'D. Lindquist'; only 'Lindquist' is clearly written on the card; full initials preserved on pages 1 and 3.",
+    "Page 3: The note '( \" )' in species entry 03 was transcribed literally as typed; it likely indicates 'same as above' (i.e., in beer cans)."
+  ]
+}

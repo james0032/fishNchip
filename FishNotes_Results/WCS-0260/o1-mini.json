@@ -1,0 +1,79 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a W.C. Starnes Collections card; some handwriting was faint or abbreviated (e.g., Drainage/System/Subsyst., Environs). Page 2 is a Field Notes form with a species list; several species names and counts were partially illegible or abbreviated (e.g., Hybognathus arcistaris, Percina anticles m.s.). Unlabeled text on page 2 (collector names) was not clearly associated with a printed field and has been placed under STREAM LOCALITY or in free-form notes. Voucher numbers on the species list were inferred as notes columns.",
+  "page_1": {
+    "Coll. Act.#": "0260",
+    "Continent": "N. Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Mobile/Basin",
+    "Ocean-Region/Const.": "",
+    "ST.": "TN",
+    "Co.": "Polk/Bradley",
+    "Locality": "Conasauga R (2 locations) Isle above RR bridge & at TN 74",
+    "Date": "6/9/74",
+    "Time": "",
+    "Coll'rs": "WCS, Patterson, Roberts & B.K. Dickinson",
+    "Method": "snorkels",
+    "H2O Temp": "",
+    "Current": "swift",
+    "Width": "30-40",
+    "Depth": "1-4'",
+    "Color": "",
+    "Substrate": "rock, sand",
+    "Veget.": "",
+    "Environs": "BRUSHT",
+    "Comments": "E. abstonulus - 1\nE. stigmagum - 18\nP. anticles (M.S.) 2\nP. caprodes carbonarius 2\nP. '' '' 1\n} at TN 74\nISLE"
+  },
+  "page_2": {
+    "form": {
+      "STREAM LOCALITY": "Conasauga R. - 2 locatns\nisle above RR bridge & at TN 74",
+      "COLLECTION NO.": "CN-3",
+      "COUNTY": "Polk, Bradley",
+      "DATE": "6/9/74",
+      "NOTES": "",
+      "DEPTH": "1-4'",
+      "WIDTH": "30-40'",
+      "CURRENT": "swift",
+      "SUBSTRATE": "rock, sand",
+      "SHORE": "bank",
+      "MISC": "snorkle collection"
+    },
+    "species_collected": [
+      {
+        "number": "1",
+        "name": "Hybognathus arcistaris",
+        "count": "1",
+        "note": ""
+      },
+      {
+        "number": "2",
+        "name": "P. catostomus",
+        "count": "21",
+        "note": "24"
+      },
+      {
+        "number": "3",
+        "name": "Etheostoma stigmanium",
+        "count": "1",
+        "note": "15"
+      },
+      {
+        "number": "4",
+        "name": "Percina anticles m.s.",
+        "count": "2",
+        "note": "16"
+      },
+      {
+        "number": "5",
+        "name": "P. caprodes carbonarius",
+        "count": "1",
+        "note": "17"
+      },
+      {
+        "number": "6",
+        "name": "P. '' ''",
+        "count": "1",
+        "note": ""
+      }
+    ]
+  }
+}

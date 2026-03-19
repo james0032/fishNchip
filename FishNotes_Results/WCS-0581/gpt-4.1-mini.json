@@ -1,0 +1,187 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "W.C. Starnes Collections card",
+      "uncertainties": [
+        "Some text is handwritten and smudged or overwritten, e.g., 'Coosa' and 'Coassauga R.' contain corrections/overwrites.",
+        "H2O Temp handwritten '60' and Depth handwritten '1.3'.",
+        "Width written as '40-50' with a caret indicating 'up 1-2'.",
+        "Shoreline is handwritten 'wood' with 'shore' crossed out.",
+        "Some species counts have '+' signs indicating approximate or more than count.",
+        "Some abbreviations in Cat# column e.g. 'REJ', 'UT', and a few places with hand-corrected characters.",
+        "Etheostoma jordan count shows '40' with a dot overwritten on '4'."
+      ]
+    }
+  },
+  "page_1": {
+    "System": {
+      "Co": "Mobile",
+      "St": "Bradley",
+      "Tn": ""
+    },
+    "W.C. STARNES": "",
+    "Date / Time / Coll#": {
+      "Date": "4/28/76",
+      "Time": "1000",
+      "Coll#": ""
+    },
+    "Locality": "Coassauga R. at Tn 74",
+    "Coll'rs": "WCS, Etnier, Williams, Jenkins et. al.",
+    "Method": "seine",
+    "H2O Temp": "60",
+    "Current": "",
+    "Width": "40-50 *up 1-2'",
+    "Depth": "1.3",
+    "Substrate": "cobble, sand",
+    "Veget.": "potot",
+    "Shore": "wood",
+    "Species List": [
+      {
+        "No.": "3",
+        "Species": "Campostoma anomalum",
+        "Cat#": "REJ"
+      },
+      {
+        "No.": "1",
+        "Species": "Hybopsis aestivalis",
+        "Cat#": ""
+      },
+      {
+        "No.": "20+",
+        "Species": "Notropis callistius",
+        "Cat#": ""
+      },
+      {
+        "No.": "30+",
+        "Species": "N. caeruleus",
+        "Cat#": ""
+      },
+      {
+        "No.": "2",
+        "Species": "N. c. chrysocephalus",
+        "Cat#": ""
+      },
+      {
+        "No.": "2",
+        "Species": "N. lirus",
+        "Cat#": ""
+      },
+      {
+        "No.": "10+",
+        "Species": "N. trichroistius",
+        "Cat#": ""
+      },
+      {
+        "No.": "15+",
+        "Species": "N. venustus stigmaturus",
+        "Cat#": ""
+      },
+      {
+        "No.": "2",
+        "Species": "N. xaenocephalus",
+        "Cat#": ""
+      },
+      {
+        "No.": "20+",
+        "Species": "Phenacobius catostomus",
+        "Cat#": ""
+      },
+      {
+        "No.": "2",
+        "Species": "Hypentelium etowanum",
+        "Cat#": ""
+      },
+      {
+        "No.": "1",
+        "Species": "Noturus leptecanthus",
+        "Cat#": ""
+      },
+      {
+        "No.": "4",
+        "Species": "Fundulus stellifer",
+        "Cat#": ""
+      },
+      {
+        "No.": "2",
+        "Species": "Gambusia affinis",
+        "Cat#": ""
+      },
+      {
+        "No.": "1",
+        "Species": "Lepomis cyanellus",
+        "Cat#": ""
+      },
+      {
+        "No.": "5",
+        "Species": "L. megalotus",
+        "Cat#": ""
+      },
+      {
+        "No.": "5",
+        "Species": "Micropterus coosae",
+        "Cat#": "REJ"
+      },
+      {
+        "No.": "1",
+        "Species": "Ambloplites ar0mmus",
+        "Cat#": ""
+      },
+      {
+        "No.": "10",
+        "Species": "Etheostoma coosae",
+        "Cat#": ""
+      },
+      {
+        "No.": "40",
+        "Species": "E. jordani",
+        "Cat#": ""
+      },
+      {
+        "No.": "1",
+        "Species": "E. rupestre",
+        "Cat#": ""
+      },
+      {
+        "No.": "10",
+        "Species": "E. stigmaeum",
+        "Cat#": ""
+      },
+      {
+        "No.": "1",
+        "Species": "E. trisella",
+        "Cat#": ""
+      },
+      {
+        "No.": "5",
+        "Species": "Percina antesella",
+        "Cat#": ""
+      },
+      {
+        "No.": "3",
+        "Species": "P. caprodes carbonaria",
+        "Cat#": "UT"
+      },
+      {
+        "No.": "2",
+        "Species": "P. sp. cf. caprodes",
+        "Cat#": "UT"
+      },
+      {
+        "No.": "6",
+        "Species": "P. palmaris",
+        "Cat#": "REJ"
+      },
+      {
+        "No.": "10+",
+        "Species": "P. nigrofasciata",
+        "Cat#": ""
+      },
+      {
+        "No.": "3",
+        "Species": "Cottus carolinae zopherus",
+        "Cat#": ""
+      }
+    ],
+    "Handwritten Note": "4/28/76"
+  }
+}

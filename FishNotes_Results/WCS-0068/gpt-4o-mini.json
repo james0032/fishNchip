@@ -1,0 +1,76 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet. The LAT/LONG fields were partially obscured, leading to uncertainty. Page 2 is a W.C. Starnes Collections card, with some fields left blank.",
+  "page_1": {
+    "DATE": "5 Oct 1971",
+    "TIME": "",
+    "FIELD#": "WCS-0068",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "6101 - 131",
+        "BASIN (entering sea)": "M C.",
+        "RIVER SUBBASINS": "Tennessee",
+        "COUNTRY": "USA",
+        "ST/PROV": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Lewis",
+      "MAP SHEET": "",
+      "LOCALITY": "Trace Cr.",
+      "LAT": "35.460 N",
+      "LONG": "87.628 W",
+      "OTHER COORDS": "",
+      "VESSEL": "Probably",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "A. D. F",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small/ large stream, upland/lowland, swamp; beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll.#": "0661",
+      "Drainage/System": "",
+      "St./Co.": "TN",
+      "Locality": "Trace Cr.",
+      "Date": "",
+      "Time": "",
+      "Coll'rs": "",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Color": "",
+      "Shore": "",
+      "Comments": "428 - 10/71 (species list attached)"
+    }
+  }
+}

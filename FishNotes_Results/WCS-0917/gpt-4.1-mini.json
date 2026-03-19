@@ -1,0 +1,119 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+      "notes": "Some handwritten text was difficult to read, especially locality section where it transitions between lines. Longitude includes a questionable 'airport' word crossed out or overwritten. Latitude and longitude values had slight overwriting. Method capture handwriting partly unclear.",
+      "fields_uncertain": ["LONGITUDE", "METHOD CAPTURE"]
+    },
+    "page_2": {
+      "form_type": "W.C. Starnes Collections card",
+      "notes": "Handwriting legible but somewhat dense; some abbreviations present such as \"angling\". Depth includes \"20+\" clearly, but 'Width' is left blank. Shore described as \"grassy (airport)\". No species listed.",
+      "fields_uncertain": []
+    },
+    "page_3": {
+      "form_type": "Species list card",
+      "notes": "Handwritten species names, possible question mark after first species.",
+      "fields_uncertain": ["species names accuracy"]
+    },
+    "page_4": {
+      "form_type": "Species list card",
+      "notes": "Handwritten species names.",
+      "fields_uncertain": ["species names accuracy"]
+    }
+  },
+  "page_1": {
+    "DATE": "19 Jun 1978",
+    "TIME": "",
+    "FIELD#": "WCS-0917",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila Is, east shore, ca. 3.5 air mi SW Pago Pago, extreme channel to Pala Lagoon at S",
+      "LAT": "14° 33.30'S",
+      "LONG": "176° 70.80'W",
+      "OTHER COORDS": "",
+      "VESSEL": "52",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "SU 0897",
+      "COLLECTORS": "WC + LB Starnes, P. Batty",
+      "METHOD CAPTURE": "angling",
+      "DEPTH CAPTURE": "7 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Drainage/System": "Pacif. O",
+    "W.C. STARNES": "",
+    "Coll#": "0917-21",
+    "Co.": "Am. Samoa",
+    "ST.": "",
+    "Locality": "Tutuila I. S. shore - Pala Lagoon entrance channel",
+    "Date": "6/19/78",
+    "Time": "",
+    "Coll'rs": "W. & L. S. P. Batty",
+    "Method": "angling",
+    "H2O Temp": "85°",
+    "Current": "strong tidal",
+    "Width": "",
+    "Depth": "20+",
+    "Substrate": "rocky",
+    "Veget.": "",
+    "Shore": "grassy (airport)",
+    "Comments": ""
+  },
+  "page_3": {
+    "species_list": [
+      {
+        "Species": "Epinephelus merra?",
+        "notes": ""
+      },
+      {
+        "Species": "Apogon exostigma",
+        "notes": ""
+      }
+    ]
+  },
+  "page_4": {
+    "species_list": [
+      {
+        "Species": "Epinephelus merra?"
+      },
+      {
+        "Species": "Apogon exostigma"
+      }
+    ]
+  }
+}

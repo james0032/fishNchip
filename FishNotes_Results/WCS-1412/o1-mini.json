@@ -1,0 +1,51 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 identified as a species list card; Page 2 identified as a W. C. Starnes Collections card. The length mark \"25'\" next to Method on page 2 may be part of the seine description. The H2O Temp \"65°\" includes a degree symbol that was handwritten. Comments on page 2 were heavily scribbled, interpreted here as \"seaweed extremely dense - mixing debris; largely ineffective.\"",
+  "page_1": {
+    "Region": "PACIFIC/E NOR/Wash.",
+    "Coll#": "1412",
+    "Locality": "Puget Sound-Bainbridge I. at Manitou Beach, Kitsap Co., Wa.",
+    "Date": "3 July 1981",
+    "Collectors": "W & L Starnes",
+    "SpeciesList": [
+      {
+        "Number": "01",
+        "Species": "Gasterosteus aculeatus",
+        "Count": "1"
+      },
+      {
+        "Number": "02",
+        "Species": "Leptocottus armatus",
+        "Count": "1"
+      },
+      {
+        "Number": "03",
+        "Species": "Cymatogaster aggregata",
+        "Count": "6"
+      }
+    ],
+    "Determination": "WCS 7/81"
+  },
+  "page_2": {
+    "Coll. Act.#": "1412",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Pacific",
+    "Ocean-Region/Const.": "E North",
+    "ST": "Wa.",
+    "Co": "Kitsap",
+    "Locality": "Puget Sound-Bainbridge I. at Manitou Beach",
+    "Date": "3 July 1981",
+    "Time": "",
+    "Coll'rs": "W. & L. S.",
+    "Method": "seine 25'",
+    "H2O Temp": "65°",
+    "Current": "",
+    "Width": "",
+    "Depth": "1-4",
+    "Color": "murky",
+    "Substrate": "rubble-sand",
+    "Veget.": "seaweed",
+    "Environs": "sand rubble beach, rockside grass",
+    "Comments": "seaweed extremely dense - mixing debris; largely ineffective"
+  }
+}

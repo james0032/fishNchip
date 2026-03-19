@@ -1,0 +1,59 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Text was legible; however, the exact reading of some values may require confirmation, particularly abbreviations and handwritten details. This document is identified as an NCSM Aquatic/Marine Field Data Sheet."
+  },
+  "page_1": {
+    "DATE": "13 Apr 2001",
+    "TIME": "0845-0930",
+    "FIELD#": "WCS-2268",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "0101-121",
+        "BASIN (entering sea)": "W435",
+        "RIVER SUBBASINS": "Ohio/ Teni."
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": ""
+      },
+      "COUNTRY": "USA",
+      "ST.PROV.": "TN"
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Perry",
+      "MAP SHEET": "",
+      "LOCALITY": "Crooked Cr. at Finiview Rd, off Crooked Cr. Rd. 9.4 air mi. W LaBelleville",
+      "LAT": "35.8105",
+      "LONG": "87.9335",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "TWDA 1169",
+      "COLLECTORS": "WC Starnes, M.S. Raleigh",
+      "METHOD CAPTURE": "seine",
+      "DEPTH CAPTURE": "to 1m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "mud-long upland creek",
+      "ELEV": "10-15 m",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "1m",
+      "CURRENT": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "ground, sandy",
+      "VEGETATION": "",
+      "SHORE TYPE": "rip, brush, trees etc."
+    },
+    "ACC.#": "7810",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "text": ""
+  }
+}

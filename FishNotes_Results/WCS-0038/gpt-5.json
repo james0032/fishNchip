@@ -1,0 +1,89 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "21 Feb 1979",
+    "TIME": "",
+    "FIELD#": "WCS-0038",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Chesapeake Bay",
+        "RIVER SUBBASINS": "Patapsco",
+        "COUNTRY": "USA",
+        "ST/PROV": "MD"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Carroll",
+      "MAP SHEET": "",
+      "LOCALITY": "Little Morgan Run at Klee Mill Rd., 3.2 mi NW Eldersburg",
+      "LAT": "39.4382 N",
+      "LONG": "76.9928 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes",
+      "METHOD CAPTURE": "seine",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland stream",
+      "(small/large stream, upland/lowland, swamp; beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "10-12",
+      "MAX DEPTH": "3'",
+      "CURRENT": "mod.",
+      "COLOR": "Clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "Some spec. prob. to [illeg.] USNM ?",
+    "text": "Handwritten near top right: 2/8/00. Note at right margin: date verified 1/11/01. A circled number near ST/PROV: 3055[?]-08[7/9] (unclear)."
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll#": "0038",
+    "Drainage/System": "Patapsco",
+    "ST": "Md",
+    "Co.": "Carroll",
+    "Locality": "Little Morgan Run at Klee Mill Rd.",
+    "Date": "21 Feb 1979",
+    "Time": "",
+    "Coll'rs": "WCS",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "$10",
+    "text": "(species list attached)"
+  },
+  "TRANSCRIPTION NOTES": [
+    "Form types identified: Page 1 is 'NCSM Aquatic/Marine Field Data Sheet'; Page 2 is 'W.C. Starnes Collections' card.",
+    "Some handwriting was faint/ambiguous. The bottom note on page 1 under 'ADD. NOTES/SPECIES LISTS ETC.' was difficult to read; transcribed as 'Some spec. prob. to [illeg.] USNM ?'.",
+    "Numbers written near the ST/PROV area on page 1 appear as a circled code '3055[?]-08[7/9]' (uncertain).",
+    "Top-right annotations on page 1 ('2/8/00' and 'date verified 1/11/01') appear to be later administrative notes, not part of the original fields.",
+    "County name on page 1 appears as 'Carroll'; handwriting could be misread as 'Caroll'.",
+    "Principal drainage written as 'Chesapeake Bay' and river subbasin as 'Patapsco'; handwriting somewhat messy but legible.",
+    "Stream width '10-12' and max depth '3'' likely in feet, but no units were given so none were added.",
+    "Any crossed-out text on the 'METHOD CAPTURE' line was ignored per instructions."
+  ]
+}

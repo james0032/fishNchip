@@ -1,0 +1,76 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "5 Apr 1969",
+    "TIME": "",
+    "FIELD#": "WCS-0006",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Mobile",
+        "RIVER SUBBASINS": "Coosa / Conasauga",
+        "COUNTRY": "USA",
+        "ST/PROV.": "TN 0093-006"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Bradley",
+      "MAP SHEET": "Secrest (Hunt Atl.?)",
+      "LOCALITY": "Cahulla Cr., at second crossing N of GA line; line ca. 2.5 mi. S etc. Cleveland",
+      "LAT": "35.0279 N",
+      "LONG": "84.8480 N",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, D.A. Stiner, R. Stiles / M. Reese",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "rock - upland Cr.",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "Microstoma"
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll#": "0006",
+    "Drainage/System": "Mobile/Coosa/Conasauga St. TN Co. Bradley",
+    "Locality": "Cahulla Cr.: 2nd bridge above Ga. line",
+    "Date": "5 Apr 1969",
+    "Time": "",
+    "Coll'rs": "WCS, Starnes, R. Stiles, M. Reese",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "Microstoma spp",
+    "text": "0 (species list attached)"
+  },
+  "TRANSCRIPTION NOTES": "General legibility was fair but several handwritten entries were ambiguous. Page 1 is the NCSM Aquatic/Marine Field Data Sheet; page 2 is a W.C. Starnes Collections card. Uncertainties: FIELD# appears to be WCS-0006, the final digit and any trailing letter were not perfectly clear. River subbasins on page 1 were hard to read; interpreted as 'Coosa / Conasauga' aided by the clearer entry on page 2. The 'ST/PROV.' line on page 1 also contains a circled number '0093-006'; included with the TN entry. 'MAP SHEET' text is difficult to decipher and recorded as 'Secrest (Hunt Atl.?)'. LOCALITY on page 1 is partially obscured; transcribed to include the readable phrases about 'second crossing' and proximity to the GA line and Cleveland; exact mileage uncertain. The longitude was written with an 'N' (likely intended 'W'); transcribed literally as '84.8480 N' per instructions. Collector list includes 'D.A. Stiner'—handwriting may read 'Stiner/Stiner?' and is uncertain. The note at the bottom of page 1 reads 'Microstoma' (spelling uncertain). On page 2, 'Comments' reads 'Microstoma spp'; spelling may be uncertain. No species list pages were present; the card's '0 (species list attached)' was copied into a free-text field."
+}

@@ -1,0 +1,62 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet. Some handwritten entries were ambiguous: the second name in COLLECTORS (\"M.E. Paling\"), the scribbled text above METHOD CAPTURE (\"BP, Scherer\"), the exact spelling of RIVER SUBBASINS (read as \"White / Current\"), CURRENT (read as \"fast/med\"), and PRESERVATIVE (read as \"formalin/ethanol\"). Page 2 is free‐form notes; species entries are partially illegible (e.g. \"E. uniporium? - 1 side dorsl\").",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "7 July 2007",
+    "TIME": "1830 - 1945",
+    "FIELD#": "WCS-2609",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Miss.",
+        "RIVER SUBBASINS": "White / Current",
+        "COUNTRY": "USA",
+        "ST/PROV": "MO"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Shannon",
+      "MAP SHEET": "E of",
+      "LOCALITY": "Sinking Creek above MO 19, 11.0 air mi NNW of Eminence",
+      "GPS": {
+        "LAT": "37.3089 N",
+        "LONG": "91.4120 W",
+        "OTHER COORDS": ""
+      },
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "MDC 13574",
+      "COLLECTORS": "W.C. Starnes, M.E. Paling",
+      "METHOD CAPTURE": "BP, Scherer; 6/6/12 seine",
+      "DEPTH CAPTURE": "to 1 m",
+      "PRESERVATIVE": "formalin/ethanol"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large upland creek",
+      "ELEV.": "",
+      "STREAM WIDTH": "10 m",
+      "MAX DEPTH": "2 m+",
+      "CURRENT": "fast/med",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "gravel, cobble, sand",
+      "VEGETATION": "",
+      "SHORE TYPE": "forest"
+    },
+    "ACC.#": "12153",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "Free-form notes",
+    "text": "Lox.\nL. megalotis ten M/R\nE. umizonum small\nE. uniporium? - 1 side dorsl"
+  }
+}

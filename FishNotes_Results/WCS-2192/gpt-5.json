@@ -1,0 +1,81 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "4 Jun 2000",
+    "TIME": "1630-1830",
+    "FIELD#": "WCS 2192",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "6 101-131",
+        "BASIN (entering sea)": "Miss.",
+        "RIVER SUBBASINS": "Ohio / Tenn. / Duck / Buffalo",
+        "COUNTRY": "USA",
+        "ST/PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Lewis",
+      "MAP SHEET": "",
+      "LOCALITY": "Buffalo R. + lower Grinders Cr. at TN 99; 5.4 air mi S Hohenwald",
+      "LAT": "35.4630",
+      "LONG": "87.5347",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "See 2189",
+      "COLLECTORS": "See 2189",
+      "METHOD CAPTURE": "12' seine / BP electroshock",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "small upland river",
+      "ELEV.": "",
+      "STREAM WIDTH": "50.6'",
+      "MAX DEPTH": "6'",
+      "CURRENT": "swift",
+      "COLOR": "murky",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "gravelly, rubble, sand",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "6431",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "on back"
+  },
+  "page_2": {
+    "form_type": "Species list (handwritten)",
+    "species_list": [
+      {
+        "name": "C. monacha",
+        "count": "1",
+        "notes": "in river at foot of deltaic deposit of creek"
+      },
+      {
+        "name": "E. cicerum",
+        "count": "1",
+        "notes": "large rocks along S shore below bridge"
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": [
+    "Form type on page 1 identified as NCSM Aquatic/Marine Field Data Sheet; page 2 is a brief handwritten species list.",
+    "Principal Drainage on page 1 is difficult to read; transcribed as '6 101-131' (may be a code).",
+    "RIVER SUBBASINS line appears to contain multiple entries separated by slashes; interpreted as 'Ohio / Tenn. / Duck / Buffalo'.",
+    "METHOD CAPTURE includes two items written with a caret; interpreted as '12' seine / BP electroshock'.",
+    "Stream/width and depth units appear to be feet; '50.6'' and '6'' respectively.",
+    "CURRENT interpreted as 'swift'; COLOR interpreted as 'murky'.",
+    "Species note for 'C. monacha' is hard to decipher; best read as 'in river at foot of deltaic deposit of creek'.",
+    "Left-margin scribbles near LOCALITY (e.g., 'WP40', small arrows) were not associated with specific fields and are omitted."
+  ]
+}

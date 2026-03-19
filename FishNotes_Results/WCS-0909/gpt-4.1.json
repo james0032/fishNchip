@@ -1,0 +1,157 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet with both printed and handwritten entries; most handwriting is legible, though some portions in the 'LOCALITY' and 'METHOD CAPTURE' sections require interpretation, particularly where letters blend or tails overlap. The name 'Starnes' is repeated multiple times. 'SW end Pago Pago, Pago Lagoon (w bank)' and '14.3333 S / 170.7080 W' are interpreted as locality and coordinates. Page 2 is a W.C. Starnes Collection card; most is typed, with handwritten elements for collectors, locality, and substrate notes. Numbers and names are mostly clear. Some substrate notes are squeezed in on the right margin and 'flat' may be interpreted as 'fleet'. Page 3 is a free-form species list, handwritten; some species names are uncertain due to script style (e.g., 'Scorpaenides lysan', 'Eel?'), and some are followed by a question mark indicating uncertainty. Layout suggests species with possible count or notes, but not always explicit. Some text in the right margin blends into neighboring entries. Spelling and capitalization reflect the handwritten form as much as possible.",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "11-12 Jun 1988",
+    "TIME": "",
+    "FIELD#": "WCS-0909",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific O.",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutu'ila I., S shore, about 3.5 air mi. SW end Pago Pago, Pago Lagoon (w bank)",
+      "LAT": "14.3333 S",
+      "LONG": "170.7080 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Sec. 0887",
+      "COLLECTORS": "W.C. & L.B. Starnes, P. Batty",
+      "METHOD CAPTURE": "gill net, angling, seine 75'",
+      "DEPTH CAPTURE": "to 1.5 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2676",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collection card",
+    "Coll. Act.#": "0909",
+    "Continent": "",
+    "Country": "",
+    "Drainage/System/Subsyst.": "Pacif. O.",
+    "Ocean-Region/Const.": "",
+    "ST": "",
+    "Co": "",
+    "Locality": "Tutuila Is., S. shore, Pago Lagoon (w. bank)",
+    "Date": "11/88",
+    "Time": "",
+    "Coll'rs": "W.C. Starnes, P. Batty",
+    "Method": "gill net, angling, seine 75'",
+    "H2O Temp": "",
+    "Current": "0",
+    "Width": "",
+    "DEPTH": "1-1.4",
+    "Color": "",
+    "Substrate": "sand and fine detritus",
+    "Veget.": "",
+    "Environs": "",
+    "Shore": "",
+    "Comments": "lethocerus, flying",
+    "No. Spns.": "",
+    "No. species": "3 species"
+  },
+  "page_3": {
+    "form_type": "handwritten species and notes card",
+    "species_list": [
+      {
+        "name": "Siganus spinus?",
+        "notes": ""
+      },
+      {
+        "name": "Crenotropis squam",
+        "notes": ""
+      },
+      {
+        "name": "Scorpaenides lysan?",
+        "notes": ""
+      },
+      {
+        "name": "Epinephelus (blot/found)?",
+        "notes": ""
+      },
+      {
+        "name": "Gob.? ",
+        "notes": ""
+      },
+      {
+        "name": "Well's halfbeak",
+        "notes": ""
+      },
+      {
+        "name": "Parupeneus barberinus",
+        "notes": ""
+      },
+      {
+        "name": "Gerres oyena",
+        "notes": ""
+      },
+      {
+        "name": "Belonid w/sn. (Coast)",
+        "notes": ""
+      },
+      {
+        "name": "Sphyraena",
+        "notes": ""
+      },
+      {
+        "name": "Plan. Vallamugil", 
+        "notes": ""
+      },
+      {
+        "name": "Mugil. cephalus (small scale)",
+        "notes": ""
+      },
+      {
+        "name": "Florence tetra",
+        "notes": ""
+      },
+      {
+        "name": "A. ap. 2 (cf.) (Wet band)",
+        "notes": ""
+      },
+      {
+        "name": "Cheilodipterus quincimaculatus",
+        "notes": ""
+      },
+      {
+        "name": "E. polynemus typ",
+        "notes": "(1, young)"
+      },
+      {
+        "name": "Eel?",
+        "notes": ""
+      }
+    ]
+  }
+}

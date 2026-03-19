@@ -1,0 +1,65 @@
+{
+    "TRANSCRIPTION NOTES": "All text was legible with no smearing or overwriting. All fields could be clearly associated with printed labels. Page 1 is a structured 'NCSM Aquatic/Marine Field Data Sheet' with all fields filled. Page 2 is the reverse side of the same form, structured with an 'ADD. NOTES/SPECIES LISTS ETC.' section containing a species tally list. The species list is structured as an array of objects with keys: 'Number', 'Species', 'Count', and 'Notes'. A final 'Remarks' field is included after the species list.",
+    "page_1": {
+        "DATE": "9 JUL 1979",
+        "TIME": "1330-1415",
+        "FIELD#": "WCS-1518",
+        "REGIONAL DATA": {
+            "Freshwater": {
+                "CONTINENT": "N. AMERICA",
+                "STATE/PROVINCE": "N. C.",
+                "COUNTY/PARISH": "GASTON",
+                "DRAINAGE": "CATAWBA R. SYSTEM"
+            },
+            "Marine": {
+                "OCEAN": "",
+                "AREA": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "SOUTH FORK RIVER, BELOW HIGHWAY 279 BRIDGE. AT RIVER BEND OF LAKE WYLIE.",
+            "LAT/LONG": "35.12753 / -81.05331",
+            "METHOD CAPTURE": "BACKPACK ELECTROFISHER (COFFELT), DIP NET (STARNES);",
+            "COLLECTORS": "W. C. STARNES, K. J. COFFELT."
+        },
+        "ECOLOGICAL DATA": {
+            "STREAM WIDTH": "25 m",
+            "MAX DEPTH": "1.7 m",
+            "CURRENT": "SLOW",
+            "SALINITY": "",
+            "OTHER": ""
+        },
+        "ACC.#": ""
+    },
+    "page_2": {
+        "ADD. NOTES/SPECIES LISTS ETC.": {
+            "species_list": [
+                {
+                    "Number": "1",
+                    "Species": "Moxostoma hamiltoni",
+                    "Count": "1",
+                    "Notes": "S 104 mm"
+                },
+                {
+                    "Number": "2",
+                    "Species": "Moxostoma anisurum",
+                    "Count": "2",
+                    "Notes": "S 104-125 mm"
+                },
+                {
+                    "Number": "3",
+                    "Species": "Erimyzon sucetta",
+                    "Count": "1",
+                    "Notes": "S 89 mm"
+                },
+                {
+                    "Number": "4",
+                    "Species": "Lepomis gulosus",
+                    "Count": "1",
+                    "Notes": "J 40 mm"
+                }
+            ],
+            "Remarks": "Water slightly turbid. Site a wide, slow-flowing bend. No aquatic vegetation, cobble/boulder substrate with heavy silt. Water temperature not taken. Air temperature ~95° F. Sunny, little wind."
+        }
+    }
+}

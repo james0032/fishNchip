@@ -1,0 +1,149 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is an 'NCSM Aquatic/Marine Field Data Sheet'. Several handwritten fields were challenging to interpret due to cursive script or reduced legibility; in particular, the locality description, some abbreviations, collector names ('Some or 2720'), and notes on method capture. The coordinates contain superscripts that may indicate seconds but are not explicit. Page 2 is a free-form species list and vial/tag log, with notes and annotations. Some taxon names and notes are difficult to interpret in cursive; some uncertainty in species spellings: 'Sicyidium', 'Gobio', 'Awaous'. Several occurrences of ambiguous shorthand and indicators (e.g., 'yoy', 'app.', tag numbers).",
+  "page_1": {
+    "DATE": "7 July 2004",
+    "TIME": "945-1015",
+    "FIELD#": "WCS-2724",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Tanabon",
+          "RIVER SUBBASINS": ""
+        },
+        "COUNTRY": "Puerto Rico",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Municipio Ponce",
+      "MAP SHEET": "",
+      "LOCALITY": "Rio Inabon at Hwy 14 on NE side\nof Coto Chanal 62 min NE Sta. Ponce",
+      "LAT": "18.0499",
+      "LONG": "66.5545",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Soma or 2720",
+      "METHOD CAPTURE": "2 bp\nshocker",
+      "DEPTH CAPTURE": "0.5m",
+      "PRESERVATIVE": "formal / ethanol"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small lowland creek w/ riffle/pools",
+      "(small/large stream, upland/lowland, swamp, beach, etc.)": "",
+      "ELEV.": "10-15",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "2m",
+      "CURRENT": "mod/fast",
+      "COLOR": "Clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "Cobbly, gravel, sand, clay",
+      "VEGETATION": "",
+      "SHORE TYPE": "grassy land"
+    },
+    "ACC.#": "12344",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "NC State six #25A"
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "name": "Agonostoma",
+        "note": "Abundant"
+      },
+      {
+        "name": "Awaous",
+        "note": "common"
+      },
+      {
+        "name": "Gobionomorus",
+        "note": "few"
+      },
+      {
+        "name": "Sicyidium",
+        "note": "abund. (2-3 spp.?)"
+      },
+      {
+        "name": "Tilapine?",
+        "note": "yoy - 1"
+      }
+    ],
+    "vial_tag_log": [
+      {
+        "label": "D-66-77",
+        "species": "Sicyidium"
+      },
+      {
+        "label": "B-78",
+        "species": "blue phenotain?"
+      },
+      {
+        "label": "B-79",
+        "species": "slight blue"
+      },
+      {
+        "label": "B-80-81",
+        "species": "Sicyidium sp."
+      },
+      {
+        "label": "C-01-23",
+        "species": "Sicyidium"
+      },
+      {
+        "label": "C-24",
+        "species": "Awaous"
+      },
+      {
+        "label": "C-25-27",
+        "species": "Sicyidium"
+      },
+      {
+        "label": "C-28",
+        "species": "Gobionomorus"
+      }
+    ],
+    "photos": [
+      {
+        "species": "Sicyidium sp.",
+        "Camp Plt": "#5",
+        "numbers": "4312-4426",
+        "tag": "C-01"
+      },
+      {
+        "species": "Bluish  (not phenotain?)",
+        "Camp Plt": "",
+        "numbers": "4427-4444",
+        "tag": "B-006"
+      },
+      {
+        "species": "Awaous",
+        "Camp Plt": "",
+        "numbers": "",
+        "tag": "C-24"
+      },
+      {
+        "species": "Sicyidium - Small blue (prob phenotain?)",
+        "Camp Plt": "",
+        "numbers": "",
+        "tag": "C-27"
+      },
+      {
+        "species": "Gobionomorus",
+        "Camp Plt": "",
+        "numbers": "",
+        "tag": "C-28"
+      }
+    ],
+    "text": "+1- Agonostoma"
+  }
+}

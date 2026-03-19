@@ -1,0 +1,147 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "1 Jun 2010",
+    "TIME": "1415-1610",
+    "FIELD#": "WCS-2794",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Chesapeake Bay",
+          "RIVER SUBBASINS": "Potomac"
+        },
+        "COUNTRY": "USA",
+        "ST/PROV.": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Fairfax",
+      "MAP SHEET": "",
+      "LOCALITY": "Little Difficult Run by Stuart Mill Rd.; ~ 1.4 rd. mi E off Fox Mill Rd; 4.? air mi W ctr Vienna",
+      "LAT": "38.9124 N",
+      "LONG": "77.3373 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "VBGF 038577",
+      "COLLECTORS": "WC Starnes, ME Raley, EM Hogue, MG Gatens",
+      "METHOD CAPTURE": "bp shocker",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": "JS Odenkirk"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland stream",
+      "ELEV.": "",
+      "STREAM WIDTH": "1-4 m",
+      "MAX DEPTH": "1 m",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "gravel & silt",
+      "VEGETATION": "",
+      "SHORE TYPE": "rip. both forest"
+    },
+    "ACC.#": "12537",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "on back"
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "name": "Anguilla",
+        "count": "5+",
+        "notes": "observ"
+      },
+      {
+        "name": "Clinostomus funduloides",
+        "count": "",
+        "notes": "abund."
+      },
+      {
+        "name": "Luxilus cornutus",
+        "count": "",
+        "notes": "comm"
+      },
+      {
+        "name": "Campostoma anomalum",
+        "count": "3",
+        "notes": ""
+      },
+      {
+        "name": "Exogl. max.",
+        "count": "",
+        "notes": "few"
+      },
+      {
+        "name": "R. atratulus",
+        "count": "",
+        "notes": "abund."
+      },
+      {
+        "name": "R. cataractae",
+        "count": "",
+        "notes": "few (large!)"
+      },
+      {
+        "name": "Semotilus atrom.",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "Notropis procne",
+        "count": "",
+        "notes": "2-3"
+      },
+      {
+        "name": "Cat. commersoni",
+        "count": "",
+        "notes": "Common"
+      },
+      {
+        "name": "Not. insignis",
+        "count": "",
+        "notes": "1 ?"
+      },
+      {
+        "name": "Lep. macroch.",
+        "count": "",
+        "notes": "few"
+      },
+      {
+        "name": "L. microlop",
+        "count": "11",
+        "notes": ""
+      },
+      {
+        "name": "L. auritus",
+        "count": "11",
+        "notes": ""
+      },
+      {
+        "name": "Eth. olmstedi",
+        "count": "",
+        "notes": "Common"
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": [
+    "Form type on page_1 identified as NCSM Aquatic/Marine Field Data Sheet; page_2 is a handwritten species list.",
+    "LOCALITY second line has an unreadable air-mile value; recorded as '4.? air mi W ctr Vienna'.",
+    "LAT/LONG read as 38.9124 N and 77.3373 W; small handwriting, decimals could be misread.",
+    "Collectors' last name interpreted as 'MG Gatens'; handwriting somewhat unclear.",
+    "METHOD CAPTURE interpreted as 'bp shocker' (backpack shocker); the trailing letters were faint.",
+    "PRESERVATIVE field contains the name 'JS Odenkirk' even though this is not a preservative; transcribed as written because it appears on that line.",
+    "ECOLOGICAL DATA: CURRENT and COLOR entries were illegible; left blank.",
+    "Species list abbreviations preserved as written (e.g., 'Exogl. max.', 'R. atratulus', 'Semotilus atrom.', 'Cat. commersoni', 'Eth. olmstedi'). Some genus/species may be truncated or abbreviated due to handwriting.",
+    "Counts recorded exactly as written; many entries only had qualitative abundance terms (e.g., 'abund.', 'Common')."
+  ]
+}

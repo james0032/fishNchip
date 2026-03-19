@@ -1,0 +1,43 @@
+{
+  "TRANSCRIPTION NOTES": "Both pages were clear and legible. The first page is a typed species list card. The second page is a W.C. Starnes Collections card handwritten but legible. No content was ambiguous or unreadable. All fields transcribed exactly as they appear.",
+  "page_1": {
+    "Coll#": "1351",
+    "Header": "SANTEE/WATEREE/CATAWBA",
+    "Location": "Catawba R. S Old Fort, McDowell Co., N.C.",
+    "Date": "21 May 1979",
+    "Coll'r": "R. Bryant",
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Moxostoma rupiscartes",
+        "count": "5"
+      }
+    ],
+    "Det": "WCS 4/81"
+  },
+  "page_2": {
+    "W. C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "1351",
+      "Continent": "N. Am",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "Santee/Wateree/Catawba",
+      "Ocean-Region/Const.": "",
+      "ST": "N.C.",
+      "Co": "McDowell",
+      "Locality": "Catawba R.- S Old Fort",
+      "Date": "21 May 1979",
+      "Time": "",
+      "Coll'rs": "R. Bryant",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Color": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Environs": "",
+      "Comments": "Aged 4/28/81  5-Moxostoma rupiscartes"
+    }
+  }
+}

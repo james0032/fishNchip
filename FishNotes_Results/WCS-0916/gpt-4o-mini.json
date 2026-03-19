@@ -1,0 +1,160 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Some handwriting is slightly smudged but mostly legible.",
+    "page_2": "No major legibility issues; noted some crossing out.",
+    "page_3": "Handwriting is clear but some entries are inconsistent.",
+    "page_4": "Some entries have ambiguous notations."
+  },
+  "page_1": {
+    "DATE": "18 Jun 1978",
+    "TIME": "",
+    "FIELD#": "WCS-0916",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific O.",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I, S shore, Utulei Beach",
+      "LAT": "14.2700'S",
+      "LONG": "170.6750'W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Sc 0897",
+      "COLLECTORS": "W.C. & L13 Starnes",
+      "METHOD CAPTURE": "seine",
+      "DEPTH CAPTURE": "to 5 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small/large stream, upland/lowland, swamp, beach, etc.)",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2976",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Drainage/System": "From Pacific O.",
+    "W.C. STARNES": "0916",
+    "Coll.#": "",
+    "Co": "Am. Samoa",
+    "St": "",
+    "Locality": "Tutuila I, S shore, Utulei Beach",
+    "Date": "18 Jun 78",
+    "Time": "",
+    "Coll'rs": "W.C. & L13 Starnes",
+    "Method": "seine",
+    "H2O Temp": "tbd",
+    "Current": "",
+    "Width": "",
+    "Depth": "2-15",
+    "Substrate": "Coral, rubble",
+    "Veget.": "",
+    "Shore": "",
+    "Comments": "",
+    "No. Spns.": "",
+    "Species": "",
+    "No. Spns.": "",
+    "species": ""
+  },
+  "page_3": {
+    "text": "Epinephelus microdon or fusceguttatus\nCorythichthys hematocephalus - intestinalis\nSalarias fuscatus\nEviota sp.\nTripterygiion (Enneapterygius) sp.\nChaetodon pelewensis (2 species)\nGlyphidodon thymus cyaneus - get Allen's Damselfish book\nAmphiprion melanopus\nDasyclllus aruanus\nEuponmacentus nigricans\nPomacentrus vaiuli\nScorpaenodes guamensis?\nAnthiion nigropunctatus - puffer\nRhinecanthus aculeatus\nCallicebius scatteri (big P's r saddles)\nAsterropteryx semipunctatus (2)\nBothus pantherinus"
+  },
+  "page_4": {
+    "species": [
+      {
+        "No. Spns.": "",
+        "Species": "Epinephelus microdon or fusceguttatus"
+      },
+      {
+        "No. Spns.": "",
+        "Species": "Corythichthys hematocephalus - intestinalis"
+      },
+      {
+        "No. Spns.": "",
+        "Species": "Salarias fuscatus"
+      },
+      {
+        "No. Spns.": "",
+        "Species": "Eviota sp."
+      },
+      {
+        "No. Spns.": "",
+        "Species": "Tripterygiion (Enneapterygius) sp."
+      },
+      {
+        "No. Spns.": "2",
+        "Species": "Chaetodon pelewensis"
+      },
+      {
+        "No. Spns.": "",
+        "Species": "Glyphidodon thymus cyaneus - get Allen's Damselfish book"
+      },
+      {
+        "No. Spns.": "",
+        "Species": "Amphiprion melanopus"
+      },
+      {
+        "No. Spns.": "",
+        "Species": "Dasyclllus aruanus"
+      },
+      {
+        "No. Spns.": "",
+        "Species": "Euponmacentus nigricans"
+      },
+      {
+        "No. Spns.": "",
+        "Species": "Pomacentrus vaiuli"
+      },
+      {
+        "No. Spns.": "",
+        "Species": "Scorpaenodes guamensis?"
+      },
+      {
+        "No. Spns.": "",
+        "Species": "Anthiion nigropunctatus - puffer"
+      },
+      {
+        "No. Spns.": "",
+        "Species": "Rhinecanthus aculeatus"
+      },
+      {
+        "No. Spns.": "",
+        "Species": "Callicebius scatteri (big P's r saddles)"
+      },
+      {
+        "No. Spns.": "2",
+        "Species": "Asterropteryx semipunctatus"
+      },
+      {
+        "No. Spns.": "",
+        "Species": "Bothus pantherinus"
+      }
+    ]
+  }
+}

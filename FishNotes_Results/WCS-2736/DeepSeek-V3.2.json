@@ -1,0 +1,94 @@
+{
+  "TRANSCRIPTION NOTES": "The document contains three pages from a field data collection set. Page 1 is a structured 'NCSM Aquatic/Marine Field Data Sheet'. Page 2 is a free-form species list and notes section. Page 3 is a structured 'W.C. Starnes Collections' card. Specific notes: On page 1, the 'TIME' field entry is '1030', which is a single time, not a range. The 'REGIONAL DATA' subsection header for 'MARINE' has been written over with 'FRESHWATER', but the 'FRESHWATER' and 'MARINE' sub-objects are still created as per the form structure. 'LOCALITY' transcription includes text from the two lines and above. 'LAT/LONG' entries have been transcribed exactly, with the first being a single value (no slash). The 'STREAM WIDTH / MAX DEPTH' field value '4.5' is written above the line; it's assigned to the field as a single figure. 'CURRENT' value 'none' is written above the line. On page 2, the species list is transcribed into an array of objects, preserving the handwritten numbering and notes. 'Etheostoma collis' and 'Moxostoma sp.' are written with struck-through 'cf.', which has been ignored per instructions. For the Moxostoma, the 'cf.' is partially struck, but is ignored. The notes on substrate and electrofishing are included. On page 3, the 'Coll. Act.#' field includes a range of numbers, transcribed as written. The 'Locality' entry is extensive, spanning multiple lines. 'Date' is transcribed as '20-23.iv.1997'. The 'Current' field is crossed out and left blank. The 'Width', 'Depth', and 'Color' fields are also crossed out and left blank. The 'Comments' field is left blank. All legible text has been transcribed; no major uncertainties.",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "15 APR 1998",
+    "TIME": "1030",
+    "FIELD#": "WCS-1998",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "DRAINAGE": "Chowan",
+        "SYSTEM": "Meherrin R.",
+        "SUBSYSTEM": "Flat Cr."
+      },
+      "MARINE": {
+        "REGION": "",
+        "COUNTRY": "USA",
+        "ST": "NC"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "Flat Creek, ca 0.2 mi S NC 11 bridge, Winton, Hertford Co.",
+      "LAT/LONG": "36.39961",
+      "METHOD CAPTURE": "backpack electrofisher"
+    },
+    "ECOLOGICAL DATA": {
+      "STREAM WIDTH / MAX DEPTH": "4.5",
+      "CURRENT": "none",
+      "SUBSTRATE": "silt, sand, clay",
+      "VEGETATION": "some grasses",
+      "TEMPERATURE": "17°C",
+      "TURBIDITY": "",
+      "SALINITY": "",
+      "pH": "",
+      "CONDUCTIVITY": ""
+    },
+    "ACC.#": "1-101",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_2": {
+    "form_type": "Free-form species list and notes",
+    "species_list": [
+      {
+        "number": "1",
+        "species": "Etheostoma olmstedi",
+        "notes": ""
+      },
+      {
+        "number": "2",
+        "species": "Etheostoma flabellare",
+        "notes": ""
+      },
+      {
+        "number": "3",
+        "species": "Etheostoma collis",
+        "notes": ""
+      },
+      {
+        "number": "4",
+        "species": "Lepomis auritus",
+        "notes": ""
+      },
+      {
+        "number": "5",
+        "species": "Moxostoma sp.",
+        "notes": "ca 10 cm TL"
+      }
+    ],
+    "notes": "Substrate silt, sand, & clay; some grasses along margins. Backpack electrofishing at low water level; current none."
+  },
+  "page_3": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll. Act.#": "1951 - 1955",
+    "Continent": "NA",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Chowan/Meherrin R./Flat Cr.",
+    "Ocean-Region/Const.": "",
+    "ST": "NC",
+    "Co": "Hertford",
+    "Locality": "Flat Cr., ca 0.2 mi S NC 11 bridge, Winton",
+    "Date": "20-23.iv.1997",
+    "Time": "",
+    "Coll'rs": "W.C. Starnes",
+    "Method": "backpack electrofisher",
+    "H2O Temp": "17°C",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "silt, sand, clay",
+    "Veget.": "some grasses",
+    "Environs": "",
+    "Comments": ""
+  }
+}

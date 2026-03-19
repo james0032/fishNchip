@@ -1,0 +1,46 @@
+{
+  "TRANSCRIPTION NOTES": "Transcription based on provided image. All text was legible and associated with fields clearly. Form identified as 'NCSM Aquatic/Marine Field Data Sheet'. Most fields contain standard information. Some fields on the form were left blank (e.g., COLLECTING INFORMATION, ECOLOGICAL DATA fields other than TEMP, COVER/SUBSTRATE, and METHOD). The LAT/LONG field contains two coordinates separated by ' / ' per the rule. The TIME field has a single entry, not a range.",
+  "page_1": {
+    "DATE": "24 APR 1982",
+    "TIME": "1030",
+    "FIELD#": "WCS-82-31",
+    "REGIONAL DATA": {
+      "freshwater": {
+        "Drainage": "Cape Fear",
+        "County": "Orange",
+        "Stream": "New Hope Creek"
+      },
+      "marine": {
+        "Ocean-Region": "",
+        "Constituency": "",
+        "Subconstituency": ""
+      }
+    },
+    "LOCALE DATA": {
+      "LOCALITY": "NC 86 Bridge at SR 1716",
+      "LAT/LONG": "35.98333 / -79.11667",
+      "STREAM WIDTH": "10m",
+      "MAX DEPTH": "1.0m",
+      "CURRENT": "fast",
+      "SALINITY": "fresh"
+    },
+    "COLLECTING INFORMATION": {
+      "COLL’RS": "Wayne Starnes",
+      "METHOD CAPTURE": "seine, 10'",
+      "TEMP": "19.5",
+      "COVER/SUBSTRATE": "sand, silt",
+      "METHOD (FISHES ONLY)": ""
+    },
+    "ECOLOGICAL DATA": {
+      "COLOR": "",
+      "pH": "",
+      "ALKALINITY": "",
+      "HARDNESS": "",
+      "ODO": "",
+      "TURBIDITY": "",
+      "CONDUCTIVITY": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC.": "Heterandria formosa"
+  }
+}

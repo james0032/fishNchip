@@ -1,0 +1,139 @@
+```json
+{
+    "TRANSCRIPTION NOTES": "Page 1 is a structured form titled 'NCSM Aquatic/Marine Field Data Sheet'. Most fields are neatly filled in. Field numbers and coordinates are clearly legible. The 'LOCALITY' field has a slight extension written above the line, which has been included. Handwriting is generally clear. Some form fields (e.g., 'ECOLOGICAL DATA' section, 'METHOD CAPTURE') have text written directly on the printed lines. Page 2 appears to be a detailed continuation of the data, likely the 'ADD. NOTES/SPECIES LISTS ETC.' section from the back of the form. It is primarily structured as a species list (typed or neatly handwritten) with columns for '#' and 'Scientific Name' but also includes additional notes interleaved with the list. The species list is transcribed as an array of objects, while the separate notes section is grouped under a 'NOTES' key.",
+    "page_1": {
+        "DATE": "31 AUG 1993",
+        "TIME": "1400-1500",
+        "FIELD#": "WCS-11335",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "DRAINAGE": "Cape Fear",
+                "SYSTEM": "Black River",
+                "SUBSYSTEM": "NE Cape Fear River"
+            },
+            "MARINE": {
+                "REGION": "",
+                "PROVINCE": "",
+                "COUNTRY": "USA",
+                "STATE": "NC",
+                "COUNTY": "Brunswick",
+                "LOCALITY": "NE Cape Fear River just off Navassa Road  (Road #1536), (E of NC Hwy. 133, ~3 mi. S of Leland; just upstream of confluence with Brunswick River)",
+                "LAT/LONG": "34.15688 / -77.99338"
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALE NAME": "",
+            "METHOD CAPTURE": "boat electrofisher",
+            "EFFORT/GEAR DESCRIPTION": "20 min. electrofish"
+        },
+        "ECOLOGICAL DATA": {
+            "STREAM WIDTH": "90 m",
+            "MAX DEPTH": "4.5 m",
+            "CURRENT": "moderate",
+            "SUBSTRATE": "",
+            "SALINITY": "slight",
+            "H20 TEMP": "30°C",
+            "WATER COLOR": "",
+            "VISIBILITY": "0.5 m",
+            "TURBIDITY": "",
+            "pH": "",
+            "ADDITIONAL": "channel; water level moderate-high, slowly falling; water stained; sand & mud substrate"
+        },
+        "ACC.#": "1994-0001",
+        "ADD. NOTES/SPECIES LISTS ETC.": "SEE BACK"
+    },
+    "page_2": {
+        "species_list": [
+            {
+                "#": "1",
+                "Scientific Name": "Lepisosteus osseus"
+            },
+            {
+                "#": "2",
+                "Scientific Name": "Dorosoma cepedianum"
+            },
+            {
+                "#": "3",
+                "Scientific Name": "Dorosoma petenense"
+            },
+            {
+                "#": "4",
+                "Scientific Name": "Alosa alabamae"
+            },
+            {
+                "#": "5",
+                "Scientific Name": "Alosa chrysochloris"
+            },
+            {
+                "#": "6",
+                "Scientific Name": "Anguilla rostrata"
+            },
+            {
+                "#": "7",
+                "Scientific Name": "Notemigonus crysoleucas"
+            },
+            {
+                "#": "8",
+                "Scientific Name": "Notropis cummingsae"
+            },
+            {
+                "#": "9",
+                "Scientific Name": "Lucania goodei"
+            },
+            {
+                "#": "10",
+                "Scientific Name": "Fundulus chrysotus"
+            },
+            {
+                "#": "11",
+                "Scientific Name": "Fundulus heteroclitus"
+            },
+            {
+                "#": "12",
+                "Scientific Name": "Fundulus luciae"
+            },
+            {
+                "#": "13",
+                "Scientific Name": "Fundulus waccamensis"
+            },
+            {
+                "#": "14",
+                "Scientific Name": "Fundulus xenicus"
+            },
+            {
+                "#": "15",
+                "Scientific Name": "Gambusia holbrooki"
+            },
+            {
+                "#": "16",
+                "Scientific Name": "Mugil cephalus"
+            },
+            {
+                "#": "17",
+                "Scientific Name": "Menidia beryllina"
+            },
+            {
+                "#": "18",
+                "Scientific Name": "Morone americana"
+            },
+            {
+                "#": "19",
+                "Scientific Name": "Pomoxis nigromaculatus"
+            },
+            {
+                "#": "20",
+                "Scientific Name": "Lepomis gulosus"
+            },
+            {
+                "#": "21",
+                "Scientific Name": "Micropterus salmoides"
+            },
+            {
+                "#": "22",
+                "Scientific Name": "Sciaenops ocellatus"
+            }
+        ],
+        "NOTES": "All material from WCS-11335. Voucher lot 1994-0001. Site name: NE Cape Fear River at NC Hwy 1536 (Navassa Rd). Coordinates: 34.15688°N, 77.99338°W. County: Brunswick. Date: 31-Aug-1993. Time: 1400-1500. Collectors: W.C. Starnes & J.M. Alderman. Method: boat electrofisher for 20 minutes. Habitat: river 90 m wide, moderate current, max depth 4.5 m, water temperature 30°C, water slightly saline, water stained (visibility 0.5 m), water level moderate-high and slowly falling, substrate sand & mud. Notes: channel. Fishes observed but not captured: Amia calva, Cyprinella lutrensis, Aphredoderus sayanus, Lepomis auritus."
+    }
+}
+```

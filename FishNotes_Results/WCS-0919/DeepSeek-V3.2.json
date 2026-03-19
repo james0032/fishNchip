@@ -1,0 +1,108 @@
+```json
+{
+    "TRANSCRIPTION NOTES": {
+        "page_1": {
+            "form_type": "NCSM Aquatic/Marine Field Data Sheet (Front)",
+            "notes": [
+                "Date '9 NOV 1998' is clear. Field# 'WCS-1562' is clear.",
+                "Locality line 1 'Lake Matanzas' is clear. Line 2 '1/4 mi W of Fort Matanzas National Monument' is clear. State 'Florida' is clear.",
+                "Lat/Long values are written as '29°42'40\"N / 29°42'34\"N' and '81°14'05\"W / 81°13'50\"W'. These have been transcribed exactly.",
+                "Method of Capture 'seine (20 ft) / dip net' is clear. Depth and Width are written on top of lines and are clear.",
+                "In ECOLOGICAL DATA, 'freshwater' and 'marine' are checked. 'Salinity' value is 'fresh' which appears to be written next to 'slight'.",
+                "'Wetland' checkbox is marked.",
+                "ACC.# appears to be left blank.",
+                "The 'X' near the lat/long section appears to be a stray mark and is ignored. The faint 'E' next to Marine is likely a checkmark remnant and not transcribed."
+            ]
+        },
+        "page_2": {
+            "form_type": "NCSM Aquatic/Marine Field Data Sheet (Back)",
+            "notes": [
+                "ADD. NOTES/SPECIES LISTS ETC. section contains a species list with numbered entries. The first 7 entries are transcribed.",
+                "Species names are transcribed exactly as written, including abbreviations like 'sp.' and missing accents.",
+                "Some handwriting is small but legible. All entries appear to have a count, with 'NR' possibly meaning 'Not Recorded' for quantity.",
+                "The last two lines 'Also collected in 20 ft seine' and 'Back at lab 1:00 PM 11/10/98' are transcribed as free-form notes."
+            ]
+        }
+    },
+    "page_1": {
+        "DATE": "9 NOV 1998",
+        "TIME": "1300-1430",
+        "FIELD#": "WCS-1562",
+        "REGIONAL DATA": {
+            "DRAINAGE": "Matanzas R. / Atlantic",
+            "COUNTY / PARISH": "St. Johns",
+            "STATE": "Florida",
+            "CONTINENT / COUNTRY / OCEAN": ""
+        },
+        "LOCALITY": "Lake Matanzas / 1/4 mi W of Fort Matanzas National Monument",
+        "LOCALE DATA": {
+            "HABITAT": "tidal marsh lake",
+            "LAT/LONG": "29°42'40\"N / 29°42'34\"N  81°14'05\"W / 81°13'50\"W"
+        },
+        "COLLECTING INFORMATION": {
+            "METHOD CAPTURE": "seine (20 ft) / dip net",
+            "STREAM WIDTH / MAX DEPTH": "8m / 1.6m",
+            "SUBSTRATE": "mud, sand, shell",
+            "VEGETATION": "sparse Ruppia",
+            "CURRENT": "sluggish"
+        },
+        "ECOLOGICAL DATA": {
+            "FRESHWATER": "checked",
+            "MARINE": "checked",
+            "SALINITY": "fresh",
+            "TEMPERATURE": "23°C",
+            "COLOR": "clear",
+            "WETLAND": "checked",
+            "OTHER ENVIRONS": ""
+        },
+        "ACC.#": ""
+    },
+    "page_2": {
+        "ADDITIONAL_NOTES_SPECIES_LIST": [
+            {
+                "number": "1",
+                "name": "Cyprinodon variegatus",
+                "count": "2",
+                "notes": "NR"
+            },
+            {
+                "number": "2",
+                "name": "Fundulus confluentus",
+                "count": "25",
+                "notes": ""
+            },
+            {
+                "number": "3",
+                "name": "F. grandis",
+                "count": "25",
+                "notes": ""
+            },
+            {
+                "number": "4",
+                "name": "F. similis",
+                "count": "6",
+                "notes": ""
+            },
+            {
+                "number": "5",
+                "name": "Gambusia holbrooki",
+                "count": "NR",
+                "notes": ""
+            },
+            {
+                "number": "6",
+                "name": "Poecilia latipinna",
+                "count": "NR",
+                "notes": ""
+            },
+            {
+                "number": "7",
+                "name": "Lagodon rhomboides",
+                "count": "1",
+                "notes": "juv"
+            }
+        ],
+        "text": "Also collected in 20 ft seine:  Menidia beryllina (1), Poecilia latipinna (20+). Back at lab 1:00 PM 11/10/98"
+    }
+}
+```

@@ -1,0 +1,72 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "The field for 'OCEAN' under FOR MARINE ONLY was left blank. Some legibility issues were present in the handwriting, especially with the locality and method capture sections.",
+    "page_2": "The handwritten notes were clear, but some words were truncated or unclear due to handwriting style."
+  },
+  "page_1": {
+    "DATE": "4 Jun 2000",
+    "TIME": "1630-1830",
+    "FIELD#": "WCS 2192",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "6101-131",
+        "BASIN (entering sea)": "M. S.",
+        "RIVER SUBBASINS": "Ohio/ Tenn.",
+        "COUNTRY": "USA",
+        "ST/PROV": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Lewis",
+      "MAP SHEET": "",
+      "LOCALITY": "Buffalo R. & lower Grinders Cr. at TN99\n5.4 air mi S Hohenwald",
+      "LAT": "35.4630",
+      "LONG": "87.5347",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "SEN 2189",
+      "COLLECTORS": "See 2189",
+      "METHOD CAPTURE": "12' Seine",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "small upland river (small/large stream, upland/lowland, swamp, beach, etc.)",
+      "ELEV": "50.6\"",
+      "STREAM WIDTH": "6'",
+      "MAX DEPTH": "6'",
+      "CURRENT": "slight",
+      "COLOR": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "gravel, rocky, sand",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "6431",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "text": "",
+    "species": [
+      {
+        "name": "C. mentha",
+        "count": "1",
+        "notes": "(in river at 3 feet of detrital deposit of creek)"
+      },
+      {
+        "name": "E. cinerum",
+        "count": "1",
+        "notes": "(large rocks along front below bridge)"
+      }
+    ]
+  }
+}

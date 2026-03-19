@@ -1,0 +1,100 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "24 July 2009",
+    "TIME": "1020-1100",
+    "FIELD#": "WCS-2739",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "Rio Grande de",
+        "BASIN (entering sea)": "Manati",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "Puerto Rico",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Mun. Ciales",
+      "MAP SHEET": "",
+      "LOCALITY": "Rio Cialitos near PR jct in Ciales (trib to Rio Manati) ~100 m above mouth",
+      "LAT": "18.3728 N",
+      "LONG": "66.9701 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Same as 2720",
+      "METHOD CAPTURE": "2 bp / shocker",
+      "DEPTH CAPTURE": "0.3 m",
+      "PRESERVATIVE": "formn / ether"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland creek",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "small/large rubble cobble, gravel, sand/silt",
+      "VEGETATION": "n",
+      "SHORE TYPE": "incised, grassy"
+    },
+    "ACC.#": "NCSM fish # 4215",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "name": "Anguilla",
+        "details": "4-5"
+      },
+      {
+        "name": "Agonostomus",
+        "details": "Common (w 2 ret'd)"
+      },
+      {
+        "name": "Lepomis auritis",
+        "details": "2-3 juv"
+      },
+      {
+        "name": "Tilapia",
+        "details": "1 - juv - ret'd"
+      },
+      {
+        "name": "Awaous",
+        "details": ""
+      },
+      {
+        "name": "Sicydium",
+        "details": "50+ - ret'd"
+      }
+    ],
+    "text": "Anguilla - 4-5\nAgonostomus - Common (w 2 ret'd)\nLepomis auritis - 2-3 juv\nTilapia - 1 - juv - ret'd\nGobiom. - Common (few)\nAwaous -\nSicydium - 50+ - ret'd\n\nVial/tag #3\n6-10-6-50 — Sicydium sp (1st 1-3 possibly punctatum)\nG-5$ — tilapia juv\nG30 — possible S. punctatum?"
+  },
+  "TRANSCRIPTION NOTES": [
+    "Form type on page 1 identified as the NCSM Aquatic/Marine Field Data Sheet.",
+    "DATE clearly reads 24 July 2009; a check mark with 8/5/09 appears near the header but is not tied to a field and was ignored.",
+    "PRINCIPAL DRAINAGE appears to read 'Rio Grande de'; BASIN (entering sea) reads 'Manati'.",
+    "LOCALITY line is partly obscured; readable portion captured as 'Rio Cialitos near PR jct in Ciales (trib to Rio Manati) ~100 m above mouth'. The specific PR highway number(s) at the junction were not legible.",
+    "LAT looked like 18.3728 N; LONG clearly 66.9701 W. The last digits of LAT were difficult to read and could be 18.37?8; transcribed as 18.3728 N.",
+    "METHOD CAPTURE reads '2 bp' with 'shocker' written nearby; interpreted verbatim as '2 bp / shocker' (likely 2 backpack shockers, but not expanded).",
+    "DEPTH CAPTURE value was hard to read (0.3 vs 0.63 m). Transcribed as '0.3 m' based on legibility; treat with caution.",
+    "PRESERVATIVE looks like 'formn' with 'ether' written; recorded as 'formn / ether'.",
+    "BOTTOM TYPE handwriting interpreted as 'small/large rubble cobble, gravel, sand/silt'.",
+    "ACC.# line has 'NCSM fish # 4215' (the middle letters could possibly be 'NCSU'; 'NCSM' chosen based on best reading).",
+    "Page 2 is a handwritten species/notes list. Some names and annotations are difficult to read. Items captured with 'name' and a free-form 'details' string.",
+    "An additional line between Tilapia and Awaous begins with something like 'Gobi...' (possibly 'Gobiom.' or similar); because the exact name is uncertain, it was left only in the free-form text as 'Gobiom.'.",
+    "Bottom notes on page 2: 'Vial/tag #3' and a sequence like '6-10-6-50 — Sicydium sp (1st 1-3 possibly punctatum)' plus 'G-5$ — tilapia juv' and 'G30 — possible S. punctatum?' were transcribed verbatim but numbers/letters may contain minor misreads."
+  ]
+}

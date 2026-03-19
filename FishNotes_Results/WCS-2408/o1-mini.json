@@ -1,0 +1,149 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1 form type identified as North Carolina State Museum of Natural Sciences Aquatic/Marine Field Data Sheet.",
+    "DATE field read as '30 Apr 2013' though the year was partially obscured.",
+    "TIME field read as '0946-1045'; digits unclear but taken directly from handwriting.",
+    "Collector name 'Jim Swing' may be misread; original looks like 'Jim Swing' or 'Jim Suting'.",
+    "GENERAL HABITAT transcribed as 'Small upland piedmont river'; 'upland' uncertain.",
+    "VEGETATION transcribed as 'Justicia sp.' though handwriting ambiguous.",
+    "Page 2 appears to be free-form species tally dated '7/14/04'.",
+    "Species entry 'L. ossess' uncertain—handwriting unclear whether 'osseus' or other.",
+    "Species entry 'M. Collapsum' note 'n/u' uncertain meaning.",
+    "Species entry 'P. nigromace' note '\"\"' unclear representaion of count."
+  ],
+  "page_1": {
+    "FORM TYPE": "AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "30 Apr 2013",
+    "TIME": "0946-1045",
+    "FIELD#": "WCS-2408",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "0060-013",
+        "BASIN (entering sea)": "Pee Dee",
+        "RIVER SUBBASINS": "Uwharrie",
+        "COUNTRY": "USA",
+        "ST./PROV.": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Montgomery",
+      "MAP SHEET": "",
+      "LOCALITY": "Uwharrie R., 4 mi reach above NC 109, ca. 8.5 air mi NW Troy",
+      "LAT": "35.4327 N",
+      "LONG": "80.0140 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NC 0599",
+      "COLLECTORS": "W.C. Starnes, Jim Swing, VF Stancil",
+      "METHOD CAPTURE": "boat shock",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland piedmont river",
+      "ELEV.": "",
+      "STREAM WIDTH": "30 m",
+      "MAX DEPTH": "3 m +",
+      "CURRENT": "mod.",
+      "COLOR": "murky",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "bedrock / sand silt",
+      "VEGETATION": "Justicia sp.",
+      "SHORE TYPE": "wooded"
+    },
+    "ACC.#": "11383",
+    "ADD. NOTES/SPECIES LISTS ETC.": "on back →"
+  },
+  "page_2": {
+    "text": "✓ 7/14/04",
+    "species_list": [
+      {
+        "species": "L. ossess",
+        "count": "30+",
+        "notes": ""
+      },
+      {
+        "species": "D. cuprianum",
+        "count": "1",
+        "notes": "OOB"
+      },
+      {
+        "species": "N. leptocephalus",
+        "count": "1",
+        "notes": "n/k"
+      },
+      {
+        "text": "Evi. ohragus (juv) / rat"
+      },
+      {
+        "species": "M. Collapsum",
+        "count": "30+",
+        "notes": "n/u"
+      },
+      {
+        "species": "Scant. sp.",
+        "count": "200+",
+        "notes": ""
+      },
+      {
+        "species": "A. catus",
+        "count": "1",
+        "notes": "vet."
+      },
+      {
+        "species": "A. brunnius",
+        "count": "20+",
+        "notes": "1 ref."
+      },
+      {
+        "species": "Ambloplites",
+        "count": "3-4",
+        "notes": "ref."
+      },
+      {
+        "species": "L. auritis",
+        "count": "",
+        "notes": "common"
+      },
+      {
+        "species": "L. macroch.",
+        "count": "",
+        "notes": "few"
+      },
+      {
+        "species": "L. microloph.",
+        "count": "",
+        "notes": "common"
+      },
+      {
+        "species": "M. dolomieui",
+        "count": "15+",
+        "notes": "2-3 ref."
+      },
+      {
+        "species": "M. salmoides",
+        "count": "",
+        "notes": "few"
+      },
+      {
+        "species": "P. nigromace",
+        "count": "",
+        "notes": "''"
+      },
+      {
+        "text": "? / darter seen"
+      }
+    ]
+  }
+}

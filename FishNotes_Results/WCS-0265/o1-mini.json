@@ -1,0 +1,90 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1 identified as a Species list card.",
+    "In species #2, the genus 'galactmmmu' is crossed out; only 'coccogenis' is transcribed.",
+    "The note 'd/c' in counts for species #2 and #6 is transcribed as written; its meaning is unclear.",
+    "Page 2 identified as a W.C. Starnes Collections card.",
+    "Collector name 'M. Hughs' may be 'M. Hughes'; transcribed as 'M. Hughs'.",
+    "H2O Temp field reads 'n 86°'; transcribed as '86°'.",
+    "The word 'infused' (or 'infested') in Comments is faint/ambiguous; transcribed as 'infused'."
+  ],
+  "page_1": {
+    "form_type": "Species list card",
+    "header": {
+      "Drainage/System/Subsyst.": "TENNESSEE/CLINCH/EMORY",
+      "Coll#": "265",
+      "Locality": "Emory R. at Nemo @ 4 air mi WSW Wartburg, Morgan Co., Tn.",
+      "Date": "24 July 1974",
+      "Collectors": "W. Starnes, G. Boronow, M. Hughs, G. Schuster"
+    },
+    "species": [
+      {
+        "number": "01",
+        "name": "Hybopsis monacha",
+        "count": "8",
+        "notes": ""
+      },
+      {
+        "number": "02",
+        "name": "Notropis coccogenis",
+        "count": "4",
+        "notes": "d/c"
+      },
+      {
+        "number": "03",
+        "name": "N. galacturus",
+        "count": "4",
+        "notes": ""
+      },
+      {
+        "number": "04",
+        "name": "N. leuciodus",
+        "count": "20",
+        "notes": ""
+      },
+      {
+        "number": "05",
+        "name": "N. photogenis",
+        "count": "23",
+        "notes": ""
+      },
+      {
+        "number": "06",
+        "name": "N. telescopus",
+        "count": "3",
+        "notes": "d/c"
+      },
+      {
+        "number": "07",
+        "name": "N. volucellus",
+        "count": "3",
+        "notes": ""
+      }
+    ],
+    "Det": "WCS 1/23/75"
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll. Act.#": "265",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Tenn./Clinch/Emory",
+    "Ocean-Region/Const.": "Clinch/Emory",
+    "ST": "Tn.",
+    "Co": "Morgan",
+    "Locality": "Emory R. - Nemo @ 4 air mi WSW Wartburg",
+    "Date": "24 July 1974",
+    "Time": "",
+    "Coll'rs": "WCS, G. Boronow, M. Hughs, G. Schuster",
+    "Method": "seine",
+    "H2O Temp": "86°",
+    "Current": "fast",
+    "Width": "15-100'",
+    "Depth": "4'",
+    "Color": "Clear",
+    "Substrate": "boulder, sandy bedrock, gravel",
+    "Veget.": "",
+    "Environs": "gravel beach, brush",
+    "Comments": "H. monacha from head of pool at base of shale infused. Observed (while snorkeling) to concentrate in that area."
+  }
+}

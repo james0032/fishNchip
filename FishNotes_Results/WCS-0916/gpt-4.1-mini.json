@@ -1,0 +1,139 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: NCSM Aquatic/Marine Field Data Sheet. Some handwriting is unclear or cramped, especially in LAT/LONG and METHOD CAPTURE fields, multiple overwrites.",
+    "page_2": "Form type: W.C. Starnes Collections card. Handwriting is cursive and compact; some fields like Locality, Method, Comments, and coordinates were partially illegible or overwritten.",
+    "page_3": "Form type: Species list card / free-form notes. Handwritten scientific names present; some faded or crossed out portions, challenging to clearly associate placement of some names on left or right side.",
+    "page_4": "Form type: Species list card, concise and clearer handwriting. Some uncertainty in spelling of scientific names; several question marks indicate uncertain IDs."
+  },
+  "page_1": {
+    "DATE": "8-19 Jan",
+    "TIME": "",
+    "FIELD#": "WCS-0916",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific O.",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I., S shore, Pago Pago, Utulei, beach",
+      "LAT": "14.27005",
+      "LONG": "170.6750 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Su 0897",
+      "COLLECTORS": "W.C. & L.B. Starnes",
+      "METHOD CAPTURE": "Seine (beach seine)",
+      "DEPTH CAPTURE": "to 5 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Drainage/System": "Am. Pacific O.",
+    "Collector": "W.C. Starnes",
+    "Field#": "0916",
+    "Coll#": "20",
+    "Continent": "Am. Samoa",
+    "State": "",
+    "Locality": "Tutuila I., S. shore, Utulei Beach",
+    "Date": "8/19/18",
+    "Time": "",
+    "Coll'rs": "W. & L.B.S.",
+    "Method": "beach seine",
+    "H2O Temp": "85°",
+    "Current": "tidal",
+    "Width": "",
+    "Depth": "2-15",
+    "Substrate": "coral rubble, difficult",
+    "Veget.": "",
+    "Shore": "sandy beach",
+    "Comments": "",
+    "Species": [
+      {
+        "No.": "",
+        "Spns": "",
+        "Species": ""
+      }
+    ],
+    "Coordinates": {
+      "LatLong": "14.2821 / 170.6794"
+    },
+    "Specimen_Notes": "Eviota sp. 1 (USNM 8/80) Det. S. Jewett"
+  },
+  "page_3": {
+    "Species List Notes": "Chaetodon pelewensis",
+    "Species": [
+      {"name": "Eviota sp."},
+      {"name": "Tripterygiion (Enneapterygius) sp. (2 species)"},
+      {"name": "Glyphidodontops cyaneus - get Allen's Damsel fish book"},
+      {"name": "Amphiprion melanopus"},
+      {"name": "Corythoichthys hematopterus - intestinalis"},
+      {"name": "Salarias fasciatus"},
+      {"name": "Eviota sp."},
+      {"name": "Tripterygiion (Enneapterygius) sp. (2 species)"},
+      {"name": "Chaetodon pelewensis"},
+      {"name": "Elagisidodactylo cyanoeus (handwriting unclear, possibly misspelled scientific name)"},
+      {"name": "Amphiprion melanopus"},
+      {"name": "Dascyllus aruanus"},
+      {"name": "Eupomacentrus nigricans"},
+      {"name": "Pomacentrus vaiuli"},
+      {"name": "Scorpaenodes quamensis?"},
+      {"name": "Arothron nigropunctatus"},
+      {"name": "Rhinecanthus aculeatus"},
+      {"name": "Callogobius scatteri (big p, s r saddles)"},
+      {"name": "Asterropteryx semipunctatus (2)"},
+      {"name": "Bothus pantherinus"}
+    ]
+  },
+  "page_4": {
+    "Species List": [
+      {"species": "Epinephelus microdon or fuscoguttatus"},
+      {"species": "Corythoichthys hematopterus - intestinalis"},
+      {"species": "Salarias fasciatus"},
+      {"species": "Eviota sp."},
+      {"species": "Tripterygiion (Enneapterygius) sp. (2 species)"},
+      {"species": "Chaetodon pelewensis"},
+      {"species": "Glyphidodontops cyaneus - get Allen's Damsel fish book"},
+      {"species": "Amphiprion melanopus"},
+      {"species": "Dascyllus aruanus"},
+      {"species": "Eupomacentrus nigricans"},
+      {"species": "Pomacentrus vaiuli"},
+      {"species": "Scorpaenodes quamensis?"},
+      {"species": "Arothron nigropunctatus - puffer"},
+      {"species": "Rhinecanthus aculeatus"},
+      {"species": "Callogobius scatteri (big P's & saddles)"},
+      {"species": "Asterropteryx semipunctatus (2)"},
+      {"species": "Bothus pantherinus"}
+    ]
+  }
+}

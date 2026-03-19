@@ -1,0 +1,105 @@
+{
+  "TRANSCRIPTION NOTES": "Field sheet and cards from NCSM and W.C. Starnes. Some faint and overwritten text; depth on card ambiguous as \".10 ft\"; H2O Temp on card reads '~25°'; 'Coll. #' on card unclear (possibly 76); page 3 very faint text, only species names transcribed.",
+  "page_1": {
+    "FORM TYPE": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "13 Jun 1978",
+    "TIME": "1900-2000",
+    "FIELD#": "WCS-0912",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": "Am. Samoa"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I, south shore, Pago Pago harbor in Pago Pago",
+      "LAT": "14.2350",
+      "LONG": "170.66680",
+      "OTHER COORDS": "",
+      "S2 VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "see 0887",
+      "COLLECTORS": "W. C. & L. B. Starnes, P. Batty",
+      "METHOD CAPTURE": "angling",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_2": {
+    "FORM TYPE": "W.C. Starnes Collections Card",
+    "Drainage/System": "Pacific",
+    "Collector Name": "W.C. STARNES",
+    "Field#": "912",
+    "Coll.#": "76?",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "Tutuila I. S shore. Pago Pago",
+    "Date": "6/13/78",
+    "Time": "19-2000",
+    "Coll'rs": "W.H.S., P. Batty",
+    "Method": "angling",
+    "H2O Temp": "~25°",
+    "Current": "",
+    "Width": "",
+    "Depth": ".10 ft",
+    "Substrate": "sand & rubble",
+    "Veget.": "",
+    "Shore": "rocks",
+    "Comments": "",
+    "species_list": [
+      {
+        "No.": "1",
+        "Species": "Therapon jarbua",
+        "Notes": "lg. spn. cont."
+      }
+    ]
+  },
+  "page_3": {
+    "FORM TYPE": "Free-form notes/back of card",
+    "text": "Apogon kallopterus\nLutjanus fulvus\nTherapon"
+  },
+  "page_4": {
+    "FORM TYPE": "Index/species list card",
+    "Header": "0912 x",
+    "species_list": [
+      {
+        "Species": "Apogon kallopterus"
+      },
+      {
+        "Species": "Lutjanus fulvous"
+      },
+      {
+        "Species": "Therapon"
+      }
+    ]
+  }
+}

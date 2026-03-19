@@ -1,0 +1,83 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: TIME field left blank. RIVER SUBBASINS scribble partly illegible—transcribed as 'Chowan estuary'. Species in ADD. NOTES abbreviated and somewhat illegible—best guess. Page 2: Species names in Comments partly illegible (E. albegles, E. vittrum, P. caruna); unassociated right‐side scribble '1st mon‐wading day!!' noted but not placed in a field. Page 3: Some free‐form words uncertain (e.g. '(too many land?)').",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "20 Jl 1969",
+    "TIME": "",
+    "FIELD#": "WCS-0013",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Albemarle",
+          "RIVER SUBBASINS": "Chowan estuary"
+        },
+        "COUNTRY": "",
+        "ST./PROV.": "Virginia"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Southhampton",
+      "MAP SHEET": "",
+      "LOCALITY": "Nottoway R. at VA 35 1 mi W Courtland",
+      "LAT": "36.7179° N",
+      "LONG": "77.0752° W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W. C. Starnes",
+      "METHOD CAPTURE": "4' seine",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "med. sized river",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "276",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "C. anclistrus, L. albelgus, E. vittlum, P. roanoka"
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll.#": "0013",
+    "Drainage/System": "Chowan",
+    "ST": "Va",
+    "Co": "Southhampton",
+    "Locality": "Nottoway R. W. of Courtland",
+    "Date": "20 Jul 1969",
+    "Time": "",
+    "Coll'rs": "WCS",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "C. anclistrus, E. albegles, E. vittrum, P. caruna"
+  },
+  "page_3": {
+    "form_type": "Free-form notes",
+    "text": "On day off (too many land?) from Ft. Eustis. Went fishing w/ fellow from Courtland who happened by. Caught some redbreasts. i took some home for steak dinner (cute daughter!)"
+  }
+}

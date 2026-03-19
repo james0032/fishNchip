@@ -1,0 +1,69 @@
+{"TRANSCRIPTION NOTES":"Page 1 is an NCSM Aquatic/Marine Field Data Sheet. I was uncertain whether the handwritten note ‘date upgrade 1/14/00’ belongs to the MARINE ONLY ST./PROV. field; I’ve noted it in the general notes. The stream width/ELEV labels were ambiguous; I assigned “10-12” to STREAM WIDTH and left ELEV empty. “Patapsco” spelling may be uncertain. Page 2 is a W.C. Starnes Collections card. The Coll.# field had many dots and a trailing '1'; I transcribed it as '.0038.....1'. The date on the card was smudged; I read it as '21.7.6.1970'. Time and most environmental fields were blank.","page_1":{  
+  "form_type":"NCSM Aquatic/Marine Field Data Sheet",
+  "DATE":"21 Feb 1970",
+  "TIME":"",
+  "FIELD#":"WCS-0038",
+  "REGIONAL DATA":{
+    "FOR FRESHWATER ONLY":{
+      "CONTINENT":"N. Am.",
+      "PRINCIPAL DRAINAGE BASIN (entering sea)":"Chesapeake Bay",
+      "RIVER SUBBASINS":"Patapsco",
+      "COUNTRY":"USA",
+      "ST./PROV.":"MD"
+    },
+    "FOR MARINE ONLY":{
+      "OCEAN":"",
+      "OCEAN SUBBASIN":"",
+      "COUNTRY (if coastal collection)":"",
+      "ST./PROV.":""
+    }
+  },
+  "LOCALE DATA/COLLECTING INFORMATION":{
+    "COUNTIES":"Carroll",
+    "MAP SHEET":"",
+    "LOCALITY":"Little Morgan Run at Klee Mill Rd., 3.2 mi NW Eldersburg",
+    "LAT":"39.4382 N",
+    "LONG":"76.9925 W",
+    "OTHER COORDS":"",
+    "VESSEL":"",
+    "CRUISE":"",
+    "STA#":"",
+    "PERMIT":"",
+    "COLLECTORS":"W.C. Starnes",
+    "METHOD CAPTURE":"seine",
+    "DEPTH CAPTURE":"",
+    "PRESERVATIVE":""
+  },
+  "ECOLOGICAL DATA":{
+    "GENERAL HABITAT":"Small upland stream",
+    "ELEV.":"",
+    "STREAM WIDTH":"10-12",
+    "MAX DEPTH":"3'",
+    "CURRENT":"mod.",
+    "COLOR":"clear",
+    "VEGETATION":"",
+    "SHORE TYPE":""
+  },
+  "ACC.#":"2176",
+  "ADD. NOTES/SPECIES LISTS ETC. on back":"Some specs. pres. to Bouchard - USNM ?"
+},"page_2":{  
+  "form_type":"W.C. Starnes Collections card",
+  "Coll.#":".0038.....1",
+  "Drainage/System":"Patapsco",
+  "St.":"MD",
+  "Co.":"Carroll",
+  "Locality":"Little Morgan Run at Blue Mill Rd.",
+  "Date":"21.7.6.1970",
+  "Time":"",
+  "Coll'rs":"W.C.S.",
+  "Method":"",
+  "H2O Temp":"",
+  "Current":"",
+  "Width":"",
+  "Depth":"",
+  "Substrate":"",
+  "Veget.":"",
+  "Color":"",
+  "Shore.":"",
+  "Comments":"$10 (species list attached)"
+}}

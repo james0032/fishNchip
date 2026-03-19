@@ -1,0 +1,52 @@
+{
+    "TRANSCRIPTION NOTES": [
+        "Page 1: NCSM Aquatic/Marine Field Data Sheet. Most text is typed, handwriting is clear. Some fields combine typed and handwritten entries (e.g., LOCALITY). 'LAT / LONG' field has a single typed set of coordinates, followed by a separate, handwritten 'Start' and 'Stop' coordinate on a different line. Transcribed these as two values separated by ' / '. 'FIELD#' printed but not filled in, typed field number is in the 'ADD. NOTES / SPECIES LISTS ETC.' section.",
+        "Page 2: NCSM Aquatic/Marine Field Data Sheet (back side). Text is typed 'Species collected.' with a typed list. Header is clear but the species list is split across two sections on the form. 'ACC.#' printed but not filled in. 'ADD. NOTES / SPECIES LISTS ETC.' field is large; transcribed all typed text within it."
+    ],
+    "page_1": {
+        "DATE": "06 MAY 2013",
+        "TIME": "0920-1345",
+        "FIELD#": "",
+        "REGIONAL DATA": {
+            "freshwater": {
+                "Drainage/Basin/River": "Cape Fear",
+                "Stream name": "Rocky Run"
+            },
+            "marine": {
+                "Ocean/Bay/Sound": "",
+                "Area/Habitat": "",
+                "Salinity": ""
+            }
+        },
+        "LOCALE DATA / COLLECTING INFORMATION": {
+            "LOCALITY": "Rocky Run, about 0.7 mi. E of Ivanhoe, NE of Ivanhoe Fish Hatchery, about 4.8 air mi. NW of Burgaw, Pender Co., NC. Approximately 50 m upstream of SR 1531 (Village Creek Rd) crossing. Tributary to Cape Fear River. 34.393°N, 78.207°W. Start 34.39321°N, 78.20651°W / Stop 34.39505°N, 78.20492°W",
+            "METHOD CAPTURE": "Seine (15'x5' w/ 3/16\" mesh); electrofishing (Smith-Root backpack)",
+            "STREAM WIDTH / MAX DEPTH": "8-12 m / 0.5 m",
+            "CURRENT": "slow",
+            "FLOW": "",
+            "SALINITY": ""
+        },
+        "ECOLOGICAL DATA": {
+            "WATER TEMP": "21.5",
+            "AIR TEMP": "23",
+            "pH": "",
+            "COLOR": "clear-stained",
+            "TURBIDITY": "",
+            "CONDUCTIVITY": "",
+            "BOTTOM TYPE": "silt, sand, mud",
+            "EMBEDDEDNESS": "",
+            "COVER": "woody debris",
+            "VEGETATION": "",
+            "ENVIRONS (DESCRIBE)": "wooded swamp; bottomland hardwoods with Nyssa, Taxodium",
+            "RIPARIAN VEG. TYPE": ""
+        },
+        "ACC.#": "",
+        "ADD. NOTES / SPECIES LISTS ETC.": "Field #: 13-06. Collectors: Bryn H. Tracy, Gabriela M. Hogue, W. C. Starnes."
+    },
+    "page_2": {
+        "SPECIES LIST / NOTES": {
+            "ACC.#": "",
+            "ADD. NOTES / SPECIES LISTS ETC.": "Species collected.\nNotropis bifrenatus – 12\nEtheostoma fusiforme – 22\nEtheostoma olmstedi – 8\nEnneacanthus gloriosus – 2\nLepomis auritus – 1\nEsox americanus – 1\nFundulus diaphanus – 3\nUmbra pygmaea – 13\nAphredoderus sayanus – 1\nPerca flavescens – 1\nGambusia holbrooki – 2\nLepomis macrochirus – 1\nNotropis chalybaeus – 1\nErirnyzon sucetta – 2\nLepomis punctatus – 1\nLepomis cyanellus – 1"
+        }
+    }
+}

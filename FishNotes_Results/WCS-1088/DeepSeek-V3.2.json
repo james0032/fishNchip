@@ -1,0 +1,34 @@
+```json
+{
+    "TRANSCRIPTION NOTES": "Page 1 appears to be a structured NCSM Aquatic/Marine Field Data Sheet. Field labels are used as keys. Handwriting is generally clear. The 'LOCALITY' field text spans both printed lines. The 'LAT/LONG' field has two sets of coordinates separated by a slash, indicating start and end positions. The 'METHOD CAPTURE' field has text above, on, and below the printed line, all transcribed as a single value. 'SALINITY' and 'STREAM WIDTH / MAX DEPTH' values are written above their respective lines. All other fields are transcribed verbatim from the handwritten entries.",
+    "page_1": {
+        "DATE": "24 Nov 1988",
+        "TIME": "0830-1130 / 1230-1430",
+        "FIELD#": "WCS-1159",
+        "REGIONAL DATA": {
+            "freshwater": {
+                "ST": "NC",
+                "CO": "Carteret",
+                "WATERSHED": "Cape Creek",
+                "LOCALITY": "Cape Creek from approx 100 mtrs S of US Hwy 70 bridge, Sea Gate Subdivision, Morehead City, to mouth at Newport River"
+            },
+            "marine": {
+                "OCEAN REGION/CONST": "N/A"
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LAT/LONG": "N34°43'09'' / W76°48'49''",
+            "METHOD CAPTURE": "Seine: 15 ft x 4 ft (1/4 in. mesh). Also electrofishing (backpack) and dip netting",
+            "STREAM WIDTH / MAX DEPTH": "6 mtrs / 1.2 mtrs",
+            "CURRENT": "slow",
+            "SALINITY": "slight brackish at mouth",
+            "SUBSTRATE/COVER": "sand/shell; some vegetation; pilings",
+            "TEMP": "14 C",
+            "WEATHER": "Sunny, calm",
+            "ECOLOGICAL DATA": ""
+        },
+        "ACC.#": "",
+        "ADD. NOTES/SPECIES LISTS ETC.": "Collected for Starnes et al. study of Cape Fear fauna."
+    }
+}
+```

@@ -1,0 +1,77 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "The date is written as 4/11/1970 but the month is uncertain due to unclear formatting. The locality includes a long description with potentially ambiguous characters. Labels are transcribed as observed.",
+    "page_2": "The drainage/system seems partially obscured and contains creative handwriting that is sometimes difficult to interpret. Labels are transcribed accurately."
+  },
+  "page_1": {
+    "DATE": "4/11/1970",
+    "TIME": "",
+    "FIELD#": "WCS-0639",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Chesapeake Bay",
+        "BASIN (entering sea)": "Patuxent R.",
+        "RIVER SUBBASINS": "Little Patuxent",
+        "COUNTRY": "USA",
+        "ST/PROV": "MD"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Howard",
+      "MAP SHEET": "",
+      "LOCALITY": "Middle Branch Patuxent R. at Triadelphia Rd. 6.5 mi nw of Columbia",
+      "LAT": "39.85720",
+      "LONG": "96.94076",
+      "OTHER COORDS": ""
+    },
+    "ECOLOGICAL DATA": {
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": "",
+      "GENERAL HABITAT": "(small/ large stream, upland/lowland, swamp; beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": "",
+      "ACC.#": "2176",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "0639",
+      "Drainage/System": "Patuxent",
+      "Locality": "Middle Branch Patuxent R. at Triadelphia Rd.",
+      "Date": "4/11/1970",
+      "Time": "",
+      "Coll'rs": "W.C. Starnes",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Veget": "",
+      "Color": "",
+      "Shore": "",
+      "Comments": "Evolutions in progress etc."
+    }
+  }
+}

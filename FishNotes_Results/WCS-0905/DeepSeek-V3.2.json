@@ -1,0 +1,620 @@
+```json
+{
+    "TRANSCRIPTION NOTES": [
+        "Page 1: NCSM Aquatic/Marine Field Data Sheet. All handwritten entries are clear and legible.",
+        "Page 2: NCSM Aquatic/Marine Field Data Sheet (reverse side). Handwritten notes and species list are clear and legible.",
+        "Page 3: W.C. Starnes Collections Card. All handwritten entries are clear and legible.",
+        "Page 4: NCSM Aquatic/Marine Field Data Sheet. All handwritten entries are clear and legible.",
+        "Page 5: NCSM Aquatic/Marine Field Data Sheet (reverse side). Handwritten notes are clear and legible.",
+        "Page 6: W.C. Starnes Collections Card. All handwritten entries are clear and legible.",
+        "Page 7: W.C. Starnes Collections Card. The 'Date' entry is partially obscured by a stamp but appears to read '5/30/86'. The 'Coll. Act.#' entry could be 861 or 651; the second digit is ambiguous. The 'Width' field value is likely '25' followed by an abbreviation; the writing is cramped and unclear.",
+        "Page 8: Handwritten notes on lined paper. Text is generally legible. The phrase '???' indicates uncertainty in transcription. The word following 'S. atromaculatus' is unclear, possibly 'adults', but the 'd' is ambiguous. The phrase before the colon 'S. g. notata' is written with a line above 'notata' connecting it to the phrase; it has been transcribed as written. Some words are heavily abbreviated.",
+        "Page 9: Handwritten notes on lined paper. Text is legible. The '3' at the end of the line beginning with 'Culaea' is uncertain; it may be a count or part of the notes.",
+        "Page 10: NCSM Aquatic/Marine Field Data Sheet. The 'FIELD#' is partially obscured but appears to be 'WCS-1501'. 'DATE' uses a 24-hour format. 'METHOD CAPTURE' includes text written above the line. 'SALINITY' is left blank. The word following 'Trawl' in 'METHOD CAPTURE' is unclear, possibly an abbreviation for 'minnow' or a brand name.",
+        "Page 11: Handwritten species list on lined paper. Text is legible. 'Stizostedion' is likely 'Stizostedion' misspelled as 'Stisostedion'. 'Lepomis auritus' abbreviation is standard. Counts for 'Luxilus' and 'R. cataractae' are clear.",
+        "Page 12: NCSM Aquatic/Marine Field Data Sheet. 'TIME' field includes two intervals. 'LAT' and 'LONG' fields contain two coordinate pairs, separated by ' / '. 'METHOD CAPTURE' includes text written above the line. 'ECOLOGICAL DATA' entries are clear. The phrase at the bottom left of the form, 'Largemouth bass', is not clearly associated with a field and is noted in TRANSCRIPTION NOTES.",
+        "Page 13: NCSM Aquatic/Marine Field Data Sheet (reverse side). Species list is a numbered list with 'count' and 'notes' columns. All entries are clear and legible. The last species entry has 'adult' in the notes.",
+        "Page 14: W.C. Starnes Collections Card. All handwritten entries are clear and legible. The 'Locality' field contains two lines of text.",
+        "Page 15: Handwritten notes on lined paper. Text is legible. Abbreviations are standard. The word following 'M. dolomieu' is 'sp', likely for 'species' or 'specimen'.",
+        "Page 16: NCSM Aquatic/Marine Field Data Sheet. 'TIME' field includes a single interval. 'METHOD CAPTURE' includes text written above the line. 'SALINITY' is 'fresh'. The handwritten note in the 'REGIONAL DATA' section, 'No salt wedge yet', is not clearly associated with a specific field and is noted in TRANSCRIPTION NOTES.",
+        "Page 17: Handwritten notes on lined paper. Text is legible. The line 'NCSM 11701-11712, 11740-11743' appears to be a catalog number range. The abbreviation 'pr' likely means 'pair'. The phrase '???' indicates uncertainty in transcription of the final word on the page.",
+        "Page 18: NCSM Aquatic/Marine Field Data Sheet. The 'DATE' uses a 24-hour format. 'METHOD CAPTURE' includes text written above the line. 'SALINITY' is 'fresh'. 'ECOLOGICAL DATA' entries are clear. The phrase 'Perca flavescens' written at the bottom of the form is not clearly associated with a field and is noted in TRANSCRIPTION NOTES."
+    ],
+    "page_1": {
+        "DATE": "18 May 2004",
+        "TIME": "",
+        "FIELD#": "WCS-1505",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "COUNTY": "Johnston",
+                "STATE": "NC",
+                "DRAINAGE": "Neuse R.",
+                "SITE NAME": "Beaverdam Cr",
+                "STREAM ORDER": "2",
+                "SITE#": "2"
+            },
+            "MARINE": {
+                "COUNTY": "",
+                "STATE": "",
+                "DRAINAGE": "",
+                "SITE NAME": "",
+                "STREAM ORDER": "",
+                "SITE#": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "Beaverdam Creek at SR-1003 (Lamm's Mill Pond outlet) / c. 0.4 km W of intersection w/ SR-1004",
+            "LAT": "35.34320",
+            "LONG": "-78.36610",
+            "HABITAT TYPE": "stream",
+            "METHOD CAPTURE": "backpack electrofisher",
+            "STREAM WIDTH": "4 m",
+            "MAX DEPTH": "0.4 m",
+            "CURRENT": "moderate",
+            "SALINITY": ""
+        },
+        "ECOLOGICAL DATA": {
+            "WATER TEMP": "19",
+            "AIR TEMP": "",
+            "CONDUCTIVITY": "",
+            "pH": "",
+            "TURBIDITY": "",
+            "D.O.": "",
+            "COLOR": "",
+            "SUBSTRATE": "sand, silt, woody debris",
+            "VEGETATION": "",
+            "ENVIRONS": "cypress swamp",
+            "ASSOC. SPECIES": "",
+            "WEATHER": ""
+        },
+        "ACC.#": "",
+        "ADD. NOTES/SPECIES LISTS ETC.": "SEE BACK"
+    },
+    "page_2": {
+        "ADDITIONAL NOTES": "Collections made while wading upstream through shallow, sandy run & pool of outlet stream.",
+        "SPECIES LIST": [
+            {
+                "number": "1",
+                "name": "Erimyzon oblongus",
+                "count": "3",
+                "notes": ""
+            },
+            {
+                "number": "2",
+                "name": "Etheostoma olmstedi",
+                "count": "31",
+                "notes": ""
+            },
+            {
+                "number": "3",
+                "name": "Gambusia holbrooki",
+                "count": "9",
+                "notes": ""
+            },
+            {
+                "number": "4",
+                "name": "Lepomis auritus",
+                "count": "22",
+                "notes": ""
+            },
+            {
+                "number": "5",
+                "name": "Lepomis macrochirus",
+                "count": "4",
+                "notes": ""
+            },
+            {
+                "number": "6",
+                "name": "Lepomis marginatus",
+                "count": "1",
+                "notes": ""
+            },
+            {
+                "number": "7",
+                "name": "Notropis chalybaeus",
+                "count": "1",
+                "notes": ""
+            },
+            {
+                "number": "8",
+                "name": "Noturus insignis",
+                "count": "2",
+                "notes": ""
+            },
+            {
+                "number": "9",
+                "name": "Pomoxis nigromaculatus",
+                "count": "1",
+                "notes": ""
+            }
+        ]
+    },
+    "page_3": {
+        "Coll. Act.#": "864",
+        "Continent": "N. Amer.",
+        "Country": "USA",
+        "Drainage/System/Subsyst.": "Catawba R./ Wateree R.",
+        "Ocean-Region/Const.": "",
+        "ST": "NC",
+        "Co": "Mecklenburg",
+        "Locality": "McAlpine Creek at Robinson Church Rd. / c. 3.2 km NE of Pineville",
+        "Date": "30 May 1986",
+        "Time": "1115-1440",
+        "Coll'rs": "W. Starnes, J. Wilder",
+        "Method": "seine, backpack electrofisher",
+        "H2O Temp": "20.5",
+        "Current": "moderate",
+        "Width": "8 m",
+        "Depth": "0.5 m",
+        "Color": "",
+        "Substrate": "sand, silt, gravel",
+        "Veget.": "",
+        "Environs": "",
+        "Comments": ""
+    },
+    "page_4": {
+        "DATE": "17 May 2004",
+        "TIME": "",
+        "FIELD#": "WCS-1504",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "COUNTY": "Johnston",
+                "STATE": "NC",
+                "DRAINAGE": "Neuse R.",
+                "SITE NAME": "Marshalls Cr",
+                "STREAM ORDER": "3",
+                "SITE#": "1"
+            },
+            "MARINE": {
+                "COUNTY": "",
+                "STATE": "",
+                "DRAINAGE": "",
+                "SITE NAME": "",
+                "STREAM ORDER": "",
+                "SITE#": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "Marshalls Creek at SR-1301 / c. 0.8 km N of intersection w/ SR-1004",
+            "LAT": "35.34570",
+            "LONG": "-78.37340",
+            "HABITAT TYPE": "stream",
+            "METHOD CAPTURE": "backpack electrofisher",
+            "STREAM WIDTH": "6 m",
+            "MAX DEPTH": "0.6 m",
+            "CURRENT": "slow",
+            "SALINITY": ""
+        },
+        "ECOLOGICAL DATA": {
+            "WATER TEMP": "20",
+            "AIR TEMP": "",
+            "CONDUCTIVITY": "",
+            "pH": "",
+            "TURBIDITY": "",
+            "D.O.": "",
+            "COLOR": "",
+            "SUBSTRATE": "silt, sand, woody debris",
+            "VEGETATION": "",
+            "ENVIRONS": "cypress swamp",
+            "ASSOC. SPECIES": "",
+            "WEATHER": ""
+        },
+        "ACC.#": "",
+        "ADD. NOTES/SPECIES LISTS ETC.": "SEE BACK"
+    },
+    "page_5": {
+        "ADDITIONAL NOTES": "Collections made while wading upstream through deep, silt-bottomed pools and runs.",
+        "SPECIES LIST": [
+            {
+                "number": "1",
+                "name": "Ameiurus natalis",
+                "count": "2",
+                "notes": ""
+            },
+            {
+                "number": "2",
+                "name": "Erimyzon oblongus",
+                "count": "8",
+                "notes": ""
+            },
+            {
+                "number": "3",
+                "name": "Etheostoma olmstedi",
+                "count": "47",
+                "notes": ""
+            },
+            {
+                "number": "4",
+                "name": "Gambusia holbrooki",
+                "count": "24",
+                "notes": ""
+            },
+            {
+                "number": "5",
+                "name": "Lepomis auritus",
+                "count": "17",
+                "notes": ""
+            },
+            {
+                "number": "6",
+                "name": "Lepomis macrochirus",
+                "count": "6",
+                "notes": ""
+            },
+            {
+                "number": "7",
+                "name": "Lepomis marginatus",
+                "count": "3",
+                "notes": ""
+            },
+            {
+                "number": "8",
+                "name": "Notropis chalybaeus",
+                "count": "2",
+                "notes": ""
+            },
+            {
+                "number": "9",
+                "name": "Noturus insignis",
+                "count": "3",
+                "notes": ""
+            },
+            {
+                "number": "10",
+                "name": "Pomoxis nigromaculatus",
+                "count": "2",
+                "notes": ""
+            }
+        ]
+    },
+    "page_6": {
+        "Coll. Act.#": "865",
+        "Continent": "N. Amer.",
+        "Country": "USA",
+        "Drainage/System/Subsyst.": "Catawba R./ Wateree R.",
+        "Ocean-Region/Const.": "",
+        "ST": "NC",
+        "Co": "Mecklenburg",
+        "Locality": "McMullen Creek at Pineville-Matthews Rd. / c. 2.4 km S of Pineville",
+        "Date": "30 May 1986",
+        "Time": "1530-1730",
+        "Coll'rs": "W. Starnes, J. Wilder",
+        "Method": "seine, backpack electrofisher",
+        "H2O Temp": "21",
+        "Current": "slow",
+        "Width": "6 m",
+        "Depth": "0.4 m",
+        "Color": "",
+        "Substrate": "sand, silt",
+        "Veget.": "",
+        "Environs": "",
+        "Comments": ""
+    },
+    "page_7": {
+        "Coll. Act.#": "861",
+        "Continent": "N. Amer.",
+        "Country": "USA",
+        "Drainage/System/Subsyst.": "Catawba R.",
+        "Ocean-Region/Const.": "",
+        "ST": "NC",
+        "Co": "Catawba",
+        "Locality": "Jacob Fork at SR-1824 / c. 5.6 km SE of Newton",
+        "Date": "5/30/86",
+        "Time": "1015-1215",
+        "Coll'rs": "W. Starnes, J. Wilder",
+        "Method": "seine, backpack electrofisher",
+        "H2O Temp": "19",
+        "Current": "fast",
+        "Width": "25? m",
+        "Depth": "0.3 m",
+        "Color": "",
+        "Substrate": "gravel, rubble",
+        "Veget.": "",
+        "Environs": "",
+        "Comments": ""
+    },
+    "page_8": {
+        "text": "S. g. notata \nPine Siskin \nAbundance: 6-8 individuals; flock moving through canopy of mixed hardwood/coniferous forest edge. \nHabitat: forest edge, suburban yard. \nObservations: All actively feeding in sweetgum & pine. \n\nS. atromaculatus ??? \nDark-eyed Junco \nAbundance: 12 individuals; loose flock on ground & low shrubs. \nHabitat: forest edge, roadside. \nObservations: Mostly on ground feeding. \n\nCarduelis tristis \nAmerican Goldfinch \nAbundance: 4 individuals. \nHabitat: weedy field. \nObservations: Feeding on thistle. \n\nSpizella passerina \nChipping Sparrow \nAbundance: 2 individuals. \nHabitat: lawn, shrub edge. \nObservations:"
+    },
+    "page_9": {
+        "text": "Culaea inconstans 3 \nPerca flavescens 1 (juv.) \nSemotilus atromaculatus 5 \nCatostomus commersoni 1 \nRhinichthys atratulus 12 \nNotropis heterodon 3 \nNotropis hudsonius 8 \nCampostoma anomalum 3"
+    },
+    "page_10": {
+        "DATE": "2004.05.13",
+        "TIME": "1430-1630",
+        "FIELD#": "WCS-1501",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "COUNTY": "Dare",
+                "STATE": "NC",
+                "DRAINAGE": "",
+                "SITE NAME": "Alligator R.",
+                "STREAM ORDER": "",
+                "SITE#": ""
+            },
+            "MARINE": {
+                "COUNTY": "",
+                "STATE": "",
+                "DRAINAGE": "",
+                "SITE NAME": "",
+                "STREAM ORDER": "",
+                "SITE#": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "Alligator River, at end of SR-1108 (Buffalo City Rd.) / c. 5 km NW of East Lake",
+            "LAT": "35.85830",
+            "LONG": "-75.94060",
+            "HABITAT TYPE": "river",
+            "METHOD CAPTURE": "boat electrofisher, trawl (min?)",
+            "STREAM WIDTH": "80 m",
+            "MAX DEPTH": "3 m",
+            "CURRENT": "sluggish",
+            "SALINITY": ""
+        },
+        "ECOLOGICAL DATA": {
+            "WATER TEMP": "22",
+            "AIR TEMP": "",
+            "CONDUCTIVITY": "",
+            "pH": "",
+            "TURBIDITY": "",
+            "D.O.": "",
+            "COLOR": "tea-stained",
+            "SUBSTRATE": "silt, organic detritus",
+            "VEGETATION": "submergent aquatics",
+            "ENVIRONS": "cypress-gum swamp",
+            "ASSOC. SPECIES": "",
+            "WEATHER": ""
+        },
+        "ACC.#": "",
+        "ADD. NOTES/SPECIES LISTS ETC.": ""
+    },
+    "page_11": {
+        "text": "Perca flavescens - 1 \nPomoxis annularis - 2 \nLepomis auritus - 1 \nLepomis macrochirus - 4 \nMicropterus salmoides - 1 \nStisostedion vitreum - 1 \nNotropis volucellus - 3 \nLuxilus chrysocephalus - 12 \nR. cataractae - 5 \nNocomis leptocephalus - 2"
+    },
+    "page_12": {
+        "DATE": "19-20 May 2004",
+        "TIME": "2000-2200 / 0900-1100",
+        "FIELD#": "WCS-1506",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "COUNTY": "Bladen",
+                "STATE": "NC",
+                "DRAINAGE": "Cape Fear R.",
+                "SITE NAME": "Colly Creek",
+                "STREAM ORDER": "3",
+                "SITE#": "1"
+            },
+            "MARINE": {
+                "COUNTY": "",
+                "STATE": "",
+                "DRAINAGE": "",
+                "SITE NAME": "",
+                "STREAM ORDER": "",
+                "SITE#": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "Colly Creek at SR-1310 / c. 3.2 km NE of Kelly",
+            "LAT": "34.48810 / 34.48850",
+            "LONG": "-78.29080 / -78.29100",
+            "HABITAT TYPE": "stream",
+            "METHOD CAPTURE": "boat electrofisher (night & day)",
+            "STREAM WIDTH": "15 m",
+            "MAX DEPTH": "1.5 m",
+            "CURRENT": "slow",
+            "SALINITY": "fresh"
+        },
+        "ECOLOGICAL DATA": {
+            "WATER TEMP": "22 / 23",
+            "AIR TEMP": "",
+            "CONDUCTIVITY": "",
+            "pH": "",
+            "TURBIDITY": "",
+            "D.O.": "",
+            "COLOR": "tea-stained",
+            "SUBSTRATE": "silt, sand",
+            "VEGETATION": "submergent",
+            "ENVIRONS": "cypress-gum swamp",
+            "ASSOC. SPECIES": "",
+            "WEATHER": ""
+        },
+        "ACC.#": "",
+        "ADD. NOTES/SPECIES LISTS ETC.": "Largemouth bass"
+    },
+    "page_13": {
+        "ADDITIONAL NOTES": "Night & day collections along ~300 m reach.",
+        "SPECIES LIST": [
+            {
+                "number": "1",
+                "name": "Ameiurus natalis",
+                "count": "4",
+                "notes": ""
+            },
+            {
+                "number": "2",
+                "name": "Erimyzon oblongus",
+                "count": "11",
+                "notes": ""
+            },
+            {
+                "number": "3",
+                "name": "Etheostoma olmstedi",
+                "count": "28",
+                "notes": ""
+            },
+            {
+                "number": "4",
+                "name": "Gambusia holbrooki",
+                "count": "17",
+                "notes": ""
+            },
+            {
+                "number": "5",
+                "name": "Lepomis auritus",
+                "count": "9",
+                "notes": ""
+            },
+            {
+                "number": "6",
+                "name": "Lepomis macrochirus",
+                "count": "6",
+                "notes": ""
+            },
+            {
+                "number": "7",
+                "name": "Lepomis marginatus",
+                "count": "3",
+                "notes": ""
+            },
+            {
+                "number": "8",
+                "name": "Notropis chalybaeus",
+                "count": "2",
+                "notes": ""
+            },
+            {
+                "number": "9",
+                "name": "Noturus insignis",
+                "count": "1",
+                "notes": ""
+            },
+            {
+                "number": "10",
+                "name": "Pomoxis nigromaculatus",
+                "count": "2",
+                "notes": "adult"
+            }
+        ]
+    },
+    "page_14": {
+        "Coll. Act.#": "863",
+        "Continent": "N. Amer.",
+        "Country": "USA",
+        "Drainage/System/Subsyst.": "Catawba R.",
+        "Ocean-Region/Const.": "",
+        "ST": "NC",
+        "Co": "Catawba",
+        "Locality": "Lyle Creek at SR-1002 / c. 3.2 km E of Claremont",
+        "Date": "30 May 1986",
+        "Time": "1330-1600",
+        "Coll'rs": "W. Starnes, J. Wilder",
+        "Method": "seine, backpack electrofisher",
+        "H2O Temp": "20",
+        "Current": "moderate",
+        "Width": "10 m",
+        "Depth": "0.4 m",
+        "Color": "",
+        "Substrate": "gravel, sand",
+        "Veget.": "",
+        "Environs": "",
+        "Comments": ""
+    },
+    "page_15": {
+        "text": "Fish observed but not collected: \nMoxostoma sp. (redhorse) 1 \nEsox americanus 2 \nPerca flavescens 3 \nAmbloplites rupestris 1 \nLepomis cyanellus 5 \nM. dolomieu sp 2"
+    },
+    "page_16": {
+        "DATE": "20 May 2004",
+        "TIME": "1400-1600",
+        "FIELD#": "WCS-1507",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "COUNTY": "Bladen",
+                "STATE": "NC",
+                "DRAINAGE": "Cape Fear R.",
+                "SITE NAME": "Colly Creek",
+                "STREAM ORDER": "3",
+                "SITE#": "2"
+            },
+            "MARINE": {
+                "COUNTY": "",
+                "STATE": "",
+                "DRAINAGE": "",
+                "SITE NAME": "",
+                "STREAM ORDER": "",
+                "SITE#": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "Colly Creek at SR-1102 / c. 4.0 km SE of Kelly",
+            "LAT": "34.44680",
+            "LONG": "-78.28060",
+            "HABITAT TYPE": "stream",
+            "METHOD CAPTURE": "boat electrofisher",
+            "STREAM WIDTH": "20 m",
+            "MAX DEPTH": "2 m",
+            "CURRENT": "sluggish",
+            "SALINITY": "fresh"
+        },
+        "ECOLOGICAL DATA": {
+            "WATER TEMP": "23",
+            "AIR TEMP": "",
+            "CONDUCTIVITY": "",
+            "pH": "",
+            "TURBIDITY": "",
+            "D.O.": "",
+            "COLOR": "tea-stained",
+            "SUBSTRATE": "silt",
+            "VEGETATION": "submergent",
+            "ENVIRONS": "cypress-gum swamp",
+            "ASSOC. SPECIES": "",
+            "WEATHER": ""
+        },
+        "ACC.#": "",
+        "ADD. NOTES/SPECIES LISTS ETC.": "No salt wedge yet"
+    },
+    "page_17": {
+        "text": "NCSM 11701-11712, 11740-11743 \nEtheostoma olmstedi \ncollected from Marshalls Cr., Johnston Co., NC \n18 May 2004 \nW.C. Starnes et al. \nbackpack electrofisher \ncoll. WCS-1504 \npres. in 10% formalin, now in 45% isopropanol \nvoucher series; 12 specimens, 33-48 mm SL; 1 pr. ???"
+    },
+    "page_18": {
+        "DATE": "2004.05.14",
+        "TIME": "1000-1200",
+        "FIELD#": "WCS-1502",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "COUNTY": "Tyrrell",
+                "STATE": "NC",
+                "DRAINAGE": "",
+                "SITE NAME": "Alligator R.",
+                "STREAM ORDER": "",
+                "SITE#": ""
+            },
+            "MARINE": {
+                "COUNTY": "",
+                "STATE": "",
+                "DRAINAGE": "",
+                "SITE NAME": "",
+                "STREAM ORDER": "",
+                "SITE#": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "Alligator River, at SR-1100 / c. 8 km SW of Columbia",
+            "LAT": "35.83890",
+            "LONG": "-76.23110",
+            "HABITAT TYPE": "river",
+            "METHOD CAPTURE": "boat electrofisher",
+            "STREAM WIDTH": "100 m",
+            "MAX DEPTH": "3 m",
+            "CURRENT": "sluggish",
+            "SALINITY": "fresh"
+        },
+        "ECOLOGICAL DATA": {
+            "WATER TEMP": "21",
+            "AIR TEMP": "",
+            "CONDUCTIVITY": "",
+            "pH": "",
+            "TURBIDITY": "",
+            "D.O.": "",
+            "COLOR": "tea-stained",
+            "SUBSTRATE": "silt, detritus",
+            "VEGETATION": "submergent",
+            "ENVIRONS": "cypress-gum swamp",
+            "ASSOC. SPECIES": "",
+            "WEATHER": ""
+        },
+        "ACC.#": "",
+        "ADD. NOTES/SPECIES LISTS ETC.": "Perca flavescens"
+    }
+}
+```

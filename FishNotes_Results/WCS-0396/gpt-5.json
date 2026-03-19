@@ -1,0 +1,135 @@
+{
+  "page_1": {
+    "form_type": "W.C. STARNES COLLECTIONS",
+    "Coll#": "0396",
+    "Drainage/System": "Neuse",
+    "St.": "N.C.",
+    "Co.": "Lenoir",
+    "Locality": "Neuse R. at Rt. 1002 S. La Grange",
+    "Date": "29 June 1975",
+    "Time": "",
+    "Coll'rs": "WOB, WCS",
+    "Method": "seine, N.C.N.",
+    "H2O Temp": "",
+    "Current": "mod.",
+    "Width": "200'",
+    "Depth": "5-3'",
+    "Color": "stain",
+    "Substrate": "sand",
+    "Veget.": "",
+    "Shore": "wood",
+    "Environs": "",
+    "Comments": "2 jars Sp. list as per field notes (species list attached)"
+  },
+  "page_2": {
+    "form_type": "Species list card",
+    "System": "Neuse",
+    "Date": "6/29/75",
+    "Collection #": "NU-13",
+    "Locality": "Neuse River at Rte 1002",
+    "Co.": "Lenoir",
+    "St.": "N.C.",
+    "Depth": ".5-3'",
+    "Width": "200'",
+    "Current": "mod.",
+    "Shore": "wood.",
+    "Temp": "",
+    "Substrate": "sand",
+    "Collectors": "WOB, WCS",
+    "Collection Data": [
+      {
+        "No.": "1",
+        "Species": "Hybognathus nuchalis",
+        "No. coll'd": "39",
+        "Cat. #": "",
+        "Notes": ""
+      },
+      {
+        "No.": "2",
+        "Species": "Notropis analostanus",
+        "No. coll'd": "35",
+        "Cat. #": "",
+        "Notes": ""
+      },
+      {
+        "No.": "3",
+        "Species": "N. amoenus",
+        "No. coll'd": "1",
+        "Cat. #": "",
+        "Notes": ""
+      },
+      {
+        "No.": "4",
+        "Species": "N. parva",
+        "No. coll'd": "1",
+        "Cat. #": "",
+        "Notes": ""
+      },
+      {
+        "No.": "5",
+        "Species": "Moxostoma macrolepidotum",
+        "No. coll'd": "1",
+        "Cat. #": "",
+        "Notes": "(giv.)"
+      },
+      {
+        "No.": "6",
+        "Species": "Ictalurus punctatus",
+        "No. coll'd": "2",
+        "Cat. #": "",
+        "Notes": "(\" \")"
+      },
+      {
+        "No.": "7",
+        "Species": "Noturus insignis",
+        "No. coll'd": "3",
+        "Cat. #": "",
+        "Notes": ""
+      },
+      {
+        "No.": "8",
+        "Species": "Strongylura marina",
+        "No. coll'd": "1",
+        "Cat. #": "",
+        "Notes": "(giv.)"
+      },
+      {
+        "No.": "9",
+        "Species": "Percina peltata",
+        "No. coll'd": "5",
+        "Cat. #": "",
+        "Notes": ""
+      },
+      {
+        "No.": "10",
+        "Species": "Etheostoma olmstedi",
+        "No. coll'd": "23",
+        "Cat. #": "",
+        "Notes": ""
+      },
+      {
+        "No.": "11",
+        "Species": "E. vitreum",
+        "No. coll'd": "39",
+        "Cat. #": "",
+        "Notes": ""
+      },
+      {
+        "No.": "12",
+        "Species": "Elassoma zonatum",
+        "No. coll'd": "1",
+        "Cat. #": "",
+        "Notes": ""
+      },
+      {
+        "No.": "13",
+        "Species": "Paralichthys lethostigma",
+        "No. coll'd": "1",
+        "Cat. #": "",
+        "Notes": ""
+      }
+    ],
+    "notes": "0396 written at top right. Hand note near bottom: \"at WDS 7/4/75\" and date \"2/6/83\"."
+  },
+  "TRANSCRIPTION NOTES": "Form types: Page 1 is a W.C. Starnes Collections card; page 2 is a species list card. Several handwritten elements were difficult to read. Page 1: collectors initials looked like WOB, WCS (first card handwritten appearance was somewhat ambiguous); method line reads \"seine, N.C.N.\" with uncertainty about the trailing abbreviation; the Color field only clearly showed the word \"stain\"—the word before it was illegible. Depth on page 1 appeared as \"5-3'\", while page 2 shows \".5-3'\"; both were transcribed as written on each page. Page 2: Collection # looked like \"NU-13\" (uncertain characters N/U); species names followed the handwriting as best as possible. Items with greatest uncertainty include species spellings for nos. 1, 2, 5, 10–11. Notes such as \"(giv.)\" and ditto marks (\" \") were transcribed literally. Locations and measurements were taken exactly as written."
+}

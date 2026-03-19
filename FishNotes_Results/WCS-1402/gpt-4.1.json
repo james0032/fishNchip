@@ -1,0 +1,94 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: The species names and associated counts/notes were all legible. '(UT)' is used as written for some individuals, presumably indicating 'utero' or another collection note. Some handwritten notes, e.g., '(hop. male)' for Catostomus macrocheilus were included in the notes field. Form is a typed species list card. Page 2: Some handwritten field entries were challenging but generally clear. 'Mayor add. margin - CRG.' under comments—'Mayor' could possibly be 'Major'; 'add. margin'—meaning is not explicit but is transcribed literally. The card is a W.C. Starnes Collections summary card.",
+  "page_1": {
+    "header": {
+      "Drainage/System": "COLUMBIA/WILLAMETTE",
+      "Coll#": "1402"
+    },
+    "Site information": {
+      "Locality description": "Willamette R. - E side Kiger I. off US 99W 2 mi S Corvallis, Benton Co., Ore.",
+      "Date": "28 June 1981",
+      "Collectors": "W & L Starnes, C. Gilbert"
+    },
+    "Species list": [
+      {
+        "number": "01",
+        "name": "Oncorhynchus tshawytscha",
+        "count": "1 juv",
+        "notes": ""
+      },
+      {
+        "number": "02",
+        "name": "Prosopium williamsoni",
+        "count": "3",
+        "notes": "(1 UT)"
+      },
+      {
+        "number": "03",
+        "name": "Ptychocheilus oregonensis",
+        "count": "20",
+        "notes": "(5 UT)"
+      },
+      {
+        "number": "04",
+        "name": "Rhinichthys falcatus",
+        "count": "40",
+        "notes": "(\" \" )"
+      },
+      {
+        "number": "05",
+        "name": "R. osculus",
+        "count": "8",
+        "notes": ""
+      },
+      {
+        "number": "06",
+        "name": "Richardsonius balteatus",
+        "count": "14",
+        "notes": "(UT)"
+      },
+      {
+        "number": "07",
+        "name": "Catostomus columbianus",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "08",
+        "name": "C. macrocheilus",
+        "count": "1",
+        "notes": "(hop. male)"
+      },
+      {
+        "number": "09",
+        "name": "Cottus rhotheus",
+        "count": "2 juv.",
+        "notes": "(UT)"
+      }
+    ],
+    "Determiner": "Det WCS 12/81"
+  },
+  "page_2": {
+    "Form": "W. C. STARNES COLLECTIONS",
+    "Coll. Act.#": "1402",
+    "Drainage/System/Subsyst.": "Columbia / Willamette",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "ST": "Ore.",
+    "Co": "Benton",
+    "Locality": "Willamette R. - E side\nKiger I. off US 99W\n2 mi S. Corvallis",
+    "Date": "28 / June / 1981",
+    "Time": "12-1600",
+    "Coll'rs": "W. & L. S. Starnes, C. Gilbert",
+    "Method": "seine",
+    "H2O Temp": "65°",
+    "Current": "mod.",
+    "Width": "200+",
+    "Depth": "1-4+",
+    "Color": "clear",
+    "Substrate": "gravel",
+    "Veget.": "",
+    "Environs": "open fields, rip. bush",
+    "Comments": "R. falcatus in shallow-warmer water near margins\nMayor add. margin - CRG."
+  }
+}

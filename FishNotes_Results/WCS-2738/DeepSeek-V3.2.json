@@ -1,0 +1,55 @@
+{
+  "TRANSCRIPTION NOTES": "All text on the page is clearly legible and is associated with the relevant form fields. The document is an NCSM Aquatic/Marine Field Data Sheet form. Text has been transcribed exactly as written, with handwriting on lines or printed text noted. The form has sections for 'REGIONAL DATA', 'LOCALE DATA', and 'COLLECTING INFORMATION'.",
+  "page_1": {
+    "REGIONAL DATA": {
+      "Freshwater": {
+        "Drainage": "Chowan River",
+        "System": "Blackwater River",
+        "Subsystem": "Meherrin River"
+      },
+      "Marine": {
+        "Coastal Region": "",
+        "Strait/Sound/Bay": "",
+        "Inlet/River Mouth": ""
+      }
+    },
+    "LOCALE DATA / COLLECTING INFORMATION": {
+      "COUNTRY": "USA",
+      "STATE": "Virginia",
+      "COUNTY": "Mecklenburg",
+      "LOCALITY": "Meherrin River, Rt. 634, ca. 4.2 mi. SSE of Boydton",
+      "GEOG. COORDINATES": {
+        "LAT/LONG": "36.61206, -78.36424 / 36.61180, -78.36448",
+        "Altitude": "120 ft.",
+        "MAP REF": "USGS 7.5' Boydton, VA-NC",
+        "DIRECTIONS": "from Boydton, take Rt. 92 S 2.1 mi., L onto Rt. 658 (Marrowbone Hwy) 1.4 mi., R on Rt. 634 (Halls Bridge Rd) 1.3 mi. to bridge; collected above and below bridge"
+      },
+      "ECOLOGICAL DATA": {
+        "METHOD CAPTURE": "21' bag seine",
+        "STREAM WIDTH": "55 m",
+        "MAX DEPTH": "1.7 m",
+        "CURRENT": "moderate",
+        "WATER COLOR": "stained",
+        "SALINITY": "slight",
+        "pH": "",
+        "COND": "46 umhos",
+        "TEMP": "5.5 C",
+        "SUBSTRATE": "sand; silt; gravel; cobble; some wood; some leaves",
+        "EMG. VEG.": "",
+        "SUB. VEG.": "",
+        "VEG. % COVER": "",
+        "SHORE": "",
+        "WATERSHED": "",
+        "COMMENTS": "air temp. = 11 C; partly cloudy; no shade at site"
+      }
+    },
+    "COLLECTING INFORMATION": {
+      "DATE": "10 Nov 2018",
+      "TIME": "1220-1405",
+      "FIELD#": "WCS-2018-1110",
+      "ACC.#": "",
+      "FIELD PERSONNEL": "Wayne C. Starnes, Gabrielle R. Rhenberg"
+    },
+    "ADD. NOTES/SPECIES LISTS ETC.": "Species list continues on reverse... \n\nFish collected primarily along the shoreline in gentle runs over sand, silt, and gravel. Also some collections from woody debris and leaf packs. Flow was moderate and water was slightly stained."
+  }
+}

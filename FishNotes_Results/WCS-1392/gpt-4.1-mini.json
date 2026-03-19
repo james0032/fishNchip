@@ -1,0 +1,72 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "W.C. Starnes Collections card with handwritten fields. Some handwritten text was difficult to decipher perfectly (e.g., some handwriting on substrate 'silt' might be merged or faint). Form type identified as W.C. Starnes Collections card.",
+    "page_2": "Species list with typed names and counts. 'GR=13' noted next to one count as a note. Form type identified as Species list card."
+  },
+  "page_1": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "1392",
+      "Continent": "N. Am.",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "Klamath",
+      "Ocean-Region/Const.": "Sprague",
+      "ST": "Ore.",
+      "Co": "Klamath",
+      "Locality": "Sprague R. - FS Rt 5850 12 mi E Chiloquin",
+      "Date": "20 June 1981",
+      "Time": "",
+      "Coll'rs": "W. & L. S.",
+      "Method": "seine 12",
+      "H2O Temp": "75°",
+      "Current": "mod",
+      "Width": "50+",
+      "Depth": "1-5+",
+      "Color": "murky",
+      "Substrate": "bedrock, rubble, sand, silt",
+      "Veget.": "thick submergent",
+      "Environs": "conif. woods, ripa. bushes",
+      "Comments": ""
+    }
+  },
+  "page_2": {
+    "Collection_Info": {
+      "Location": "Sprague R. at FS Rt 5850 12 mi E Chiloquin, Klamath Co., Ore.",
+      "Date": "20 June 1981",
+      "Collectors": "W & L Starnes"
+    },
+    "Species_List": [
+      {
+        "No": "01",
+        "Name": "Salmo gairdneri",
+        "Count": "8"
+      },
+      {
+        "No": "02",
+        "Name": "Gila coerulea",
+        "Count": "91"
+      },
+      {
+        "No": "03",
+        "Name": "Rhinichthys osculus",
+        "Count": "3"
+      },
+      {
+        "No": "04",
+        "Name": "Catostomus snyderi",
+        "Count": "14"
+      },
+      {
+        "No": "05",
+        "Name": "Ictalurus nebulosus",
+        "Count": "1",
+        "Notes": "GR=13"
+      },
+      {
+        "No": "06",
+        "Name": "Cottus klamathensis",
+        "Count": "9"
+      }
+    ],
+    "Det": "WCS 8/81"
+  }
+}

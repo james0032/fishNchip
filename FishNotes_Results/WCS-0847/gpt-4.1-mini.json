@@ -1,0 +1,113 @@
+{
+  "page_1": {
+    "TRANSCRIPTION NOTES": "NCSM Aquatic/Marine Field Data Sheet, some handwriting difficult to read clearly, some overwriting and corrections.",
+    "DATE": "22 Oct 1977",
+    "TIME": "",
+    "FIELD#": "WCS-0847",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "Miss.",
+        "RIVER SUBBASINS": "Ohio",
+        "COUNTRY": "USA",
+        "ST./PROV.": "KY"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": "Data updated 9/60 WCS"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "McCreary - Wayne",
+      "MAP SHEET": "",
+      "LOCALITY": "Little South Fk. R. at Freedom Church Ford, 2.1 air mi SSW confl. Little & Big South Fks.",
+      "LAT": "36.7989\"",
+      "LONG": "84.5968\" 8.6 air mi NW Whitley City",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W. C. & C. B. Starnes",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "TRANSCRIPTION NOTES": "W.C. Starnes Collections card, legibility good though some handwritten overwriting and abbreviations present.",
+    "Coll. Act.#": "847",
+    "Continent": "N. Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "CUMB/B.S.FK",
+    "ST": "KY",
+    "Co": "Wayne / McCreary",
+    "Locality": "Little South Fork Cumb. R at Freedom Church Ford 14 air mi E of Monticello",
+    "Date": "6/22/77",
+    "Time": "",
+    "Coll'rs": "WELS",
+    "Method": "Seine Mid-First",
+    "H2O Temp": "52",
+    "Current": "Moderate",
+    "Width": "60-80",
+    "Depth": "25-4",
+    "Color": "Clear",
+    "Substrate": "Rubble-Gravel, Bedrock",
+    "Veget.": "Justicia",
+    "Environs": "Decid. Forest",
+    "Comments": "Pegias occurring in top of riffle on W. side 8' deep Mod. current on dark sand"
+  },
+  "page_3": {
+    "TRANSCRIPTION NOTES": "Species list card, typed except for some crossed out text, numbers or notes handwritten. Legibility is clear.",
+    "Coll#": "847",
+    "Drainage": "Cumberland/Big S Fk/L S Fk",
+    "Locality": "Little South Fork at Freedom Church Ford @ 14 air mi E Monticello, Wayne-McCreary cos.",
+    "Date": "22 Oct 1977",
+    "Collectors": "W & L Starnes",
+    "species": [
+      {"number": "01", "name": "Campostoma anomalum", "count": 2, "notes": "d/c"},
+      {"number": "02", "name": "Notropis ardens", "count": 17, "notes": "d/c"},
+      {"number": "03", "name": "N. atherinoides", "count": 11, "notes": ""},
+      {"number": "04", "name": "N. cornutus", "count": 6, "notes": "d/c"},
+      {"number": "05", "name": "N. galacturus", "count": 17, "notes": ""},
+      {"number": "06", "name": "N. photogenis", "count": 3, "notes": ""},
+      {"number": "07", "name": "N. rubellus", "count": 2, "notes": "d/c"},
+      {"number": "08", "name": "N. telescopus", "count": 8, "notes": "d/c"},
+      {"number": "09", "name": "N. sp. (cf procne)", "count": 1, "notes": ""}
+    ]
+  },
+  "page_4": {
+    "TRANSCRIPTION NOTES": "Continuation of species list from previous sheet, typed with some handwritten notes.",
+    "Coll#": "847 (cont'd)",
+    "species": [
+      {"number": "10", "name": "Pimephales notatus", "count": 8, "notes": "d/c"},
+      {"number": "11", "name": "Cottus carolinae", "count": 2, "notes": ""},
+      {"number": "12", "name": "Etheostoma blenniodes", "count": 1, "notes": "d/c"},
+      {"number": "13", "name": "E. camurum", "count": 2, "notes": ""},
+      {"number": "14", "name": "E. caeruleum", "count": 5, "notes": "d/c"},
+      {"number": "15", "name": "E. maculatum", "count": 5, "notes": ""},
+      {"number": "16", "name": "E. obeyense", "count": 1, "notes": "d/c"}
+    ],
+    "Det": "WCS 1977"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 form type: NCSM Aquatic/Marine Field Data Sheet. Vessel entry 'SI' is unclear (could be 'S1' or 'SI'). Depth capture unit interpreted as 'm'. Page 2 form type: W.C. Starnes Collections card. Drainage/System abbreviated 'Pacif. O.'. Substrate reading 'sand, maill. volcanic rock rubble' uncertain (handwriting ambiguous). Current recorded as '~' (tilde) – meaning approximate but unclear. Page 3 appears to be the blank reverse side of the card. Page 4 species list card: header '0899 x' meaning unclear. Species spellings may be incorrect as noted ('M. sehet', 'Hepsettia pinguis' misspelled, 'chaoeroichthys sculptus').",
+  "page_1": {
+    "DATE": "8 Jan 1978",
+    "TIME": "1100-1200",
+    "FIELD#": "WCS-0899",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I., S. shore (Pala Lagoon), 3.5 mi SW Pago Pago, near airport",
+      "LAT": "14.333 S",
+      "LONG": "170.7080 W",
+      "OTHER COORDS": "",
+      "VESSEL": "SI",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "see 0897",
+      "COLLECTORS": "WC & LB Starnes",
+      "METHOD CAPTURE": "seine / hand net",
+      "DEPTH CAPTURE": "to 1 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Drainage/System": "Pacific Ocean",
+    "W.C. STARNES COLL.#": "0899",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "Tutuila I., Pala Lagoon, west side",
+    "Date": "6/8/78",
+    "Time": "11-1200",
+    "Coll'rs": "W. & L.B.S.",
+    "Method": "seine; hand net",
+    "H2O Temp.": "85°",
+    "Current": "~",
+    "Width": "",
+    "Depth": "1-3'",
+    "Substrate": "sand, maill. volcanic rock rubble",
+    "Vegetation": "filamentous algae",
+    "Shore": "rocky bench",
+    "Comments": "seining difficult",
+    "Species": [],
+    "Notes": "Mudskipper caught by hand net. 3 spns. Now USNM 283226 Periophthalmus kalolo"
+  },
+  "page_3": {},
+  "page_4": {
+    "text": "0899 x",
+    "species": [
+      {
+        "name": "mugil troschelli"
+      },
+      {
+        "name": "M. sehet",
+        "notes": "liverscaled"
+      },
+      {
+        "name": "Hepsettia pinguis",
+        "notes": "mispelled"
+      },
+      {
+        "name": "chaoeroichthys sculptus"
+      }
+    ]
+  }
+}

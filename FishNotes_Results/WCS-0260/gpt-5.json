@@ -1,0 +1,81 @@
+{
+  "page_1": {
+    "form_type": "W. C. STARNES COLLECTIONS card",
+    "Coll. Act.#": "0260",
+    "Continent": "N. AM",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "Mobile/Coosa/",
+    "ST": "TN",
+    "Co": "Polk/Bradley",
+    "Locality": "Conasauga R (2 locations) isle above RR bridge & at TN 74",
+    "Date": "6/9/74",
+    "Time": "",
+    "Coll'rs": "WCS, Patterson, Roberts, B & K Dickinson",
+    "Method": "snorkles",
+    "H2O Temp": "",
+    "Current": "swift",
+    "Width": "30-40",
+    "Depth": "1-4'",
+    "Color": "",
+    "Substrate": "rock, sand",
+    "Veget.": "",
+    "Environs": "brush",
+    "Comments": "H. amblops - 1; E. stigmatum - 18; P. antesella (ms.) - 2; P. caprodes carbonarium - 1; P. [illegible] - 1. Notes in margin: 'AT TN 74' bracketed with the upper entries; 'isle' for the last."
+  },
+  "page_2": {
+    "form_type": "FIELD NOTES sheet",
+    "STREAM LOCALITY": "Conasauga R (2 localities) isle above RR bridge & at TN 74",
+    "COLLECTION NO.": "CW 260",
+    "Collectors": "Starnes, Patterson, Roberts, B & K Dickinson",
+    "COUNTY": "Polk, Bradley",
+    "DATE": "6/9/74",
+    "NOTES": {
+      "DEPTH": "1-4'",
+      "WIDTH": "30-40'",
+      "CURRENT": "swift",
+      "SUBSTRATE": "rock sand"
+    },
+    "SHORE": "brush",
+    "MISC": "snorkle collection",
+    "SPECIES COLLECTED": [
+      {
+        "no": "1",
+        "species": "Hybopsis amblops",
+        "count": "1",
+        "notes": "at TN 74"
+      },
+      {
+        "no": "2",
+        "species": "P. [illegible]",
+        "count": "2",
+        "notes": "at TN 74"
+      },
+      {
+        "no": "3",
+        "species": "E. stigmaeum",
+        "count": "1",
+        "notes": "at TN 74"
+      },
+      {
+        "no": "4",
+        "species": "Percina antesella m.s.",
+        "count": "2",
+        "notes": "at TN 74"
+      },
+      {
+        "no": "5",
+        "species": "P. caprodes carbonaria",
+        "count": "1",
+        "notes": "at TN 74"
+      },
+      {
+        "no": "6",
+        "species": "P. [illegible]",
+        "count": "1",
+        "notes": "isle"
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": "Form types: page 1 is a W. C. Starnes Collections card; page 2 is a FIELD NOTES sheet with a species list. Several handwritten items were difficult to read due to script and faint writing. 'Ocean-Region/Const.' appears to read 'Mobile/Coosa/'. 'Environs' read as 'brush'. Collector names transcribed as 'WCS, Patterson, Roberts, B & K Dickinson' (initials and punctuation uncertain). On page 1, species names are partly legible; I read 'H. amblops', 'E. stigmatum' (spelling may be stigmaeum), 'P. antesella (ms.)', 'P. caprodes carbonarium', and one additional 'P.' entry that was not legible. Page 2 has a bracketed note indicating the first five species were 'at TN 74' and the last was from 'isle'. Several species names on page 2 were unclear; entries where the handwriting was indecipherable are marked '[illegible]'. Counts and the exact spelling of Etheostoma stigmaeum/stigmatum were uncertain; page 1 comments list 'E. stigmatum - 18', while the page 2 line shows a single individual—this discrepancy is left as-is because both are present in the source."
+}

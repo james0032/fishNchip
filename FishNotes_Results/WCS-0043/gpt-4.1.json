@@ -1,0 +1,85 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: The handwritten county name is somewhat unclear but appears to be 'Blount.' Some collector names are difficult to decipher, but the main initials are legible. There are partially erased or unclear notes near the 'MAP SHEET' and 'COLLECTORS' fields. Legible latitude and longitude are separated by slashes as indicated. Second page is a W.C. Starnes Collections card with handwritten names and abbreviations that were somewhat difficult to interpret, especially collector names and species name. 'P. burtoni' in the comments is handwritten and ambiguous. Form types identified: Page 1 is an 'NCSM Aquatic/Marine Field Data Sheet.' Page 2 is a 'W.C. Starnes Collections card.'",
+  "page_1": {
+    "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET": {
+      "DATE": "15 May 1970",
+      "TIME": "",
+      "FIELD#": "WCS-0043",
+      "REGIONAL DATA": {
+        "FOR FRESHWATER ONLY": {
+          "CONTINENT": "N. Am.",
+          "PRINCIPAL DRAINAGE": "Miss.",
+          "BASIN (entering sea)": "Miss.",
+          "RIVER SUBBASINS": "Tenn / Little",
+          "COUNTRY": "USA",
+          "ST/PROV.": "TN"
+        },
+        "FOR MARINE ONLY": {
+          "OCEAN": "",
+          "OCEAN SUBBASIN": "",
+          "COUNTRY (if coastal collection)": "",
+          "ST/PROV.": ""
+        }
+      },
+      "LOCALE DATA/COLLECTING INFORMATION": {
+        "COUNTIES": "Blount",
+        "MAP SHEET": "just below",
+        "LOCALITY": "Little R. near Walland by Old Walland Hwy. 8.4 mi mi E Maryville",
+        "LAT": "35.7371 N",
+        "LONG": "83.825 W",
+        "OTHER COORDS": "",
+        "VESSEL": "",
+        "CRUISE": "",
+        "STA#": "",
+        "PERMIT": "",
+        "COLLECTORS": "W.C. Starnes, D.A. Stiles, P.L. Bradford, D.A. Starnes",
+        "METHOD CAPTURE": "",
+        "DEPTH CAPTURE": "",
+        "PRESERVATIVE": ""
+      },
+      "ECOLOGICAL DATA": {
+        "GENERAL HABITAT": "",
+        "ELEV.": "",
+        "STREAM WIDTH": "",
+        "MAX DEPTH": "",
+        "CURRENT": "",
+        "COLOR": "",
+        "TEMP": "",
+        "SALINITY": "",
+        "TIDE": "",
+        "BOTTOM TYPE": "",
+        "VEGETATION": "",
+        "SHORE TYPE": ""
+      },
+      "ACC.#": "6101-163",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS card": {
+      "Coll.#": "0043",
+      "Drainage/System": "Tenn/Little",
+      "St./Co.": "Blount",
+      "Locality": "Little R. - Walland",
+      "Date": "15 May 1970",
+      "Time": "",
+      "Coll'rs": "W.C. Starnes, P.L. Bradford, D.A. Starnes",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Color": "",
+      "Shore": "",
+      "Comments": "P. burtoni - 1",
+      "species_list": [
+        {
+          "number": "0",
+          "notes": "(species list attached)"
+        }
+      ]
+    }
+  }
+}

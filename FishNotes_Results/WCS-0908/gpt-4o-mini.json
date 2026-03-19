@@ -1,0 +1,84 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Date legible, but TIME and FIELD# formatting may have slight deviations. Some characters not clear due to overlapping text.",
+    "page_2": "Some letters in species entry unclear. Handwriting inconsistent, may need verification."
+  },
+  "page_1": {
+    "DATE": "11 Jun 1978",
+    "TIME": "1130-1400",
+    "FIELD#": "WCS-6908",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "American Samoa",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I, east end of Cape Matatula",
+      "LAT": "14.23538",
+      "LONG": "-170.5476",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "see 859",
+      "COLLECTORS": "W.C. Starnes, P. Batty",
+      "METHOD CAPTURE": "Angling",
+      "DEPTH CAPTURE TO": "11\"",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small/large stream, upland/lowland, swamp, beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "217",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "COLLECTOR": "W.C. Starnes",
+    "COLL. ACT.#": "0908",
+    "CO": "American Samoa",
+    "ST": "",
+    "LOCALITY": "Tutuila I, east end of Cape Matatula",
+    "DATE": "",
+    "TIME": "",
+    "COLL'RS": "W.C. Starnes, P. Batty",
+    "METHOD": "",
+    "H2O Temp": "28 °C",
+    "CURRENT": "tide",
+    "WIDTH": "5.5 m",
+    "DEPTH": "0.00",
+    "COLOR": "",
+    "SUBSTRATE": "sand/gravel",
+    "VEGET.": "",
+    "No. Spns": "",
+    "Species": [],
+    "Comments": {
+      "COUNT": "# 2 shades seen; 1 possibly",
+      "SPECIES": "E. mulletorus",
+      "SPECIES": "7 - possibly young of three sp."
+    }
+  }
+}

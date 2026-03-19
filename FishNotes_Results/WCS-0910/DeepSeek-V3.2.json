@@ -1,0 +1,45 @@
+```json
+{
+    "TRANSCRIPTION NOTES": "Page 1 is a structured 'NCSM Aquatic/Marine Field Data Sheet' form. Most fields are cleanly printed or clearly written. Uncertainty exists for: 1) The third character in the FIELD# (looks like 'V' or 'R', transcribed as 'V'). 2) The second coordinate pair under LAT/LONG START and LAT/LONG END: the writing is small and slightly ambiguous; transcribed based on common format and context. 3) The value for TEMP (°C) is written very small on the line, transcribed as '19.6'. 4) The ACC.# field contains an 'M' before the number; the 'M' is transcribed as part of the value. 5) The text on the line below METHOD CAPTURE is partially unclear; 'slightly' is a best guess based on the context of 'silt' and 'sand'. 6) Text in the upper right corner ('Masonboro Sound' and 'Banks') appears to be a pre-printed form identifier, not a filled field, and is not transcribed as a field value. 7. The page has a handwritten '4' in the upper left corner, likely a page number, not part of the form fields.",
+    "page_1": {
+        "DATE": "17 JUL 1995",
+        "TIME": "1000-1200",
+        "FIELD#": "WCS-V 1032",
+        "REGIONAL DATA": {
+            "freshwater": {
+                "CONTINENT": "",
+                "COUNTRY": "",
+                "STATE": "NC",
+                "DRAINAGE": "",
+                "DISTRIBUTION": ""
+            },
+            "marine": {
+                "CONTINENT": "",
+                "COUNTRY": "",
+                "OCEAN": "Atlantic",
+                "REGION": "",
+                "GEOG. AREA": "Masonboro Inlet"
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "Channel from Masonboro Inlet into Banks Channel",
+            "LAT/LONG START": "34°06.8'N / 77°53.1'W",
+            "LAT/LONG END": "34°07.1'N / 77°53.2'W",
+            "METHOD CAPTURE": "seine, 50 ft. x 6 ft. / 1/4 in. mesh\nOver slightly silt & sand"
+        },
+        "ECOLOGICAL DATA": {
+            "TEMP (°C)": "19.6",
+            "SALINITY": "slight",
+            "CURRENT": "moderate",
+            "STREAM WIDTH (m)": "",
+            "MAX DEPTH (m)": "1.5",
+            "COLOR": "",
+            "SUBSTRATE": "Silt & sand",
+            "VEGETATION": "",
+            "OTHER": ""
+        },
+        "ACC.#": "M 25008-19",
+        "ADD. NOTES/SPECIES LISTS ETC.": "See next card."
+    }
+}
+```

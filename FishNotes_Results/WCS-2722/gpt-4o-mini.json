@@ -1,0 +1,96 @@
+{
+  "TRANSCRIPTION NOTES": "The forms are handwritten and contain some unclear text which may affect exact transcription. The first page is an NCSM Aquatic/Marine Field Data Sheet. The second page appears to include a species list with some associated notes, but formatting was inconsistent. Rate of legibility varied.",
+  "page_1": {
+    "DATE": "16 Jul 2009",
+    "TIME": "0830-0900",
+    "FIELD#": "WCS-2722",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "Fajardo",
+        "BASIN (entering sea)": "Fajardo",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "Puerto Rico",
+        "ST.PROV": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST.PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "Municipio": "Fajardo",
+      "COUNTIES": "Fajardo",
+      "MAP SHEET": "0.25 mi",
+      "LOCALITY": "Quebrada Juna Diego at BF 976",
+      "LAT": "18.2763 N",
+      "LONG": "-65.7166 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Some on 2720",
+      "METHOD CAPTURE": "7 b",
+      "DEPTH CAPTURE": "to 0.5",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "small upland stream (small/large stream, upland/lowland, swamp, beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "2-4 m",
+      "MAX DEPTH": "0.5 m",
+      "CURRENT": "clear",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "cobble/bubble/gravel",
+      "VEGETATION": "",
+      "SHORE TYPE": "rip-rap",
+      "ACC.#": "17344",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  },
+  "page_2": {
+    "text": "Anguillas - Common 1 \nAguja - (few Delta/Scad) \nAguja 1 \nElectris 1 \nStygobromus - in 47",
+    "Species list": [
+      {
+        "tag": "A71-81",
+        "species": "St. Sigidiuni spp.",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "tag": "B1-B36",
+        "species": "n",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "tag": "B37",
+        "species": "Electris",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "tag": "B38",
+        "species": "Aguja",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "large Stygobromus pthroand",
+        "count": "88/106",
+        "notes": "SL/TL"
+      },
+      {
+        "species": "small",
+        "count": "",
+        "notes": ""
+      }
+    ]
+  }
+}

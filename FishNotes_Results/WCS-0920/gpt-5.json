@@ -1,0 +1,84 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "12 Jun 1988",
+    "TIME": "1800",
+    "FIELD#": "WCS-0926",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "0700-001",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV.": "Am. Samoa"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I., S shore, ca. 3.5 air mi SW Pago Pago, freshwater stream (\"Pago Stream\") entering Pala Lagoon",
+      "LAT": "14.33?3 S",
+      "LONG": "170.708? W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Gov 0897",
+      "COLLECTORS": "WC & LB Starnes",
+      "METHOD CAPTURE": "handnet",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll. Act.#": "0926",
+    "Continent": "",
+    "Country": "",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "",
+    "ST": "Am. Samoa",
+    "Co": "",
+    "Locality": "Tutuila I., S shore; \"Pago Stream\" entering Pala Lagoon",
+    "Date": "6/12/88",
+    "Time": "1800",
+    "Coll'rs": "WC & LB",
+    "Method": "handnet",
+    "H2O Temp": "85",
+    "Current": "weak",
+    "Width": "2-8'",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "cobble; sand/silt",
+    "Veget.": "",
+    "Environs/Shore": "woods",
+    "Comments": "Also: abundant 'mullet' 1 adult. No other species seen.",
+    "LAT": "14.3163",
+    "LONG": "170.7103",
+    "Species list": []
+  },
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet. Page 2 is a W.C. Starnes Collections card. Several entries were difficult to read due to handwriting. On page 1, the BASIN code looks like '0700-001' but numerals may vary slightly. 'PERMIT' appears to read 'Gov 0897' (handwriting unclear). LOCALITY text interpreted as 'Tutuila I., S shore, ca. 3.5 air mi SW Pago Pago, freshwater stream (\"Pago Stream\") entering Pala Lagoon'—the words 'freshwater stream' and 'Pala Lagoon' are legible but some connecting words were faint. Page 1 coordinates were hard to decipher; recorded as '14.33?3 S' and '170.708? W' with question marks indicating uncertain digits. Page 2 provides clearer coordinates: 14.3163, 170.7103. On page 2, 'Method' was interpreted as 'handnet' (may be abbreviated); 'Substrate' read as 'cobble; sand/silt' but the second term may be another grain-size descriptor; 'Environs/Shore' read as 'woods'. The comment 'Also: abundant \"mullet\" 1 adult' and 'No other species seen' were included verbatim. A small annotation '2/15/92' near the top of page 1 did not correspond to a labeled field and was not placed in any field."
+}

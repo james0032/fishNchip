@@ -1,0 +1,100 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "All text was legible; minor ambiguity with species counts due to fading. This is a W.C. Starnes Collections card.",
+    "page_2": "All text was legible; minor overlaps in text. This is a W.C. Starnes Collections card."
+  },
+  "page_1": {
+    "Coll#": "1093",
+    "Drainage/System": "Pamlico/Tar",
+    "Locality": "Coon Cr. - Rt 1609, @ 4 mi SE Oxford, Granville Co., N.C.",
+    "Date": "7 July 1979",
+    "Coll'rs": "W. & L. Starnes",
+    "Species List": [
+      {
+        "number": "01",
+        "name": "Clinostomus funduloides",
+        "count": "4",
+        "notes": ""
+      },
+      {
+        "number": "02",
+        "name": "Nocomis leptocephalus",
+        "count": "14",
+        "notes": ""
+      },
+      {
+        "number": "03",
+        "name": "Notropis albeolus",
+        "count": "39",
+        "notes": ""
+      },
+      {
+        "number": "04",
+        "name": "N. analostanus",
+        "count": "7",
+        "notes": ""
+      },
+      {
+        "number": "05",
+        "name": "N. ardens",
+        "count": "4",
+        "notes": ""
+      },
+      {
+        "number": "06",
+        "name": "N. procne",
+        "count": "5",
+        "notes": ""
+      },
+      {
+        "number": "07",
+        "name": "Catostomus commersoni",
+        "count": "1",
+        "notes": "(juv)"
+      },
+      {
+        "number": "08",
+        "name": "Hypentelium nigricans",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "09",
+        "name": "Etheostoma nigrum",
+        "count": "3",
+        "notes": ""
+      },
+      {
+        "number": "10",
+        "name": "Percina peltata",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "11",
+        "name": "P. roanoka",
+        "count": "4",
+        "notes": ""
+      }
+    ]
+  },
+  "page_2": {
+    "Coll#": "1093",
+    "Drainage/System": "Tar",
+    "ST": "N.C.",
+    "Co": "Granville",
+    "Locality": "Coon G. - RT 1609 9.4 mi SE Oxford",
+    "Date": "7 July 1979",
+    "Coll'rs": "W. & L. S.",
+    "Method": "Seine",
+    "H2O Temp": "~70°",
+    "Current": "and",
+    "Width": "15+",
+    "Depth": "1-2",
+    "Substrate": "sand rubble muddy",
+    "Veget.": "",
+    "Color": "dead - pine",
+    "Shore": "",
+    "Comments": ""
+  }
+}

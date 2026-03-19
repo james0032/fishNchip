@@ -1,0 +1,125 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1: Form is NCSM Aquatic/Marine Field Data Sheet. Handwriting is mostly legible. Field number in LOCALE DATA section appears to be 'WCS-1076' but the '7' is partially open; could also be a '1' or '4'. Confident in reading '1076'. 'STREAM WIDTH' and 'MAX DEPTH' values are written directly on the lines and are clear.",
+    "Page 2: Continuation of NCSM Aquatic/Marine Field Data Sheet. Back side of form titled 'ADD. NOTES/SPECIES LISTS ETC.' Contains a structured species list/notes section with handwritten entries. Handwriting is generally legible. For the species list, 'Notropis' genus is clear; the specific epithet appears to be 'candidus' but the 'd' is ambiguous; could be 'candius'. Standard species is Notropis candidus. The 'Cottus' species is likely 'carolinae' but the handwriting is rushed; the last part looks like 'carolinae'. Standard species is Cottus carolinae. 'Etheostoma simoterum' is clear. 'Etheostoma' sp. is likely 'Etheostoma' sp. (cf. simoterum). 'Micropterus' sp. is clear.",
+    "Page 3: Form is a separate field data sheet, similar to but distinct from NCSM form. Handwriting is legible. The 'Method' field has a long dash '—' in the printed label; value is 'seine'. Some printed labels have colons, which are transcribed as part of the key where they appear. 'Locality' field has text spanning two lines.",
+    "Page 4: Appears to be a 'W.C. Starnes Collections' summary card. Handwriting is mostly clear. The 'Locality' field has extensive text, some of which may be associated with 'Environs' but is placed with locality. Transcribed as written. 'Method' field has a caret (^) indicating continuation on the next line, included in the value. The 'Environs' field has text written in the margin/under other fields, transcribed as a single string."
+  ],
+  "page_1": {
+    "Form Type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "5 May 1993",
+    "TIME": "1500-1700",
+    "FIELD#": "WCS-1076",
+    "REGIONAL DATA": {
+      "freshwater": {
+        "DRAINAGE": "N. Fk. Holston R."
+      },
+      "marine": {
+        "OCEAN-REGION": "",
+        "CONSTITUENT": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "STATE": "VA",
+      "COUNTY": "Smyth",
+      "LOCALITY": "Trib. To N. Fk. Holston R., 0.2 mi. NE of jct. with Rt 683, ca. 3 mi. SE of Saltville.",
+      "LAT/LONG": "36.84778 / -81.74083",
+      "METHOD CAPTURE": "seine; also electrofishing",
+      "H2O TEMP °C": "12",
+      "SALINITY ‰": "",
+      "CURRENT": "fast",
+      "STREAM WIDTH m": "2",
+      "MAX DEPTH m": "0.6",
+      "WATER COLOR": "clear",
+      "SUBSTRATE": "rock, gravel, sand",
+      "VEGETATION": "none",
+      "ENVIRONS": "steep-sided valley, forested, pasture at bridge"
+    },
+    "ECOLOGICAL DATA": {
+      "HABITAT": "",
+      "MICROHABITAT": "",
+      "NOTES ON SPECIES PRESENCE/ABUNDANCE": "",
+      "OTHER TAXA PRESENT": ""
+    },
+    "ACC.#": ""
+  },
+  "page_2": {
+    "Form Type": "NCSM Aquatic/Marine Field Data Sheet (Back)",
+    "ADD. NOTES/SPECIES LISTS ETC.": [
+      {
+        "No.": "1",
+        "Taxon": "Notropis candidus",
+        "n": "4",
+        "Notes": ""
+      },
+      {
+        "No.": "2",
+        "Taxon": "Cottus carolinae",
+        "n": "6",
+        "Notes": "also 2 juv."
+      },
+      {
+        "No.": "3",
+        "Taxon": "Etheostoma simoterum",
+        "n": "12",
+        "Notes": ""
+      },
+      {
+        "No.": "4",
+        "Taxon": "Etheostoma sp. (cf. simoterum)",
+        "n": "2",
+        "Notes": ""
+      },
+      {
+        "No.": "5",
+        "Taxon": "Micropterus sp.",
+        "n": "1",
+        "Notes": "juv."
+      }
+    ]
+  },
+  "page_3": {
+    "Form Type": "Field Data Sheet",
+    "DATE:": "24 June 1993",
+    "TIME:": "1400-1530",
+    "FIELD#:": "WCS-1086",
+    "STATE:": "VA",
+    "COUNTY:": "Smyth",
+    "LOCALITY:": "Trib. to N. Fk. Holston R., 0.3 mi. SW of jct. with Rt 683, ca. 3 mi. SE of Saltville.",
+    "LAT/LONG:": "36.84583 / -81.74556",
+    "METHOD:": "seine",
+    "H2O TEMP °C:": "14",
+    "CURRENT:": "moderate",
+    "STREAM WIDTH m:": "1.5",
+    "MAX DEPTH m:": "0.3",
+    "WATER COLOR:": "clear",
+    "SUBSTRATE:": "gravel, sand, silt",
+    "VEGETATION:": "some marginal",
+    "ENVIRONS:": "pasture, forested hills",
+    "NOTES:": ""
+  },
+  "page_4": {
+    "Form Type": "W.C. Starnes Collections Card",
+    "Coll. Act.#": "WCS-1076",
+    "Continent": "N. Amer.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Tennessee R. > N. Fk. Holston R.",
+    "Ocean-Region/Const.": "",
+    "ST": "VA",
+    "Co": "Smyth",
+    "Locality": "Trib. to N. Fk. Holston R., 0.2 mi NE of jct. with Rt 683, ca. 3 mi SE of Saltville. Steep-sided valley, forested, pasture at bridge.",
+    "Date": "5 May 1993",
+    "Time": "1500-1700",
+    "Coll'rs": "R.E. Jenkins, N.M. Burkhead",
+    "Method": "seine; also electrofishing ^",
+    "H2O Temp": "12°C",
+    "Current": "fast",
+    "Width": "2 m",
+    "Depth": "0.6 m",
+    "Color": "clear",
+    "Substrate": "rock, gravel, sand",
+    "Veget.": "none",
+    "Environs": "Forested hills, pasture at bridge.",
+    "Comments": "See species list on NCSM form."
+  }
+}

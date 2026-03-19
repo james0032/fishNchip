@@ -1,0 +1,77 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "Species list card",
+      "notes": "The text is mostly clear and legible. The species abbreviations like 'C.' and 'O.' are assumed as part of species names."
+    },
+    "page_2": {
+      "form_type": "W.C. Starnes Collections card",
+      "notes": "Some handwriting was slightly difficult to decipher but interpreted with high confidence. For example, 'Yoguina Point' is transcribed as 'Yaquina Point'. The line '26 Jun 1981' replaced the pre-printed position. Some handwritten words extend past lines, and these were included fully. 'many sea lions present' was added to 'Comments'."
+    }
+  },
+  "page_1": {
+    "Collection": "PACIFIC/E NOR / Oregon",
+    "Coll#": "1397",
+    "Locality": "Yaquina Head @ 3 mi N Newport, Lincoln Co., Ore.",
+    "Date": "26 June 1981",
+    "Collectors": "W & L Starnes, C. Gilbert, G. Burgess",
+    "Species List": [
+      {
+        "Number": "01",
+        "Species": "Sebastes paucispinis",
+        "Count": "1",
+        "Notes": "d/c"
+      },
+      {
+        "Number": "02",
+        "Species": "Clinocottus embryum",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "Number": "03",
+        "Species": "C. globiceps",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "Number": "04",
+        "Species": "Oligocottus maculosus",
+        "Count": "11",
+        "Notes": ""
+      },
+      {
+        "Number": "05",
+        "Species": "O. snyderi",
+        "Count": "1",
+        "Notes": ""
+      }
+    ],
+    "Det": "WCS 8/81"
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "1397",
+      "Continent": "N. Am.",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "Pacific / E North",
+      "Ocean-Region/Const.": "Head",
+      "ST": "Ore.",
+      "Co": "Lincoln",
+      "Locality": "Yaquina Point @ 3 mi N Newport",
+      "Date": "26 Jun 1981",
+      "Time": "",
+      "Coll'rs": "W. & L. S. C. Gilbert, G. Burgess",
+      "Method": "dip net",
+      "H2O Temp": "~60+",
+      "Current": "Wave",
+      "Width": "",
+      "Depth": "",
+      "Color": "",
+      "Substrate": "rock",
+      "Veget.": "kelp plant, algae, den. covered",
+      "Environs": "- tide pools - rocky shore",
+      "Comments": "many sea lions present"
+    }
+  }
+}

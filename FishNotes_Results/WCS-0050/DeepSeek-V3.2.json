@@ -1,0 +1,44 @@
+{
+  "TRANSCRIPTION NOTES": "All text legible, though some field values appear to extend beyond the standard printed lines. Some information appears to have been written in different pens, but all is clear. Page 1 is a structured form: NCSM Aquatic/Marine Field Data Sheet. Page 2 appears to be a continuation of free-form species list and notes from the back of the same form. The field numbers match, so it is recorded as page 2.",
+  "page_1": {
+    "DATE": "09 May 1996",
+    "TIME": "0900-1300",
+    "FIELD#": "WCS-1437",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "DRAINAGE": "Black River",
+        "STREAM": "Great Creek",
+        "OCEAN-REGION / CONSTITUENCY": ""
+      },
+      "MARINE": {
+        "DRAINAGE": "",
+        "STREAM": "",
+        "OCEAN-REGION / CONSTITUENCY": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "just upstream of SR 1419 bridge, about 1.5 mi. NE of Ivanhoe, Sampson Co., NC, USA.",
+      "LAT/LONG": "34.60380, -78.24688 / 34.60383, -78.24678",
+      "ELEV": "",
+      "METHOD CAPTURE": "1 4-m seine, 1 10-m seine"
+    },
+    "ECOLOGICAL DATA": {
+      "WIDTH": "4-7 m",
+      "MAX DEPTH": "1.2 m",
+      "CURRENT": "moderate",
+      "SALINITY": "fresh",
+      "SALINITY (PTT)": "",
+      "TEMPERATURE": "23.5 C",
+      "TRANSPARENCY": "",
+      "SUBSTRATE": "silt, mud, some sand",
+      "AQUATIC VEG.": "sparse; Potamogeton",
+      "OTHER VEG.": "forested, pine/hardwood",
+      "ENVIRONS": "",
+      "COMMENTS": ""
+    },
+    "ACC.#": ""
+  },
+  "page_2": {
+    "text": "ADD. NOTES/SPECIES LISTS ETC.:\nFishes:\n1. Lepisosteus osseus - 2\n2. Notropis chalybaeus - 13\n3. Notropis petersoni - 35\n4. Notropis scepticus - 23\n5. Notemigonus crysoleucas - 8\n6. Semotilus atromaculatus - 43\n7. Etheostoma olmstedi - 12\n8. Etheostoma fusiforme - 1\n9. Aphredoderus sayanus - 8\n10. Fundulus diaphanus - 9\n11. Gambusia holbrooki - 28\nTotal individuals: 182\nCrayfishes:\n1. Cambarus reduncus - 1\n2. Procambarus acutus - 2"
+  }
+}

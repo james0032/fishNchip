@@ -1,0 +1,157 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet. Handwriting is faint or ambiguous in several fields: PRINCIPAL DRAINAGE left blank; METHOD CAPTURE reads 'by seichen' (likely 'seining') above and '12' Seine' below; DEPTH CAPTURE reads 'to 1mt' uncertain; Collector 'P. Ugnanac' uncertain spelling; Vegetation 'Justicia rubble' uncertain; Shore type 'rip. gravel & shale bs' uncertain. Page 2 is a free‐form species list with many names and counts extremely difficult to read; Greek or sigma symbols precede several names; counts and spelling of species names (e.g. 'Largus amuacutis', 'Phox orrmpus', 'Semionotus kypri nigrion', etc.) may be incorrect but are transcribed exactly as written.",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "9 Nov 2011",
+    "TIME": "1515-1650",
+    "FIELD#": "WCS-2968",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "Missi.",
+        "RIVER SUBBASINS": "Ohio/Tenn/ Little",
+        "COUNTRY": "USA",
+        "ST./PROV.": "Blount"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Blount",
+      "MAP SHEET": "",
+      "LOCALITY": "Little R. 200 mt road below Melrose Mill, by old mill rd, one mi E ctr. of Maryville",
+      "LAT": "35.7497",
+      "LONG": "83.8371",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "TWRA 1189",
+      "COLLECTORS": "W.C. Starnes, B.H. Tracy, P. Ugnanac, E. Hanneman",
+      "METHOD CAPTURE": "by seichen / 12' Seine",
+      "DEPTH CAPTURE": "to 1mt",
+      "PRESERVATIVE": "forml etc."
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland river",
+      "ELEV.": "25-50 mt",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "2 m",
+      "CURRENT": "fast",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "cobbly, bedrock, large gravel, sand",
+      "VEGETATION": "Justicia rubble",
+      "SHORE TYPE": "rip. gravel & shale bs"
+    },
+    "ACC.#": "12646",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "up to 1 ft; calling somewhat different"
+  },
+  "page_2": {
+    "form_type": "Free-form species list",
+    "species_list": [
+      {
+        "species": "Largus amuacutis",
+        "count": "1",
+        "notes": "abund."
+      },
+      {
+        "species": "Campostoma",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "Hybopsis insignis",
+        "count": "3-4",
+        "notes": ""
+      },
+      {
+        "species": "Hybopsis anblops",
+        "count": "",
+        "notes": "abund."
+      },
+      {
+        "species": "Lux coeco.",
+        "count": "",
+        "notes": "abund."
+      },
+      {
+        "species": "Lux chryseophilus",
+        "count": "",
+        "notes": "common"
+      },
+      {
+        "species": "Nomc. microginus",
+        "count": "",
+        "notes": "common"
+      },
+      {
+        "species": "Notropis telescopus",
+        "count": "",
+        "notes": "abund."
+      },
+      {
+        "species": "Phox orrmpus",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "species": "1/2 Semionotus kypri nigrion",
+        "count": "",
+        "notes": "abund."
+      },
+      {
+        "species": "Mix dor?",
+        "count": "3-4",
+        "notes": ""
+      },
+      {
+        "species": "Σ. missinom catomirus",
+        "count": "",
+        "notes": "common"
+      },
+      {
+        "species": "Σ. Seminotus Fund catostomus",
+        "count": "",
+        "notes": "abundant"
+      },
+      {
+        "species": "Σ. Silurid Zamdi catostomus",
+        "count": "",
+        "notes": "abundant"
+      },
+      {
+        "species": "Σ. Villosa Catto carolinus",
+        "count": "",
+        "notes": "few"
+      },
+      {
+        "species": "Σ. umbralis",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "L. morrora",
+        "count": "",
+        "notes": "few"
+      },
+      {
+        "species": "Amblyplatis M. laterinus",
+        "count": "2-3",
+        "notes": ""
+      },
+      {
+        "species": "M. sol mortius",
+        "count": "1",
+        "notes": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "page_1": {
+    "Collection": "COLUMBIA/WILLAMETTE/MARYS",
+    "Coll#": "1398",
+    "Location": {
+      "Locality": "Marys R. S Philomath, Benton Co., Ore.",
+      "Date": "26 June 1981",
+      "Collectors": "W & L Starnes, C. Gilbert, G. Burgess"
+    },
+    "Species_List": [
+      {
+        "No": "01",
+        "Species": "Salmo gairdneri",
+        "Count": "2"
+      },
+      {
+        "No": "02",
+        "Species": "Ptychocheilus oregonensis",
+        "Count": "6"
+      },
+      {
+        "No": "03",
+        "Species": "balteatus Richardson",
+        "Count": "131",
+        "Notes": "(16 ret., 115 UT)"
+      },
+      {
+        "No": "04",
+        "Species": "Rhinichthys osculus",
+        "Count": "10"
+      },
+      {
+        "No": "05",
+        "Species": "Catostomus macrocheilus",
+        "Count": "3"
+      },
+      {
+        "No": "06",
+        "Species": "Percopsis transmontana",
+        "Count": "20",
+        "Notes": "(5 UT)"
+      },
+      {
+        "No": "07",
+        "Species": "Cottus perplexus",
+        "Count": "18"
+      },
+      {
+        "No": "08",
+        "Species": "C. rhotheus",
+        "Count": "28"
+      }
+    ],
+    "Det": "WCS 8/81"
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "1398",
+      "Continent": "N. Am.",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "Columbia",
+      "Ocean-Region/Const.": "Willamette/Marys",
+      "ST": "Ore.",
+      "Co": "Benton",
+      "Locality": "Marys R. - S Philomath",
+      "Date": "26 June 1981",
+      "Time": "20-2200",
+      "Coll'rs": "W. & L. S., C. Gilbert, G. Burgess",
+      "Method": "25' seine",
+      "H2O Temp": "65",
+      "Current": "fast 20-40",
+      "Width": "20-40",
+      "Depth": "1-4+",
+      "Color": "murky",
+      "Substrate": "gravel - sand",
+      "Veget.": "",
+      "Environs": "riparian tree - bush",
+      "Comments": "Percopsis - slack water over sand - silt"
+    }
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1_form_type": "Species list card with site header",
+    "page_2_form_type": "W.C. Starnes Collections card",
+    "notes": [
+      "Page 1: Species number 03 has scribbled out text before balteatus that is ignored per instructions.",
+      "Page 1: Species 03 count field has two counts separated by parentheses noted as ret. and UT.",
+      "Page 2: 'USA' inferred as country abbreviation but written as 'U S A' in handwriting, transcribed as 'USA'.",
+      "Page 2: Some handwritten text is slightly cramped but legible.",
+      "Page 2: The Current field contains two values indicating variability or range.",
+      "Page 2: Depth '1-4+' includes a plus sign; included as is."
+    ]
+  }
+}

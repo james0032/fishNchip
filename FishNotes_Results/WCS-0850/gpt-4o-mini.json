@@ -1,0 +1,157 @@
+{
+  "TRANSCRIPTION NOTES": "All pages are related to fish population surveys. Some fields had crossed-out or unclear text; however, all visible content has been transcribed. Page 1 has a few legibility issues with some handwritten text. Identified forms include the NCSM Aquatic/Marine Field Data Sheet, W.C. Starnes Collections Card, and Species List Card.",
+  "page_1": {
+    "DATE": "22 Oct 1981",
+    "TIME": "",
+    "FIELD#": "WCS0850",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N.Am.",
+        "PRINCIPAL DRAINAGE": "Miss.",
+        "BASIN (entering sea)": "Green",
+        "RIVER SUBBASINS": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": ""
+      },
+      "COUNTRY": "USA",
+      "ST/PROV": "KY"
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Casey",
+      "MAP SHEET": "",
+      "LOCALITY": "Green R. at Rt 1640, 0.5 mi N of US 127 & Dunnville, 9.1 mi SW Liberty",
+      "LAT": "37.2061 N",
+      "LONG": "85.0068 W",
+      "OTHER COORDS": ""
+    },
+    "VESSEL": "",
+    "CRUISE": "",
+    "STA#": "",
+    "PERMIT": "",
+    "COLLECTORS": "W.C. & L.B. Starnes",
+    "METHOD CAPTURE": "",
+    "DEPTH CAPTURE": "",
+    "PRESERVATIVE": "",
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small/ large stream, upland/lowland, swamp; beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2174",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "System": "",
+    "Co": "Casey",
+    "St": "KY",
+    "W.C. STARNES": {
+      "Date/Time": "10/22/1981 14:15",
+      "Coll#": "856",
+      "Locality": "Green R. at KY Rt 1640, ½ mi N of US 127 & Dunnville",
+      "Collectors": "W. & L.B. Starnes",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Shore": ""
+    },
+    "No.": "",
+    "Species": "",
+    "Cat#": ""
+  },
+  "page_3": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "856",
+      "Drainage/System/Subsyst.": "",
+      "Ocean-Region/Const.": "",
+      "Continent": "N.Am.",
+      "Country": "USA",
+      "ST": "KY",
+      "Co": "Casey",
+      "Locality": "Green River AT KY 1640, ½ mi N of US 127 and Dunnville",
+      "Date": "10/22/1981",
+      "Time": "14:15",
+      "Coll'rs": "W. & L. Starnes",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Color": "",
+      "Substrate": "Gravel",
+      "Veget.": "",
+      "Environs": "Brush - Woods",
+      "Comments": ""
+    }
+  },
+  "page_4": {
+    "Ohio/Green": {
+      "Coll#": "850",
+      "Locality": "Green R. at KY Rt 1640 ½ mi N of US 27 & Dunnville, Casey Co., KY.",
+      "Date": "22 Oct 1981",
+      "W. & L. Starnes": "",
+      "Species List": [
+        {
+          "No.": "01",
+          "Species": "Campostoma anomalum",
+          "Count": "9 d/c"
+        },
+        {
+          "No.": "02",
+          "Species": "Notropis cornutus",
+          "Count": "2"
+        },
+        {
+          "No.": "03",
+          "Species": "N. spilopterus",
+          "Count": "7"
+        },
+        {
+          "No.": "04",
+          "Species": "Hypentelium nigricans",
+          "Count": "1 d/c"
+        },
+        {
+          "No.": "05",
+          "Species": "Noturus elegans",
+          "Count": "1"
+        },
+        {
+          "No.": "06",
+          "Species": "Etheostoma bellum",
+          "Count": "13"
+        },
+        {
+          "No.": "07",
+          "Species": "E. caeruleum",
+          "Count": "14"
+        },
+        {
+          "No.": "08",
+          "Species": "E. zonale",
+          "Count": "15"
+        },
+        {
+          "No.": "09",
+          "Species": "E. zonale",
+          "Count": "1 d/c"
+        }
+      ]
+    }
+  }
+}

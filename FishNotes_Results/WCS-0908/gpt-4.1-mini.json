@@ -1,0 +1,83 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "NCSM Aquatic/Marine Field Data Sheet form. Handwritten text mostly clear except some crossed out field# overwritten multiple times. 'LOCATE DATA/COLLECTING INFORMATION' has locality spanning two lines with caret indicating continuation. 'PERMIT' contains an unusual notation 'see 0897' which may be a permit reference. Field# overwritten several times; final 'LWCS 6908' taken as correct.",
+    "page_2": "W.C. Starnes Collections card. Some text slightly cramped but readable. Handwriting sometimes cursive but legible. Some abbreviated words in comments. Method field has 'angling' handwritten. Date partly obliterated but interpreted from context on first page. No species list present."
+  },
+  "page_1": {
+    "DATE": "11 Jun 1978",
+    "TIME": "1130-1400",
+    "FIELD#": "LWCS 6908",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "",
+          "RIVER SUBBASINS": ""
+        },
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I., east end at Cape Matatula",
+      "LAT": "14.23538",
+      "LONG": "170.5476 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "see 0897",
+      "COLLECTORS": "W.C. & L.B. Starnes, P. Beatty",
+      "METHOD CAPTURE": "angling",
+      "DEPTH CAPTURE": "to 16'",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Coll. Act.#": "6908",
+    "Continent": "",
+    "Country": "Am. Samoa",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "",
+    "ST": "",
+    "Co": "",
+    "Locality": "Tutuila I. E end. Matatula Point",
+    "Date": "11/6/78",
+    "Time": "1130-1400",
+    "Coll'rs": "w.c. & l.b. st., p. beatty",
+    "Method": "angling",
+    "H2O Temp": "85",
+    "Current": "tidal",
+    "Width": "",
+    "Depth": "160",
+    "Substrate": "large rocks",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "* 2 sharks seen - 1 possibly 451 C. melanopterus, the larger no. 7 - 1 possibly gray reef",
+    "text": "1 - large rock - 8 ppm cont. \nL. Scandensius (gen)"
+  }
+}

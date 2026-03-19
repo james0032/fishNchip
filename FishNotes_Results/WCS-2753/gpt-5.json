@@ -1,0 +1,130 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "HEADER": {
+      "Institution": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES",
+      "Form": "AQUATIC/MARINE FIELD DATA SHEET"
+    },
+    "DATE": "29 Aug 2009",
+    "TIME": "(1230)",
+    "FIELD#": "WCS-2753",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Miss",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "Ohio/Tenn/ Fr. Broad",
+        "COUNTRY": "USA",
+        "ST/PROV.": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Madison",
+      "MAP SHEET": "(GRT303)",
+      "LOCALITY": "Shut-in Cr. at lower Shut-in Cr. Rd (2nd crossing)\nN off US 25/70 0.6 mi NW Hot Springs",
+      "LAT": "35.9138",
+      "LONG": "82-8665",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NC 1062",
+      "COLLECTORS": "See 2751",
+      "METHOD CAPTURE": "bp shocker; 594 secs",
+      "DEPTH CAPTURE": "to 0.5 m",
+      "PRESERVATIVE": "EtOH"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland semi montane Creek",
+      "ELEV.": "",
+      "STREAM WIDTH": "2-4 m",
+      "MAX DEPTH": "to 1 m",
+      "CURRENT": "fast/mod",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "bouldery, rubbly, sand/silt",
+      "VEGETATION": "",
+      "SHORE TYPE": "roadside + rip. vegt."
+    },
+    "ACC.#": "12354",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "see page_2"
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "species": "Cyp. galactura",
+        "abundance_or_count": "com",
+        "notes": ""
+      },
+      {
+        "species": "Campostoma",
+        "abundance_or_count": "comm",
+        "notes": ""
+      },
+      {
+        "species": "Noc. micro.",
+        "abundance_or_count": "11",
+        "notes": "(1 large sp?)"
+      },
+      {
+        "species": "Notr. leuciodus",
+        "abundance_or_count": "few",
+        "notes": ""
+      },
+      {
+        "species": "H. nigr— (unclear)",
+        "abundance_or_count": "2-3",
+        "notes": ""
+      },
+      {
+        "species": "Mox. duquesni?",
+        "abundance_or_count": "1",
+        "notes": "ret'd"
+      },
+      {
+        "species": "M. dolomieu",
+        "abundance_or_count": "com",
+        "notes": ""
+      },
+      {
+        "species": "E. ruf.",
+        "abundance_or_count": "few",
+        "notes": ""
+      },
+      {
+        "species": "E. cf flab",
+        "abundance_or_count": "1",
+        "notes": ""
+      },
+      {
+        "species": "E. blennio",
+        "abundance_or_count": "few",
+        "notes": ""
+      },
+      {
+        "species": "Cottus caroliniae",
+        "abundance_or_count": "few",
+        "notes": "(low abundance) concentrated on habitat, possibly near top of range in area."
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": [
+    "- Form type on page_1 identified as NCSM Aquatic/Marine Field Data Sheet; page_2 is a handwritten species list.",
+    "- TIME field had a crossed-out range; a standalone “(1230)” is written above/over the line and was transcribed as the value.",
+    "- RIVER SUBBASINS handwriting appears to read “Ohio/Tenn/ Fr. Broad”; characters are cramped and could be slightly different.",
+    "- LOCALITY second line was difficult to parse; transcribed as “N off US 25/70 0.6 mi NW Hot Springs.” Some numerals/abbreviations were faint.",
+    "- LAT/LONG punctuation was ambiguous; LONG appears as “82-8665” with a dash; not converted to a decimal or negative number.",
+    "- METHOD CAPTURE noted as “bp shocker”; the adjacent “594 secs” was included with the method as there is no dedicated field for shock time.",
+    "- BOTTOM TYPE letters were hard to read; interpreted as “bouldery, rubbly, sand/silt.”",
+    "- Several species names on page_2 are abbreviated; one line was especially unclear (“H. nigr—”), likely Hypentelium nigricans, but left as written with an uncertainty note.",
+    "- MAP SHEET annotation “(GRT303)” is uncertain; parentheses included as written."
+  ]
+}

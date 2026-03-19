@@ -1,0 +1,89 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1: Form type identified as 'NCSM Aquatic/Marine Field Data Sheet'. Most text is handwritten, some printed labels are faded but legible. The field 'CURRENT' has ambiguous handwriting, transcribed as '??' with a note that it might be 'slow'. 'LOCALITY' line appears to be filled out across the designated two lines.",
+    "Page 2: Form type identified as 'NCSM Aquatic/Marine Field Data Sheet (reverse side)'. Appears to be a structured species list and notes. Text is handwritten and generally clear. The 'ADD. NOTES' field contains one line of notes and what appears to be a sketch or non-text marking. The 'SPECIES LIST' has numbers in the 'ACC. #' column that might be crossed out, but they are not heavily obscured, so they are transcribed. One species name ('Pylodictis olivaris') is partially on the line and partially written above; it is transcribed as written."
+  ],
+  "page_1": {
+    "NCSM Aquatic/Marine Field Data Sheet": {
+      "DATE": "16 Oct 2003",
+      "TIME": "1025 - 1145",
+      "FIELD#": "WCS-5871",
+      "REGIONAL DATA": {
+        "Freshwater": {
+          "CONTINENT": "N. Amer.",
+          "STATE": "NC",
+          "COUNTY": "Burke",
+          "RIVER": "",
+          "DRAINAGE": "Broad",
+          "TRIB'Y TO": "?? ?",
+          "LOCALITY": "Broad River at NC Rt. 181  ~ 2 mi SE of Morganton",
+          "LAT/LONG": "35.71005 / -81.66231"
+        },
+        "Marine": {
+          "OCEAN/SEA": "",
+          "REGION/DISTRICT": ""
+        }
+      },
+      "LOCALE DATA/COLLECTING INFORMATION": {
+        "ENVIRON": "large river",
+        "METHOD CAPTURE": "boat electroshocker",
+        "STREAM WIDTH": "60m",
+        "MAX DEPTH": "1.2m",
+        "CURRENT": "?? (looks like 'slow')",
+        "SALINITY": "",
+        "SUBSTRATE": "bedrock, sand",
+        "VEGETATION": "some",
+        "WATER QUALITY": "clear"
+      },
+      "ECOLOGICAL DATA": {
+        "AIR": "",
+        "SURFACE": "",
+        "BOTTOM": "",
+        "CONDUCTIVITY": "",
+        "SALINITY": "",
+        "pH": ""
+      },
+      "ACC. #": "",
+      "COLL'RS": "Starnes, B. Scott, W.C."
+    }
+  },
+  "page_2": {
+    "NCSM Aquatic/Marine Field Data Sheet": {
+      "ADD. NOTES/SPECIES LISTS ETC.": {
+        "ADD. NOTES": "1 specimen of 'Phenacobius' looks like \"urano?s\" - get photo (sketch/marking present here)",
+        "SPECIES LIST": [
+          {
+            "ACC. #": "",
+            "NO.": "1",
+            "SCIENTIFIC NAME": "Lepomis macrochirus",
+            "COUNT": "2"
+          },
+          {
+            "ACC. #": "WCS 5872",
+            "NO.": "2",
+            "SCIENTIFIC NAME": "Noturus insignis",
+            "COUNT": "15"
+          },
+          {
+            "ACC. #": "WCS 5873",
+            "NO.": "3",
+            "SCIENTIFIC NAME": "Etheostoma serriferum",
+            "COUNT": "3"
+          },
+          {
+            "ACC. #": "WCS 5874",
+            "NO.": "4",
+            "SCIENTIFIC NAME": "Notropis lutipinnis",
+            "COUNT": "1"
+          },
+          {
+            "ACC. #": "WCS 5875",
+            "NO.": "5",
+            "SCIENTIFIC NAME": "Pylodictis olivaris",
+            "COUNT": "1"
+          }
+        ]
+      }
+    }
+  }
+}

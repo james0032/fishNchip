@@ -1,0 +1,80 @@
+```json
+{
+    "TRANSCRIPTION NOTES": [
+        "Page 1 is a structured NCSM Aquatic/Marine Field Data Sheet with handwritten entries. Most text is legible. The field 'DATE' format is ambiguous, appears to be 24 MAR 1977.",
+        "Page 2 appears to be a structured form but no printed field labels are visible in the image. The only legible content is handwritten: 'FIELD # = WCS- 1371' and 'NCSM'. Due to the absence of labels, the entire page is transcribed as free-form text.",
+        "Page 3 is a structured NCSM Aquatic/Marine Field Data Sheet with handwritten entries. The 'DATE' format is ambiguous, appears to be 27 OCT 1978. The bottom section 'ECOLOGICAL DATA' has several values written with connecting lines/carets; these have been transcribed as continuous text. The 'METHOD CAPTURE' field contains multiple lines of text that have been combined.",
+        "Page 4 is a free-form, handwritten notes page. Some words are difficult to read due to handwriting style and smearing. Transcribed as free-form text under the key 'text'."
+    ],
+    "page_1": {
+        "DATE": "24 MAR 1977",
+        "TIME": "1030-1130",
+        "FIELD #": "WCS-1371",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "STATE": "FL",
+                "COUNTY": "Palm Beach"
+            },
+            "MARINE": {
+                "OCEAN/SEA": "Atlantic Ocean",
+                "COUNTRY": "USA"
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "South side of inlet, about 100 m. south of\njetties at Lake Worth inlet, Palm Beach.",
+            "LAT/LONG": "26 46.4 / 26 46.4",
+            "DRAINAGE/SYSTEM/SUBSYST": "Intracoastal Waterway"
+        },
+        "ECOLOGICAL DATA": {
+            "METHOD CAPTURE": "Seine, 10ft. long 1/4\" mesh",
+            "STREAM WIDTH": "30m",
+            "MAX DEPTH": "1 m",
+            "CURRENT": "moderate",
+            "SALINITY": "marine",
+            "SUBSTRATE": "shell - sand",
+            "VEGETATION": "",
+            "ENVIRONS": ""
+        },
+        "ACC. #": "",
+        "ADD. NOTES/SPECIES LISTS ETC.": "Collectors: W. C. Starnes"
+    },
+    "page_2": {
+        "text": "FIELD # = WCS- 1371\nNCSM"
+    },
+    "page_3": {
+        "DATE": "27 OCT 1978",
+        "TIME": "",
+        "FIELD #": "WCS-1529",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "STATE": "NC",
+                "COUNTY": "Cherokee"
+            },
+            "MARINE": {
+                "OCEAN/SEA": "",
+                "COUNTRY": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "Camp Creek at old SR 1414, 1.8 mi\nW Jet SR 1412, Murphy area.",
+            "LAT/LONG": "",
+            "DRAINAGE/SYSTEM/SUBSYST": "Hiwassee River system"
+        },
+        "ECOLOGICAL DATA": {
+            "METHOD CAPTURE": "backpack electrofisher \n& seine 15ft. x 4ft. 1/4\" mesh",
+            "STREAM WIDTH": "3m",
+            "MAX DEPTH": ".25 m",
+            "CURRENT": "mod. fast",
+            "SALINITY": "",
+            "SUBSTRATE": "gravel - rubble",
+            "VEGETATION": "none",
+            "ENVIRONS": "wooded"
+        },
+        "ACC. #": "",
+        "ADD. NOTES/SPECIES LISTS ETC.": "Collectors: W. C. Starnes, R. E. Jenkins, J. R. Stauffer, Jr."
+    },
+    "page_4": {
+        "text": "Camp Creek 1.8 mi W of jct with 1412 (old 1414) Cherokee Co., NC 27 Oct 1978 - WCS-1529 Camp Creek at old SR 1414, 1.8 mi W Jet SR 1412, Murphy area. Hiwassee River system. backpack electrofisher & seine - 15 ft x 4 ft 1/4\" mesh. Width = 3m, depth = 0.25m, current = mod. fast, substrate = gravel-rubble, vegetation = none, environs = wooded.  Collected by W. C. Starnes, R. E. Jenkins, J. R. Stauffer, Jr."
+    }
+}
+```

@@ -1,0 +1,80 @@
+{
+  "TRANSCRIPTION NOTES": "Both pages were typed or clearly handwritten, so all content was legible. Page 1 is a species list card, page 2 is a W.C. Starnes Collections card. On page 2, the handwritten 'sat. day' for 'Time' may indicate 'Saturday', but was left as written. All handwritten fields were clearly associated with printed labels.",
+  "page_1": {
+    "header": {
+      "Geographic Area": "COLUMBIA/WILLAMETTE/COAST FK",
+      "Coll#": "1401",
+      "Location": "Coast Fk. Willamette R. 2 mi E Creswell, Lane Co., Ore.",
+      "Date": "27 June 1981",
+      "Collectors": "W & L Starnes, C. Gilbert, G. Burgess"
+    },
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Acrocheilus alutaceus",
+        "count": "1"
+      },
+      {
+        "number": "02",
+        "name": "Ptychocheilus oregonensis",
+        "count": "17"
+      },
+      {
+        "number": "03",
+        "name": "Rhinichthys cataractae",
+        "count": "10"
+      },
+      {
+        "number": "04",
+        "name": "R. falcatus",
+        "count": "1"
+      },
+      {
+        "number": "05",
+        "name": "R. osculus",
+        "count": "11"
+      },
+      {
+        "number": "06",
+        "name": "Richardonius balteatus",
+        "count": "14"
+      },
+      {
+        "number": "07",
+        "name": "Cottus perplexus",
+        "count": "20"
+      },
+      {
+        "number": "08",
+        "name": "C. rhotheus",
+        "count": "2"
+      }
+    ],
+    "determination": "Det WCS 8/81"
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections",
+    "Coll. Act.#": "1401",
+    "Drainage/System/Subsyst.": "Columbia Willamette",
+    "Ocean-Region/Const.": "Coast Fk.",
+    "Continent": "N. Am",
+    "Country": "USA",
+    "ST": "Ore.",
+    "Co": "Lane",
+    "Locality": "Coast Fk. Willamette R. 2 mi E Creswell",
+    "Date": "27 Jun 1981",
+    "Time": "sat. day",
+    "Coll'rs": "W. & L. S., C. Gilbert, G. Burgess",
+    "Method": "25' seine",
+    "H2O Temp": "65°",
+    "Current": "",
+    "Width": "100+",
+    "Depth": "1-4+",
+    "Color": "murky",
+    "Substrate": "cobble, sand",
+    "Veget.": "algal, weeds",
+    "Environs": "ripar. bush, coif./forest",
+    "Comments": "add. spp. to CRG.",
+    "footer": "Collection Lists Filed Separately by Drainage/System, Ocean-Region/Const., Continent/Country/ST. (Territorials)."
+  }
+}

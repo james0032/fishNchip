@@ -1,0 +1,76 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet. Page 2 is a W.C. Starnes Collections card. Handwriting legible overall, but substrate entry on page 2 is ambiguous (interpreted as \"coarse/rubble\"). The width & depth field on page 2 was difficult to parse; only a width value appears to have been given with the word \"depth\" but no number.",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "12 Jun 1978",
+    "TIME": "1800",
+    "FIELD#": "WCS-0920",
+    "REGIONAL_DATA": {
+      "FOR_FRESHWATER_ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL_DRAINAGE": "0700-001",
+        "BASIN_(entering sea)": "",
+        "RIVER_SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": "Am. Samoa"
+      },
+      "FOR_MARINE_ONLY": {
+        "OCEAN": "",
+        "OCEAN_SUBBASIN": "",
+        "COUNTRY_(if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE_DATA/COLLECTING_INFORMATION": {
+      "COUNTIES": "",
+      "MAP_SHEET": "",
+      "LOCALITY": "Tutuila I., S shore, ex. 3.5 air mi SW Pago Pago, freshwater stream (\"Papa Stream\") entering Pago Lagoon",
+      "LAT": "14.3333° S",
+      "LONG": "170.7080° W",
+      "OTHER_COORDS": "Pago Lagoon",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "See 0847",
+      "COLLECTORS": "W C & L B Starnes",
+      "METHOD_CAPTURE": "handnet",
+      "DEPTH_CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL_DATA": {
+      "GENERAL_HABITAT": "",
+      "ELEV.": "",
+      "STREAM_WIDTH": "",
+      "MAX_DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM_TYPE": "",
+      "VEGETATION": "",
+      "SHORE_TYPE": ""
+    },
+    "ACC.#": "",
+    "ADD._NOTES/SPECIES_LISTS_ETC._on_back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Drainage/System/Subsyst.": "Am. Samoa - 0700-001",
+    "Coll._#": "920",
+    "Collr.": "W. C. Starnes",
+    "Date": "6/1/78",
+    "Time": "1800",
+    "St.": "",
+    "Locality": "Tutuila I.- S. shore, ex. 3.5 air mi SW Pago Pago, freshwater stream (\"Papa Stream\") entering Pago Lagoon",
+    "H2O_Temp": "85°",
+    "Current": "mod.",
+    "Width_&_Depth": "2.8 & depth",
+    "Substrate": "coarse/rubble",
+    "Veg.": "",
+    "Environs": "",
+    "Comments": "",
+    "Also": "coarse/rubble no fish seen",
+    "Coordinates": "14.3163 / 170.7103"
+  }
+}

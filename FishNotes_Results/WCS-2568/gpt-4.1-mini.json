@@ -1,0 +1,62 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: NCSM Aquatic/Marine Field Data Sheet. Some handwriting is difficult to interpret precisely (e.g., some words in locality and ecological data). 'L. Pambatran' in Basin is uncertain, possibly misspelled or misread. The 'PERMIT' field contains 'MS WPFP' with some overwriting. Method capture appears to be '12' Seine' with formatting / annotations around it. General habitat text is difficult in places. The note at the bottom is ambiguous in a few words but mostly transcribed. 'current' is written as 'slug'.",
+    "page_2": "Form type: continuation of back notes or additional notes page for the same sheet. Text 'see sp. rabd' is shorthand and slightly ambiguous but transcribed as is."
+  },
+  "page_1": {
+    "DATE": "26 July 2006",
+    "TIME": "1800 - 1910",
+    "FIELD#": "WCS-2568",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "L. Panhattria",
+        "RIVER SUBBASINS": "Tangipahoa",
+        "COUNTRY": "USA",
+        "ST./PROV.": "MS"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Pike",
+      "MAP SHEET": "",
+      "LOCALITY": "Tangipahoa R. at Martin Rd, 4.6 air mi WSW ctrl. McComb",
+      "LAT": "31.2252",
+      "LONG": "96.5300",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "MS WPFP",
+      "COLLECTORS": "W.C. Starnes, K.D. Abman",
+      "METHOD CAPTURE": "12' Seine",
+      "DEPTH CAPTURE": "6/1 m",
+      "PRESERVATIVE": "formalin + ethanol"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small/med. Coastal plain tannic - stained stream",
+      "ELEV.": "",
+      "STREAM WIDTH": "20-40",
+      "MAX DEPTH": "2m+",
+      "CURRENT": "slug.",
+      "COLOR": "tannic",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "gravel, silt",
+      "VEGETATION": "",
+      "SHORE TYPE": "wooded"
+    },
+    "ACC.#": "11979",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "Fishes sparse; only a few L. megalotis released. (Perhaps affected by downstream impoundment?)"
+  },
+  "page_2": {
+    "text": "see sp. rabd"
+  }
+}

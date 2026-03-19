@@ -1,0 +1,65 @@
+{
+  "TRANSCRIPTION NOTES": "Fields and words were mostly legible, but some handwritten text was difficult to decipher. For example, some handwritten entries were partially obscured or crossed out, particularly in the LOCATION section. The two pages were identified as a NCSM Aquatic/Marine Field Data Sheet and a W.C. Starnes Collections card.",
+  "page_1": {
+    "DATE": "8 Jan 1976",
+    "TIME": "",
+    "FIELD#": "WCS-0050",
+    "REGIONAL DATA": {
+      "FRESHWATER ONLY": "",
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": ""
+      },
+      "DRAINAGE (entering sea)": "North Fork",
+      "SUBBASIN": "Potomac River",
+      "ST/PROV": "VA",
+      "COUNTY": "Montgomery"
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "North Fork Potomac R. off RT 603",
+      "MAP SHEET": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, R.W. Barbour",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "HABITAT": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "STATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "0050",
+      "Drainage/System": "Potomac River, St. Co. Montgomery",
+      "Locality": "North Fork Potomac R. 1 mi. off RT 603",
+      "Date": "8 Jan 1976",
+      "Time": "",
+      "Coll'rs": "W.C. Starnes, R.W. Barbour",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Color": "",
+      "Shore": "",
+      "Comments": "(species list attached)"
+    }
+  }
+}

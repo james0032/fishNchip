@@ -1,0 +1,83 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "The handwritten text was mostly clear, but there were some letters and abbreviations that were ambiguous. The form type identified is NCSM Aquatic/Marine Field Data Sheet.",
+    "page_2": "The notes were clear but informal, with some abbreviations that may not be standard. The page contains free-form notes.",
+    "page_3": "The text was mostly clear but contained some abbreviations. The form appears to be a summary card (W.C. Starnes Collections card).",
+    "page_4": "Handwritten notes with some obscure references and abbreviations. This page contains a mixture of descriptions and comparison notes."
+  },
+  "page_1": {
+    "DATE": "28 Dec 1966",
+    "TIME": "1645-1745",
+    "FIELD#": "WCS-2505",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Cape Fear",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "Deep",
+        "COUNTRY": "USA",
+        "ST/PROV": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Randolph",
+      "MAP SHEET": "",
+      "LOCALITY": "Fork Cr. @ Riverside Rd. 42 min",
+      "LAT": "35.9810",
+      "LONG": "-79.689",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STAFF": "NC-0579",
+      "PERMIT": "",
+      "COLLECTORS": "Sam 2503",
+      "METHOD CAPTURE": "12' seine",
+      "DEPTH CAPTURE": "To 4 ft / Preservative: ethanol"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "sand / richest creek",
+      "ELEV": "20-30",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "4'",
+      "CURRENT": "sluggish",
+      "COLOR": "light brown",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "gravel, sandy silt",
+      "VEGETATION": "",
+      "SHORE TYPE": "wooded"
+    },
+    "ACC.#": "11549",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "text": "Jenkins task formal - pursued spaces to Randall College - (to return later to)\n\nNo. (catalogs)\nN. helossonii - common\nN. pance - ?\nN. sapidus - common (its external)\nM. alblates - \nM. hoy - 8, to REJ -\nColl. - 5\nmac. - 1\nprep. - 7\nScatt. sp. - 2\nE. oblongus - 1-2\nA. sayanus - 1-2\nL. lucius - common\nP. crosse -"
+  },
+  "page_3": {
+    "Survey": "NC",
+    "Drainage": "Fork Creek",
+    "Locality": "Fork Cr. @ Riverside Rd bridge (SSR 2873)",
+    "Depth of capture": "4 ft Deep R. RM 1.37-1.51 / 6.55 air min NNE of Robbins",
+    "County": "Randolph",
+    "Quadrangle": "Bennett",
+    "Water": "clear",
+    "Vegetation": "much Savanah, Grp & small runs riffles",
+    "Bottom": "11' 42' silt",
+    "Shore": "wood",
+    "Temperature": "Air. 23'",
+    "Depth of Water": "to 4'",
+    "Method of Capture": "12' seine [WCS2505] date 23 Oct 2001",
+    "Collected by": "Jenkins, W.C. Starnes, B.H. Toad",
+    "Orig. preserv.": "form (suckers)",
+    "General notes": "sampled 2.50 m / 26' muddy\nBridge is RM 1.51. \nNext bridge is RM 3.61.\nRelatively rosy, cealing mostly shallow stream, \n\"flux\" (shallow) pools."
+  },
+  "page_4": {
+    "text": "E. oblongus - 2 ygs\nMoxostoma collapsum - 5 ygs\nM. macrolepidotum - 1\nM. papillossum - 1 ygs\nScartomyxon braseius - 2\nX\n\nNoroxirus leptops - Lepisosteus oculatus - Nothropis pance - N. tabanoris\nP.\nAphredoderus sayanus - Eunalulis rathbuni"
+  }
+}

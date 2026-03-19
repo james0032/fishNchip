@@ -1,0 +1,174 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 and 2 are NCSM Aquatic/Marine Field Data Sheets. Page 3 and 4 are W.C. Starnes Collections cards. Some handwritten text is difficult to read, specifically the locality description and comments sections.",
+  "page_1": {
+    "DATE": "20 Aug 1980",
+    "TIME": "",
+    "FIELD#": "WCS-1266",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "OCEAN": "",
+        "PRINCIPAL DRAINAGE": "Fla. Minor",
+        "BASIN (entering sea)": "Central Hillsboro",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "USA",
+        "ST/PROV": "FL"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Palm Beach",
+      "MAP SHEET": "",
+      "LOCALITY": "North-south canal just S of end of Military Trail, (=Broward Co. line) 200 m S. of structures ca 40° N Hillsborough Canal",
+      "LAT": "26.3274 N",
+      "LONG": "80.1284 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, L.B. Starnes, J. Taylor, S. Dial",
+      "METHOD CAPTURE": "12' Seine",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": "",
+      "ACC.#": "",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  },
+  "page_2": {
+    "DATE": "20 Aug 1980",
+    "TIME": "",
+    "FIELD#": "WCS-1266",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "OCEAN": "",
+        "PRINCIPAL DRAINAGE": "Fla. Minor",
+        "BASIN (entering sea)": "Central Hillsboro",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "USA",
+        "ST/PROV": "FL"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Palm Beach",
+      "MAP SHEET": "",
+      "LOCALITY": "North-south canal just S of end of Military Trail, (=Broward Co. line) 200 ft S of structures ca 40° N ridgeline Canal",
+      "LAT": "26.3274 N",
+      "LONG": "80.1284 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, L.B. Starnes, J. Taylor, S. Dial",
+      "METHOD CAPTURE": "12' Seine",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": "",
+      "ACC.#": "",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  },
+  "page_3": {
+    "Coll. Act.#": "1266",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "",
+    "ST": "FL",
+    "Co": "Palm Beach",
+    "Locality": "North-south canal just above Hillsborough Canal, (=Broward Co. line) S of end of Military Trail, in SW Boca Raton, Palm Beach Co., Fla.",
+    "Date": "20 Aug. 1980",
+    "Time": "",
+    "Coll'rs": "J. Taylor, S. Dial, W. & L. Starnes",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": ""
+  },
+  "page_4": [
+    {
+      "species": "Gaumbusia affinis",
+      "count": "6"
+    },
+    {
+      "species": "Heterandria formosa",
+      "count": "1"
+    },
+    {
+      "species": "Labidesthes sicculus",
+      "count": "9"
+    },
+    {
+      "species": "Menidia beryllina",
+      "count": "126"
+    },
+    {
+      "species": "Centropomus undecimalis",
+      "count": "1 juv"
+    },
+    {
+      "species": "Lepomis macrochirus",
+      "count": "1"
+    },
+    {
+      "species": "Diapterus plumieri",
+      "count": "3"
+    }
+  ],
+  "page_5": [
+    {
+      "species": "Eucinostomus argenteus",
+      "count": "19"
+    },
+    {
+      "species": "Agonostomus monticola",
+      "count": "2"
+    },
+    {
+      "species": "Lophogobius cyprinoides",
+      "count": "1"
+    }
+  ]
+}

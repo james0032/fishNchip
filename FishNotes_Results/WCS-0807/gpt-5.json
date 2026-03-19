@@ -1,0 +1,49 @@
+{
+  "page_1": {
+    "form_type": "W.C. Starnes Collections card",
+    "header": {
+      "System": "",
+      "Date": "7/18/77",
+      "Time": "2000",
+      "Coll#": "CO/VG-1"
+    },
+    "Locality": "Virgin R",
+    "Coll'rs": "W. H. S.",
+    "Method": "",
+    "H2O Temp": "75",
+    "Current": "",
+    "Width": "2.5",
+    "Depth": "",
+    "Substrate": "Cobble",
+    "Veget": "n",
+    "Shore": "brush",
+    "Species list": [
+      {
+        "No.": "40",
+        "Species": "Lepidomeda mollispinis",
+        "Cat#": "(3-UT)"
+      },
+      {
+        "No.": "67",
+        "Species": "Rhinichthys osculus",
+        "Cat#": "(5- \")"
+      },
+      {
+        "No.": "11",
+        "Species": "Catostomus clarki",
+        "Cat#": "(2- \")"
+      },
+      {
+        "No.": "19",
+        "Species": "C. latipinnis",
+        "Cat#": "(3- \")"
+      }
+    ],
+    "Herp": [
+      {
+        "species": "Bufo m. microscaphus"
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": "Form type: W.C. Starnes collections/species card. Several fields were difficult to read due to overwriting and strike-throughs. The 'System' line appears to have crossed-out or smeared text; left blank. Locality clearly reads 'Virgin R', but additional qualifiers before/after were illegible and omitted. Method, Current, and Depth entries were not confidently legible and are left blank. H2O Temp interpreted as '75' though the second digit is faint. Width read as '2.5'. Substrate appears to read 'Cobble'; Veget looks like 'n' (likely 'none'); Shore appears to read 'brush'. Coll# read as 'CO/VG-1' but handwriting is light; flagged as uncertain. A penciled number '807' appears above the date area but is not associated with a labeled field. Species list was typed and clear; Cat# values include '(3-UT)' and for subsequent lines '(5- \")', '(2- \")', '(3- \")' where the quote mark is present on the card; transcribed literally. 'Herp:' section lists 'Bufo m. microscaphus'."
+}

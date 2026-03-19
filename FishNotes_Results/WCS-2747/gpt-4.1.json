@@ -1,0 +1,81 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: Some handwritten text had unclear or minimally legible characters, particularly with names and abbreviations (e.g., collector names, river subbasins). Certain habitat description words at the bottom (e.g., specific vegetation types, bottom type details) were written in cursive, which led to some ambiguity (e.g., 'predstone' appears ambiguous; 'fusciata' could also be a species or a plant type). On the map/locality and river subbasins, handwritten clarifications/insertions are sometimes written on an angle and slightly obscured by lines or marks, transcribed as best as possible. Page 2: Species names and some abbreviations were difficult to read, especially where formatted with connecting lines (‘cf flats’ and similar entries). Placement of dashes for 'common', 'few', and 'abundant' is sometimes ambiguous with species names, but the intent was maintained. Both pages were identified as the NCSM Aquatic/Marine Field Data Sheet (front and back/species list sides).",
+  "page_1": {
+    "Form Type": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "28 Aug 2009",
+    "TIME": "1305 - 1440",
+    "FIELD#": "WCS-2747 = BHT-2009-28",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Miss. R.",
+        "BASIN (entering sea)": "Miss. R.",
+        "RIVER SUBBASINS": "Ohio / Tenn / French Bd / Swannanoa",
+        "COUNTRY": "USA",
+        "ST./PROV.": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Buncombe",
+      "MAP SHEET": "",
+      "LOCALITY": "Swannanoa R. below & above dam at Groves CP. Sside of R., 0.8 mi E of NC 81, ca. 3.6 air mi E Ctr. Asheville",
+      "LAT": "35.5819 N",
+      "LONG": "82.4638 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NC 1062",
+      "COLLECTORS": "W.C. Starnes, B.H. Tracy, E.M. Williams, G.L. Davidson",
+      "METHOD CAPTURE": "bp student 12' seine (1/12 seces)",
+      "DEPTH CAPTURE TO": "1m",
+      "PRESERVATIVE": "formol + ethanol"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "small upland riverine",
+      "ELEV.": "",
+      "STREAM WIDTH": "10-15 m",
+      "MAX DEPTH": "2 m",
+      "CURRENT": "fast/mod",
+      "COLOR": "murky",
+      "TEMP": "22.6C",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "large rubble, silty sand, debris, bedrock",
+      "VEGETATION": "predstone fusciata",
+      "SHORE TYPE": "grassy, d/p; woods"
+    },
+    "ACC.#": "12354",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Form Type": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET - Species List/Notes",
+    "species_list": [
+      {"species": "Hypop. ambops", "count": "Few", "notes": "(below dam only)"},
+      {"species": "Cypr. galetinus", "count": "common", "notes": ""},
+      {"species": "Carpsham", "count": "common", "notes": ""},
+      {"species": "Noc. micropogon", "count": "common", "notes": ""},
+      {"species": "Lux. coccogan", "count": "common", "notes": ""},
+      {"species": "Notr. leuciodus", "count": "abund.", "notes": "(below dam only)"},
+      {"species": "Not. rubricroceus", "count": "r.t.-common", "notes": "(above)"},
+      {"species": "N. spectrunculus", "count": "few", "notes": "below"},
+      {"species": "Rh. cataractae", "count": "2", "notes": ""},
+      {"species": "Hi. nigricans", "count": "common", "notes": ""},
+      {"species": "Lux. daguesnei", "count": "3", "notes": ""},
+      {"species": "A. platycephala", "count": "~3", "notes": ""},
+      {"species": "Amblo. rupestris", "count": "1", "notes": ""},
+      {"species": "L. anetis", "count": "common", "notes": ""},
+      {"species": "M. dolomieu", "count": "3-4 yoy", "notes": ""},
+      {"species": "E. blenniodes", "count": "~3", "notes": "below dam only"},
+      {"species": "E. rufilineata", "count": "abund.", "notes": "below dam"},
+      {"species": "E. cf flats", "count": "<1", "notes": "below dam / common above"},
+      {"species": "P. evides", "count": "few", "notes": "below"}
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "TRANSCRIPTION NOTES": "page_1: typed species list; page_2: continuation of species list, typed; page_3: W.C. Starnes Collections card. Substrate on page_3 handwritten text unclear 'sand - bottom shale'; vegetation and colour unclear so 'acid-stained' placed under Veget; method assumed '25' x 12' seine' from handwritten '25 y. 12' seine'.",
+  "page_1": {
+    "header": {
+      "Drainage/System": "PEEDEE/LUMBER R.",
+      "Coll#": "1082"
+    },
+    "Location": "Lumber R. -by Wagram-Maxton Hy @ 5 mi SSE Wagram, Scotland Co., N.C.",
+    "Date": "5 July 1979",
+    "Collectors": "W. & L. Starnes",
+    "species_list": [
+      {
+        "number": "01",
+        "species": "Esox americanus",
+        "count": "3",
+        "notes": ""
+      },
+      {
+        "number": "02",
+        "species": "E. niger",
+        "count": "1",
+        "notes": "juv"
+      },
+      {
+        "number": "03",
+        "species": "Hybopsis sp.",
+        "count": "12",
+        "notes": "25-77 mm SL incl tub. male"
+      },
+      {
+        "number": "04",
+        "species": "Minytrema melanops",
+        "count": "29",
+        "notes": "y-o-y"
+      },
+      {
+        "number": "05",
+        "species": "Noturus gyrinus",
+        "count": "3",
+        "notes": ""
+      },
+      {
+        "number": "06",
+        "species": "N. insignis",
+        "count": "13",
+        "notes": ""
+      }
+    ]
+  },
+  "page_2": {
+    "header": {
+      "Drainage/System": "PEEDEE/LUMBER R.",
+      "Coll#": "1082 (cont'd)"
+    },
+    "species_list": [
+      {
+        "number": "07",
+        "species": "Aphredoderus sayanus",
+        "count": "8",
+        "notes": ""
+      },
+      {
+        "number": "08",
+        "species": "Chologaster cornuta",
+        "count": "17",
+        "notes": ""
+      },
+      {
+        "number": "09",
+        "species": "Elassoma zonatum",
+        "count": "4",
+        "notes": ""
+      },
+      {
+        "number": "10",
+        "species": "Etheostoma olmstedi",
+        "count": "8",
+        "notes": "7 y-o-y"
+      },
+      {
+        "number": "11",
+        "species": "E. serriferum",
+        "count": "11",
+        "notes": ""
+      },
+      {
+        "number": "12",
+        "species": "Percina crassa",
+        "count": "1",
+        "notes": "juv"
+      }
+    ],
+    "Determination": "Det WCS 12/79"
+  },
+  "page_3": {
+    "Coll.#": "1082",
+    "Drainage/System": "Peedee/Lumber",
+    "ST": "NC",
+    "Co": "Scotland",
+    "Locality": "Lumber R. 5 mi SSE Wagram",
+    "Date": "5 July 1979",
+    "Time": "",
+    "Coll'rs": "W. & L. S.",
+    "Method": "25' x 12' seine",
+    "H2O Temp": "",
+    "Current": "mod.",
+    "Width": "40",
+    "Depth": "1-6 ft",
+    "Substrate": "sand - bottom shale",
+    "Veget": "acid-stained",
+    "Colour": "",
+    "Shore": "",
+    "Environs": "",
+    "Comments": "Hybopsis from sand shale w/fine gravel"
+  }
+}

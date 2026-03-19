@@ -1,0 +1,109 @@
+{
+  "TRANSCRIPTION NOTES": "Legibility was sometimes difficult due to cursive handwriting and crossing out of text. Some species names were hard to read, particularly on the handwritten pages (page_3); on page_4, one Lethrinus species is listed as 'illegible'. Coordinates and specifics were carefully transcribed, using arrows and placement to guide which fields they belonged to. Page 1 is an NCSM Aquatic/Marine Field Data Sheet; Page 2 is a W.C. Starnes Collection card; Page 3 is a handwritten species notes list; Page 4 is a typed transcription of the species list with additional clarification on ambiguous entries.",
+  "page_1": {
+    "Form Type": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "16 Jun 1978",
+    "TIME": "",
+    "FIELD#": "Fish-0907",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pac Fic",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila Is., south shore, Faga Nea Nea Bay near Pago Pago",
+      "LAT": "14.27600 S",
+      "LONG": "170.6700 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Sm 0897",
+      "COLLECTORS": "WC & LB Starnes",
+      "METHOD CAPTURE": "angling",
+      "DEPTH CAPTURE": "to 10m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Form Type": "W.C. Starnes Collection card",
+    "Drainage/System": "Pacific Oc.",
+    "W.C. STARNES": "0907",
+    "Coll.#": "",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "Tutuila Is. South shore, Faga Nea Nea bay",
+    "Date": "6/16/78",
+    "Time": "",
+    "Coll'rs": "W.C.S. R. Batty",
+    "Method": "angling",
+    "H2O Temp": "~85",
+    "Current": "calm",
+    "Width": "",
+    "Depth": "2-35 ft",
+    "Substrate": "coral/sand - sand",
+    "Veget.": "",
+    "Shore": "rocky beach",
+    "Comments": "",
+    "Species/Tally": [
+      {
+        "No. Spns.": "1",
+        "Species": "(many mulanggnas by own count)"
+      }
+    ]
+  },
+  "page_3": {
+    "text": "Scorpaenopsis ?? (Schult)\nHalichoeres centiquadru\nBalistapus undulatus\nAdioryx microstoma\nLethrinus harak\nL. fulvus"
+  },
+  "page_4": {
+    "Species List": [
+      {
+        "Species": "Adioryx microstomas"
+      },
+      {
+        "Species": "Lethrinus harak"
+      },
+      {
+        "Species": "L. ? (species illegible)"
+      },
+      {
+        "Species": "Scorpaenopsis ?? (Schultz)"
+      },
+      {
+        "Species": "Halichoeres centiquadrus"
+      },
+      {
+        "Species": "Balistapus undulatus"
+      }
+    ]
+  }
+}

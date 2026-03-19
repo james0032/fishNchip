@@ -1,0 +1,140 @@
+```json
+{
+    "TRANSCRIPTION NOTES": "Page 1: 'NCSM Aquatic/Marine Field Data Sheet' with handwritten entries. Most fields are clear, but the 'Method Capture' field contains writing above, on, and below the line, including '4.4 m seine' at the top, '1/8' mesh' on the line, and '100 m' below, which are transcribed as one field. Some printed labels ('FIELD#', 'RIVER', etc.) have asterisks, which are transcribed. Page 2: 'W.C. Starnes Collections card' with typed fields and a mix of typed and handwritten entries. The 'Coll. Act.#' number is smudged but appears to be 'WCS-12480'. The 'Locality' entry is entirely typed. 'Method' appears to be typed 'hand seine'. The 'Environs' entry is handwritten. Page 3: Appears to be a free-form species list on a notecard. The 'species' column contains scientific names, sometimes with abbreviations. The 'count' column contains numbers and symbols, with one note in parentheses. The final 'notes' column contains habitat or other shorthand notes. The card title/header is not transcribed as a separate field. The 'P. maculatus' entry is marked with an asterisk (*), which is included. The first entry under 'Pimephales notatus' is unclear if it's a number 'I' or '1'; transcribed as 'I'.",
+    "page_1": {
+        "Form Type": "NCSM Aquatic/Marine Field Data Sheet",
+        "DATE": "31 Aug 2004",
+        "TIME": "",
+        "FIELD#": "WCS-12480",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "DRAINAGE": "Atlantic Slope",
+                "RIVER": "Neuse River Basin",
+                "RIVER*": "Swift Creek"
+            },
+            "MARINE": {
+                "OCEAN": "",
+                "BAY/ESTUARY": ""
+            }
+        },
+        "LOCALE DATA / COLLECTING INFORMATION": {
+            "LOCALITY": "Swift Creek 0.6 mi above confluence with Middle Creek and about 1 mi S.W. of NC42, near Garner, Wake Co., N.C.",
+            "LAT/LONG": "35.66696° N  /  78.64874° W",
+            "ELEV": "",
+            "METHOD CAPTURE": "4.4 m seine 1/8\" mesh 100 m",
+            "WATER CONDITIONS": {
+                "TEMP": "",
+                "PH": "",
+                "SALINITY": "",
+                "OTHER": ""
+            }
+        },
+        "ECOLOGICAL DATA": {
+            "STREAM WIDTH": "5.0 m",
+            "MAX DEPTH": "1.0 m",
+            "CURRENT": "moderate",
+            "BOTTOM": "sand, mud",
+            "VEGETATION": "none",
+            "COVER": "none",
+            "LAND USE": "forest",
+            "OTHER REMARKS": ""
+        },
+        "ACC.#": "",
+        "ADD. NOTES / SPECIES LISTS ETC.": "Collected all fish by seining; site later poisoned with Rotenone on 7 Sep 2004"
+    },
+    "page_2": {
+        "Form Type": "W.C. Starnes Collections card",
+        "Coll. Act.#": "WCS-12480",
+        "Continent": "North America",
+        "Country": "USA",
+        "Drainage/System/Subsyst.": "Atlantic Slope; Neuse River Basin",
+        "Ocean-Region/Const.": "",
+        "ST": "N.C.",
+        "Co": "Wake",
+        "Locality": "Swift Creek 0.6 mi above confluence with Middle Creek and about 1 mi S.W. of NC42, near Garner",
+        "Date": "31-VIII-2004",
+        "Time": "",
+        "Coll'rs": "W. C. Starnes",
+        "Method": "hand seine",
+        "H2O Temp": "",
+        "Current": "",
+        "Width": "",
+        "Depth": "",
+        "Color": "",
+        "Substrate": "",
+        "Veget.": "",
+        "Environs": "collected all fish by seining",
+        "Comments": ""
+    },
+    "page_3": {
+        "Form Type": "Species list / notes",
+        "species_list": [
+            {
+                "species": "Notropis chalybaeus",
+                "count": "",
+                "notes": "shallow runs"
+            },
+            {
+                "species": "Etheostoma olmstedi",
+                "count": "",
+                "notes": ""
+            },
+            {
+                "species": "Etheostoma fusiforme",
+                "count": "",
+                "notes": ""
+            },
+            {
+                "species": "Fundulus diaphanus",
+                "count": "",
+                "notes": ""
+            },
+            {
+                "species": "Pimephales notatus",
+                "count": "I",
+                "notes": ""
+            },
+            {
+                "species": "Etheostoma serriferum",
+                "count": "",
+                "notes": ""
+            },
+            {
+                "species": "Erimyzon oblongus",
+                "count": "",
+                "notes": ""
+            },
+            {
+                "species": "Percina nigrofasciata",
+                "count": "",
+                "notes": ""
+            },
+            {
+                "species": "Gambusia holbrooki",
+                "count": "",
+                "notes": ""
+            },
+            {
+                "species": "P. maculatus*",
+                "count": "",
+                "notes": ""
+            },
+            {
+                "species": "Notemigonus crysoleucas",
+                "count": "5(10-30 mm SL)",
+                "notes": ""
+            },
+            {
+                "species": "Etheostoma sp.",
+                "count": "",
+                "notes": ""
+            },
+            {
+                "species": "Micropterus salmoides",
+                "count": "",
+                "notes": ""
+            }
+        ]
+    }
+}
+```

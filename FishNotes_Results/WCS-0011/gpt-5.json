@@ -1,0 +1,84 @@
+{
+  "page_1": {
+    "form_type": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES — AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "16 Apr 1989",
+    "TIME": "",
+    "FIELD#": "WCS-0011",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Amer.",
+        "PRINCIPAL DRAINAGE": "Miss. R.",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "Loosahatchie",
+        "COUNTRY": "USA",
+        "ST/PROV": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Fayette",
+      "MAP SHEET": "",
+      "LOCALITY": "Little Laurel Cr. at TN 59 / 7.5 mi NW Somerville",
+      "LAT": "",
+      "LONG": "",
+      "OTHER COORDS": "LO 35.3222 N 89.4504 W",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, D.A. Etnier, R. Comiskey, R. Stiles",
+      "METHOD CAPTURE": "seine",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2179",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. STARNES COLLECTIONS card",
+    "Coll#": "0011",
+    "Drainage/System": "Mississ. R.; Loosa Hatchie / ST: TN / Co. Fayette",
+    "Locality": "Little Laurel Cr. at Tn 59",
+    "Date": "16 Apr 1989",
+    "Time": "",
+    "Coll'rs": "W.C. Starnes, Etnier, Comiskey, Stiles",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Wid'th": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "A. miles; C. limbata; E. parvym — small side trib. (species list attached)"
+  },
+  "TRANSCRIPTION NOTES": [
+    "Page 1 is the NCSM Aquatic/Marine Field Data Sheet; page 2 is a W.C. Starnes Collections card.",
+    "Some handwriting was difficult to read. Continent read as 'N. Amer.'; river subbasin read as 'Loosahatchie' (spelling uncertain).",
+    "Coordinates were written as decimals beside 'OTHER COORDS': 'LO 35.3222 N 89.4504 W'. LAT and LONG lines were left blank.",
+    "Collectors interpreted as 'W.C. Starnes, D.A. Etnier, R. Comiskey, R. Stiles'. Surnames Comiskey and Stiles are based on legibility; initials could be misread.",
+    "Unassigned marginal notes on page 1: a circled '0101-105' at left; near title appears 'v 9/10/00'; note 'Info appended 9/14/00'; the word 'stet.' near the locale section.",
+    "Page 2 'Drainage/System' line includes combined notes; 'Loosa Hatchie' was written above and has been included in the field value; 'ST: TN / Co. Fayette' were written on the same line.",
+    "Species names in page 2 'Comments' are uncertain due to handwriting; transcribed as 'A. miles; C. limbata; E. parvym — small side trib.' with likely spelling/identification errors retained as seen."
+  ]
+}

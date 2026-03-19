@@ -1,0 +1,54 @@
+```json
+{
+    "TRANSCRIPTION NOTES": [
+        "Page 1 is a NCSM Aquatic/Marine Field Data Sheet. The form is filled out in cursive handwriting. Most fields are legible. Some field values are written above or below the printed lines as per form instructions. The DATE is partially overwritten but reads '28 JUN 1972'. TIME is clear. 'E' is written next to TIME, possibly indicating Eastern Time Zone, but as it is not a form field, it is not transcribed. FIELD# is written as 'WCS-1442' in a different ink/script. LOCALITY spans two lines. The LAT/LONG values for start and end points are provided and transcribed with a slash separator. METHOD CAPTURE has 'seine' above the line and a length and mesh size below. CURRENT and SUBSTRATE values are clear. Some ecological data fields are left blank. ADD. NOTES/SPECIES LISTS ETC. is written on the back (Page 2).",
+        "Page 2 is the reverse of the NCSM form, containing a species list and additional notes in cursive handwriting. The species list is structured with numbers, scientific names, counts, and occasional notes. Some species have counts and notes (e.g., '3 juv.'), others only a name. The notes at the top of the page and below the list are transcribed as free-form text. There is no printed structure on this page, so all content is placed under a 'text' key, with the species list formatted as a nested array of objects for clarity."
+    ],
+    "page_1": {
+        "DATE": "28 JUN 1972",
+        "TIME": "1100-1200",
+        "FIELD#": "WCS-1442",
+        "REGIONAL DATA": {
+            "Freshwater": {
+                "DRAINAGE": "Nuese River",
+                "SUB-DRAINAGE": "Swift Creek",
+                "S T": "NC",
+                "CO": "Johnston"
+            },
+            "Marine": {
+                "OCEAN": "",
+                "REGION": "",
+                "CONST.": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "Swift Creek at Old Powell Rd. bridge. / just east of Clayton.",
+            "LAT/LONG": "35.63333 / -78.43333",
+            "METHOD CAPTURE": "seine / 10 ft, 1/4 inch mesh",
+            "STREAM WIDTH / MAX DEPTH": "5 m / 0.5 m",
+            "CURRENT": "sluggish",
+            "SALINITY": "fresh",
+            "TEMP": "25 C",
+            "WEATHER": "clear",
+            "CLOUD COVER": "",
+            "SUBSTRATE": "sand, silt"
+        },
+        "ECOLOGICAL DATA": {
+            "EMBED.": "",
+            "VEGET.": "",
+            "POOL": "",
+            "RAPIDS": "",
+            "COLOR": "",
+            "ODO": "",
+            "PH": "",
+            "COND": "",
+            "TURBID": ""
+        },
+        "ACC.#": "",
+        "ADD. NOTES/SPECIES LISTS ETC.": "See reverse side."
+    },
+    "page_2": {
+        "text": "Collecting trip to Swift Creek - Johnston Co. NC. 28 June 1972.\n\nSpecies List:\n1) Notropis hudsonius (10)\n2) Notropis volucellus (2)\n3) Hybognathus nuchalis (3 juv.)\n4) Notemigonus crysoleucas (3)\n5) Dorosoma cepedianum (4)\n6) Percina nigrofasciata (1)\n7) Lepomis gulosus (2)\n8) Lepomis macrochirus (2)\n9) Lepomis microlophus (1)\n10) Lepomis punctatus (1)\n11) Amia calva (1) 11 inches TL\n12) Esox americanus (1)\n13) Erimyzon sucetta (1)\n14) Gambusia affinis (numerous)\n15) Aphredoderus sayanus (1)\n\nAll specimens preserved in 10% formalin for transport. Some small minnows released. Water very low, clear. Many small pools isolated from main stream channel."
+    }
+}
+```

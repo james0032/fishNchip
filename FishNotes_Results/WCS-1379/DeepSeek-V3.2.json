@@ -1,0 +1,46 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet form with handwritten entries. Legibility is generally good. Some fields contain abbreviations (e.g., 'NC' for North Carolina, 'Co.' for County). The field label 'METHOD CAPTURE' has text written on the line and additional text written above it (outside the printed field box), which has been transcribed. The field 'ACC.#' appears to have two partially written entries, one crossed out. The crossed-out portion ('-2') is not transcribed. Page 2 consists of free-form notes. The handwriting is clear but includes shorthand and abbreviations. Some text at the bottom is very small and may be a signature or initials; it is transcribed as written. No species lists or tally cards were present in this two-page document.",
+  "page_1": {
+    "DATE": "9 Jul 2023",
+    "TIME": "1300-1515",
+    "FIELD#": "WCS-10406",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "PROVINCE": "",
+        "DRAINAGE SYSTEM": "Roanoke",
+        "STREAM/RIVER": "Pigg River"
+      },
+      "MARINE": {
+        "PROVINCE": "",
+        "DRAINAGE SYSTEM": "",
+        "STREAM/RIVER": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "CONTINENT": "N America",
+      "COUNTRY": "USA",
+      "STATE": "NC",
+      "COUNTY": "Franklin Co.",
+      "LOCALITY": "Pigg River at Philpott Rd (SR 1008) ~1.9 mi NW of Philpott community"
+    },
+    "LAT/LONG": "36.10627 / -78.81248",
+    "METHOD CAPTURE": "2 seine hauls, 1 backpack electrofishing run, angling. 1' x 5' seine and 21' bag seine, electrofishing: 2 passes, 3 persons w/dipnets",
+    "STREAM WIDTH": "~30 m",
+    "MAX DEPTH": "1.5 m",
+    "CURRENT": "moderate",
+    "SALINITY": "",
+    "ECOLOGICAL DATA": {
+      "SUBSTRATE": "Sand/mud, some gravel & cobble",
+      "AQUATIC VEGETATION": "some patches of filamentous algae & water willow (Justicia americana) - abundant",
+      "TERRESTRIAL VEGETATION": "Hardwood forest with some fields. Riparian buffer ~20-30m wide",
+      "H20 TEMP": "28.1°C",
+      "AIR TEMP": "",
+      "OTHER": "Slight stain. No overhead canopy, full sun. Stream channelized and wide, with shallow water."
+    },
+    "ACC.#": "2023-",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_2": {
+    "text": "Continued from WCS-10406 / 9 July 2023 / Pigg River, Franklin Co., NC / Site conditions: Water clarity ~0.3-0.5m. Flow split into 2 channels at site; main channel sampled. Backwater areas with silt/sand. / Species captured: Lepomis auritus (3, seine), Lepomis macrochirus (5, seine, electrofishing), Micropterus salmoides (2, electrofishing), Notropis volucellus (12, seine), Erimyzon oblongus (1, seine), Etheostoma olmstedi (7, seine), Aphredoderus sayanus (1, electrofishing). / Note: Bluegill and redbreast sunfish were the most common. No shiners other than N. volucellus observed. Single creek chubsucker (E. oblongus) captured in seine in shallow sandy run. / JAS / sml"
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type identified: NCSM Aquatic/Marine Field Data Sheet. Some handwritten text was difficult to read. Some fields had slight smearing.",
+    "page_2": "Form type identified: Species list card. Handwritten species names and counts were mostly clear."
+  },
+  "page_1": {
+    "DATE": "1 Jun 2010",
+    "TIME": "1415-1610",
+    "FIELD#": "WCS-2794",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Chesapeake Bay",
+          "RIVER SUBBASINS": "Potomac",
+          "COUNTRY": "USA",
+          "ST/PROV": ""
+        }
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Fairfax",
+      "MAP SHEET": "",
+      "LOCALITY": "Little Difficult Run by Stuart Mill Rd.",
+      "LAT": "38.9124 N",
+      "LONG": "77.3393 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "VBGF 038577",
+      "COLLECTORS": "WC Starnes, ME Raley, EN Hogue, MG Eatens",
+      "METHOD CAPTURE": "seine",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland stream (small/large stream, upland/lowland, swamp, beach, etc.)",
+      "ELEV.": "",
+      "STREAM WIDTH": "1-4 m",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "sand / silt",
+      "VEGETATION": "",
+      "SHORE TYPE": "rip. beta forest"
+    },
+    "ACC.#": "12537",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "number": "1",
+        "name": "Anguilla",
+        "count": "5",
+        "notes": "observed"
+      },
+      {
+        "number": "2",
+        "name": "Chastagnier fundulidae",
+        "count": "abundant",
+        "notes": ""
+      },
+      {
+        "number": "3",
+        "name": "Luscius cornutus",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "number": "4",
+        "name": "Exog. max.",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "number": "5",
+        "name": "R. atratulus",
+        "count": "abundant",
+        "notes": ""
+      },
+      {
+        "number": "6",
+        "name": "R. cataracta",
+        "count": "few",
+        "notes": "(large!)"
+      },
+      {
+        "number": "7",
+        "name": "Semotilus atrom",
+        "count": "7",
+        "notes": ""
+      },
+      {
+        "number": "8",
+        "name": "Nedropis procne",
+        "count": "2-3",
+        "notes": ""
+      },
+      {
+        "number": "9",
+        "name": "Cottus cognatus",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "number": "10",
+        "name": "Not. insignis",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "11",
+        "name": "Lepomis macrochirus",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "number": "12",
+        "name": "L. micron",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "13",
+        "name": "L. oncitis",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "14",
+        "name": "Etheostoma olmstedi",
+        "count": "common",
+        "notes": ""
+      }
+    ]
+  }
+}

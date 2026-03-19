@@ -1,0 +1,257 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "issues": [
+        "Handwriting is generally clear. The text 'Vernal pond' in the margin near 'ENVIRON' could be a separate note but appears to be associated with it.",
+        "'Stream' in 'Substr.,' field is written sideways."
+      ],
+      "form_type": "W.C. Starnes Collections Card"
+    },
+    "page_2": {
+      "issues": [
+        "Handwriting is clear. No significant issues."
+      ],
+      "form_type": "Species List Card"
+    },
+    "page_3": {
+      "issues": [
+        "Handwriting is generally clear. Some text is slightly smudged but decipherable.",
+        "The 'METHOD CAPTURE' value runs onto two lines; transcribed as a single string.",
+        "The coordinates in 'LAT / LONG' and 'BOTTOM SUBSTRATE / VEG' appear to have been written with a slash (/) to separate start/end points. This has been transcribed using ' / ' as instructed."
+      ],
+      "form_type": "NCSM Aquatic/Marine Field Data Sheet (Front)"
+    },
+    "page_4": {
+      "issues": [
+        "The left page (Notes) has some cramped handwriting and crossouts. Crossed-out text has been omitted.",
+        "The right page (Species List) is a typed form with handwritten entries. The column 'Females Ripe' is mostly blank but has entries for lines 4 and 8; 'Gonads' has one entry on line 4. These have been transcribed as separate keys."
+      ],
+      "form_type": "Mixed (Free-form Notes and Typed Species List Form)"
+    }
+  },
+  "page_1": {
+    "Coll. Act. #": "WCS-1434",
+    "Continent": "No.America",
+    "Country": "U.S.",
+    "Drainage/System/Subsyst.": "Gulf Slope/Chickasaw Cr. / Caney Fork",
+    "Ocean-Region/Const.": "",
+    "ST": "TN",
+    "Co": "Marshall",
+    "Locality": "Chickasaw Cr. on dirt rd. S of U.S.64/ U.S. 431, near its jct. with Stones R. at Hwy. 50.",
+    "Date": "26 Oct 1978",
+    "Time": "0945-1045",
+    "Coll'rs": "W.C. Starnes",
+    "Method": "Seine 6'",
+    "H2O Temp": "21.5°C",
+    "Current": "None",
+    "Width": "5-7 m",
+    "Depth": "8-25 cm",
+    "Color": "Clear",
+    "Substrate": "Sand / gravel",
+    "Veget.": "None",
+    "Environs": "Vernal pool / Pasture",
+    "Comments": "Vernal pond"
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "No.": "1",
+        "Scientific Name": "Fundulus olivaceus",
+        "Common Name": "Blackspotted topminnow",
+        "Count": "1"
+      },
+      {
+        "No.": "2",
+        "Scientific Name": "Notropis telescopus",
+        "Common Name": "Telescope shiner",
+        "Count": "7"
+      },
+      {
+        "No.": "3",
+        "Scientific Name": "N. stilbius",
+        "Common Name": "Silverstripe shiner",
+        "Count": "9"
+      },
+      {
+        "No.": "4",
+        "Scientific Name": "N. texanus",
+        "Common Name": "Weed shiner",
+        "Count": "2"
+      },
+      {
+        "No.": "5",
+        "Scientific Name": "Campostoma anomalum",
+        "Common Name": "Stoneroller",
+        "Count": "2"
+      },
+      {
+        "No.": "6",
+        "Scientific Name": "Etheostoma chlorosoma",
+        "Common Name": "Bluntnose darter",
+        "Count": "1"
+      },
+      {
+        "No.": "7",
+        "Scientific Name": "E. stigmaeum",
+        "Common Name": "Speckled darter",
+        "Count": "9"
+      }
+    ]
+  },
+  "page_3": {
+    "DATE": "18 OCT 1977",
+    "TIME": "1115-1545",
+    "FIELD#": "WCS-1005",
+    "REGIONAL DATA": {
+      "freshwater": {
+        "DRAINAGE": "TN / Cumberland"
+      },
+      "marine": {
+        "OCEAN": "",
+        "REGION": "",
+        "CONTINENTAL SHELF": ""
+      }
+    },
+    "LOCALE DATA / COLLECTING INFORMATION": {
+      "STATE / COUNTRY": "TENNESSEE / USA",
+      "COUNTY / DEPT.": "CUMBERLAND",
+      "LOCALITY": "Boat ramp at S end of dam, Cordell Hull Res., Cumberland R., 3.5 ml. E of Hwy. 53 on Hwy. 136, 1.0 ml. NW of Hwy. 53 on Hwy. 1389.",
+      "LAT / LONG": "36.31685 / 36.31685",
+      "METHOD CAPTURE": "Seine 50 ft., 1/8 mesh",
+      "WATER TEMP (°C)": "22"
+    },
+    "ECOLOGICAL DATA": {
+      "STREAM WIDTH": "200 m",
+      "MAX DEPTH": "",
+      "CURRENT": "none",
+      "SALINITY": "",
+      "BOTTOM SUBSTRATE / VEG": "Silt / sand / rocks"
+    },
+    "ACC. #": "",
+    "ADD. NOTES / SPECIES LISTS ETC.": "On back"
+  },
+  "page_4": {
+    "notes": {
+      "text": "WCS-1005 18 Oct 77 continued  Cordell Hull Res., Cumberland R. (Dekalb/Cumberland Co.)  Time 1115-1545  Collectors: W.C. Starnes & A. Ebert  2/3 overcast  Shoreline seine (50'x4', 1/8\" mesh)  Species & counts as listed  22 C.  See species data sheet for species, sizes, etc."
+    },
+    "species_list": [
+      {
+        "No.": "1",
+        "Species": "Dorosoma cepedianum",
+        "Number": "30",
+        "Males": "",
+        "Females Ripe": "",
+        "Gonads": "",
+        "Remarks": ""
+      },
+      {
+        "No.": "2",
+        "Species": "Notemigonus crysoleucas",
+        "Number": "5",
+        "Males": "",
+        "Females Ripe": "",
+        "Gonads": "",
+        "Remarks": ""
+      },
+      {
+        "No.": "3",
+        "Species": "Pimephales notatus",
+        "Number": "5",
+        "Males": "",
+        "Females Ripe": "",
+        "Gonads": "",
+        "Remarks": ""
+      },
+      {
+        "No.": "4",
+        "Species": "Hybopsis sp. cf. H. aestivalis",
+        "Number": "8",
+        "Males": "3",
+        "Females Ripe": "5",
+        "Gonads": "Ripe",
+        "Remarks": ""
+      },
+      {
+        "No.": "5",
+        "Species": "Nocomis micropogon",
+        "Number": "4",
+        "Males": "",
+        "Females Ripe": "",
+        "Gonads": "",
+        "Remarks": ""
+      },
+      {
+        "No.": "6",
+        "Species": "Notropis ardens",
+        "Number": "4",
+        "Males": "",
+        "Females Ripe": "",
+        "Gonads": "",
+        "Remarks": ""
+      },
+      {
+        "No.": "7",
+        "Species": "N. rubellus",
+        "Number": "1",
+        "Males": "",
+        "Females Ripe": "",
+        "Gonads": "",
+        "Remarks": ""
+      },
+      {
+        "No.": "8",
+        "Species": "N. telescopus",
+        "Number": "6",
+        "Males": "",
+        "Females Ripe": "Ripe?",
+        "Gonads": "",
+        "Remarks": ""
+      },
+      {
+        "No.": "9",
+        "Species": "N. umbratilis",
+        "Number": "6",
+        "Males": "",
+        "Females Ripe": "",
+        "Gonads": "",
+        "Remarks": ""
+      },
+      {
+        "No.": "10",
+        "Species": "Campostoma anomalum",
+        "Number": "13",
+        "Males": "",
+        "Females Ripe": "",
+        "Gonads": "",
+        "Remarks": ""
+      },
+      {
+        "No.": "11",
+        "Species": "Erimystax dissimilis",
+        "Number": "4",
+        "Males": "",
+        "Females Ripe": "",
+        "Gonads": "",
+        "Remarks": ""
+      },
+      {
+        "No.": "12",
+        "Species": "Percina caprodes",
+        "Number": "13",
+        "Males": "",
+        "Females Ripe": "",
+        "Gonads": "",
+        "Remarks": ""
+      },
+      {
+        "No.": "13",
+        "Species": "Etheostoma maculatum",
+        "Number": "3",
+        "Males": "",
+        "Females Ripe": "",
+        "Gonads": "",
+        "Remarks": ""
+      }
+    ]
+  }
+}

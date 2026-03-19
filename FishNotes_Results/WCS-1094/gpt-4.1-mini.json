@@ -1,0 +1,125 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "NCSM Aquatic/Marine Field Data Sheet form. Some handwritten text was difficult to fully interpret, especially locality wording and some method capture notes.",
+    "page_2": "W.C. Starnes Collections card form. Some abbreviated handwritten words were hard to fully decipher, e.g. current mod. and substrate description.",
+    "page_3": "Free-form handwritten notes. Handwriting was faint and difficult to read in parts; some species names and terms uncertain.",
+    "page_4": "Species list card, typed. Clear and legible.",
+    "page_5": "Species list card (continued), typed. Clear and legible."
+  },
+  "page_1": {
+    "DATE": "7 July 1979",
+    "TIME": "1900-2200",
+    "FIELD#": "WCS-1094",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "0055-003",
+        "BASIN (entering sea)": "Pamlico",
+        "RIVER SUBBASINS": "Tar",
+        "COUNTRY": "USA",
+        "ST./PROV.": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Franklin / Vance",
+      "MAP SHEET": "(Grissom Rd) near",
+      "LOCALITY": "Tar R. at Rt 1101 ^ Vance-Franklin-Vance co line corner, 11.7 air mi SSW Henderson",
+      "LAT": "36.1751 N",
+      "LONG": "78.4970 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NCWRC",
+      "COLLECTORS": "WC & LB Starnes",
+      "METHOD CAPTURE": "12' seine",
+      "DEPTH CAPTURE": "to 1 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "1094",
+      "Drainage/System": "Pamlico/Tar",
+      "St": "NC",
+      "Co": "Vance-Franklin",
+      "Locality": "Tar R. - Rt 1101, Vance, Franklin",
+      "Granville Co line corner": "",
+      "Date": "7 July 1979",
+      "Time": "19-2200",
+      "Coll'rs": "W. & L. S.",
+      "Method": "seine",
+      "H2O Temp": "75",
+      "Current": "mod.",
+      "Width": "40+",
+      "Depth": "1.5+",
+      "Color": "turbid",
+      "Substrate": "sand, silt, some gravel",
+      "Veget.": "",
+      "Shore": "acid",
+      "Comments": "N. furiosus from gravel near 20 ft above bridge (w/ detritus) (over)"
+    }
+  },
+  "page_3": {
+    "text": "A. cavifrons on detrital clumps in 1' deep areas w/ current\nSand removal operation 200' up/downstream of bridge may have impacted gravel habitat. Did not have time to check above dredge hole.\n- Large Moxostoma - bucket (w/ plastic strap thru gills) & mi. cillipum"
+  },
+  "page_4": {
+    "PAMILICO/TAR": {
+      "Coll#": "1094",
+      "Locality": "Tar R.-Rt 1101, near Vance-Franklin-Granville county line corner, Vance-Franklin Co., N.C.",
+      "Date": "7 July 1979",
+      "Coll'rs": "W. & L. Starnes",
+      "Species": [
+        {"No": "01", "Name": "Nocomis leptocephalus", "Count": 2},
+        {"No": "02", "Name": "Notropis albeolus", "Count": 4},
+        {"No": "03", "Name": "N. amoenus", "Count": 2},
+        {"No": "04", "Name": "N. analostanus", "Count": 18},
+        {"No": "05", "Name": "N. ardens", "Count": 4},
+        {"No": "06", "Name": "N. procne", "Count": 17},
+        {"No": "07", "Name": "Hypentelium nigricans", "Count": 3},
+        {"No": "08", "Name": "Moxostoma anisurum", "Count": "2 (1 jug, 1 large spn cont.)"}
+      ]
+    }
+  },
+  "page_5": {
+    "PAMILICO/TAR": {
+      "Coll#": "1094 (cont'd)",
+      "Species": [
+        {"No": "09", "Name": "Moxostoma papilloseum", "Count": 1},
+        {"No": "10", "Name": "Noturus furiosus", "Count": 1, "Notes": "98 mm SL"},
+        {"No": "11", "Name": "N. insignis", "Count": 5},
+        {"No": "12", "Name": "Ambloplites cavifrons", "Count": 3},
+        {"No": "13", "Name": "Lepomis auritus", "Count": 7},
+        {"No": "14", "Name": "L. macrochirus", "Count": 4},
+        {"No": "15", "Name": "Micropterus salmoides", "Count": 1, "Notes": "juv"},
+        {"No": "16", "Name": "Etheostoma nigrum", "Count": 2},
+        {"No": "17", "Name": "E. vitreum", "Count": 5},
+        {"No": "18", "Name": "Percina peltata", "Count": 2},
+        {"No": "19", "Name": "P. roanoka Crassa ?", "Count": 12}
+      ],
+      "Det.": "WCS 12/79"
+    }
+  }
+}

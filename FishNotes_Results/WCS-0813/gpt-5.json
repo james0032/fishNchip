@@ -1,0 +1,67 @@
+{
+  "page_1": {
+    "header": "W.C. STARNES COLLECTIONS = WCS-0813",
+    "Coll.#": "AK/CM-1",
+    "Drainage/System": "Arkansas / Cimarron ... Kingfisher Co. 8.2 mi [parts illegible]",
+    "Locality": "Cimarron R. at old ... 56.7 mi E. of ... / Okeene? [parts illegible]",
+    "Date": "22 July 1977",
+    "Time": "1800",
+    "Coll'rs": "W.C. + S.",
+    "Method": "12' seine",
+    "H2O Temp": "80°F",
+    "Current": "mod.",
+    "Width": "50'",
+    "Depth": "1'–4'",
+    "Substrate": "sand & mud",
+    "Veget.": "",
+    "Color": "turbid",
+    "Shore": "field",
+    "Comments": "36.1155? N 98.1694? W. Apparent highway has been relocated since 1977. (species list attached)"
+  },
+  "page_2": {
+    "text": "Delorme map still shows older route. Coordinates taken at the old crossing site (now called '20 Road' according to GoogleEarth) W. Starnes 12/9/2003"
+  },
+  "page_3": {
+    "Coll#": "AK/CM-1",
+    "notes": "WCS 12/2013",
+    "species_list": [
+      {
+        "name": "Hybognathus placitus",
+        "count": "105",
+        "notes": ""
+      },
+      {
+        "name": "Notropis bairdii",
+        "count": "58 (10-UT)",
+        "notes": ""
+      },
+      {
+        "name": "N. girardi",
+        "count": "9",
+        "notes": "46-NCSM"
+      },
+      {
+        "name": "N. percobromus? atherinoides ?",
+        "count": "3",
+        "notes": ""
+      },
+      {
+        "name": "Fundulus kansae",
+        "count": "7",
+        "notes": "stat."
+      },
+      {
+        "name": "Gambusia affinis",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "name": "Lepomis juv. macrochirus ?",
+        "count": "1",
+        "notes": ""
+      }
+    ],
+    "Determination": "Det. WCS 1/Feb/1979"
+  },
+  "TRANSCRIPTION NOTES": "Form types: page_1 is a W.C. Starnes Collections card; page_2 is free‑form notes (back of card); page_3 is a species list card. Several handwritten elements were faint or overwritten. Page 1: drainage/system line and locality lines had multiple illegible words; town looks like “Okeene” but uncertain. Coordinates in comments are uncertain; digits were difficult to read, transcribed with question marks. Page 1 also bore the header notation “WCS-0813” and a separate collection number “AK/CM-1.” Page 3: species names and counts copied exactly as written, including question marks and abbreviations; the Notropis line shows an uncertain identification “N. percobromus? atherinoides ?” and the count annotations included crossed-out numbers—ignored per instructions; we recorded the non-crossed numbers that remained (e.g., Fundulus kansae corrected to 7). The note 'WCS 12/2013' appears at the top of the species list; meaning unclear. Some minor punctuation (e.g., °F symbol) normalized."
+}

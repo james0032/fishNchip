@@ -1,0 +1,101 @@
+{
+  "page_1": {
+    "header": "ALBEMARLE/ROANOKE/DAN R.",
+    "Coll#": "1096",
+    "locality/date/collectors": "Pinch Out Cr. - NC 66 @ 3 mi E NC 89 jct, Stokes Co., N.C. 8 July 1979. W. & L. Starnes",
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Campostoma anomalum",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "02",
+        "name": "Clinostomus funduloides",
+        "count": "6",
+        "notes": ""
+      },
+      {
+        "number": "03",
+        "name": "Nocomis leptocephalus",
+        "count": "3",
+        "notes": ""
+      },
+      {
+        "number": "04",
+        "name": "Notropis chiliticus",
+        "count": "9",
+        "notes": ""
+      },
+      {
+        "number": "05",
+        "name": "Phoxinus oreas",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "06",
+        "name": "Semotilus atromaculatus",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "07",
+        "name": "Hypentelium roanokense",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "08",
+        "name": "Noturus insignis",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "09",
+        "name": "Lepomis cyanellus",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "10",
+        "name": "Etheostoma flabellare",
+        "count": "7",
+        "notes": ""
+      }
+    ],
+    "notes": "Det WCS 12/79"
+  },
+  "page_2": {
+    "form_type": "W.C. STARNES COLLECTIONS",
+    "Coll#": "1696",
+    "Drainage/System": "Albemarle/Roan./Dan",
+    "ST": "NC",
+    "Co": "Stokes",
+    "Locality": "Pinch. Out Cr. - NC 66 ~ 3 mi E NC 89 jct",
+    "Date": "8 July 1979",
+    "Time": "1600",
+    "Coll'rs": "W. & L. S.",
+    "Method": "seine",
+    "H2O Temp": "",
+    "Current": "fast-slg",
+    "Width": "12-15",
+    "Depth": "2'",
+    "Substrate": "rubble - sand - silt",
+    "Veget.": "n",
+    "Color": "clear",
+    "Shore": "fields, bush, woods",
+    "Comments": "(species list attached)"
+  },
+  "TRANSCRIPTION NOTES": [
+    "Page 1 is a typed species list card; page 2 is a W.C. Starnes Collections card.",
+    "Potential mismatch in collection number: page 1 reads 'Coll# 1096' while page 2 appears to read 'Coll# 1696'. Both were transcribed as seen.",
+    "Drainage/System on page 2 is somewhat cramped; 'Dan' after 'Roan.' is inferred from context and from page 1 header; the handwriting is faint.",
+    "Current on page 2 is abbreviated and somewhat unclear; transcribed as 'fast-slg' (common shorthand for fast–sluggish).",
+    "Veget. appears as a single 'n' (interpreted as none).",
+    "Shore text is cursive and crowded; read as 'fields, bush, woods'.",
+    "Locality line uses a tilde before '3 mi' to indicate approximate distance; this was preserved.",
+    "Species spellings and counts on page 1 follow the typed list exactly."
+  ]
+}

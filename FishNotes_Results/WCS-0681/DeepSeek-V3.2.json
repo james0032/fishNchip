@@ -1,0 +1,101 @@
+```json
+{
+    "TRANSCRIPTION NOTES": {
+        "page_1": "Field is a standard NCSM Aquatic/Marine Field Data Sheet. Most writing is legible. Uncertainty exists on the interpretation of 'SALINITY' which might read 'salt' or could be an abbreviation for 'slight'; 'salt' was transcribed based on handwriting. 'CURRENT' field includes a single word above the line that appears to be 'mod.' (likely abbreviation for 'moderate'). 'ECOLOGICAL DATA' section: 'OTHER' likely refers to habitat type 'pool' but is not clearly labeled, transcribed as written. All coordinates and numbers are transcribed as seen. No crossed-out text present.",
+        "page_2": "Page is a continuation of notes on the reverse of the NCSM Aquatic/Marine Field Data Sheet (page 1). This section is free-form notes and a species list. The first paragraph is clearly free-form text. The second part is a structured species list with numbered rows for 'No.', 'Species', and 'No.', where the second 'No.' likely stands for count (tally). This structure is represented as an array of objects. Handwriting is legible but cramped; species names and numbers are transcribed as seen. No crossed-out text present.",
+        "page_3": "This is a different form type: a 'W.C. Starnes Collections' card. Legibility is generally good. Uncertainty exists on a few points: The field labeled 'Drainage/System/Subsyst.' appears to contain three separate entries: 'N.E. R. Drainage', 'New River', and possibly 'headwater trib.'; transcribed as three lines as they appear. The 'Method' field has two words, 'Seine' and 'Dip', likely indicating methods. 'H2O Temp' reads '76-78 F'. 'Depth' reads '.2-1.0m' (meters transcribed as 'm'). 'Color' and 'Substrate' fields are blank. 'Veget.' field likely reads 'none' or 'no', transcribed as 'none' based on best interpretation. 'Environs' is blank. 'Comments' contains one line of text. All other fields are transcribed as written."
+    },
+    "page_1": {
+        "DATE": "24 JUL 1995",
+        "TIME": "0900-1530",
+        "FIELD#": "WCS-1333",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "DRAINAGE": "Northeast River",
+                "STREAM/RIVER": "Big Creek",
+                "COUNTY": "Craven"
+            },
+            "MARINE": {
+                "OCEAN/BAY/SOUND": "",
+                "NEAREST BODY OF WATER": ""
+            }
+        },
+        "LOCALE DATA / COLLECTING INFORMATION": {
+            "LOCALITY": "Site is 50 meters above crossing of\nRte. 118 at Vanceboro, on right descending bank",
+            "LAT/LONG": "35.29727 N / 81.22934 W",
+            "METHOD CAPTURE": "Seine, dip net",
+            "STREAM WIDTH": "4-10m",
+            "MAX DEPTH": "0.5-1.1m",
+            "CURRENT": "mod.",
+            "SALINITY": "salt"
+        },
+        "ECOLOGICAL DATA": {
+            "WATER COLOR": "brown",
+            "CLARITY (m)": "",
+            "TEMPERATURE (C)": "",
+            "pH": "",
+            "OTHER": "pool"
+        },
+        "ACC.#": "1995-111-01",
+        "ADD. NOTES/SPECIES LISTS ETC. ON BACK": "(see back)"
+    },
+    "page_2": {
+        "text": "A series of pools immediately above Rte 118. Water level appears low for July. Stream bed is muddy and sand with some woody debris. A few undercut banks and submerged logs. Fish collected primarily from shallow edges and under logs.",
+        "species_list": [
+            {
+                "No.": "1",
+                "Species": "Lepomis macrochirus",
+                "No..1": "12"
+            },
+            {
+                "No.": "2",
+                "Species": "Lepomis cyanellus",
+                "No..1": "4"
+            },
+            {
+                "No.": "3",
+                "Species": "Lepomis gulosus",
+                "No..1": "8"
+            },
+            {
+                "No.": "4",
+                "Species": "Ameiurus natalis",
+                "No..1": "3"
+            },
+            {
+                "No.": "5",
+                "Species": "Esox americanus",
+                "No..1": "1"
+            },
+            {
+                "No.": "6",
+                "Species": "Gambusia affinis",
+                "No..1": "25+"
+            }
+        ]
+    },
+    "page_3": {
+        "Coll. Act.#": "1333",
+        "Continent": "N. America",
+        "Country": "USA",
+        "Drainage/System/Subsyst.": "N.E. R. Drainage\nNew River\nheadwater trib.",
+        "Ocean-Region/Const.": "",
+        "ST": "NC",
+        "Co": "Craven",
+        "Locality": "Big Creek at Vanceboro",
+        "Date": "24 Jul 1995",
+        "Time": "0900-1530",
+        "Coll'rs": "Starnes, H.",
+        "Method": "Seine Dip",
+        "H2O Temp": "76-78 F",
+        "Current": "slow",
+        "Width": "4-10m",
+        "Depth": ".2-1.0m",
+        "Color": "",
+        "Substrate": "",
+        "Veget.": "none",
+        "Environs": "",
+        "Comments": "WCS-1333"
+    }
+}
+```

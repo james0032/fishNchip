@@ -1,0 +1,78 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: Third species entry genus crossed out/illegible, transcribed only species epithet 'balteatus'. Page 2: Current field left blank on form; Locality handwritten 'Philomoth' likely Philomath but transcribed as shown. Time '20-2200' may represent 20:00–22:00. Depth unit 'ft' inferred from symbol. Form types: Page 1 is a species tally card; Page 2 is a W.C. Starnes Collections card.",
+  "page_1": {
+    "form_type": "Species list card",
+    "Drainage/System": "COLUMBIA/WILLAMETTE/MARYS",
+    "Coll#": "1398",
+    "Locality": "Marys R. S Philomath, Benton Co., Ore.",
+    "Date": "26 June 1981",
+    "Collectors": "W & L Starnes, C. Gilbert, G. Burgess",
+    "species": [
+      {
+        "no": "01",
+        "name": "Salmo gairdneri",
+        "count": "2"
+      },
+      {
+        "no": "02",
+        "name": "Ptychocheilus oregonensis",
+        "count": "6"
+      },
+      {
+        "no": "03",
+        "name": "balteatus",
+        "count": "131 (16 ret., 115 UT)"
+      },
+      {
+        "no": "04",
+        "name": "Rhinichthys osculus",
+        "count": "10"
+      },
+      {
+        "no": "05",
+        "name": "Catostomus macrocheilus",
+        "count": "3"
+      },
+      {
+        "no": "06",
+        "name": "Percopsis transmontana",
+        "count": "20 (5 UT)"
+      },
+      {
+        "no": "07",
+        "name": "Cottus perplexus",
+        "count": "18"
+      },
+      {
+        "no": "08",
+        "name": "C. rhotheus",
+        "count": "28"
+      }
+    ],
+    "Determination": "Det WCS 8/81"
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll. Act.#": "1398",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Columbia/",
+    "Ocean-Region/Const.": "Willamette/Marys",
+    "ST": "Ore.",
+    "Co": "Benton",
+    "Locality": "Marys R. - S Philomoth",
+    "Date": "26 Jun 1981",
+    "Time": "20-2200",
+    "Coll'rs": "W. & L. S., C. Gilbert, G. Burgess",
+    "Method": "25' seine",
+    "H2O Temp": "65",
+    "Current": "",
+    "Width": "20-40",
+    "Depth": "1-4 ft",
+    "Color": "murky",
+    "Substrate": "gravel-sand",
+    "Veget.": "",
+    "Environs": "riparian tree-bush",
+    "Comments": "Percopsis - slack water over sand-silt"
+  }
+}

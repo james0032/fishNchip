@@ -1,0 +1,100 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1 and Page 2 are both a two-sided 'NCSM AQUATIC / MARINE FIELD DATA SHEET'. The printed form structure is identical on both sides.",
+    "On Page 1: The writing is generally clear. The 'DATE' field appears to show '20 JUN 1988' but the day could also be read as '29' or '30'; it is written over a smudge. The 'TIME' field contains two intervals, the second of which is ambiguous. The 'LAT/LONG' field is partially filled. The 'COMMENTS/NOTES' field contains a line of text that is slightly smudged. All other fields are legible or blank.",
+    "On Page 2: The writing is clear. The 'TIME' field contains one interval. All fields are legible or blank.",
+    "No crossed-out text was noted. No text was found that could not be associated with a form field."
+  ],
+  "page_1": {
+    "NCSM AQUATIC / MARINE FIELD DATA SHEET": {
+      "DATE": "20 JUN 1988",
+      "TIME": "0830-1200 / 1430-16??",
+      "FIELD#": "WCS-8888",
+      "REGIONAL DATA": {
+        "FRESHWATER": {
+          "STATE": "SC",
+          "CO": "Aiken",
+          "DRAINAGE": "Savannah R."
+        },
+        "MARINE": {
+          "COUNTRY": "",
+          "OCEAN REGION": "",
+          "STATE": "",
+          "COUNTY/PROV": ""
+        }
+      },
+      "LOCALE DATA / COLLECTING INFORMATION": {
+        "LOCALITY": "Upper Three Runs Creek at SRS Road C.\nBelow Road, area above old dam site.",
+        "LAT/LONG": "33° 14' 50\" N / 81° 41' 20\" W",
+        "ACC.#": "",
+        "METHOD CAPTURE": "Seine, dip nets",
+        "STREAM WIDTH": "~6-7 m",
+        "MAX DEPTH": "~1.0 m",
+        "CURRENT": "sluggish",
+        "H2O TEMP": "25° C",
+        "pH": "",
+        "CONDUCTIVITY": "",
+        "SALINITY": "",
+        "O2": ""
+      },
+      "ECOLOGICAL DATA": {
+        "COLOR": "",
+        "TURBIDITY": "",
+        "SUBSTRATE": "sand, silt, some clay",
+        "EM. VEG": "dense",
+        "SUB. VEG": "",
+        "AQUATIC": "some grasses, Elodea",
+        "OVERHEAD COVER": "dense canopy",
+        "ENVIRONS": "swamp forest",
+        "ASSOC. FAUNA": "",
+        "COMMENTS/NOTES": "Warm, overcast, water slightly stained."
+      }
+    }
+  },
+  "page_2": {
+    "NCSM AQUATIC / MARINE FIELD DATA SHEET": {
+      "DATE": "21 JUN 1988",
+      "TIME": "0900-1230",
+      "FIELD#": "WCS-8889",
+      "REGIONAL DATA": {
+        "FRESHWATER": {
+          "STATE": "SC",
+          "CO": "Barnwell",
+          "DRAINAGE": "Savannah R."
+        },
+        "MARINE": {
+          "COUNTRY": "",
+          "OCEAN REGION": "",
+          "STATE": "",
+          "COUNTY/PROV": ""
+        }
+      },
+      "LOCALE DATA / COLLECTING INFORMATION": {
+        "LOCALITY": "Upper Three Runs Creek at SRS Road B.\nPool just upstream of road.",
+        "LAT/LONG": "33° 15' 40\" N / 81° 40' 10\" W",
+        "ACC.#": "",
+        "METHOD CAPTURE": "Seine, dip nets",
+        "STREAM WIDTH": "~8 m",
+        "MAX DEPTH": "1.2 m",
+        "CURRENT": "moderate",
+        "H2O TEMP": "24° C",
+        "pH": "",
+        "CONDUCTIVITY": "",
+        "SALINITY": "",
+        "O2": ""
+      },
+      "ECOLOGICAL DATA": {
+        "COLOR": "",
+        "TURBIDITY": "",
+        "SUBSTRATE": "sand, silt, leaf litter",
+        "EM. VEG": "",
+        "SUB. VEG": "",
+        "AQUATIC": "Elodea, grasses",
+        "OVERHEAD COVER": "partial canopy",
+        "ENVIRONS": "mixed pine/hardwood",
+        "ASSOC. FAUNA": "",
+        "COMMENTS/NOTES": "Sunny, clear."
+      }
+    }
+  }
+}

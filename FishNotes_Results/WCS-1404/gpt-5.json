@@ -1,0 +1,78 @@
+{
+  "page_1": {
+    "species_list_card": {
+      "Header": "COLUMBIA/YAKIMA",
+      "Coll#": "1404",
+      "Locality": "Ahtanum Cr. at S 16th Ave 3-4 mi W Yakima, Yakima Co., Wa.",
+      "Date": "30 June 1981.",
+      "Collectors": "W & L Starnes",
+      "species": [
+        {
+          "number": "01",
+          "name": "Acrocheilus alutaceus",
+          "count": "92",
+          "notes": "(10-UT, 3-WCD, 3-REJ, 5-U Fla)"
+        },
+        {
+          "number": "02",
+          "name": "Ptychocheilus oregonensis",
+          "count": "10",
+          "notes": ""
+        },
+        {
+          "number": "04",
+          "name": "Rhinichthys osculus",
+          "count": "6",
+          "notes": ""
+        },
+        {
+          "number": "05",
+          "name": "Catostomus columbianus",
+          "count": "20",
+          "notes": ""
+        },
+        {
+          "number": "06",
+          "name": "Cottus rhotheus",
+          "count": "8",
+          "notes": ""
+        }
+      ],
+      "notes": "Det WCS 8/81"
+    }
+  },
+  "page_2": {
+    "W. C. STARNES COLLECTIONS card": {
+      "Coll. Act.#": "1404",
+      "Continent": "N. Am.",
+      "Country": "USA.",
+      "Drainage/System/Subsyst.": "Columbia / Yakima",
+      "Ocean-Region/Const.": "Yakima",
+      "ST": "Wash.",
+      "Co": "Yakima",
+      "Locality": "Ahtanum C. - S 16th Ave 3-4 mi W Yakima",
+      "Date": "30 June 1981",
+      "Time": "16-1700",
+      "Coll'rs": "W. & L. S.",
+      "Method": "12' seine",
+      "H2O Temp": "~76°",
+      "Current": "mod.",
+      "Width": "3-15'",
+      "Depth": ".5-3'",
+      "Color": "Clear",
+      "Substrate": "rubble-gravel, silt",
+      "Veget.": "algae, submergt veget.",
+      "Environs": "rip. bush, fields",
+      "Comments": "Acrocheilus very abundant in some deep pools w/ mod. current"
+    }
+  },
+  "TRANSCRIPTION NOTES": [
+    "Page 1 is a typed species list card. Page 2 is a W.C. Starnes Collections card.",
+    "Species spellings taken from the card; no corrections or taxonomic updates applied.",
+    "The note for Acrocheilus includes codes exactly as printed: '(10-UT, 3-WCD, 3-REJ, 5-U Fla)'.",
+    "On page 2, the H2O Temp entry is somewhat unclear; looks like an approximated value around 76°, transcribed as '~76°'.",
+    "The word after 'algae,' under Veget. is abbreviated and hard to read; transcribed as 'submergt veget.'",
+    "The word 'volcanic' appears near the substrate area but placement was ambiguous; not added to the Substrate field to avoid inference.",
+    "Time '16-1700' copied exactly as written (likely 1600–1700)."
+  ]
+}

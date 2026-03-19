@@ -1,0 +1,83 @@
+{
+  "TRANSCRIPTION NOTES": "Page 2: 'Current' field read as 'post.along' but may be 'fast along'; 'Width' read as '12:45' but could be '12-45'; 'Veget.' field shows '2' but its meaning unclear; placement of 'clear' under Color and 'full-bush, woods' under Shore was inferred from handwriting; H2O Temp left blank.",
+  "page_1": {
+    "form_type": "Species list card",
+    "Drainage/System": "ALBEMARLE/ROANOKE/DAN R.",
+    "Coll#": "1096",
+    "Locality": "Pinch Out Cr. - NC 66 @ 3 mi E NC 89 jct, Stokes Co., N.C.",
+    "Date": "8 July 1979",
+    "Collectors": "W. & L. Starnes",
+    "species_list": [
+      {
+        "number": "01",
+        "species": "Campostoma anomalum",
+        "count": "1"
+      },
+      {
+        "number": "02",
+        "species": "Clinostomus funduloides",
+        "count": "6"
+      },
+      {
+        "number": "03",
+        "species": "Nocomis leptocephalus",
+        "count": "3"
+      },
+      {
+        "number": "04",
+        "species": "Notropis chiliticus",
+        "count": "9"
+      },
+      {
+        "number": "05",
+        "species": "Phoxinus oreas",
+        "count": "2"
+      },
+      {
+        "number": "06",
+        "species": "Semotilus atromaculatus",
+        "count": "1"
+      },
+      {
+        "number": "07",
+        "species": "Hypentelium roanokense",
+        "count": "1"
+      },
+      {
+        "number": "08",
+        "species": "Noturus insignis",
+        "count": "1"
+      },
+      {
+        "number": "09",
+        "species": "Lepomis cyanellus",
+        "count": "1"
+      },
+      {
+        "number": "10",
+        "species": "Etheostoma flabellare",
+        "count": "7",
+        "notes": "Det WCS 12/79"
+      }
+    ]
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll#": "1096",
+    "Drainage/System": "Albemarle/Roan. St., NC Co. Stokes",
+    "Locality": "Pinch Out Cr. - NC 66 - 3 mi E NC 89 jct",
+    "Date": "8 July 1979",
+    "Time": "1600",
+    "Coll'rs": "W. & L. S.",
+    "Method": "seine",
+    "H2O Temp": "",
+    "Current": "post.along",
+    "Width": "12:45",
+    "Depth": "1-2",
+    "Substrate": "rubble-sand-silt",
+    "Veget.": "2",
+    "Color": "clear",
+    "Shore": "full-bush, woods",
+    "Comments": "(species list attached)"
+  }
+}

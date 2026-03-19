@@ -1,0 +1,33 @@
+{
+  "page_1": {
+    "Coll.#": "d. 26",
+    "Drainage/System": "Mobile R[iver]",
+    "St./Co.": "Tx. Polks",
+    "Locality": "Conasauga R. at Minnewawa Cr.",
+    "Date": "6/16/1974",
+    "Time": "",
+    "Coll'rs": "WCS, J. Henderson",
+    "Method": "hand net",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "C. callista  E. brevistrum\nPercina sp.",
+    "species list attached": true
+  },
+  "TRANSCRIPTION NOTES": {
+    "form_type": "W.C. Starnes Collections card",
+    "uncertainties": [
+      "Drainage/System field reading 'Mobile R.' inferred from handwriting",
+      "St./Co. field 'Tx. Polks' assumed 'Texas, Polks County' but 'Tx' could mean something else",
+      "Locality 'Minnewawa Cr.' spelling uncertain (handwriting ambiguous)",
+      "Comments: species names handwritten; uncertain about exact spelling of Percina species"
+    ],
+    "legibility": "Handwriting somewhat cursive but mostly legible; no major smears or overwrites",
+    "additional_notes": "No time recorded, and several environmental fields left blank"
+  }
+}

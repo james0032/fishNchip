@@ -1,0 +1,102 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "19 Jun 1978",
+    "TIME": "",
+    "FIELD#": "WCS-0921",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I., S south shore, Pago Pgo Harbor at oil jetty",
+      "LAT": "",
+      "LONG": "",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "See 6897",
+      "COLLECTORS": "WC & LB Starnes",
+      "METHOD CAPTURE": "angling",
+      "DEPTH CAPTURE": "To 2m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "217c",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Drainage/System": "Pacific O.",
+    "Coll.#": "0921",
+    "Co.": "Am. Samoa",
+    "St": "",
+    "Locality": "Tutuila I., Pago Pago Harbor, oil jetty",
+    "Date": "6/19/78",
+    "Time": "",
+    "Coll'rs": "W. & L. S.",
+    "Method": "angling",
+    "H2O Temp": "85°",
+    "Current": "",
+    "Width": "",
+    "Depth": "20'",
+    "Color": "",
+    "Substrate": "rock ?",
+    "Veget.": "",
+    "Shore": "",
+    "Comments": "",
+    "species_list": [],
+    "text": "14.2721 170.6910"
+  },
+  "page_3": {
+    "form_type": "Species list card",
+    "species_list": [
+      {
+        "count": "2",
+        "species": "Caranx",
+        "notes": ""
+      }
+    ],
+    "text": "0921v"
+  },
+  "TRANSCRIPTION NOTES": [
+    "Page 1 is the NCSM Aquatic/Marine Field Data Sheet. Handwriting is light and partially unclear in several places.",
+    "DATE on page 1 read as 19 Jun 1978 (corroborated by page 2 date 6/19/78).",
+    "LOCALITY on page 1 contains an unclear word before 'south shore'; transcribed as 'S south shore'; overall locality clarified on page 2 as 'Tutuila I., Pago Pago Harbor, oil jetty'.",
+    "LAT/LONG on page 1 were too faint/ambiguous to read confidently, so left blank. Coordinates appear on page 2 as free text '14.2721 170.6910'.",
+    "PERMIT on page 1 appears to read 'See 6897' but the first word is not perfectly legible.",
+    "ACC.# on page 1 appears to read '217c' but the final character may be a letter; uncertain.",
+    "Collectors written as 'WC & LB Starnes' on page 1; abbreviated 'W. & L. S.' on page 2.",
+    "Page 2 card: 'Substrate' reads 'rock ?'; the question mark indicates uncertainty on the original card.",
+    "Page 2 species grid appears faint; no clear entries; species information captured from the dedicated species list card on page 3.",
+    "Page 3 species list card shows '0921v' at top and '2 Caranx'."
+  ]
+}

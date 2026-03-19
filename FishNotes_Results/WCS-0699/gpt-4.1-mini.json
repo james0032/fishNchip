@@ -1,0 +1,46 @@
+{
+  "page_1": {
+    "MISSISSIPPI R. (La.)/THOMPSONS CR.": "",
+    "Coll#": "699",
+    "Locality": "Alexander Cr. 3 mi S St. Francisville at abandoned La.-Ark. RR trestle, West Feliciana Par., La.",
+    "Date": "21 Oct 1975",
+    "Collectors": "J.V. Conner, T. Obrien",
+    "Species": [
+      {
+        "Number": "01",
+        "Name": "Ethestoma asprigene",
+        "Count": "17"
+      }
+    ],
+    "Det": "WCS 1/81"
+  },
+  "page_2": {
+    "- W. C. STARNES COLLECTIONS -": "",
+    "Coll. Act.#": "699",
+    "Continent": "N.Am.",
+    "Country": "USA.",
+    "Drainage/System/Subsyst.": "Miss. R.",
+    "Ocean-Region/Const.": "Thompsons Cr.",
+    "ST": "La.",
+    "Co": "West Feliciana",
+    "Locality": "Alexander Cr. 3 mi S St. Francisville at abandoned La.-Ark. R.R. trestle",
+    "Date": "21 Oct 1975",
+    "Time": "",
+    "Coll'rs": "J.V. Conner, T. O'Brien",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "* Ag'd - 1976 - Gift J.V. Conner (JVC #734) 17 - Ethestoma asprigene"
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form identified as a Species list card with header and species detail; some characters uncertain: 'Ethestoma asprigene' name may be slight misread but transcribed literally.",
+    "page_2": "Form identified as W.C. Starnes Collections card; 'West Felician' partially crossed out and corrected to 'West Feliciana'; handwritten notes in Comments field transcribed as-is; some slight overwriting and corrections in the locality and comments fields.",
+    "general": "No smearing or illegible text noted beyond minor handwriting corrections; no additional text outside of fields detected."
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "NCSM Aquatic/Marine Field Data Sheet. Some handwriting hard to fully distinguish especially in LOCALITY and ECOLOGICAL DATA sections; 'misc. fisher agil for RC Wcss' assumed. LAT/LONG coordinates corrected to readable numbers ignoring crossed out bits.",
+    "page_2": "W.C. Starnes Collections card. Some text faint or smudged. Species names mostly clear though some abbreviations and typographic conventions used. Quantity numbers and comments associated with species written in different hand. 'WTP/SM-27' noted, possibly a collection code.",
+    "page_3": "Species list card. The system/date/collection header crossed out. Handwritten species list with counts, some names abbreviated or with question marks. Some scientific names ambiguous, e.g. some species names or sp. designations uncertain. Writing density leads to slight uncertainty in species boundaries.",
+    "page_4": "Species list card. Species names and counts listed with some taxonomic or collection notes. Handwriting mostly legible but some species names difficult (genera and species epithets). Some markings (brackets, curly braces) indicating groupings. Notes on color/dorsal spines included.",
+    "page_5": "Species list card. System/date/collection header crossed out. Three species listed with numbers. 'John Barlow' written vertically. Handwriting legible."
+  },
+  "page_1": {
+    "DATE": "circa 1974-1977",
+    "TIME": "",
+    "FIELD#": "WCS-0923",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "San Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I area, various localities",
+      "LAT": "S 14.2350",
+      "LONG": "W 170.6666",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "R.C. Wcss et al",
+      "METHOD CAPTURE": "Vol.",
+      "DEPTH CAPTURE": "Unk.",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": "misc. fisher agil for RC Wcss 7/20/78",
+    "GENERAL HABITAT": "",
+    "ELEV.": "",
+    "STREAM WIDTH": "",
+    "MAX DEPTH": "",
+    "CURRENT": "",
+    "COLOR": "",
+    "TEMP": "",
+    "SALINITY": "",
+    "TIDE": "",
+    "BOTTOM TYPE": "",
+    "VEGETATION": "",
+    "SHORE TYPE": "",
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Drainage/System": "Pacific O.",
+    "W.C. STARNES": "",
+    "Coll. Act.#": "WCS/SM-27",
+    "Continent": "",
+    "Country": "Tutuila Isld - American",
+    "Date": "circa 1976",
+    "Coll'rs": "R.C. Wcss",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "H2O Temp.": "",
+    "Current": "",
+    "Shore": "",
+    "Veget.": "",
+    "Species": [
+      {
+        "No. spns.": "1",
+        "Species": "Labroides sp. (ex. rubrolabiatus)"
+      },
+      {
+        "No. spns.": "1",
+        "Species": "Macropharynodon melagris"
+      },
+      {
+        "No. spns.": "1",
+        "Species": "Labropsis n. sp. 'B'"
+      },
+      {
+        "No. spns.": "1",
+        "Species": "Zanclus canescens"
+      },
+      {
+        "No. spns.": "1",
+        "Species": "Ostracion melagris"
+      },
+      {
+        "No. spns.": "1",
+        "Species": "Cephalopholis n sp."
+      }
+    ]
+  },
+  "page_3": {
+    "text": "WTP/SM-27\nBag II\n1 PEMPHTHORS MANGULA (1)\n2 PARUPONEUS TRIFASCIATUS (2)\n3 RABULA FUSCOMACOLATA (1) spotted\n4 PARAPORCUS CEPHALOPUNCTATUS (1)\n5 GYMNOTHORAX MONOSTIGMUS (1) tail outlined white\n   louder saw - white spots\n6 CHROMIS CAERULEUS (2)\n7 CEPHALOPHOLIS (nove sp.? ash Randall)\n8 Chromis imelier (bicolor) (2)\n9 C. amboineri (1)\n10 C. ueleani (1)\n11 Wetmorella ocellata (2)\n12 Stethojulis balteata (2)\n13 Thalassoma lutescens (1)\n14 Labrodes sp. ex rubrolabiatus (1)\n15 Macropharyngodon melagris (1)\n16 Labropsis n. sp. 'B' (over)"
+  },
+  "page_4": {
+    "text": "(BobRandall) 6 lines omitted\n1 Amampas caeruleopunctatus 1\n2 Chelinus oxycephalus 1\n3 Ceirrhilobus n. sp. 'C' 1 (black D & A stripes)\n4 Halichoerus marginatus (black w/black fin)\n5 Cantherine pardalis 1\n6 Pivygon melorocephala 1 (smaller)\n7 Lizathursbellus (partial)\n8 Gymnothorax margaritophous (white spots)\n9 Urystergion Xanthopterus 1 small\n10 Belonoperca chabanaudi 1 spiny dorsal solid all black\n11 Anthius pascatus (1) forked tail\n12 Graquustes sexlineatus (1)\n13 Cephalopholis leopardus (1) lighter\n14 C. argus (1) darker\n15 Grammistops ocellatus (1)\n16 Ilyopgoma erosumi? lineata (1)\n17 Canthigaster janthinopterus (1)"
+  },
+  "page_5": {
+    "text": "Bag 2\n1 Zorbas ramosa 1\n2 Brotula townsendi (2)\n3 Ostracion melagris (1)\n\nJohn Bollow"
+  }
+}

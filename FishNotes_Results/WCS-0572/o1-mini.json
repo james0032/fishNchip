@@ -1,0 +1,67 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a typed species summary card (NCSM‐style). Page 2 is a W.C. Starnes Collections card. The small handwritten notation adjacent to species #4 on page 1 ('lean Been 8/81') is illegible and has been excluded. Quotation marks in the count column refer back to the previous line. All truly blank fields are represented as empty strings.",
+  "page_1": {
+    "Region": "TENNESSEE/LITTLE R.",
+    "Coll#": "572",
+    "Locality": "Little R. at US 411 E Maryville, Blount Co., Tn.",
+    "Date": "18 Apr 1976",
+    "Collectors": "W & L Starnes",
+    "SpeciesList": [
+      {
+        "No": "01",
+        "Species": "Etheostoma blennioides",
+        "Count": "20+ (observed)*",
+        "Notes": ""
+      },
+      {
+        "No": "02",
+        "Species": "E. cinereum",
+        "Count": "25+ (\")",
+        "Notes": "(1 ret)"
+      },
+      {
+        "No": "03",
+        "Species": "E. simoterum",
+        "Count": "50+ (\")",
+        "Notes": ""
+      },
+      {
+        "No": "04",
+        "Species": "Percina aurantiaca",
+        "Count": "10+ (\")",
+        "Notes": ""
+      },
+      {
+        "No": "05",
+        "Species": "P. macrocephala",
+        "Count": "3+ (\")",
+        "Notes": ""
+      }
+    ],
+    "Notes": "* snorkeling obsv."
+  },
+  "page_2": {
+    "FormType": "W. C. Starnes Collections",
+    "Coll. Act.#": "572",
+    "Continent": "N. Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Tenn./Little",
+    "Ocean-Region/Const.": "",
+    "ST.": "Tn.",
+    "Co.": "Blount",
+    "Locality": "Little R. US 411 E Maryville",
+    "Date": "18 Apr 1976",
+    "Time": "",
+    "Coll'rs": "W. & L. Starnes",
+    "Method": "handnet",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "Boulder",
+    "Veget.": "",
+    "Environs": "pasture - rip banks.",
+    "Comments": "1- E. cinereum ret. 5 sp. observed (see sp. list)"
+  }
+}

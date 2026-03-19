@@ -1,0 +1,104 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+      "notes": [
+        "Some handwriting is difficult to decipher with potential ambiguities in locality and method capture fields.",
+        "Coordinates numeric values are assumed based on common formatting but may contain transcription uncertainty.",
+        "Crossed-out text was ignored per instructions."
+      ]
+    },
+    "page_2": {
+      "form_type": "freeform notes and species list",
+      "notes": [
+        "Some species names and counts were hard to confirm due to abbreviated or unclear handwriting.",
+        "Species names are transcribed as best as possible from handwritten text."
+      ]
+    }
+  },
+  "page_1": {
+    "DATE": "15 July 2009",
+    "TIME": "1545-1630",
+    "FIELD#": "WCS-2721",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Rio Espiritu Santo",
+          "RIVER SUBBASINS": "",
+          "COUNTRY": "Puerto Rico",
+          "ST./PROV.": ""
+        }
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Municipio de Rio Grande",
+      "MAP SHEET": "",
+      "LOCALITY": "Rio Espiritu Santo at Rte 186 - 1 air mi S El Verde, 2.5 mi SSE Rio Grande (town)",
+      "LAT": "18.34767",
+      "LONG": "65.8240",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "A",
+      "COLLECTORS": "Same as 2720",
+      "METHOD CAPTURE": "2 bp (backpack electrofisher) / Shocker",
+      "DEPTH CAPTURE": "to 1 m",
+      "PRESERVATIVE": "formalin 95% ethyl",
+      "ECOLOGICAL DATA": {
+        "GENERAL HABITAT": "large high gradient creek",
+        "ELEV.": "",
+        "STREAM WIDTH": "20-40",
+        "MAX DEPTH": "2 m+",
+        "CURRENT": "mod.",
+        "COLOR": "slight dingy",
+        "TEMP": "",
+        "SALINITY": "",
+        "TIDE": "",
+        "BOTTOM TYPE": "bedrol, boulden, rubble",
+        "VEGETATION": "",
+        "SHORE TYPE": "ripar forest"
+      },
+      "ACC.#": "12344",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  },
+  "page_2": {
+    "species_counts": [
+      {
+        "species": "Anguilla",
+        "count": "few",
+        "notes": "4/12"
+      },
+      {
+        "species": "Ayuestrosus",
+        "count": "1",
+        "notes": "retail"
+      },
+      {
+        "species": "Gobiosoma",
+        "count": "2",
+        "notes": "retail"
+      },
+      {
+        "species": "Sicydium sp",
+        "count": "47",
+        "notes": "retail"
+      }
+    ],
+    "DNA vials/tags": {
+      "A-48": "",
+      "A-48-52": "Sicydium",
+      "A-53": "smoker blue Sicydium",
+      "A-54-69": "Sicydium",
+      "A-70": "Gobiosoma"
+    }
+  }
+}

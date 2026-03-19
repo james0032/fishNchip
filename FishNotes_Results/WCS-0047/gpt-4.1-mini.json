@@ -1,0 +1,80 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "NCSM Aquatic/Marine Field Data Sheet. Some handwritten text was difficult to interpret but most fields are clear. The text near DATA/LOCAL COLLECTING INFORMATION and GENERAL HABITAT included some marginal or interlined notes that were incorporated. Some abbreviations and unclear words were interpreted based on context.",
+    "page_2": "W.C. Starnes Collections card. Mostly typed with handwritten insertions. The comments field has a crossed-out section and a brief note. Some abbreviations interpreted (Va. as Virginia, Co. as County)."
+  },
+  "page_1": {
+    "DATE": "7 Jan 1970",
+    "TIME": "",
+    "FIELD#": "WCS-0047 2/8/01",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Chesapeake Bay",
+        "RIVER SUBBASINS": "James",
+        "COUNTRY": "USA",
+        "ST./PROV.": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": "Data copied 10/00"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Craig",
+      "MAP SHEET": "",
+      "LOCALITY": "Craig Co. at Rt 614, 4.9 air mi NE New Castle",
+      "LAT": "",
+      "LONG": "",
+      "OTHER COORDS": ""
+    },
+    "VESSEL": "",
+    "CRUISE": "",
+    "STA#": "",
+    "PERMIT": "",
+    "COLLECTORS": "W.C. Starnes, R.W. Bouchard",
+    "METHOD CAPTURE": "Seine",
+    "DEPTH CAPTURE": "",
+    "PRESERVATIVE": "",
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "There are 3 crossings of Craig Co. by Rt 314; not sure which one collecting occurred at"
+    },
+    "ELEV.": "",
+    "STREAM WIDTH": "",
+    "MAX DEPTH": "",
+    "CURRENT": "",
+    "COLOR": "",
+    "TEMP": "",
+    "SALINITY": "",
+    "TIDE": "",
+    "BOTTOM TYPE": "",
+    "VEGETATION": "",
+    "SHORE TYPE": "",
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "0047.V.",
+      "Drainage/System": "James",
+      "ST": "Va",
+      "Co": "Craig",
+      "Locality": "Craig Co. at Rt. 614",
+      "Date": "7 Jan 1970",
+      "Time": "",
+      "Coll'rs": "W.C., R. Bouchard",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Color": "",
+      "Shore": "",
+      "Comments": "D. vanose"  // The comment is partially uncertain; handwritten word interpreted as "D. vanose"
+    }
+  }
+}

@@ -1,0 +1,155 @@
+```json
+{
+    "TRANSCRIPTION NOTES": [
+        "All pages are from a pre-printed 'NCSM Aquatic/Marine Field Data Sheet'.",
+        "Page 1: Most handwriting is clear and legible. The 'METHOD CAPTURE' field is multi-line. The text below 'Trap' was not crossed out but appears to be part of the response describing the trap. 'SUBSTRATE' is written clearly and includes multiple terms.",
+        "Page 2: Legibility is very good. Coordinates have 5 decimal places. All fields are clear. 'WATER COLOR' field has 'slight brown' which is transcribed.",
+        "Page 3: Legibility is very good. 'METHOD CAPTURE' field has multiple lines of text, including depth. All text is transcribed as written. Coordinates have 5 decimal places.",
+        "Page 4: Legibility is very good. All fields are clear. Coordinates have 5 decimal places. 'METHOD CAPTURE' field has multiple lines of text describing multiple methods."
+    ],
+    "page_1": {
+        "DATE": "14 Oct 1991",
+        "TIME": "1830-1910",
+        "FIELD#": "WCS-13359",
+        "REGIONAL DATA": {
+            "freshwater": {
+                "DRAINAGE": "Pamlico Sound",
+                "RIVER": "Masonboro Sound",
+                "TRIBUTARY": "Baldhead Ck."
+            },
+            "marine": {
+                "OCEAN": "",
+                "REGION": "",
+                "CONST.": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "Masonboro Sound, just N of Masonboro Inlet.",
+            "LAT/LONG": "",
+            "SPECIFIC SITE/TRANSECT": "At lighted dock, just off beach."
+        },
+        "ECOLOGICAL DATA": {
+            "METHOD CAPTURE": "Trap\n1/4 \" mesh, set for 1 hour.",
+            "STREAM WIDTH": "",
+            "MAX DEPTH": "",
+            "SALINITY": "Full saline",
+            "CURRENT": "sluggish",
+            "WATER TEMP": "",
+            "WATER COLOR": "",
+            "SUBSTRATE": "Fine shell & silt",
+            "VEGETATION": "",
+            "ENVIRONS": "Docks, rip rap. Full moon."
+        },
+        "ACC.#": "1992-0009",
+        "ADD. NOTES/SPECIES LISTS ETC. ON BACK": "4 species"
+    },
+    "page_2": {
+        "DATE": "25 Oct 1991",
+        "TIME": "1000-1200",
+        "FIELD#": "WCS-13360",
+        "REGIONAL DATA": {
+            "freshwater": {
+                "DRAINAGE": "Cape Fear River",
+                "RIVER": "NE Cape Fear River",
+                "TRIBUTARY": "Town Ck."
+            },
+            "marine": {
+                "OCEAN": "",
+                "REGION": "",
+                "CONST.": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "Wilmington, just off River Rd., boat landing.",
+            "LAT/LONG": "34.23333 / 77.96666",
+            "SPECIFIC SITE/TRANSECT": ""
+        },
+        "ECOLOGICAL DATA": {
+            "METHOD CAPTURE": "seine\n25 ft.",
+            "STREAM WIDTH": "20 m",
+            "MAX DEPTH": "1 m",
+            "SALINITY": "",
+            "CURRENT": "moderate",
+            "WATER TEMP": "18 C",
+            "WATER COLOR": "slight brown",
+            "SUBSTRATE": "Sand, silt, some debris",
+            "VEGETATION": "",
+            "ENVIRONS": "Developed area, rip rap"
+        },
+        "ACC.#": "1992-0009",
+        "ADD. NOTES/SPECIES LISTS ETC. ON BACK": "3 species"
+    },
+    "page_3": {
+        "DATE": "26 Oct 1991",
+        "TIME": "1000-1200",
+        "FIELD#": "WCS-13361",
+        "REGIONAL DATA": {
+            "freshwater": {
+                "DRAINAGE": "Cape Fear River",
+                "RIVER": "NE Cape Fear River",
+                "TRIBUTARY": "Town Ck."
+            },
+            "marine": {
+                "OCEAN": "",
+                "REGION": "",
+                "CONST.": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "Wilmington, just off River Rd., boat landing.",
+            "LAT/LONG": "34.23333 / 77.96666",
+            "SPECIFIC SITE/TRANSECT": ""
+        },
+        "ECOLOGICAL DATA": {
+            "METHOD CAPTURE": "cast net, 6 ft. radius.\nDepth to 1 m.",
+            "STREAM WIDTH": "20 m",
+            "MAX DEPTH": "1 m",
+            "SALINITY": "",
+            "CURRENT": "moderate",
+            "WATER TEMP": "18 C",
+            "WATER COLOR": "slight brown",
+            "SUBSTRATE": "Sand, silt, some debris",
+            "VEGETATION": "",
+            "ENVIRONS": "Developed area, rip rap"
+        },
+        "ACC.#": "1992-0009",
+        "ADD. NOTES/SPECIES LISTS ETC. ON BACK": "1 species"
+    },
+    "page_4": {
+        "DATE": "26 Oct 1991",
+        "TIME": "1000-1200",
+        "FIELD#": "WCS-13362",
+        "REGIONAL DATA": {
+            "freshwater": {
+                "DRAINAGE": "Cape Fear River",
+                "RIVER": "NE Cape Fear River",
+                "TRIBUTARY": "Town Ck."
+            },
+            "marine": {
+                "OCEAN": "",
+                "REGION": "",
+                "CONST.": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "Wilmington, just off River Rd., boat landing.",
+            "LAT/LONG": "34.23333 / 77.96666",
+            "SPECIFIC SITE/TRANSECT": ""
+        },
+        "ECOLOGICAL DATA": {
+            "METHOD CAPTURE": "Cast net & seine.\n6 ft. cast net, 25 ft. seine.",
+            "STREAM WIDTH": "20 m",
+            "MAX DEPTH": "1 m",
+            "SALINITY": "",
+            "CURRENT": "moderate",
+            "WATER TEMP": "18 C",
+            "WATER COLOR": "slight brown",
+            "SUBSTRATE": "Sand, silt, some debris",
+            "VEGETATION": "",
+            "ENVIRONS": "Developed area, rip rap"
+        },
+        "ACC.#": "1992-0009",
+        "ADD. NOTES/SPECIES LISTS ETC. ON BACK": "2 species"
+    }
+}
+```

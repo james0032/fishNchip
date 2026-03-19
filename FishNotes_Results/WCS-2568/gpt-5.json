@@ -1,0 +1,73 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "28 July 2006",
+    "TIME": "1800-1910",
+    "FIELD#": "WCS-2568",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "L. Pontchartrain",
+        "RIVER SUBBASINS": "Tangipahoa",
+        "COUNTRY": "USA",
+        "ST./PROV.": "MS"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Pike",
+      "MAP SHEET": "",
+      "LOCALITY": "Tangipahoa R. at Martin Rd, 4.6 air mi WSW Ctr. McComb",
+      "LAT": "31 22'52 N",
+      "LONG": "90 5 30.0 W",
+      "OTHER COORDS": "D",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "MS DWFP",
+      "COLLECTORS": "W.C. Starnes & R.D. Ahrmann",
+      "METHOD CAPTURE": "12' seine",
+      "DEPTH CAPTURED": "to 1 m",
+      "PRESERVATIVE": "form / ethanol"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small/med Coastal plain tannin-stained stream",
+      "ELEV.": "",
+      "STREAM WIDTH": "20-40",
+      "MAX DEPTH": "2 m +",
+      "CURRENT": "slg",
+      "COLOR": "tannic",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "sand, silt",
+      "VEGETATION": "n/a",
+      "SHORE TYPE": "wooded"
+    },
+    "ACC.#": "11979",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "Fishes sparse; only a few L. ?, released - (perhaps affected by downstream impoundments?).",
+    "marginal_notes": "8/2/06 (top-right of page)"
+  },
+  "page_2": {
+    "text": "all sp. rel'd"
+  },
+  "TRANSCRIPTION NOTES": [
+    "Form type on page 1: NCSM Aquatic/Marine Field Data Sheet.",
+    "Some handwriting was difficult to read. The following entries are uncertain and may contain minor misread characters:",
+    "- LAT and LONG formatting/precision were hard to decipher; transcribed as '31 22'52 N' and '90 5 30.0 W'.",
+    "- 'OTHER COORDS' appears to have a single 'D' written next to the line.",
+    "- PERMIT likely refers to Mississippi Department of Wildlife, Fisheries, and Parks; written as 'MS DWFP'.",
+    "- COLLECTORS: the second surname is difficult to read; transcribed as 'R.D. Ahrmann'.",
+    "- METHOD CAPTURE clearly reads '12' seine'.",
+    "- GENERAL HABITAT reads as 'Small/med Coastal plain tannin-stained stream'.",
+    "- STREAM WIDTH looks like '20-40' (units not specified).",
+    "- MAX DEPTH appears as '2 m +' while 'DEPTH CAPTURED' is 'to 1 m'.",
+    "- Notes line includes a species shorthand 'L. ?' that was not fully legible on the scan.",
+    "Page 2 contains a short note only: 'all sp. rel'd' (interpreted as 'all species released')."
+  ]
+}

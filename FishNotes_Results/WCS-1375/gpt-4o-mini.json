@@ -1,0 +1,36 @@
+{
+  "TRANSCRIPTION NOTES": "The date on the first page is confirmed as '14 June 1981'. The second page has '14 June' but lacks the year which may be inferred as 1981. The species identified is 'Catostomus tahoensis'. Some abbreviations and symbols (jot, etc.) were transcribed as is. The overall legibility was good, though some characters were written lightly and could have been misinterpreted.",
+  "page_1": {
+    "Coll#": "1375",
+    "Drainage/System/Subsys.": "Great Basin/Lahontan/Walker",
+    "Locality": "Hot Cr. ½ mi below Fales Hot Springs, @ 2 mi E Cal. 108 jot by US 395, Mono Co., Cal. 14 June 1981.",
+    "Species": [
+      {
+        "01": "Catostomus tahoensis",
+        "Count": "31"
+      }
+    ]
+  },
+  "page_2": {
+    "Coll. Act.#": "1375",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Ocean-Region/Const.": "Lahontan/Walker",
+    "ST": "Cal.",
+    "Co": "Mono",
+    "Locality": "Fales Hot Springs outflow stream @ 2 mi E Cal. 108 jot.",
+    "Date": "14 June 1981",
+    "Time": "",
+    "Coll'rs": "W.C.S.",
+    "Method": "H2O",
+    "H2O Temp": "80°",
+    "Current": "",
+    "Width": "3-4'",
+    "Depth": "1'",
+    "Color": "Clear",
+    "Substrate": "boulder, sand, silt",
+    "Veget.": "algae",
+    "Environs": "roadside gully",
+    "Comments": ""
+  }
+}

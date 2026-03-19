@@ -1,0 +1,98 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: Some geographic names partially obscured and ambiguous: 'N. Hm.' presumed to mean 'North Hemisphere'. Principal Drainage was partially overwritten but appears to read 'Merrimack R. Bay'. River Subbasins: two subbasins written, partially overlapping lines: 'Pond', 'Blackstone'. County: 'Worcester' written with uncertainty due to pen marks near it. LOCALITY: original crossed out, then 'Jordan Pond near junc.' plus further details. Coordinates are written as 42.174N and 71.6378W; there are some extra tick marks but these appear to be just representation of degrees and decimals. ADD. NOTES contains abbreviated species name and a date. Page 2: Most fields unfilled, handwriting generally legible; 'Merrimack?' is written as potential drainage. Page 3: All text is typeset and legible. 'Worchester' is a misspelling of 'Worcester' from the original card and is transcribed exactly. Form types: Page 1 = NCSM Aquatic/Marine Field Data Sheet; Page 2 = W.C. Starnes Collections card; Page 3 = Species list card.",
+  "page_1": {
+    "FORM TYPE": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "7 Sept 1968",
+    "TIME": "",
+    "FIELD#": "WCS-0021",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Hm.",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Merrimack R. Bay",
+        "RIVER SUBBASINS": "Pond/Blackstone",
+        "COUNTRY": "USA",
+        "ST/PROV.": "MA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Worcester",
+      "MAP SHEET": "",
+      "LOCALITY": "Jordan Pond near junc.\nMA 140 + Williams St. in West Upton",
+      "LAT": "42.174N",
+      "LONG": "71.6378W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "R. W. Bouchard"
+    },
+    "METHOD CAPTURE": "",
+    "DEPTH CAPTURE": "",
+    "PRESERVATIVE": "",
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "(small/ large stream, upland/lowland, swamp; beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "2 - L. gibbosus rec'd from Bouchard 12/69"
+  },
+  "page_2": {
+    "FORM TYPE": "W.C. Starnes Collections",
+    "Coll. Act.#": "C021-021",
+    "Continent": "N. Hm.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Merrimack?",
+    "Ocean-Region/Const.": "",
+    "ST": "Mass.",
+    "Co": "Worcester",
+    "Locality": "Jordan Pond",
+    "Date": "",
+    "Time": "",
+    "Coll'rs": "R. Bouchard",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "2 - Lepomis gibbosus\nB'2-12/69"
+  },
+  "page_3": {
+    "FORM TYPE": "Species list card",
+    "MERRIMACK ?": "",
+    "Coll#": "021",
+    "Location": "Jordan Pond, Worchester Co., Mass.",
+    "Collector": "R. Bouchard",
+    "Year": "1969",
+    "species_list": [
+      {
+        "number": "01",
+        "species": "Lepomis gibbosus",
+        "count": "2",
+        "notes": ""
+      }
+    ],
+    "Det": "WCS 1981"
+  }
+}

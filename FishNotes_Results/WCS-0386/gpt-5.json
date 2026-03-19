@@ -1,0 +1,134 @@
+{
+  "page_1": {
+    "form_type": "W.C. STARNES COLLECTIONS",
+    "Coll. Act.#": "386",
+    "Continent": "NAM",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "NEUSE",
+    "ST": "N.C.",
+    "Co": "PITT",
+    "Locality": "SWIFT CR AT CO. RD. 1126",
+    "Date": "6/27/75",
+    "Time": "",
+    "Coll'rs": "STARNES, BETSON",
+    "Method": "SEINE",
+    "H2O Temp": "",
+    "Current": "0",
+    "Width": "5-20",
+    "Depth": "2'",
+    "Color": "",
+    "Substrate": "MUD",
+    "Veget.": "",
+    "Environs": "OLD CHANNEL / WOODS",
+    "Comments": "LIST\nFLOW 0; ISOLATED POOLS, FISH CONCENTRATED"
+  },
+  "page_2": {
+    "form_type": "Species list field sheet",
+    "header": {
+      "System": "Neuse",
+      "Date": "6/27/75",
+      "Collection #": "",
+      "Locality": "Swift Cr. at Co. Rd. 1126",
+      "Co.": "Pitt",
+      "St.": "N.C.",
+      "Depth": "2'",
+      "Width": "5-20'",
+      "Current": "0",
+      "Shore": "old channel / woods",
+      "Temp": "",
+      "Substrate": "mud",
+      "Collectors": "Starnes, Betson",
+      "Notes": "Flow 0; isolated pools; fish concentrated"
+    },
+    "species_list": [
+      {
+        "No.": "1",
+        "Species": "Esox americanus americanus",
+        "No. coll'd.": "3",
+        "Cat. #": ""
+      },
+      {
+        "No.": "2",
+        "Species": "Notemigonus crysoleucas",
+        "No. coll'd.": "10",
+        "Cat. #": ""
+      },
+      {
+        "No.": "3",
+        "Species": "Erimyzon oblongus",
+        "No. coll'd.": "6",
+        "Cat. #": ""
+      },
+      {
+        "No.": "4",
+        "Species": "Ictalurus natalis",
+        "No. coll'd.": "7",
+        "Cat. #": ""
+      },
+      {
+        "No.": "5",
+        "Species": "I. nebulosus",
+        "No. coll'd.": "1",
+        "Cat. #": ""
+      },
+      {
+        "No.": "6",
+        "Species": "Gambusia affinis",
+        "No. coll'd.": "18",
+        "Cat. #": ""
+      },
+      {
+        "No.": "7",
+        "Species": "Aphredoderus sayanus",
+        "No. coll'd.": "1",
+        "Cat. #": ""
+      },
+      {
+        "No.": "8",
+        "Species": "(Centrarchus macropterus)",
+        "No. coll'd.": "1",
+        "Cat. #": ""
+      },
+      {
+        "No.": "9",
+        "Species": "Enneacanthus gloriosus",
+        "No. coll'd.": "3",
+        "Cat. #": ""
+      },
+      {
+        "No.": "10",
+        "Species": "Lepomis auritus",
+        "No. coll'd.": "5",
+        "Cat. #": ""
+      },
+      {
+        "No.": "11",
+        "Species": "L. gibbosus",
+        "No. coll'd.": "8",
+        "Cat. #": ""
+      },
+      {
+        "No.": "12",
+        "Species": "L. gulosus",
+        "No. coll'd.": "3",
+        "Cat. #": ""
+      },
+      {
+        "No.": "13",
+        "Species": "L. marginatus",
+        "No. coll'd.": "4",
+        "Cat. #": ""
+      }
+    ],
+    "text": "Det WCS 7/2/75\nReleased"
+  },
+  "TRANSCRIPTION NOTES": [
+    "- Page 1 is a W.C. Starnes Collections card. Most fields clear; 'H2O Temp' and 'Color' were left blank. The drainage appears written in the 'Ocean-Region/Const.' field as 'NEUSE'; the 'Drainage/System/Subsyst.' line was not filled.",
+    "- Collector second name is handwritten and could read 'Betson' or similar; transcribed as 'BETSON'.",
+    "- Page 2 is a species list field sheet. The 'Collection #' entry near the top was difficult to read (looks like NU1/NUJ next to other markings) and was left blank.",
+    "- 'Shore' value interpreted from handwriting as 'old channel / woods'; consistent with Page 1 'Environs'.",
+    "- Several species names were written in cursive; best-read interpretations are given. Line 3 appears to have an earlier word crossed out and replaced; transcribed as 'Erimyzon oblongus'.",
+    "- Minor free-form notes at bottom of Page 2 include 'Det WCS 7/2/75' and 'Released'; other faint scribbles were illegible and omitted."
+  ]
+}

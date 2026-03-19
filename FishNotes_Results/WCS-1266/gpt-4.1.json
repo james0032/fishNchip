@@ -1,0 +1,154 @@
+{
+  "TRANSCRIPTION NOTES": "Some handwriting was difficult to interpret, particularly abbreviations and overlapping text in page_1 and page_2 (e.g. 'Military Trail', 'Hillsboro Canal', and notes in the 'Comments' and 'LOCALITY' fields). Species names and counts on pages 3 and 4 were clear. Page 1 and 2 are W.C. Starnes Collections card and NCSM Aquatic/Marine Field Data Sheet respectively. Pages 3 and 4 are typed species list cards. Some handwritten parenthetical notes in LOCALITY and comments may be ambiguous.",
+  
+  "page_1": {
+    "W. C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "1266",
+      "Continent": "N. Am",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "Everglades",
+      "Ocean-Region/Const.": "",
+      "ST": "Fla.",
+      "Co": "Palm Beach",
+      "Locality": "N-S Canal just above Hillsboro Canal",
+      "Date": "20 Aug 1980",
+      "Time": "0900 am",
+      "Coll'rs": "WCS, J. Taylor & S. Dial",
+      "Method": "seine",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "50-75'",
+      "Depth": "1-6'",
+      "Color": "dark",
+      "Substrate": "sand, rocky, concrete",
+      "Veget.": "terrestrial",
+      "Environs": "spillway pool, high sandy banks & boulders",
+      "Comments": "Agglomeration from below spillway - 'dark water' / below spillway - 'fast water'. 26.3274 N / 80.1288 W",
+      "Collection Lists Filed Separately by Drainage/System, Ocean-Region/Const., Continent/Country/ST. (Territorials)": ""
+    }
+  },
+  
+  "page_2": {
+    "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET": {
+      "DATE": "20 Aug 1980",
+      "TIME": "",
+      "FIELD#": "WCS-1266",
+      "REGIONAL DATA": {
+        "FOR FRESHWATER ONLY": {
+          "CONTINENT": "N. Am",
+          "PRINCIPAL DRAINAGE": "",
+          "BASIN (entering sea)": "Fla. Minor",
+          "RIVER SUBBASINS": "Central Hillsboro (0071-013)",
+          "COUNTRY": "USA",
+          "ST/PROV": "FL"
+        },
+        "FOR MARINE ONLY": {
+          "OCEAN": "",
+          "OCEAN SUBBASIN": "",
+          "COUNTRY (if coastal collection)": "",
+          "ST/PROV": ""
+        }
+      },
+      "LOCALE DATA/COLLECTING INFORMATION": {
+        "COUNTIES": "Palm Beach",
+        "MAP SHEET": "",
+        "LOCALITY": "North-South Canal by S Military Trail (Sx800) 200 m (to Broward Co. line) S of end of Military Trail, S point below water canal structure ca Coast N Hillsboro Canal in SW Boca Raton, Palm Beach Co., Fla.",
+        "LAT": "26.3274 N",
+        "LONG": "80.1288 W",
+        "OTHER COORDS": "",
+        "VESSEL": "",
+        "CRUISE": "",
+        "STA#": "",
+        "PERMIT": "",
+        "COLLECTORS": "W.C. Starnes, L.B. Starnes, J. Taylor, S. Dial",
+        "METHOD CAPTURE": "12' seine",
+        "DEPTH CAPTURE": "",
+        "PRESERVATIVE": ""
+      },
+      "ECOLOGICAL DATA": {
+        "GENERAL HABITAT": "just S of Deerfield Lakes area",
+        "ELEV.": "",
+        "STREAM WIDTH": "",
+        "MAX DEPTH": "",
+        "CURRENT": "",
+        "COLOR": "",
+        "TEMP": "",
+        "SALINITY": "",
+        "TIDE": "",
+        "BOTTOM TYPE": "",
+        "VEGETATION": "",
+        "SHORE TYPE": ""
+      },
+      "ACC.#": "",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": "est opt the timing for this coll. Military Trail canal ca 1000 ft but now topped w/ S into Broward Co. N of SW 18th Ave."
+    }
+  },
+  
+  "page_3": {
+    "Species list": [
+      {
+        "number": "01",
+        "name": "Gaumbusia affinis",
+        "count": "6"
+      },
+      {
+        "number": "02",
+        "name": "Heterandria formosa",
+        "count": "1"
+      },
+      {
+        "number": "03",
+        "name": "Labidesthes sicculus",
+        "count": "9"
+      },
+      {
+        "number": "04",
+        "name": "Menidia beryllina",
+        "count": "126"
+      },
+      {
+        "number": "05",
+        "name": "Centropomus undecimalis",
+        "count": "1",
+        "notes": "juv"
+      },
+      {
+        "number": "06",
+        "name": "Lepomis macrochirus",
+        "count": "1"
+      },
+      {
+        "number": "07",
+        "name": "Diapterus plumieri",
+        "count": "3"
+      }
+    ],
+    "Header": "EVERGLADES (Palm Beach Co., Fla.)",
+    "Collection No.": "1266",
+    "Locality/Details": "North-south canal just above Hillsborough Canal, (=Broward Co. line) S of end of Military Trail, in SW Boca Raton, Palm Beach Co., Fla.",
+    "Date": "20 Aug. 1980",
+    "Collectors": "J. Taylor, S. Dial, W. & L. Starnes"
+  },
+  
+  "page_4": {
+    "Species list": [
+      {
+        "number": "08",
+        "name": "Eucinostomus argenteus",
+        "count": "19"
+      },
+      {
+        "number": "09",
+        "name": "Agonostomus monticola",
+        "count": "2"
+      },
+      {
+        "number": "10",
+        "name": "Lophogobius cyprinoides",
+        "count": "1"
+      }
+    ],
+    "Collection No.": "1266 (cont'd)",
+    "Det.": "WCS 1/81"
+  }
+}

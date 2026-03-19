@@ -1,0 +1,75 @@
+{
+  "TRANSCRIPTION NOTES": "Legibility issues with some handwriting; some dates and names are partially obscured. The first page is a W.C. Starnes Collections card, and the second page is an NCSM Aquatic/Marine Field Data Sheet.",
+  "page_1": {
+    "Coll. Act.#": "1424",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Mobile b.",
+    "Ocean-Region/Const.": "Coastal",
+    "ST": "AL",
+    "Co": "Polk",
+    "Locality": "Conasauga R. / Minnowaga C.",
+    "Date": "11 May 1982",
+    "Time": "not.m. /",
+    "Coll'rs": "W.C. Starnes / J. Joswick",
+    "Method": "H2O Temp",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "90 ft",
+    "Depth": "1-4'",
+    "Color": "Clear",
+    "Substrate": "gravel / cobble / sand",
+    "Veget.": " ",
+    "Environs": "",
+    "Comments": "lyped w/ pint swing band - 8 D"
+  },
+  "page_2": {
+    "DATE": "11 May 1982",
+    "TIME": "",
+    "FIELD#": "WCS-1424",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Mobile",
+        "BASIN (entering sea)": "Mobile",
+        "RIVER SUBBASINS": "Alabama / Coosa / Conasauga",
+        "COUNTRY": "USA",
+        "ST/PROV": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Polk",
+      "MAP SHEET": "3 ??",
+      "LOCALITY": "Conasauga R. / Minnowaga C. / ca. 2.6 mi. E US 411 / 11.5 mi. S Benton",
+      "LAT": "35.00472 N",
+      "LONG": "84.60554 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, J. Joswick, L.B. Starnes, G. Joswick, C. ostromusi"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small / large stream, upland / lowland, swamp, beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": "",
+      "ACC.#": "2176",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  }
+}

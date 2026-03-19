@@ -1,0 +1,111 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1 identified as a W.C. Starnes Collections card.",
+    "Drainage/System/Subsyst. field on page 1 is partially illegible ('Zenn/Clinch' transcribed literally but uncertain).",
+    "Method, H2O Temp, Current, Width, Depth, Color, Substrate, Veget., Environs fields on page 1 left blank or contain generic notes (‘See Veget.’).",
+    "Coordinates (36.5302 N / 83.1504 W) appear in the Comments field on page 1.",
+    "Page 2 identified as a species‐list card; header locality/system fields partly obscured by margin notes.",
+    "Many species names on page 2 are lightly handwritten and partially obscured—only the clearest have been transcribed.",
+    "Cat# values on page 2 treated as blank when not clearly paired with a species entry.",
+    "Rows 6 and 7 in sample_2 are illegible and have been left blank in 'Species'."
+  ],
+  "page_1": {
+    "Coll. Act.#": "449",
+    "Continent": "N. Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Zenn/Clinch",
+    "Ocean-Region/Const.": "",
+    "ST": "TN",
+    "Co": "Hamblen",
+    "Locality": "Clinch R. at Ford 3.7 mi NE Twz",
+    "Date": "11/30/75",
+    "Time": "",
+    "Coll'rs": "WCS, L. Batson / J. Lund, B. Burkhead",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "See Veget.",
+    "Environs": "",
+    "Comments": "spp. list - 5×8; 36.5302 N / 83.1504 W (based on WCS-296 per locality)",
+    "Acc.#": "2176"
+  },
+  "page_2": {
+    "System": "Clinch R.",
+    "Locality": "Clinch R. at Ford 3.7 mi NE Twz, Co. Hamblen, TN",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Vegetation": "",
+    "Method": "seine",
+    "sample_1": [
+      {
+        "No.": "1",
+        "Species": "Campostoma anomalum",
+        "Cat#": "/"
+      },
+      {
+        "No.": "2",
+        "Species": "Hybopsis amblops",
+        "Cat#": "V"
+      },
+      {
+        "No.": "3",
+        "Species": "Nocomis micropogon lux.",
+        "Cat#": ""
+      },
+      {
+        "No.": "4",
+        "Species": "Etheostoma microperca",
+        "Cat#": ""
+      }
+    ],
+    "sample_2": [
+      {
+        "No.": "1",
+        "Species": "Noturus eleutherus (100+ released)",
+        "Cat#": "30"
+      },
+      {
+        "No.": "2",
+        "Species": "Lepidesthes sicculus",
+        "Cat#": "5"
+      },
+      {
+        "No.": "3",
+        "Species": "Phenacobius thumosenis",
+        "Cat#": "1"
+      },
+      {
+        "No.": "4",
+        "Species": "Pimephales uranops",
+        "Cat#": "2"
+      },
+      {
+        "No.": "5",
+        "Species": "Micropterus salmoides",
+        "Cat#": "3"
+      },
+      {
+        "No.": "6",
+        "Species": "",
+        "Cat#": ""
+      },
+      {
+        "No.": "7",
+        "Species": "",
+        "Cat#": ""
+      },
+      {
+        "No.": "8",
+        "Species": "Moxostoma duquesnei",
+        "Cat#": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+      "issues": [
+        "Handwritten locality field is complex and contains multiple lines and edits; some words unclear such as '(?)' after 'Murray'.",
+        "Method capture was partially overwritten; interpreted as 'Seine'.",
+        "Ecological data has crossed out text; remaining note reads: 'Pool name careless on label'.",
+        "Latitude and Longitude appear as one value each; possibly start/end missing or only one recorded.",
+        "Some abbreviations: 'N. Am' for North America, 'Savannah R.' as Savannah River, 'SC' for South Carolina.",
+        "Collector is 'H. Stirewalt', likely a name."
+      ]
+    },
+    "page_2": {
+      "form_type": "W.C. Starnes Collections card",
+      "issues": [
+        "Handwriting somewhat faint and partially abbreviated; interpreted 'St' as SC, 'Co' as Aiken.",
+        "Locality handwritten as 'Trib Savannah R.'.",
+        "Comments field contains 'Ag'd 9/71'."
+      ]
+    }
+  },
+  "page_1": {
+    "DATE": "30 Jan 1971",
+    "TIME": "",
+    "FIELD#": "WCS-0062",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Savannah",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "USA",
+        "ST./PROV.": "SC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Aiken",
+      "MAP SHEET": "",
+      "LOCALITY": "Tributary to Savannah R. at Murray (?) Rd. -- No further data"
+    },
+    "LAT": "33.5500",
+    "LONG": "81.7200",
+    "OTHER COORDS": "",
+    "VESSEL": "",
+    "CRUISE": "",
+    "STA#": "",
+    "PERMIT": "",
+    "COLLECTORS": "H. Stirewalt",
+    "METHOD CAPTURE": "Seine",
+    "DEPTH CAPTURE": "",
+    "PRESERVATIVE": "",
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "* Pool name careless on label",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "276",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "Ag'd 9/71"
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "0062",
+      "Drainage/System": "Trib Savannah R.",
+      "St": "SC",
+      "Co": "Aiken",
+      "Locality": "Trib Savannah R.",
+      "Date": "",
+      "Time": "",
+      "Coll'rs": "",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Color": "",
+      "Shore": "",
+      "Comments": "Ag'd 9/71",
+      "species list attached": ""
+    }
+  }
+}

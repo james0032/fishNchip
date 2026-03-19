@@ -1,0 +1,99 @@
+{
+  "page_1": {
+    "header": {
+      "PAMLICO/TAR": "",
+      "Coll#": "1093"
+    },
+    "Locality": "Coon Cr. - Rt 1609, @ 4 mi SE Oxford, Granville Co., N.C.",
+    "Date": "7 July 1979",
+    "Coll'rs": "W. & L. Starnes",
+    "Species_list": [
+      {
+        "No": "01",
+        "Species": "Clinostomus funduloides",
+        "Count": "4"
+      },
+      {
+        "No": "02",
+        "Species": "Nocomis leptocephalus",
+        "Count": "14"
+      },
+      {
+        "No": "03",
+        "Species": "Notropis albeolus",
+        "Count": "39"
+      },
+      {
+        "No": "04",
+        "Species": "N. analostanus",
+        "Count": "7"
+      },
+      {
+        "No": "05",
+        "Species": "N. ardens",
+        "Count": "4"
+      },
+      {
+        "No": "06",
+        "Species": "N. procne",
+        "Count": "5"
+      },
+      {
+        "No": "07",
+        "Species": "Catostomus commersoni",
+        "Count": "1",
+        "Notes": "(juv)"
+      },
+      {
+        "No": "08",
+        "Species": "Hypentelium nigricans",
+        "Count": "2"
+      },
+      {
+        "No": "09",
+        "Species": "Etheostoma nigrum",
+        "Count": "3"
+      },
+      {
+        "No": "10",
+        "Species": "Percina peltata",
+        "Count": "1"
+      },
+      {
+        "No": "11",
+        "Species": "P. roanoka",
+        "Count": "4"
+      }
+    ],
+    "Det": "WCS 12/79"
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": "",
+    "Coll#": "1093",
+    "Drainage/System": "Tar",
+    "St": "N.C.",
+    "Co": "Granville",
+    "Locality": "Coon Cr. - Rt 1609, @ 4 mi SE Oxford",
+    "Date": "7 July 1979",
+    "Time": "",
+    "Coll'rs": "W. & L. S.",
+    "Method": "seine",
+    "H2O Temp": "~70°",
+    "Current": "mod - dry",
+    "Width": "15 +",
+    "Depth": "1 - 2+",
+    "Substrate": "sand - rubble",
+    "Veget.": "murky",
+    "Shore": "deid - pine",
+    "Comments": "",
+    "species list attached": ""
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Species name 'Notropis albeolus' is assumed to be 'Notropis albolus' or 'Notropis albeolus' as per original, uncertain spelling.",
+    "page_2": "Handwritten text was legible though some abbreviations were present such as 'mod - dry'. The 'Shore' field had unclear initial letters, transcribed as 'deid - pine'.",
+    "Form types": {
+      "page_1": "Species list card with typed species list and counts",
+      "page_2": "W.C. Starnes Collections card, handwritten form"
+    }
+  }
+}

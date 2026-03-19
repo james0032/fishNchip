@@ -1,0 +1,97 @@
+{
+  "page_1": {
+    "DATE": "29 Dec 1969",
+    "TIME": "",
+    "FIELD#": "WCS-0020",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "Miss.",
+        "RIVER SUBBASINS": "Ohio/Tenn. / Fr. Brd./Virgin",
+        "COUNTRY": "USA",
+        "ST/PROV": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Cocke",
+      "MAP SHEET": "",
+      "LOCALITY": "Cokcy Cr. at TN 32 6.5 mi mi S / Newport",
+      "LAT": "35.8729 N",
+      "LONG": "83.2224 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, R.W. Boxhard",
+      "METHOD CAPTURE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "0020 V",
+      "Drainage/System": "Tenn./Fr. Br. / Virgin",
+      "ST": "TN",
+      "Co.": "Cocke",
+      "Locality": "Cockcy Cr. at Tn 32",
+      "Date": "29 Dec 1969",
+      "Time": "",
+      "Coll'rs": "W.C.S. R. Boxhard",
+      "Method": "electro-",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Color": "",
+      "Shore": "",
+      "Comments": "(species list attached)"
+    }
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1": [
+      "The handwritten text 'Cokcy' may be intended as 'Cocky' or 'Cocke', assumed as read.",
+      "The locality spans two lines and includes 'Cokcy Cr. at TN 32 6.5 mi mi S' on one line and 'Newport' below it.",
+      "The principal drainage handwritten words overlap and run into each other; 'Miss.' is clear, with 'Ohio/Tenn.' for river subbasins, and an additional crossed-out line is ignored.",
+      "Time field is blank.",
+      "Method capture field is blank.",
+      "No ecological data fields were filled.",
+      "Latitude and Longitude coordinates are transcribed as written with five decimal places."
+    ],
+    "page_2": [
+      "Method is partially written 'electro-' likely 'electrofishing' but not fully spelled out; transcribed as 'electro-'.",
+      "Drainage/System field handwriting is condensed and closely spaced: 'Tenn./Fr. Br. / Virgin'.",
+      "'Cockcy Cr.' spelling matches page 1.",
+      "No times, temp, current, width, depth, substrate, vegetation, color, or shore data provided.",
+      "Species list is referenced but not included; noted as '(species list attached)'."
+    ],
+    "form_types": {
+      "page_1": "NCSM Aquatic/Marine Field Data Sheet",
+      "page_2": "W.C. Starnes Collections card"
+    }
+  }
+}

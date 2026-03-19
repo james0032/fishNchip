@@ -1,0 +1,146 @@
+{
+    "TRANSCRIPTION NOTES": [
+        "Page 1: NCSM Aquatic/Marine Field Data Sheet identified. The entire form is filled out with a mix of handwriting and printing. Most text is legible. Some field labels have corresponding information handwritten above or below the line; this has been captured in the field value. The 'REGIONAL DATA' section was not explicitly labeled, but a printed section header exists; fields were filled under appropriate subsections.",
+        "Page 2: NCSM Aquatic/Marine Field Data Sheet (reverse side) identified. Page is labeled as a continuation ('ECOLOGICAL DATA', 'ACC.#', 'ADD. NOTES/SPECIES LISTS ETC.'). Most of the 'ADD. NOTES' section contains a list of species. The species are numbered in a column. The second column appears to be common name or abbreviation, with counts and comments on the right. This has been transcribed as a species list array. Some handwriting (e.g., in the 'ECOLOGICAL DATA' section) was placed in open space; it was matched to the nearest printed field label.",
+        "Page 3: W.C. Starnes Collections card identified. Printed card format. Most text is legible. The field labeled 'Coll. Act. #' is blank. The 'Continent' field has 'No.' printed, which has been transcribed. 'Coll'rs' field appears to list two names; both transcribed. Some fields are handwritten above the printed label line.",
+        "Page 4: Species list card identified. A handwritten note 'Piggot Ranch Pond' is at the top but is not associated with a specific card field, so it is placed under a general 'notes' key. The main content is a numbered list of species with counts. This has been transcribed as a species list array. The last entry for 'Micropterus salmoides' includes a comment in parentheses, which is included."
+    ],
+    "page_1": {
+        "NCSM Aquatic/Marine Field Data Sheet": {
+            "DATE": "17 OCT 2007",
+            "TIME": "1100-1400",
+            "FIELD#": "WCS-11119",
+            "REGIONAL DATA": {
+                "Freshwater": {
+                    "CONTINENT": "North America",
+                    "COUNTRY": "USA",
+                    "STATE": "NC",
+                    "COUNTY": "Carteret"
+                },
+                "Marine": {
+                    "OCEAN/REGION": "",
+                    "ISLAND": "",
+                    "NEAREST PORT/TOWN": "Harkers Island"
+                }
+            },
+            "LOCALE DATA/COLLECTING INFORMATION": {
+                "LOCALITY": "Ditch system at W side of Harkers Is. ~0.25 mi SE of junction of Island Rd. and Harkers Island Dr. on Harkers Island; part of the \"Harkers Island High School site\".",
+                "LAT/LONG": "34.69078° / -76.55433°",
+                "METHOD CAPTURE": "5.0 m seine",
+                "ENVIRONMENT": "Brackish pond",
+                "COLL'RS": "W.C. Starnes, W.F. Smith-Vaniz, & T. Maugel"
+            }
+        }
+    },
+    "page_2": {
+        "NCSM Aquatic/Marine Field Data Sheet (reverse side)": {
+            "ECOLOGICAL DATA": {
+                "STREAM WIDTH": "~3.0 m",
+                "MAX DEPTH": "~0.3 m",
+                "CURRENT": "none",
+                "SALINITY": "Slight",
+                "WATER TEMP": "",
+                "OTHER": "Heavily vegetated with algae; some salt marsh grass. Dark organic substrate."
+            },
+            "ACC.#": "",
+            "ADD. NOTES/SPECIES LISTS ETC.": {
+                "text": "Fishes caught. All small.",
+                "species_list": [
+                    {
+                        "number": "1",
+                        "species_abbrev": "G. holbrooki",
+                        "count": "6",
+                        "notes": ""
+                    },
+                    {
+                        "number": "2",
+                        "species_abbrev": "F. heteroclitus",
+                        "count": "~20",
+                        "notes": ""
+                    },
+                    {
+                        "number": "3",
+                        "species_abbrev": "F. diaphanus",
+                        "count": "1",
+                        "notes": ""
+                    },
+                    {
+                        "number": "4",
+                        "species_abbrev": "C. variegatus",
+                        "count": "1",
+                        "notes": ""
+                    },
+                    {
+                        "number": "5",
+                        "species_abbrev": "Menidia",
+                        "count": "1",
+                        "notes": "specimen"
+                    }
+                ]
+            }
+        }
+    },
+    "page_3": {
+        "W.C. Starnes Collections card": {
+            "Coll. Act. #": "",
+            "Continent": "No. Amer.",
+            "Country": "USA",
+            "Drainage/System/Subsyst.": "Atlantic Slope",
+            "Ocean-Region/Const.": "",
+            "ST": "NC",
+            "Co": "Carteret",
+            "Locality": "Ditch system at W side of Harkers Is. ~0.25 mi SE of junction of Island Rd. and Harkers Island Dr. on Harkers Island; part of the \"Harkers Island High School site\".",
+            "Date": "17 OCT 2007",
+            "Time": "1100-1400",
+            "Coll'rs": "W.C. Starnes / W.F. Smith-Vaniz",
+            "Method": "5.0 m seine",
+            "H2O Temp": "",
+            "Current": "none",
+            "Width": "~3.0 m",
+            "Depth": "~0.3 m",
+            "Color": "",
+            "Substrate": "Dark organic",
+            "Veget.": "Heavily vegetated with algae; some salt marsh grass",
+            "Environs": "Brackish pond",
+            "Comments": ""
+        }
+    },
+    "page_4": {
+        "Species list card": {
+            "notes": "Piggot Ranch Pond",
+            "species_list": [
+                {
+                    "number": "1",
+                    "species_name": "Lepomis macrochirus",
+                    "count": "35"
+                },
+                {
+                    "number": "2",
+                    "species_name": "Lepomis cyanellus",
+                    "count": "10"
+                },
+                {
+                    "number": "3",
+                    "species_name": "Lepomis microlophus",
+                    "count": "2"
+                },
+                {
+                    "number": "4",
+                    "species_name": "Lepomis punctatus",
+                    "count": "3"
+                },
+                {
+                    "number": "5",
+                    "species_name": "Lepomis gulosus",
+                    "count": "2"
+                },
+                {
+                    "number": "6",
+                    "species_name": "Micropterus salmoides",
+                    "count": "10",
+                    "notes": "(1 large)"
+                }
+            ]
+        }
+    }
+}

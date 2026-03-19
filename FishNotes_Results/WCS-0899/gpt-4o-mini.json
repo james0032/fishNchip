@@ -1,0 +1,90 @@
+{
+  "TRANSCRIPTION NOTES": "Field # and various details were legible, but some handwritten notes were difficult to read. Field and species names were mostly clear, with a couple of potential transcription inaccuracies due to handwriting.",
+  "page_1": {
+    "DATE": "8 Jan 1978",
+    "TIME": "1100-1200",
+    "FIELD#": "WCS-0899",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila Is., S. decoy (Palu Lagoon), 3.5 miles SW Pago Pago near airport",
+      "LAT": "14.37393 / -170.76384",
+      "LONG": "",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "sm. 0897",
+      "COLLECTORS": "WC & LB Starnes",
+      "METHOD CAPTURE": "seine / depth capture",
+      "DEPTH CAPTURE": "tim",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small/ large stream, upland/lowland, swamp; beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Drainage/System": "Palu Lagoon",
+    "W.C. STARNES": "0899",
+    "Coll.#": "",
+    "Co.": "Am. Samoa",
+    "St.": "Tutuila Is.",
+    "Locality": "Palu Lagoon - west side",
+    "Date": "6/8/78",
+    "Time": "11:00-12:00",
+    "Coll'rs": "W. C. Starnes",
+    "Method": "seine",
+    "H2O Temp": "85°",
+    "Current": "",
+    "Width": "",
+    "Depth": "2.3'",
+    "Substrate": "sand, mud, volcanic",
+    "Veget.": "filamentous algae",
+    "Shore": "rocky bank",
+    "Comments": "accessing difficult",
+    "No. Spns.": "1",
+    "Species": ""
+  },
+  "page_3": {
+    "text": ""
+  },
+  "page_4": {
+    "text": [
+      "0899 x",
+      "Mugil toschelli",
+      "M. seheli (liverscaled)",
+      "Hepsetta pinguis (misspelled)",
+      "Chorichthys sculptus"
+    ]
+  }
+}

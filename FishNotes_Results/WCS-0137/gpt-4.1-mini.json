@@ -1,0 +1,143 @@
+{
+  "page_1": {
+    "date": "9 Aug 1972",
+    "time": "",
+    "field#": "WCS-0137  2/2/201",
+    "regional data": {
+      "for freshwater only": {
+        "continent": "N. Am",
+        "principal drainage": {
+          "basin (entering sea)": "Miss",
+          "river subbasins": "Hatchie"
+        },
+        "country": "USA",
+        "st./prov.": "TN"
+      },
+      "for marine only": {
+        "ocean": "",
+        "ocean subbasin": "",
+        "country (if coastal collection)": "",
+        "st./prov.": ""
+      }
+    },
+    "locale data/collecting information": {
+      "counties": "Hardeman",
+      "map sheet": "",
+      "locality": "Hatchie R at TN 18, 2 mi NE ctra of Bolivar",
+      "lat": "35.2774 N",
+      "long": "88.9769 W",
+      "other coords": "",
+      "vessel": "",
+      "cruise": "",
+      "sta#": "",
+      "permit": "",
+      "collectors": "See - 0137",
+      "method capture": "",
+      "depth capture": "",
+      "preservative": ""
+    },
+    "ecological data": {
+      "general habitat": "",
+      "elev.": "",
+      "stream width": "",
+      "max depth": "",
+      "current": "",
+      "color": "",
+      "temp": "",
+      "salinity": "",
+      "tide": "",
+      "bottom type": "",
+      "vegetation": "",
+      "shore type": ""
+    },
+    "acc.#": "2176",
+    "add. notes/species lists etc.": "on back ->",
+    "handwritten notes": "Note upgrade 2/1/01 WCS"
+  },
+  "page_2": {
+    "field notes": {
+      "stream locality": "Hatchie R. at Tenn 18 near Bolivar - (NE side of island)",
+      "collection no.": "47152",
+      "county": "Hardeman",
+      "date": "8/9/72",
+      "notes": {
+        "depth": "2-6",
+        "width": "30-40'",
+        "current": "mod",
+        "substrate": "sand & mud, some stones, sush",
+        "shore": "natural woods"
+      },
+      "misc": "",
+      "species collected": [
+        {"num": 1, "species": "E. americanus", "count": "1"},
+        {"num": 2, "species": "Lepomis gasses", "count": "2"},
+        {"num": 3, "species": "Norsoma egidianum", "count": "2"},
+        {"num": 4, "species": "P. vigilax", "count": "12"},
+        {"num": 5, "species": "P. notatus", "count": "1"},
+        {"num": 6, "species": "N. cycalceus", "count": "1"},
+        {"num": 7, "species": "H. inebalis", "count": "13"},
+        {"num": 8, "species": "opsopodon simlex", "count": "1"},
+        {"num": 9, "species": "N. xomzilcio", "count": "0.5 (13 recs on NCSM)"},
+        {"num": 10, "species": "N. camurus", "count": "2"},
+        {"num": 11, "species": "N. janseus", "count": "6"},
+        {"num": 12, "species": "N. venustus", "count": "3"},
+        {"num": 13, "species": "N. umbatilis", "count": "1"},
+        {"num": 14, "species": "Ictulum punctatus", "count": "4"},
+        {"num": 15, "species": "Ictulum apitilis", "count": "2"},
+        {"num": 16, "species": "Natum pulberdui", "count": "2"},
+        {"num": 17, "species": "N. muiris", "count": "3"},
+        {"num": 18, "species": "N. phaun", "count": "3"},
+        {"num": 19, "species": "N. stigmanus", "count": "9"},
+        {"num": 20, "species": "A. sayanus", "count": "1"},
+        {"num": 21, "species": "E. olivercom", "count": "1"},
+        {"num": 22, "species": "L. cyenalis", "count": "2"},
+        {"num": 23, "species": "L. serruchus", "count": "2"},
+        {"num": 24, "species": "L. megalatus", "count": "5"},
+        {"num": "", "species": "M. edemodes", "count": "1, obs."},
+        {"num": "", "species": "E. chlorosomun", "count": "10"},
+        {"num": "", "species": "E. gnailli", "count": "1"},
+        {"num": "", "species": "G. nauni", "count": "8"},
+        {"num": "", "species": "P. maculatus", "count": "7"},
+        {"num": "", "species": "P. seena", "count": "1"}
+      ],
+      "notes add": "Many longer island \"channel cat\" 1 largemouth observed",
+      "bottom notes": "12-14 rays 3-4 rows cheeks"
+    },
+    "handwritten_date": "4/21/83"
+  },
+  "page_3": {
+    "w.c. starnes collections": {
+      "coll. act.#": "0137 V",
+      "continent": "N. Am",
+      "country": "USA",
+      "drainage/system/subsyst.": "",
+      "ocean-region/const.": "",
+      "st": "TN",
+      "co": "Hardeman",
+      "locality": "Hatchie R at TN 18 near Bolivar (NE side of island)",
+      "date": "8/9/72",
+      "time": "",
+      "coll'rs": "1",
+      "method": "",
+      "h2o temp": "",
+      "current": "mod",
+      "width": "30-40",
+      "depth": "2-6",
+      "color": "",
+      "substrate": "sand, mud, stones",
+      "veget.": "",
+      "environs": "natural woods",
+      "comments": "species list -- 30"
+    }
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1": "WCS-0137 field number corrected with additional marking '2/2/201'; locality latitude and longitude noted with 'W' added; collector field references 'See - 0137'. Some handwritten notes referencing an upgrade on 2/1/01.",
+    "page_2": "Multiple species names with some difficult handwriting making exact spelling uncertain especially scientific names; attempted best transcription. Some species counts were fractional or had notes. Some species names contain unclear abbreviations or errors; e.g., 'Norsoma egidianum', 'opsopodon simlex', 'N. xomzilcio', 'N. janseus', 'Natum pulberdui', 'E. olivercom', 'E. chlorosomun', 'G. nauni', 'P. seena' possibly misspellings or hard-to-read forms.",
+    "page_3": "Method field left blank though noted 'mod' current in other documents; only one collector noted '1'. Slight discrepancies in spacing and punctuation preserved. This page identified as W.C. Starnes Collections summary card."
+  },
+  "form_types": {
+    "page_1": "NCSM Aquatic/Marine Field Data Sheet",
+    "page_2": "Species list card with field notes",
+    "page_3": "W.C. Starnes Collections card"
+  }
+}

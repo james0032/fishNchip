@@ -1,0 +1,94 @@
+```json
+{
+    "TRANSCRIPTION NOTES": "Page 1 appears to be a pre-printed 'NCSM Aquatic/Marine Field Data Sheet' with handwritten entries. Legibility is generally good. Ambiguities: The value in the LAT field after '33.93988' is difficult to read; it looks like a continuation digit (potentially '33.939881' or '33.939885'), but is partially obscured. The ink of the written decimal values is slightly smudged. A note in the ECOLOGICAL DATA section is written above the line, which has been transcribed as part of the field. The 'ACC.#' and 'DATE REC'D' fields are blank. The back of the form (Page 2) contains a typed species list with handwritten annotations. The species names are typed; the 'Number' and 'Notes' columns are handwritten and smudged in places. The 'Number' for 'Heterandria formosa' is ambiguous (could be 7 or ?). The note for 'Lucania parva' is partially smudged but legible. The 'Lepomis macrochirus' note includes a date which has been transcribed as seen.",
+    "page_1": {
+        "DATE": "31 MAY 2012",
+        "TIME": "0930-1230",
+        "FIELD#": "WCS-17307",
+        "REGIONAL DATA": {
+            "freshwater": {
+                "OCEAN_REGION": "",
+                "DRAINAGE_SYSTEM_SUBSYST": "Waccamaw"
+            },
+            "marine": {
+                "OCEAN_REGION": "",
+                "CONSTITUENCY": ""
+            }
+        },
+        "LOCALE DATA_COLLECTING INFORMATION": {
+            "LOCALITY": "Lake Waccamaw, N.C. Along State Park shoreline south of boat ramp in emergent vegetation",
+            "LAT_LONG": "34.31400, -78.50713 / 33.93988?, -78.50713",
+            "METHOD CAPTURE": "seine, 10' 3/16\" mesh",
+            "WATER TEMP": "23.2°C",
+            "AIR TEMP": "",
+            "WATER COLOR_CONDITIONS": "",
+            "SALINITY": ""
+        },
+        "ECOLOGICAL DATA": {
+            "STREAM WIDTH": "",
+            "MAX DEPTH": "",
+            "CURRENT": "",
+            "SUBSTRATE": "fine silt/ detritus/ some woody debris above",
+            "VEGETATION": "abundant Typha and other emergent aquatics",
+            "ADDITIONAL ENVIRONMENTAL NOTES": "some filamentous algae"
+        },
+        "ACC.#": "",
+        "ADD. NOTES_SPECIES LISTS ETC.": "",
+        "DATE REC'D": ""
+    },
+    "page_2": {
+        "species_list": [
+            {
+                "Number": "1",
+                "Name": "Umbra pygmaea",
+                "Notes": ""
+            },
+            {
+                "Number": "2",
+                "Name": "Esox americanus",
+                "Notes": ""
+            },
+            {
+                "Number": "3",
+                "Name": "Notropis petersoni",
+                "Notes": "hybrid?"
+            },
+            {
+                "Number": "4",
+                "Name": "Notemigonus crysoleucas",
+                "Notes": ""
+            },
+            {
+                "Number": "5",
+                "Name": "Fundulus waccamensis",
+                "Notes": ""
+            },
+            {
+                "Number": "6",
+                "Name": "Heterandria formosa",
+                "Notes": ""
+            },
+            {
+                "Number": "7?",
+                "Name": "Lucania parva",
+                "Notes": "mature male, mottled/ colorful"
+            },
+            {
+                "Number": "8",
+                "Name": "Lepomis macrochirus",
+                "Notes": "2 males guarding nests (31 May 2012)"
+            },
+            {
+                "Number": "9",
+                "Name": "Lepomis microlophus",
+                "Notes": ""
+            },
+            {
+                "Number": "10",
+                "Name": "Lepomis punctatus",
+                "Notes": ""
+            }
+        ]
+    }
+}
+```

@@ -1,0 +1,66 @@
+```json
+{
+    "TRANSCRIPTION NOTES": {
+        "page_1": "Form identified as 'NCSM Aquatic/Marine Field Data Sheet'. Text is generally clear. Field 'DATE' originally had crossed-out text '12 OCT 1990' replaced with '11 OCT 1990'. Field 'METHOD CAPTURE' has additional descriptive text written above the printed line ('15ft. seine and bucket seine'), which has been included. 'WIDTH' and 'MAX DEPTH' values are in meters as indicated by 'mt'. 'SUBSTRATE' and 'VEGETATION' appear on separate lines; unclear if they are part of 'ECOLOGICAL DATA' but included as separate keys based on printed form structure. Text under 'LOCALITY' spans two lines and is included in full. A large hand-drawn 'X' is present in the lower right corner but carries no semantic information and is ignored. The handwriting for 'WATER TEMP' is unclear; transcribed as '23' but could be '25'.",
+        "page_2": "Form identified as 'Species list card' or free-form notes. This page contains a list of species with counts, organized into sections ('Species caught' and 'Species observed at stream'). Handwriting is generally clear. The fish species 'Etheostoma r. rufilineatum' is abbreviated and may be incomplete. Some species entries have additional notes in parentheses. The final entry under 'Species observed at stream' is a crayfish ('C. sp.'), clearly indicated.",
+        "page_3": "Form identified as 'W.C. Starnes Collections card'. Most fields are blank or filled with 'N/A'. Handwriting is clear where present. Field 'Coll. Act.#' format is WCS-1234. Field 'Date' uses M/D/Y format. 'Method' includes descriptive text. 'Width' and 'Depth' units implied as 'm' (meters). 'Environs' entry is multi-word and unclear; transcribed as 'hardwood - pine / floodplain' but reading is uncertain."
+    },
+    "page_1": {
+        "DATE": "11 OCT 1990",
+        "TIME": "1530-1600",
+        "FIELD#": "WCS-1234",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "RIVER SYSTEM": "Pee Dee R.",
+                "DRAINAGE": "Brown Cr."
+            },
+            "MARINE": {
+                "OCEAN/SEA": "",
+                "REGION": ""
+            }
+        },
+        "LOCALE DATA / COLLECTING INFORMATION": {
+            "LOCALITY": "Brown Cr. at SR 1545 bridge. S. side. ~ 200 m upstream of bridge. Union Co., NC",
+            "LAT / LONG": "35.01321 / 35.01300",
+            "METHOD CAPTURE": "15ft. seine and bucket seine",
+            "STREAM WIDTH": "4.5 mt",
+            "MAX DEPTH": "0.4 mt",
+            "CURRENT": "slow",
+            "SALINITY": "",
+            "WATER TEMP": "23"
+        },
+        "ECOLOGICAL DATA": {
+            "SUBSTRATE": "mud, silt, some sand, gravel",
+            "VEGETATION": "overhanging grasses and shrubs"
+        },
+        "ACC.#": "",
+        "ADD. NOTES/SPECIES LISTS ETC. on back": "See species list card"
+    },
+    "page_2": {
+        "text": "Species caught: Lepomis macrochirus (2), Lepomis microlophus (2), Lepomis gulosus (1), Pomoxis nigromaculatus (1), Etheostoma r. rufilineatum (1), Etheostoma olmstedi (3), Percina nigrofasciata (5), Noturus insignis (1), Ameiurus natalis (1) Species observed at stream: Notropis chiliticus, Semotilus atromaculatus, Gambusia affinis, C. sp. (crayfish)"
+    },
+    "page_3": {
+        "Coll. Act.#": "WCS-1234",
+        "Continent": "N. America",
+        "Country": "USA",
+        "Drainage/System/Subsyst.": "Pee Dee R. / Brown Cr.",
+        "Ocean-Region/Const.": "N/A",
+        "ST": "NC",
+        "Co": "Union",
+        "Locality": "Brown Cr. at SR 1545 bridge.",
+        "Date": "10/11/1990",
+        "Time": "1530-1600",
+        "Coll'rs": "W.C. Starnes, J. Doe",
+        "Method": "15ft seine",
+        "H2O Temp": "23",
+        "Current": "slow",
+        "Width": "4.5",
+        "Depth": "0.4",
+        "Color": "",
+        "Substrate": "mud, silt",
+        "Veget.": "grasses",
+        "Environs": "hardwood - pine / floodplain",
+        "Comments": "See field notes sheet for species list."
+    }
+}
+```

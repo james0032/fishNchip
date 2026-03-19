@@ -1,0 +1,159 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "9 Nov 2011",
+    "TIME": "1515-1650",
+    "FIELD#": "WCS-2967",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Amer.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Miss.",
+          "RIVER SUBBASINS": "Ohio / Tenn / Little"
+        },
+        "COUNTRY": "USA",
+        "ST/PROV.": "Blount"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Blount",
+      "MAP SHEET": "",
+      "LOCALITY": "Little R. 200 m+ road below Melrose Mill by Old Walland Hwy; 7.5 by 0.2 mi E Ctr. of Maryville",
+      "LAT": "35.7847",
+      "LONG": "83.837?",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "TWRA 1189",
+      "COLLECTORS": "W.C. Starnes, B.H. Tracy, P. [illegible], E. Harmon",
+      "METHOD CAPTURE": "bp shocker; 12' seine",
+      "DEPTH CAPTURE TO": "to int",
+      "PRESERVATIVE": "form / etoh"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "small upland river",
+      "ELEV.": "",
+      "STREAM WIDTH": "35-50 m ±",
+      "MAX DEPTH": "2 m",
+      "CURRENT": "fast",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "cobbly, bedrock, logs",
+      "VEGETATION": "Justicia stubble",
+      "SHORE TYPE": "rip., gravel, sand; rip. woods & shrub bs"
+    },
+    "ACC.#": "12646",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "up ~1 ft; collecting somewhat difficult",
+    "MARGINAL NOTES": "Google (other search)"
+  },
+  "page_2": {
+    "form_type": "Species list (handwritten)",
+    "species_list": [
+      {
+        "species": "Lamprey ammocete",
+        "count_or_notes": "1"
+      },
+      {
+        "species": "Campostoma",
+        "count_or_notes": "abund."
+      },
+      {
+        "species": "Hybopsis (Erimystax) insignis",
+        "count_or_notes": "3-4"
+      },
+      {
+        "species": "Hybopsis amblops",
+        "count_or_notes": "abund."
+      },
+      {
+        "species": "Lux. cocc.",
+        "count_or_notes": "abund."
+      },
+      {
+        "species": "Lux. chrysocephalus",
+        "count_or_notes": "common"
+      },
+      {
+        "species": "Noc. micropogon",
+        "count_or_notes": "common"
+      },
+      {
+        "species": "N. telescopus",
+        "count_or_notes": "abund."
+      },
+      {
+        "species": "Phen. oramgs",
+        "count_or_notes": "1"
+      },
+      {
+        "species": "Hyp. nigricans",
+        "count_or_notes": "abund."
+      },
+      {
+        "species": "M. dog.?",
+        "count_or_notes": "3-4"
+      },
+      {
+        "species": "E. jessiae comp",
+        "count_or_notes": "common"
+      },
+      {
+        "species": "E. simoterum",
+        "count_or_notes": "abund."
+      },
+      {
+        "species": "Fund. catenatus",
+        "count_or_notes": "common"
+      },
+      {
+        "species": "Cottus carolin(ae)",
+        "count_or_notes": "abund."
+      },
+      {
+        "species": "L. auritus",
+        "count_or_notes": "few"
+      },
+      {
+        "species": "L. cyanellus?",
+        "count_or_notes": "1-2"
+      },
+      {
+        "species": "Ambloplites",
+        "count_or_notes": "few"
+      },
+      {
+        "species": "M. dolomieu",
+        "count_or_notes": "2-3"
+      },
+      {
+        "species": "Mic. salmoides",
+        "count_or_notes": "1"
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": [
+    "Form type on page 1 identified as NCSM Aquatic/Marine Field Data Sheet; page 2 is a handwritten species list.",
+    "FIELD# written as WCS-2967. A separate number “2968” appears near the top right but is not tied to a labeled field and was not transcribed.",
+    "REGIONAL DATA > RIVER SUBBASINS: appears to read 'Ohio / Tenn / Little'; handwriting is cramped and could be interpreted differently.",
+    "LOCALE: numerous small annotations; highway number and the small distance before 'mi E Ctr. of Maryville' are difficult to read. I transcribed '0.2 mi' but this is uncertain.",
+    "LONG coordinate last digit is unclear; transcribed as '83.837?'",
+    "COLLECTORS: third name is unclear; recorded as 'P. [illegible]'.",
+    "METHOD CAPTURE: looks like 'bp shocker' (backpack electrofisher) plus '12' seine'.",
+    "DEPTH CAPTURE TO: appears to read 'to int' (uncertain meaning).",
+    "ECOLOGICAL DATA: STREAM WIDTH '35-50 m ±', MAX DEPTH '2 m', CURRENT 'fast' inferred from placement of words on the line; exact units/notations were abbreviated.",
+    "BOTTOM TYPE: read as 'cobbly, bedrock, logs' (spelling as written).",
+    "SHORE TYPE: last part reads 'rip. woods & shrub bs'—'bs' likely 'bases' or 'banks', uncertain.",
+    "Page 2 species list: several taxa abbreviated; I preserved abbreviations (e.g., 'Lux.' for Luxilus, 'Noc.' for Nocomis, 'Mic.' for Micropterus). One crossed-out item near 'Notropis' was omitted per instructions.",
+    "Species lines with uncertain readings kept as written: 'Phen. oramgs' (likely a Phenacobius species), 'M. dog.?' (likely a Moxostoma sp.), 'Cottus carolin(ae)' (ending unclear), and 'L. cyanellus?' with question mark retained.",
+    "If precise identifications or coordinates are needed, consult the original document or field notes."
+  ]
+}

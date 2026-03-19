@@ -1,0 +1,45 @@
+```json
+{
+    "TRANSCRIPTION NOTES": "Page 1 is a structured NCSM Aquatic/Marine Field Data Sheet, with sections and pre-printed labels. Page 2 is a free-form notes page with a list of fish and measurements. Legibility on page 1 is good. On page 2, the handwriting is clear, but some specific field associations (like the header values '3' and '6') and the final line are ambiguous. The final line appears to be an estimate of effort or gear use ('-1/4 hr. e-fishing / -2 hours seining'), but lacks a clear label. This unlabeled content has been placed in the page-level 'notes' object.",
+    "page_1": {
+        "DATE": "25 Jun 2003",
+        "TIME": "0900-1300 / 1300-1530",
+        "FIELD#": "WCS-5129",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "DRAINAGE/SYSTEM": "Cape Fear",
+                "SUB/SYSTEM": "Lower Cape Fear River",
+                "STREAM": "Old Creek"
+            },
+            "MARINE": {
+                "OCEAN-REGION": "",
+                "CONST": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "Old Creek at SR 1628 bridge, NW of Island Creek, Pender County",
+            "COUNTRY": "USA",
+            "STATE": "NC",
+            "COUNTY": "Pender",
+            "LAT/LONG": "34.43247 / -77.91671",
+            "METHOD CAPTURE": "3' x 6' bag seine"
+        },
+        "ECOLOGICAL DATA": {
+            "STREAM WIDTH": "10-15 m",
+            "MAX DEPTH": "0.3-1.5 m",
+            "CURRENT": "sluggish",
+            "SALINITY": "0-1 ppt",
+            "TEMP": "28° C",
+            "PH": "",
+            "SUBSTRATE": "mud, sand, silt",
+            "COVER/VEGETATION": "bank grasses, woody debris"
+        },
+        "ACC.#": "2003-05-31"
+    },
+    "page_2": {
+        "notes": {
+            "text": "3 6 Lepisosteus osseus 3, 100-150 mm TL Lepomis gulosus 5, 50-75 mm TL Cyprinella venusta 1, 50-55 mm TL Lepomis auritus 8, 45-110 mm TL Lepomis punctatus 4, 90-100 mm TL Lepomis punctatus juv. 100+ < 30 mm TL -1/4 hr. e-fishing / -2 hours seining"
+        }
+    }
+}
+```

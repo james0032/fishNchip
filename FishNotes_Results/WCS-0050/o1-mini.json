@@ -1,0 +1,74 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 form type: NCSM Aquatic/Marine Field Data Sheet. The printed label for 'Basin' was partially obscured ('PAL DRAINAGE'), but 'Albemarle' was recorded. The scribble '217 C' was entered under the last ecological field (Shore Type) and its exact meaning is unclear. Page 2 form type: W.C. Starnes Collections card. The Coll# handwritten as '0050 V.I.' is somewhat ambiguous. Drainage/System combined multiple elements ('Chowan/Roanoke St. Va. Co. Montgomery').",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "8 Jun 1970",
+    "TIME": "",
+    "FIELD#": "WCS-0050",
+    "REGIONAL DATA": {
+      "FRESHWATER ONLY": {
+        "CONTINENT": "N. Amer.",
+        "BASIN": "Albemarle",
+        "SUBBASINS": "Roanoke / N.Fk. R.",
+        "COUNTRY": "USA",
+        "ST/PROV": "VA",
+        "COV": "54-033"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Montgomery",
+      "MAP SHEET": "",
+      "LOCALITY": "North Fk. Roanoke R. off RT 603 / ca. 8-9 mi E Blacksburg",
+      "LATITUDE": "7.2334°N",
+      "LONGITUDE": "80.2556°W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, R.W. Bouchard",
+      "METHOD OF CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": "217 C",
+      "ENVR.": ""
+    },
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll#": "0050 V.I.",
+    "Drainage/System": "Chowan/Roanoke St. Va. Co. Montgomery",
+    "Locality": "North Fk. Roanoke R. (1 mi. off Rt. 603)",
+    "Date": "8 Jun. 1970",
+    "Time": "",
+    "Coll'rs": "WCS, R. Bouchard",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": ""
+  }
+}

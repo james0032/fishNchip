@@ -1,0 +1,83 @@
+{
+  "page_1": {
+    "DATE": "24 Sep 1969",
+    "TIME": "",
+    "FIELD#": "WCS.0024",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "Miss.",
+        "RIVER SUBBASINS": "Ohio / Cumberland / Crg Th. Colliery",
+        "COUNTRY": "USA",
+        "ST./PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Warren Fk",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Coffee (Madison Co.?)",
+      "LOCALITY": "Tributary to West Fork Hickory Cr. at TN 55 just S. of Warren co. line, 12.1-12.3",
+      "LAT": "35.5789° N",
+      "LONG": "85.9481° W",
+      "OTHER COORDS": "S1 / in mg strt McMinnville",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "R.W. Bouchard",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC.": "Coll. Acid 12/69 -- E. virgatum"
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "024",
+      "Drainage/System": "St.",
+      "Co.": "Colli",
+      "Locality": "Trib. to W. Fork Hickory Cr.",
+      "Date": "",
+      "Time": "",
+      "Coll'rs": "",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Color": "",
+      "Shore": "",
+      "Comments": "Agd 12/69 = JT Cat 69-95 (species list attached)"
+    }
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Some locality details and collector notes partially ambiguous due to handwriting. Possibly 'Madison Co.?' beside Coffee County. 'Crg Th. Colliery' could be 'Craig Th. Colliery' but unclear.",
+    "page_2": "Many fields left blank on the W.C. Starnes Collections card. 'Co.' field likely abbreviation for County; partially cut off as 'Colli'. Comments field mentions 'Agd 12/69 = JT Cat 69-95' referring to species list not included here.",
+    "form_types": {
+      "page_1": "NCSM Aquatic/Marine Field Data Sheet",
+      "page_2": "W.C. Starnes Collections card"
+    }
+  }
+}

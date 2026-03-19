@@ -1,0 +1,86 @@
+{
+  "page_1": {
+    "form": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "29 Sep 1969",
+    "TIME": "",
+    "FIELD#": "WCS-0030",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Miss",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "Tenn./ Duck",
+        "COUNTRY": "USA",
+        "ST./PROV.": "Tn 0101-13"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Maury",
+      "MAP SHEET": "",
+      "LOCALITY": "Flat Cr. at US 431 / 12.3 mi NE / Columbia",
+      "LAT": "35.653N",
+      "LONG": "86.80' W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "R.W. Borchard",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "Id'd 12/69"
+  },
+  "page_2": {
+    "form": "W.C. STARNES COLLECTIONS card",
+    "Coll#": "030",
+    "Drainage/System": "",
+    "St., Co.": "",
+    "Locality": "Flat Cr. at US 431",
+    "Date": "",
+    "Time": "",
+    "Coll'rs": "",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Wid'th": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "Apr 1969 (species list attached)"
+  },
+  "TRANSCRIPTION NOTES": [
+    "Form types: page 1 is an NCSM Aquatic/Marine Field Data Sheet; page 2 is a W.C. Starnes Collections card.",
+    "Several fields were blank on both pages and are represented as empty strings.",
+    "Page 1, 'RIVER SUBBASINS' was partly hard to read; the clearest text is 'Tenn./ Duck'. There may be an additional, faint word before this that was not confidently legible.",
+    "Page 1, 'ST./PROV.' includes an adjacent code written near the line that appears to be '0101-13'; included with the state value per instructions.",
+    "Page 1, 'COLLECTORS' handwriting was difficult; transcribed as 'R.W. Borchard' but this is uncertain.",
+    "Page 1 coordinates read as '35.653N' and '86.80' W' with a prime symbol on the longitude; punctuation retained as written.",
+    "Page 1 has a small, illegible annotation near the upper right margin that could not be associated with a specific field.",
+    "Page 2 'Locality' handwriting was faint; interpreted as 'Flat Cr. at US 431' in line with page 1. The date field on page 2 is blank, but 'Comments' reads 'Apr 1969 (species list attached)'."
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 uses the NCSM Aquatic/Marine Field Data Sheet form; Page 2 is a W.C. Starnes Collections card. 'R.W. Borckand' (Collector) is somewhat unclear; could be 'Borckand' or similar. Some city/geographic names or abbreviations are ambiguous due to handwriting: River Subbasins ('Duck/Tam.') may be 'Duck/Tam.' or similar. Latitude and longitude lines include some characters that could be a 'U' or marking—assumed to be part of the coordinates. On Page 2, the locality is partially unclear, but transcribed as best as possible. Handwritten date abbreviation on both pages ('9/69') assumed to be September 1969. No species list or numbers present. The majority of fields are left blank.",
+  "page_1": {
+    "FORM_TYPE": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "29 Sep 1969",
+    "TIME": "",
+    "FIELD#": "WCS-0030",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Miss",
+        "RIVER SUBBASINS": "Duck/Tam.",
+        "COUNTRY": "USA",
+        "ST./PROV.": "Tn.",
+        "": "0101-13"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Maury",
+      "MAP SHEET": "",
+      "LOCALITY": "Flat Cr. at US 431 / 12.3 mi NE Columbia",
+      "LAT": "35.653N",
+      "LONG": "86.830W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "R.W. Borckand"
+    },
+    "METHOD CAPTURE": "",
+    "DEPTH CAPTURE": "",
+    "PRESERVATIVE": "",
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "(small/ large stream, upland/lowland, swamp, beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "AgL 9/69"
+  },
+  "page_2": {
+    "FORM_TYPE": "W.C. Starnes Collections card",
+    "Coll#": "030",
+    "Drainage/System": "",
+    "St.": "",
+    "Co.": "",
+    "Locality": "Flat Cr. @ US 431",
+    "Date": "",
+    "Time": "",
+    "Coll'rs": "",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "AgL 9/69 (species list attached)"
+  }
+}

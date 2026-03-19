@@ -1,0 +1,73 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "3 Jun 2003",
+    "TIME": "2000-2015",
+    "FIELD#": "WCS-2451 = MSR-2003-46",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Miss",
+        "RIVER SUBBASINS": "White",
+        "COUNTRY": "USA",
+        "ST./PROV.": "AR"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Independence",
+      "MAP SHEET": "near Cave Cr. community",
+      "LOCALITY": "Cave Cr. at old RR xing … air mi N Ctr / Batesville (… Ln.?)",
+      "LAT": "35.8974",
+      "LONG": "91.6272",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W C Starnes, M E Raley, D K Howard, D A Hewitt, et al.",
+      "METHOD CAPTURE": "12' seine",
+      "DEPTH CAPTURE": "to 0.5 m",
+      "PRESERVATIVE": "EtOH"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "small spring-fed upland branch",
+      "(small/ large stream, upland/lowland, swamp, beach, etc.)": "1-3 m",
+      "ELEV.": "",
+      "STREAM WIDTH": "1-3 m",
+      "MAX DEPTH": "0.5 m",
+      "CURRENT": "fast - mod",
+      "COLOR": "clear",
+      "TEMP": "~60",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "gravel, rubble, sand",
+      "VEGETATION": "",
+      "SHORE TYPE": "field, rip. brush, trees"
+    },
+    "ACC.#": "11263",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "text": ""
+  },
+  "TRANSCRIPTION NOTES": [
+    "Form type: NCSM Aquatic/Marine Field Data Sheet.",
+    "A small date '6/27/03' is written at the upper right margin of the page but no field label is associated; left unassigned.",
+    "DATE appears to read '3 Jun 2003'. A small superscripted '4' near the DATE line may be a page number; ignored.",
+    "FIELD# had an additional notation '= MSR-2003-46' written beneath; included with the field value.",
+    "MAP SHEET handwriting difficult; interpreted as 'near Cave Cr. community'.",
+    "LOCALITY lines are partially illegible; retained clearly readable portions and used ellipsis where text could not be confidently read.",
+    "LAT/LONG interpreted as 35.8974 and 91.6272; decimal places were somewhat faint.",
+    "COLLECTORS list had several names between Starnes and Raley that were not legible; only clearly legible names transcribed and 'et al.' was written.",
+    "GENERAL HABITAT last word uncertain; interpreted as 'branch'.",
+    "CURRENT looked like 'fast' with 'mod' following; transcribed as 'fast - mod'.",
+    "TEMP had a tilde before 60; units not given.",
+    "Back side (page 2) was blank."
+  ]
+}

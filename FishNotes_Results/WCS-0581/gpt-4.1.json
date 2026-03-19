@@ -1,0 +1,175 @@
+{
+  "TRANSCRIPTION NOTES": "Form type: W.C. Starnes Collections card and attached species list. Nearly all text is clear and typed. Some handwritten values: 'Mobile', '4/25/76', '1000', 'strong', 'cobbly, sand', 'var.' (substrate), '4/25/76', 'H/3/76'. '40-50' was written over another value. Crossed-out values (e.g. erroneous numbers, substrate options) were ignored. All decipherable species counts are preserved. For 'E. jordani' the note '(7 ret. as )' is ambiguous. 'UT' and 'REJ' are rendered as in form.",
+  "page_1": {
+    "System": "Mobile / Coosa",
+    "Co": "Bradley",
+    "St": "Tn.",
+    "Coll. Act.#": "",
+    "Continent": "",
+    "Country": "",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "",
+    "Locality": "Conasauga R. at Tn 74",
+    "Date": "4/25/76",
+    "Time": "1000",
+    "Coll'rs": "WCS, Etnier, Williams; Jenkins et al.",
+    "Method": "sein",
+    "H2O Temp": "60°",
+    "Current": "strong",
+    "Width": "40-50",
+    "Depth": "1-2'",
+    "Substrate": "cobbly, sand, var.",
+    "Veget.": "T.",
+    "Shore": "",
+    "Species_List": [
+      {
+        "No.": "3",
+        "Species": "Campostoma anomalum",
+        "Cat#": "REJ"
+      },
+      {
+        "No.": "1",
+        "Species": "Hybopsis aestivalis",
+        "Cat#": "REJ"
+      },
+      {
+        "No.": "20+",
+        "Species": "Notropis callistius",
+        "Cat#": "REJ"
+      },
+      {
+        "No.": "30+",
+        "Species": "N. caeruleus",
+        "Cat#": "REJ"
+      },
+      {
+        "No.": "",
+        "Species": "N. c. chrysocephalus",
+        "Cat#": "REJ"
+      },
+      {
+        "No.": "2",
+        "Species": "N. lirurus",
+        "Cat#": "REJ"
+      },
+      {
+        "No.": "10+",
+        "Species": "N. trichroistius",
+        "Cat#": "REJ"
+      },
+      {
+        "No.": "15+",
+        "Species": "N. venustus stigmaturus",
+        "Cat#": "REJ"
+      },
+      {
+        "No.": "2",
+        "Species": "N. xenocephalus",
+        "Cat#": "REJ"
+      },
+      {
+        "No.": "20+",
+        "Species": "Phenacobius catostomus",
+        "Cat#": "REJ"
+      },
+      {
+        "No.": "2",
+        "Species": "Hypentelium etowanum",
+        "Cat#": "REJ"
+      },
+      {
+        "No.": "1",
+        "Species": "Noturus leptacanthus",
+        "Cat#": "REJ"
+      },
+      {
+        "No.": "4",
+        "Species": "Fundulus stellifer",
+        "Cat#": "REJ"
+      },
+      {
+        "No.": "2",
+        "Species": "Gambusia affinis",
+        "Cat#": "REJ"
+      },
+      {
+        "No.": "1",
+        "Species": "Lepomis cyanellus",
+        "Cat#": "REJ"
+      },
+      {
+        "No.": "5",
+        "Species": "L. megalotus",
+        "Cat#": "REJ"
+      },
+      {
+        "No.": "5",
+        "Species": "Micropterus coosae",
+        "Cat#": "REJ"
+      },
+      {
+        "No.": "1",
+        "Species": "Ambloplites arboemmus",
+        "Cat#": "REJ"
+      },
+      {
+        "No.": "10",
+        "Species": "Etheostoma coosae",
+        "Cat#": "REJ"
+      },
+      {
+        "No.": "40",
+        "Species": "E. jordani",
+        "Cat#": "REJ (7 ret. as )"
+      },
+      {
+        "No.": "1",
+        "Species": "E. rupestre",
+        "Cat#": "REJ"
+      },
+      {
+        "No.": "10",
+        "Species": "E. stigmaeum",
+        "Cat#": "REJ"
+      },
+      {
+        "No.": "1",
+        "Species": "E. trisella",
+        "Cat#": "REJ"
+      },
+      {
+        "No.": "5",
+        "Species": "Percina antesella",
+        "Cat#": "REJ"
+      },
+      {
+        "No.": "3",
+        "Species": "P. caprodes carbonaria",
+        "Cat#": "UT"
+      },
+      {
+        "No.": "2",
+        "Species": "P. sp. cf. caprodes",
+        "Cat#": "UT"
+      },
+      {
+        "No.": "2",
+        "Species": "P. palmaris",
+        "Cat#": "REJ"
+      },
+      {
+        "No.": "10+",
+        "Species": "P. nigrofasciata",
+        "Cat#": "REJ"
+      },
+      {
+        "No.": "3",
+        "Species": "Cottus carolinae zopherus",
+        "Cat#": "REJ"
+      }
+    ],
+    "Other": {
+      "Handwritten notes": "H/3/76"
+    }
+  }
+}

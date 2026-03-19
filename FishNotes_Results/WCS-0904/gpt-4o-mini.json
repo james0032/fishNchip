@@ -1,0 +1,106 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 contains a mixture of printed fields and handwritten text, with an unclear locality. Some handwritten notes seem to be overwritten. Page 2 is a concise summary with field variables clearly defined. Page 3 has ambiguities related to handwriting, particularly with species and annotations. Page 4 lists several species with no visible issues.",
+  "page_1": {
+    "DATE": "9 Jul 1978",
+    "TIME": "1300-1600",
+    "FIELD#": "WSS-0904",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I, S Shore, W of Pago Pago / Fagatele rocky reef",
+      "LAT": "14.26338",
+      "LONG": "-170.60000",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "sec 0847",
+      "COLLECTORS": "W.C. Starnes",
+      "METHOD CAPTURE": "seine",
+      "DEPTH CAPTURE": "2 m +",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small/large stream, upland/lowland, swamp; beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": "",
+      "ACC.#": "2176",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  },
+  "page_2": {
+    "Drainage/System": "Pacific O.",
+    "W.C. Starnes": "0904",
+    "Coll.#": "",
+    "AM. Samoa": "",
+    "St. Locality": "Fagatele bay rocky refuge",
+    "Date": "9 Jul 1978",
+    "Time": "1300-1600",
+    "Coll'rs": "W.C.S.",
+    "Method": "seine",
+    "H2O Temp": "85°F",
+    "Current": "",
+    "Width": "",
+    "Depth": "1.5 - 3 ft",
+    "Substrate": "",
+    "Veget.": "",
+    "Shore": "",
+    "Comments": ""
+  },
+  "page_3": {
+    "text": "Corythchethys intestinalis? / Amblygobius phalaena / Apogon kallopterus / Scorpaenodes guamensis / Eupoma centris nigrians / Praealictus natalis (blenny)"
+  },
+  "page_4": {
+    "species": [
+      {
+        "No. Spns.": "",
+        "Species": "Corythchethys intestinalis"
+      },
+      {
+        "No. Spns.": "",
+        "Species": "Amblygobius phalaena"
+      },
+      {
+        "No. Spns.": "",
+        "Species": "Apogon kallopterus"
+      },
+      {
+        "No. Spns.": "",
+        "Species": "Scorpaenodes guamensis"
+      },
+      {
+        "No. Spns.": "",
+        "Species": "Eupoma centris nigrians"
+      },
+      {
+        "No. Spns.": "",
+        "Species": "Praealictus natalis (blenny)"
+      }
+    ]
+  }
+}

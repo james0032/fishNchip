@@ -1,0 +1,82 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: NCSM Aquatic/Marine Field Data Sheet. Handwritten cursive text mostly legible, some abbreviations. Depth capture handwritten overwriting with corrections.",
+    "page_2": "Form type: W.C. Starnes Collections card. Handwritten mixed cursive and printed text with some abbreviations and question marks. Legible overall except slight ambiguity on substrate word which appears as 'rocky?'."
+  },
+  "page_1": {
+    "DATE": "4 Aug 1979",
+    "TIME": "0900-1200",
+    "FIELD#": "WCS-1113",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "",
+          "RIVER SUBBASINS": ""
+        },
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Atlantic",
+        "OCEAN SUBBASIN": "Gulf of Maine",
+        "COUNTRY (if coastal collection)": "USA",
+        "ST./PROV.": "ME"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Hancock",
+      "MAP SHEET": "",
+      "LOCALITY": "Gulf of Maine, off Mount Desert I, 3-5 mi E Seal Harbor",
+      "LAT": "44.2820 N",
+      "LONG": "68.0940 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "n/a",
+      "COLLECTORS": "W.C. & LB Starnes, C.C. Swift, GH Burgess et al.",
+      "METHOD CAPTURE": "angling",
+      "DEPTH CAPTURE": "40-50 m",
+      "PRESERVATIVE": "",
+      "ECOLOGICAL DATA": {
+        "GENERAL HABITAT": "",
+        "ELEV.": "",
+        "STREAM WIDTH": "",
+        "MAX DEPTH": "",
+        "CURRENT": "",
+        "COLOR": "",
+        "TEMP": "",
+        "SALINITY": "",
+        "TIDE": "",
+        "BOTTOM TYPE": "",
+        "VEGETATION": "",
+        "SHORE TYPE": ""
+      },
+      "ACC.#": "2176",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "1113",
+      "Drainage/System": "W.N. Atlantic O",
+      "St.": "ME",
+      "Co.": "Hancock",
+      "Locality": "Gulf-Maine ~ 3 mi. E. Seal Harbor",
+      "Date": "4 Aug 1979",
+      "Time": "0900-12m",
+      "Coll'rs": "W.C. & L.B. Starnes, C. Swift, G. Burgess et al.",
+      "Method": "deep angling fish",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "130 ft",
+      "Substrate": "rocky?",
+      "Veget.": "",
+      "Color": "clear",
+      "Shore": "",
+      "Comments": "Col. dept 46 (species list attached)"
+    }
+  }
+}

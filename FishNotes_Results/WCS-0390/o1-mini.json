@@ -1,0 +1,115 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1 identified as W.C. Starnes Collections card.",
+    "Page 2 identified as species list card (Collection Data).",
+    "Species names transcribed exactly as written, though spellings (e.g. 'Esax americanum', 'Umbra pygmaea', 'Chologaster coronatus', 'Centarchus macropterus') may be uncertain.",
+    "Collector on page 2 listed as 'LOB'; this abbreviation is unclear.",
+    "The notation 'I' in Cat.# may denote a Roman numeral one; transcribed as uppercase letter 'I'.",
+    "Bottom note '2/6/83' on page 2 appears to be a later annotation and is included in free-form text."
+  ],
+  "page_1": {
+    "Form Type": "W.C. Starnes Collections card",
+    "Coll. Act.#": "390",
+    "Continent": "N. Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "NEUSE",
+    "ST": "N.C.",
+    "Co": "CRAVEN/PITT",
+    "Locality": "CREEPING SWAMP AT US43 ON CRAVEN/PITT LINE",
+    "Date": "6/28/75",
+    "Time": "",
+    "Coll'rs": "WCS, BETSON, McCORMICK",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "SLUG",
+    "Width": "50'",
+    "Depth": "5-6'",
+    "Color": "",
+    "Substrate": "MUD",
+    "Veget.": "",
+    "Environs": "WOODS",
+    "Comments": "Collected behind weir, not channelized river - high, muddy.\n1. Esax americanum a w/r\n2. Umbra pygmaea 27\n3. Gambusia affinis 3\n4. Chologaster coronatus 1\n5. Aphredoderus sayanus 8\n6. Acantharchus pomotis 1\n7. Centrarchus macropterus 1\n8. Enneacanthus gloriosus 2\n9. E. obesus\n10. Amia calva - observed by McCormick",
+    "text": "Sample largely a 25' sq ft area in vegetation"
+  },
+  "page_2": {
+    "Form Type": "Species list card",
+    "System": "NEUSE",
+    "Date": "6/28/75",
+    "Collection #": "110-12",
+    "Locality": "CREEPING SWAMP AT US43 ON CRAVEN/PITT LINE",
+    "Co.": "CRAVEN/PITT",
+    "St.": "NC",
+    "Depth": "5-6",
+    "Width": "50'",
+    "Current": "SLUG",
+    "Shore": "WOODED",
+    "Temp": "",
+    "Substrate": "MUD",
+    "Collectors": "WCS, LOB, McCormick",
+    "Collection Notes": "Coll behind state weir not channelized river high muddy",
+    "Collection Data": [
+      {
+        "No.": "1",
+        "Species": "Esax americanum",
+        "No. coll'd.": "2",
+        "Cat.#": "n/a"
+      },
+      {
+        "No.": "2",
+        "Species": "Umbra pygmaea",
+        "No. coll'd.": "27",
+        "Cat.#": "45-1-2"
+      },
+      {
+        "No.": "3",
+        "Species": "Gambusia affinis",
+        "No. coll'd.": "3",
+        "Cat.#": "I"
+      },
+      {
+        "No.": "4",
+        "Species": "Chologaster coronatus",
+        "No. coll'd.": "1",
+        "Cat.#": "I"
+      },
+      {
+        "No.": "5",
+        "Species": "Aphredoderus sayanus",
+        "No. coll'd.": "8",
+        "Cat.#": ""
+      },
+      {
+        "No.": "6",
+        "Species": "Acantharchus pomotis",
+        "No. coll'd.": "1",
+        "Cat.#": "164-1-2"
+      },
+      {
+        "No.": "7",
+        "Species": "Centrarchus macropterus",
+        "No. coll'd.": "1",
+        "Cat.#": ""
+      },
+      {
+        "No.": "8",
+        "Species": "Enneacanthus gloriosus",
+        "No. coll'd.": "2",
+        "Cat.#": "I"
+      },
+      {
+        "No.": "9",
+        "Species": "E. obesus",
+        "No. coll'd.": "37",
+        "Cat.#": "164-7-4"
+      },
+      {
+        "No.": "10",
+        "Species": "Amia calva",
+        "No. coll'd.": "observed by McCormick",
+        "Cat.#": ""
+      }
+    ],
+    "text": "REPRODUCTION OCCURING SAMPLE LARGELY A 25' sq ft area IN VEGETATION\n2/6/83"
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Field# originally written as WCS-2978 was crossed out and replaced with 2976; used WCS-2976",
+    "METHOD CAPTURE text '60 Taylor' is uncertain, could be '60 daylor'; included both handwritten lines",
+    "VEGETATION field was difficult to read, transcribed as 'substr.'",
+    "Species list contains many abbreviations and potentially misspelled names; transcribed exactly as written",
+    "Top of species list 'keps of all rep't' is unclear; included under notes"
+  ],
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "13 Nov 2011",
+    "TIME": "1310-1450",
+    "FIELD#": "WCS-2976",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Miss.",
+          "RIVER SUBBASINS": "Ohio/Tenn"
+        },
+        "COUNTRY": "USA",
+        "ST./PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Hancock",
+      "MAP SHEET": "X",
+      "LOCALITY": "Clinch R. at Frost Ford, by Jimmie Roberts Rd (4.0 km above Panthera), 3.6 air mi E of Sneedville",
+      "LAT": "36.5362 N",
+      "LONG": "83.1504 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "TWRA",
+      "COLLECTORS": "Sue 2967",
+      "METHOD CAPTURE": "60 Taylor\n17' seine",
+      "DEPTH CAPTURE": "to 1 m",
+      "PRESERVATIVE": "formalin + etoh."
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "med. Ridges o/vally river",
+      "ELEV.": "",
+      "STREAM WIDTH": "50 m",
+      "MAX DEPTH": "2 m +",
+      "CURRENT": "fast/med.",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "gravel/sand, ledge rock/rubble",
+      "VEGETATION": "substr.",
+      "SHORE TYPE": "fields & riparian trees etc."
+    },
+    "ACC.#": "12486",
+    "ADD. NOTES/SPECIES LISTS ETC.": "* Frost Ford is a local name, not found on most maps"
+  },
+  "page_2": {
+    "form_type": "Species list/back of field sheet",
+    "notes": "keps of all rep't",
+    "species_list": [
+      {
+        "species": "Lampreys Ichthyomyzon sp.",
+        "notes": "2 unclipped (placed w/ WCS-2978 to keep separate)"
+      },
+      {
+        "species": "Campostoma Hy. amblyops",
+        "status": "abund."
+      },
+      {
+        "species": "Copt. Cyp. galabra",
+        "status": "few"
+      },
+      {
+        "species": "Lux. chrysocyepy",
+        "status": "com."
+      },
+      {
+        "species": "Noc. micropaga",
+        "status": "few"
+      },
+      {
+        "species": "Noto sp. (sanfin)",
+        "status": "few"
+      },
+      {
+        "species": "N. telescopus",
+        "status": "few"
+      },
+      {
+        "species": "N. leuciscus",
+        "status": "abund."
+      },
+      {
+        "species": "Pim. petatus",
+        "status": "1"
+      },
+      {
+        "species": "Ethe. dugg.",
+        "status": "abund."
+      },
+      {
+        "species": "Not. cluthremus",
+        "status": "abund."
+      },
+      {
+        "species": "Fund. catantus",
+        "status": "com."
+      },
+      {
+        "species": "otus ceredin",
+        "status": "few"
+      },
+      {
+        "species": "Leps. auritus",
+        "status": "few"
+      },
+      {
+        "species": "Habt. rupestris",
+        "status": "few"
+      },
+      {
+        "species": "Me. delomnis",
+        "status": "few"
+      },
+      {
+        "species": "L. megalotis",
+        "status": "absent"
+      },
+      {
+        "species": "E. caeruleum",
+        "status": "few"
+      },
+      {
+        "species": "E. coenalum",
+        "status": "few"
+      },
+      {
+        "species": "E. renenoni",
+        "status": "few"
+      },
+      {
+        "species": "E. ruf.",
+        "status": "absent"
+      },
+      {
+        "species": "E. denianotii",
+        "status": "com."
+      },
+      {
+        "species": "E. melanie",
+        "status": "few"
+      },
+      {
+        "species": "P. evites",
+        "status": "abund."
+      },
+      {
+        "species": "E. tennamenosis",
+        "status": "com."
+      },
+      {
+        "species": "E. uistaceatus",
+        "status": "2"
+      },
+      {
+        "species": "E. zmode",
+        "status": "com."
+      }
+    ]
+  }
+}

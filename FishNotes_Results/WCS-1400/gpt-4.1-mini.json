@@ -1,0 +1,73 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "Species list card",
+      "notes": "Some smearing/slightly faded text. The crossed-out text on the date line was ignored."
+    },
+    "page_2": {
+      "form_type": "W.C. Starnes Collections card",
+      "notes": "Several handwritten words merged or abbreviated, processed carefully. Some abbreviations and shorthand in 'Comments' and 'Environs' were transcribed as written. Time and date fields contain multiple time values separated by a slash as indicated. Minor legibility issues corrected to best reading."
+    }
+  },
+  "page_1": {
+    "Collection": "UMPQUA/S UMPQUA",
+    "Coll#": "1400",
+    "Location": {
+      "Description": "South Umpqua R. 1/4 mi below (W) I-5, Douglas Co., Ore."
+    },
+    "Date": "27 June 1981",
+    "Collectors": "W & L Starnes, C. Gilbert, G. Burgess",
+    "Species List": [
+      {
+        "No": "01",
+        "Species": "Ptychocheilus umpquae",
+        "Count": "13",
+        "Notes": "(2 UT)"
+      },
+      {
+        "No": "02",
+        "Species": "Rhinichthys evermanni",
+        "Count": "10",
+        "Notes": "(1 \" )"
+      },
+      {
+        "No": "03",
+        "Species": "Catostomus macrocheilus",
+        "Count": "6",
+        "Notes": "juv"
+      },
+      {
+        "No": "04",
+        "Species": "Cottus perplexus",
+        "Count": "22",
+        "Notes": "(4 UT)"
+      }
+    ],
+    "Det": "WCS 12/81"
+  },
+  "page_2": {
+    "W. C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "1400",
+      "Continent": "N. Am.",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "Umpqua",
+      "Ocean-Region/Const.": "S. Umpqua",
+      "ST": "Ore.",
+      "Co": "Douglas",
+      "Locality": "South Umpqua R. - 1/4 mi below I-5",
+      "Date": "27 June 1981",
+      "Time": "1530-1700",
+      "Coll'rs": "W & L S., G. Burgess",
+      "Method": "seine",
+      "H2O Temp": "65°",
+      "Current": "",
+      "Width": "100+",
+      "Depth": "1-4 ft",
+      "Color": "murky",
+      "Substrate": "boulder - cobble, bed rock",
+      "Veget.": "Elders in pools",
+      "Environs": "riper. brush, conif. forest",
+      "Comments": "R. evermanni from fast water w/ large cobbles - many addtl spp ret. by CRG"
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "page_1": {
+    "DATE": "8 Jan 1976",
+    "TIME": "2000",
+    "FIELD#": "WCS-0902",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific O.",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila Is., S Shore, Palo lagoon (w bank) about 3.5 air mi SW Pago Pago near airport",
+      "LAT": "14°33'35\" / 14°33'35\"",
+      "LONG": "170°7,080 W / 170°7,080 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMITS": "cn 0847",
+      "COLLECTORS": "W.C. Starnes, P. Batty",
+      "METHOD CAPTURE": "angling",
+      "DEPTH CAPTURE": "to 3 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Drainage/System": "Pacific",
+    "Collector": "W.C. Starnes",
+    "Collection Number": "WCS 962",
+    "Page": "-6",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "Tutuila Is. S. shore - Palo Lagoon (west bank)",
+    "Date": "6/8/78",
+    "Time": "2000",
+    "Coll'rs": "W.C.L.S.  Pete Batty",
+    "Method": "angling - nite",
+    "H2O Temp": "85",
+    "Current": "mod",
+    "Width": "1-10",
+    "Depth": "",
+    "Substrate": "sand, mud, rubble",
+    "Veget.": "filamentous algae",
+    "Shore": "rocky bank",
+    "Comments": ""
+  },
+  "page_3": {
+    "species_list": [
+      {
+        "No.": "",
+        "Spns.": "",
+        "Species": "Lethrinus harak"
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1": "LAT and LONG written with unclear notation, interpreted as degrees, minutes, and decimal minutes with a slash indicating repeat; LOCALITY spans multiple lines as indicated by a caret '^'.",
+    "page_2": "Abbreviations such as 'mod' interpreted as 'moderate', 'nite' as 'night'; some fields not fully completed (Depth).",
+    "page_3": "Only one species listed; incomplete species entry format.",
+    "form_types": {
+      "page_1": "NCSM Aquatic/Marine Field Data Sheet",
+      "page_2": "W.C. Starnes Collections card",
+      "page_3": "Species list card"
+    }
+  }
+}

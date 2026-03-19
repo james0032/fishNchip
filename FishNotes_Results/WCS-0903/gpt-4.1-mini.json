@@ -1,0 +1,98 @@
+{
+  "page_1": {
+    "DATE": "8 Jun 1978",
+    "TIME": "",
+    "FIELD#": "WCS-0903 2/4/62",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila Island area (purchased at market in Pago Pago)",
+      "LAT": "14.3333 S",
+      "LONG": "170.6666 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "n/a",
+      "COLLECTORS": "WC Comm. Fisherman",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": "",
+      "ECOLOGICAL DATA": "purchased by WC STARNES 6/8/78",
+      "GENERAL HABITAT": "1 - Decapterus",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": "",
+      "ACC.#": "2176",
+      "ADD. NOTES/SPECIES LISTS ETC.": ""
+    }
+  },
+  "page_2": {
+    "Drainage/System": "Pacific Agg.",
+    "W.C. STARNES": "",
+    "Coll#": "0903",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "Purchased at market - Pago Pago",
+    "Date": "6/8/78",
+    "Time": "",
+    "Coll'rs": "",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget": "",
+    "Shore": "",
+    "Comments": "",
+    "Species List": [
+      {
+        "No. Spns.": "",
+        "Species": "Decapterus macrosoma ?"
+      }
+    ]
+  },
+  "page_3": {
+    "species_list": [
+      {
+        "ID": "0903x",
+        "Species": "Decapterus macrosoma"
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Handwritten text was generally legible but included casual abbreviations (e.g., 'WC Comm. Fisherman'). The 'FIELD#' includes a date '2/4/62' that may be a cross-reference or annotation.",
+    "page_2": "Most fields besides header data and locality were left blank. The species name 'Decapterus macrosoma' is followed by a question mark, indicating uncertainty.",
+    "page_3": "Simple species list card; no ambiguity detected.",
+    "Form Types": {
+      "page_1": "NCSM Aquatic/Marine Field Data Sheet",
+      "page_2": "W.C. Starnes Collections card",
+      "page_3": "Species list card"
+    }
+  }
+}

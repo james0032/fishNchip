@@ -1,0 +1,39 @@
+```json
+{
+    "TRANSCRIPTION NOTES": "Page 1: Handwritten entries on an NCSM Aquatic/Marine Field Data Sheet. Most text is legible, though some sections were left blank or are minimal. Some field headings are pre-printed on the form. Handwriting in 'Watershed' field is somewhat cramped and the third word may be 'Turbidity' with a number written in it, but it's partially smudged. 'Local Name' field has a checkmark-like mark and unclear characters. The 'Current' value is ambiguous and abbreviated.",
+    "page_1": {
+        "DATE": "5 Jun 2006",
+        "TIME": "1245-1800",
+        "FIELD#": "WCS-",
+        "REGIONAL DATA": {
+            "freshwater": {
+                "Watershed": "Neuse River > Contentnea Crk > Little Contentnea Crk",
+                "Other": ""
+            },
+            "marine": {
+                "Province": "",
+                "Ocean-Region": ""
+            }
+        },
+        "LOCALE DATA / COLLECTING INFORMATION": {
+            "STATE": "NC",
+            "COUNTRY": "USA",
+            "County": "Pitt",
+            "Local Name": "~Turbidity",
+            "LOCALITY": "Little Contentnea Creek, at SR 1526 (Willoughby Park Rd), 4.1 km SE of Falkland (Pitt Co.)",
+            "LAT/LONG": "",
+            "METHOD CAPTURE": "backpack electrofisher",
+            "STREAM WIDTH": "~12 m",
+            "MAX DEPTH": "2.0 m",
+            "CURRENT": "",
+            "SALINITY": ""
+        },
+        "ECOLOGICAL DATA": {
+            "Substrate": "silt & sand",
+            "Vegetation": "sparse woody debris"
+        },
+        "ACC.#": "",
+        "ADD. NOTES / SPECIES LISTS ETC. ON BACK": ""
+    }
+}
+```

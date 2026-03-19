@@ -1,0 +1,173 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form identified as NCSM Aquatic/Marine Field Data Sheet. Some handwriting difficult to interpret (e.g. basin and river subbasins). Abbreviations and shorthand noted in ecological data and locality. Some text overlaps or corrections but unclear; best judgment used without inferring missing values.",
+    "page_2": "Handwritten species list and notes; several scientific names mostly abbreviated or shorthand. Some species names abbreviated or partly written (e.g., genus and part of species). Counts and notes are sometimes numeric or abbreviation (e.g. USGS). The left margin contains vertical notes possibly referencing species groups but unclear without additional context.",
+    "General": "No numeric fields inferred beyond those written. Crossed-out text ignored. Some handwritten notes in margins included where pertinent."
+  },
+  "page_1": {
+    "DATE": "28 Jan 2000",
+    "TIME": "0900 - 1730",
+    "FIELD#": "UCS-2175",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Amer",
+        "PRINCIPAL DRAINAGE": "Snake Co.",
+        "BASIN (entering sea)": "FL Minor Coasts",
+        "RIVER SUBBASINS": "Biscayne Bay most",
+        "COUNTRY": "USA",
+        "ST./PROV.": "FL"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Miami-Dade",
+      "MAP SHEET": "immediately",
+      "LOCALITY": "Snake Creek Canal, 1 km reach, W of US 441, ca 1 mi S Broward Co. line",
+      "LAT": "25.9604 N",
+      "LONG": "80.2093 W",
+      "OTHER COORDS": "G48.28",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "w/ USGS",
+      "COLLECTORS": "See D173, W.C. Starnes, GM Hogue, TL Fullbright, AD Fitzpatrick, ME Rolley, JD Williams et al.",
+      "METHOD CAPTURE": "shrt boat",
+      "DEPTH CAPTURE": "1-4",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large canal w/ sloughed banks etc.",
+      "ELEV.": "55 m",
+      "STREAM WIDTH": "15 ft",
+      "MAX DEPTH": "",
+      "CURRENT": "0",
+      "COLOR": "slight dark stain",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "muddy sediment, sand, detritus",
+      "VEGETATION": "above & submersed",
+      "SHORE TYPE": "grassy canal banks some cane etc."
+    },
+    "ACC.#": "6731",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "rice nets & 1 large C. managuense in bucket ang prior collection."
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "name": "Ctenopharyngodon",
+        "count": "1",
+        "notes": "N/R"
+      },
+      {
+        "name": "F. chysostus",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "F. seminolis",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Gambusia",
+        "count": "",
+        "notes": "USGS"
+      },
+      {
+        "name": "Lucania",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Heterandria",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Poecilia",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Belonesox",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "Monopterus",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Centrarchus undecimalis",
+        "count": "1",
+        "notes": "14/15 N/R"
+      },
+      {
+        "name": "Chaenobryttus",
+        "count": "",
+        "notes": "USGS"
+      },
+      {
+        "name": "L. macrochirus",
+        "count": "many",
+        "notes": "N/R"
+      },
+      {
+        "name": "L. microlophus",
+        "count": "many",
+        "notes": "N/R"
+      },
+      {
+        "name": "M. salmoides",
+        "count": "few",
+        "notes": "N/R"
+      },
+      {
+        "name": "L. puncti",
+        "count": "",
+        "notes": "USGS"
+      },
+      {
+        "name": "P. nigromac",
+        "count": "1",
+        "notes": "N/R"
+      },
+      {
+        "name": "L. marquensis",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "name": "E. gibriosus",
+        "count": ""
+      },
+      {
+        "name": "Hemichromis letournoui",
+        "count": "",
+        "notes": "absent"
+      },
+      {
+        "name": "Cich. bimaculatus",
+        "count": "",
+        "notes": "absent"
+      },
+      {
+        "name": "Tilapia maraceae",
+        "count": "",
+        "notes": "(USGS)"
+      },
+      {
+        "name": "Cich-managuense",
+        "count": "10-12"
+      }
+    ],
+    "text": "Vertical margin notes: Cichl occellaris, Dorsander, (most common)"
+  }
+}

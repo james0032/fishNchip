@@ -1,0 +1,122 @@
+```json
+{
+    "TRANSCRIPTION NOTES": "Page 1: Pre-printed 'NCSM Aquatic/Marine Field Data Sheet' form filled out by hand. Overall legible. The 'REGIONAL DATA' section headers 'MARINE' and 'FRESH WATER' are both present; the former is mostly blank. Handwriting is clear but some values are small. The printed field label 'DEPTH (in meters)' has the word 'meters' printed on the form; the transcribed value '0.4' was written above the line. 'TIME' field appears to have two entries: a start time and a bracketed end time/period; transcribed per instructions as a single string with slash separation. The words 'backpack electrofisher' are written clearly below the 'METHOD CAPTURE' line. The 'B' in 'B.S.' at the start of the 'LOCALITY' line may stand for 'Brier', but is transcribed as written. Page 2: Reverse side of the same form, containing the 'ACC.#' and 'ADD. NOTES/SPECIES LISTS ETC.' sections. The species list is handwritten in three columns (Number, Species, Remarks). Handwriting is clear. The numbers in the 'Number' column are sequential from 1 to 14. The word 'Total' is written under the number column with '26' in the 'Remarks' column, which is transcribed as a separate entry in the species list array. Some species names have common names in parentheses in the 'Species' column; these are transcribed as written. Form type identified as NCSM Aquatic/Marine Field Data Sheet for both pages.",
+    "page_1": {
+        "DATE": "24 Aug 1992",
+        "TIME": "1215 / [13]45",
+        "FIELD#": "WCS-2618",
+        "REGIONAL DATA": {
+            "MARINE": {
+                "OCEAN / REGION / CONST.": "",
+                "SUB-REGION": "",
+                "BAY / SOUND / ETC.": "",
+                "ISLAND": ""
+            },
+            "FRESH WATER": {
+                "DRAINAGE SYSTEM": "Neuse R.",
+                "SUB-UNIT": "B.S. Cr."
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "CONTINENT": "N. America",
+            "COUNTRY": "USA",
+            "STATE": "NC",
+            "COUNTY": "Craven",
+            "LOCALITY": "B.S. Cr. on rt. of SR 1114, ca. 0.7 mi.\nESE jct. with SR 1110."
+        },
+        "LAT/LONG": "35.05178 / -77.05935",
+        "METHOD CAPTURE": "backpack electrofisher",
+        "STREAM WIDTH (in meters)": "1.5",
+        "MAX. DEPTH (in meters)": "0.4",
+        "CURRENT": "slow",
+        "BOTTOM": "silt & detritus, some woody debris",
+        "SALINITY (qual. only)": "",
+        "WATER TEMP. (in °C)": "27.2",
+        "AIR TEMP. (in °C)": "",
+        "ECOLOGICAL DATA": "Clear. Water tea-stained.",
+        "COLLECTORS": "C. Lavett Smith, Wayne C. Starnes"
+    },
+    "page_2": {
+        "ACC.#": "1992-08-24-2",
+        "ADD. NOTES/SPECIES LISTS ETC.": {
+            "species_list": [
+                {
+                    "Number": "1",
+                    "Species": "Noturus insignis",
+                    "Remarks": "2"
+                },
+                {
+                    "Number": "2",
+                    "Species": "Lepomis auritus",
+                    "Remarks": "4"
+                },
+                {
+                    "Number": "3",
+                    "Species": "Lepomis macrochirus",
+                    "Remarks": "1"
+                },
+                {
+                    "Number": "4",
+                    "Species": "Lepomis gulosus",
+                    "Remarks": "2"
+                },
+                {
+                    "Number": "5",
+                    "Species": "Enneacanthus gloriosus",
+                    "Remarks": "1"
+                },
+                {
+                    "Number": "6",
+                    "Species": "Etheostoma olmstedi",
+                    "Remarks": "4"
+                },
+                {
+                    "Number": "7",
+                    "Species": "Etheostoma fusiforme (swamp darter)",
+                    "Remarks": "2"
+                },
+                {
+                    "Number": "8",
+                    "Species": "Fundulus diaphanus",
+                    "Remarks": "1"
+                },
+                {
+                    "Number": "9",
+                    "Species": "Ameiurus nebulosus",
+                    "Remarks": "4"
+                },
+                {
+                    "Number": "10",
+                    "Species": "Ameiurus natalis",
+                    "Remarks": "2"
+                },
+                {
+                    "Number": "11",
+                    "Species": "Notropis chalybaeus",
+                    "Remarks": "2"
+                },
+                {
+                    "Number": "12",
+                    "Species": "Erismatopterus harperi (least killifish)",
+                    "Remarks": "2"
+                },
+                {
+                    "Number": "13",
+                    "Species": "Gambusia holbrooki",
+                    "Remarks": "1"
+                },
+                {
+                    "Number": "14",
+                    "Species": "Cyprinella analostana (satinfin shiner)",
+                    "Remarks": "2"
+                },
+                {
+                    "Number": "Total",
+                    "Species": "",
+                    "Remarks": "26"
+                }
+            ]
+        }
+    }
+}
+```

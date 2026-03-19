@@ -1,0 +1,177 @@
+{
+  "page_1": {
+    "NCSM AQUATIC/MARINE FIELD DATA SHEET": {
+      "DATE": "16 JUL 1985",
+      "TIME": "1340-1400",
+      "FIELD#": "WCS-11609",
+      "REGIONAL DATA": {
+        "FRESHWATER": {
+          "DRAINAGE/SYSTEM/SUBSYSTEM": "Neuse River System / Contentnea Creek",
+          "OCEAN-REGION/CONST": ""
+        },
+        "MARINE": {
+          "OCEAN-REGION/CONST": "",
+          "STATE": "NC",
+          "CO": "Wayne"
+        }
+      },
+      "LOCALE DATA/COLLECTING INFORMATION": {
+        "LOCALITY": "Contentnea Creek at SR 1501 bridge, 6 mi (9.7 km) ENE Goldsboro",
+        "LAT/LONG": "35.39480 -77.93628 / 35.39463 -77.93720",
+        "ELEVATION": "",
+        "METHOD CAPTURE": "seine, 1 m x 4 m (1/8\" mesh)",
+        "STREAM WIDTH": "35 m",
+        "MAX DEPTH": "",
+        "CURRENT": "slow",
+        "SALINITY": "",
+        "WATER TEMP": "25C",
+        "pH": "",
+        "SUBSTRATE": "sand",
+        "VEGETATION": "none",
+        "ENVIRONS": ""
+      },
+      "ECOLOGICAL DATA": "",
+      "ACC.#": "FISH - 10827",
+      "ADD. NOTES/SPECIES LISTS ETC.": "1) Species found on downstream sandbar; many small Lepomis; 2) Many aquatic beetles also collected (coll'rs: R.E. Jenkins and L.A. Kitson)."
+    },
+    "text": ""
+  },
+  "page_2": {
+    "NCSM AQUATIC/MARINE FIELD DATA SHEET": {
+      "DATE": "16 JUL 1985",
+      "TIME": "1045-1145",
+      "FIELD#": "WCS-11611",
+      "REGIONAL DATA": {
+        "FRESHWATER": {
+          "DRAINAGE/SYSTEM/SUBSYSTEM": "Neuse River System / Contentnea Creek",
+          "OCEAN-REGION/CONST": ""
+        },
+        "MARINE": {
+          "OCEAN-REGION/CONST": "",
+          "STATE": "NC",
+          "CO": "Wayne"
+        }
+      },
+      "LOCALE DATA/COLLECTING INFORMATION": {
+        "LOCALITY": "Contentnea Creek at SR 1501 bridge, 6 mi (9.7 km) ENE Goldsboro",
+        "LAT/LONG": "35.39480 -77.93628 / 35.39463 -77.93720",
+        "ELEVATION": "",
+        "METHOD CAPTURE": "seine, 1 m x 4 m (1/8\" mesh)",
+        "STREAM WIDTH": "35 m",
+        "MAX DEPTH": "",
+        "CURRENT": "moderate",
+        "SALINITY": "",
+        "WATER TEMP": "26C",
+        "pH": "",
+        "SUBSTRATE": "sand, mud",
+        "VEGETATION": "sparse, submergent",
+        "ENVIRONS": ""
+      },
+      "ECOLOGICAL DATA": "",
+      "ACC.#": "FISH - 10829",
+      "ADD. NOTES/SPECIES LISTS ETC.": "Habitat description: Mud/sand bar, 20 m from R bank, downstream side of bridge. Also noted: many aquatic beetles (coll'rs: R.E. Jenkins and L.A. Kitson)."
+    },
+    "text": ""
+  },
+  "page_3": {
+    "Species List": [
+      {
+        "#": "1",
+        "Species": "Lepomis macrochirus",
+        "Count": "",
+        "Notes": "lots"
+      },
+      {
+        "#": "2",
+        "Species": "Lepomis microlophus",
+        "Count": "",
+        "Notes": ""
+      },
+      {
+        "#": "3",
+        "Species": "Lepomis cyanellus",
+        "Count": "",
+        "Notes": ""
+      },
+      {
+        "#": "4",
+        "Species": "Lepomis gulosus",
+        "Count": "",
+        "Notes": ""
+      },
+      {
+        "#": "5",
+        "Species": "Ambloplites rupestris",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "#": "6",
+        "Species": "Lepomis auritus",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "#": "7",
+        "Species": "Notropis procne",
+        "Count": "",
+        "Notes": "lots"
+      },
+      {
+        "#": "8",
+        "Species": "Etheostoma olmstedi",
+        "Count": "",
+        "Notes": "lots"
+      },
+      {
+        "#": "9",
+        "Species": "Noturus insignis",
+        "Count": "",
+        "Notes": ""
+      }
+    ]
+  },
+  "page_4": {
+    "NCSM AQUATIC/MARINE FIELD DATA SHEET": {
+      "DATE": "16 JUL 1985",
+      "TIME": "1540-1640",
+      "FIELD#": "WCS-11610",
+      "REGIONAL DATA": {
+        "FRESHWATER": {
+          "DRAINAGE/SYSTEM/SUBSYSTEM": "Neuse River System / Middle Creek",
+          "OCEAN-REGION/CONST": ""
+        },
+        "MARINE": {
+          "OCEAN-REGION/CONST": "",
+          "STATE": "NC",
+          "CO": "Wayne"
+        }
+      },
+      "LOCALE DATA/COLLECTING INFORMATION": {
+        "LOCALITY": "Middle Creek at SR 1510 bridge, 2.4 mi (3.8 km) ENE Goldsboro",
+        "LAT/LONG": "35.38687 -77.93590",
+        "ELEVATION": "",
+        "METHOD CAPTURE": "seine, 1 m x 4 m (1/8\" mesh)",
+        "STREAM WIDTH": "5 m",
+        "MAX DEPTH": "",
+        "CURRENT": "slow",
+        "SALINITY": "",
+        "WATER TEMP": "27C",
+        "pH": "",
+        "SUBSTRATE": "sand, silt",
+        "VEGETATION": "Sparse, submergent; algae",
+        "ENVIRONS": ""
+      },
+      "ECOLOGICAL DATA": "",
+      "ACC.#": "FISH - 10828",
+      "ADD. NOTES/SPECIES LISTS ETC.": "1) All fish taken from pool below riffle just upstream of bridge; many fish present but not captured; 2) many aquatic beetles (coll'rs: R.E. Jenkins and L.A. Kitson)."
+    },
+    "text": ""
+  },
+  "TRANSCRIPTION NOTES": [
+    "Page 1 (WCS-11609): Form identified as NCSM Aquatic/Marine Field Data Sheet. Latitude/Longitude coordinates transcribed as written; they appear to be two sets for start and end points. Handwriting generally clear.",
+    "Page 2 (WCS-11611): Form identified as NCSM Aquatic/Marine Field Data Sheet. Some uncertainty regarding the vegetation entry: transcribed as 'sparse, submergent'. 'submergent' is a partial reading; handwriting is somewhat cramped.",
+    "Page 3: Identified as a free-form Species List page. Column headers are #, Species, Count, Notes. Some species have 'lots' written in notes. Handwriting clear. No formal form structure present on this page.",
+    "Page 4 (WCS-11610): Form identified as NCSM Aquatic/Marine Field Data Sheet. Only one LAT/LONG coordinate pair provided. Vegetation entry reads 'Sparse, submergent; algae'. Handwriting is clear."
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "12 Jul 1977",
+    "TIME": "",
+    "FIELD#": "WCS - 0783",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "San Antonio Bay",
+        "RIVER SUBBASINS": "Guadalupe",
+        "COUNTRY": "N. Am",
+        "ST./PROV.": "TX"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": "data ref 10/1/80"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Kerr",
+      "MAP SHEET": "",
+      "LOCALITY": "Guadalupe R. below dam, below Kerrville St. Park, ca. 4.5 mi SE Kerrville",
+      "LAT": "29.9750 N",
+      "LONG": "94.1060 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Tx Pw",
+      "COLLECTORS": "W. C. & L. B. Starnes",
+      "METHOD CAPTURE": "Seine",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "219",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "old # SM/60-3",
+    "text": "Circled code on left margin: 013-003"
+  },
+  "page_2": {
+    "form_type": "Species list card (W.C. STARNES)",
+    "card_header": {
+      "Coll'rs": "W. C. Starnes; L. B. Starnes",
+      "Date": "7/12/77",
+      "Time": "",
+      "Locality": "Guadalupe R. below dam below Kerrville St. Park",
+      "Method": "seine",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Color": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Shore": "",
+      "Environs": "",
+      "Comments": ""
+    },
+    "species_list": [
+      {
+        "count": "1",
+        "species": "Alosa chrysochloris",
+        "notes": "",
+        "cat#": ""
+      },
+      {
+        "count": "10",
+        "species": "Campostoma anomalum",
+        "notes": "",
+        "cat#": ""
+      },
+      {
+        "count": "12",
+        "species": "Notropis amabilis",
+        "notes": "",
+        "cat#": ""
+      },
+      {
+        "count": "10",
+        "species": "N. lutrensis",
+        "notes": "",
+        "cat#": ""
+      },
+      {
+        "count": "23",
+        "species": "N. volucellus",
+        "notes": "",
+        "cat#": ""
+      },
+      {
+        "count": "1",
+        "species": "N. venustus",
+        "notes": "",
+        "cat#": ""
+      },
+      {
+        "count": "",
+        "species": "Pimephales vigilax",
+        "notes": "",
+        "cat#": ""
+      },
+      {
+        "count": "14",
+        "species": "Ictalurus punctatus",
+        "notes": "",
+        "cat#": ""
+      },
+      {
+        "count": "33",
+        "species": "Gambusia affinis",
+        "notes": "",
+        "cat#": ""
+      },
+      {
+        "count": "3",
+        "species": "Lepomis sp.",
+        "notes": "species name illegible in scan",
+        "cat#": ""
+      },
+      {
+        "count": "3",
+        "species": "Lepomis sp.",
+        "notes": "species name illegible in scan",
+        "cat#": ""
+      },
+      {
+        "count": "2",
+        "species": "Micropterus salmoides",
+        "notes": "(1 juv)",
+        "cat#": ""
+      },
+      {
+        "count": "5",
+        "species": "Micropterus treculii",
+        "notes": "(4 juvs)",
+        "cat#": ""
+      },
+      {
+        "count": "8",
+        "species": "Etheostoma lepidum",
+        "notes": "",
+        "cat#": ""
+      },
+      {
+        "count": "2",
+        "species": "Percina caprodes carbonaria",
+        "notes": "",
+        "cat#": ""
+      },
+      {
+        "count": "1",
+        "species": "Graptemys geographica",
+        "notes": "Herps",
+        "cat#": ""
+      },
+      {
+        "count": "2",
+        "species": "Gastrophryne olivacea",
+        "notes": "Herps",
+        "cat#": ""
+      }
+    ],
+    "text": ""
+  },
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet. Handwriting was faint in places. The date appears to be '12 Jul 1977'. The field number reads 'WCS - 0783'. In REGIONAL DATA, 'BASIN' reads 'San Antonio Bay'; 'RIVER SUBBASINS' reads 'Guadalupe'. The 'COUNTRY' field under freshwater seems to contain 'N. Am' as written. In the Marine subsection a note 'data ref 10/1/80' was written on the ST./PROV. line; this was transcribed verbatim though context is unclear. Coordinates are written as '29.9750 N' and '94.1060 W'; writing was small and could be misread. Permit appears as 'Tx Pw' (Texas Parks & Wildlife). Method Capture reads 'Seine' though handwritten looked like 'Sein'. ACC.# looked like '219' but could be '217'; interpreted as '219'. A circled code '013-003' appears on the left margin; captured as free-form text. 'ADD. NOTES…' line has 'old # SM/60-3'.\nPage 2 is a typed/handwritten species list card (W.C. STARNES). Many header fields were present but only some were legible: date '7/12/77', locality matching page 1, collectors 'W. C. Starnes; L. B. Starnes', method 'seine'. Species names and counts were typed in two columns; some entries were hard to read due to rotation and handwriting overlays. Species confidently read were entered with their counts. Two Lepomis entries had counts of '3' each but species epithets were not legible; these were recorded as 'Lepomis sp.' with notes. Additional notes on the card listed herps 'Graptemys geographica' and 'Gastrophryne olivacea', which were included with a 'Herps' note. Some species/counts may remain incomplete due to legibility; any doubtful readings (e.g., Pimephales vigilax count, some catfish lines) were left blank rather than guessed."
+}

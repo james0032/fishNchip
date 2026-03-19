@@ -1,0 +1,168 @@
+{
+  "TRANSCRIPTION NOTES": "Some handwritten text (especially in page 2 and 3) is difficult to read; there are ambiguous species names (e.g., Pariupeneus?, Sory?), and some abbreviations/letters in species lists and field notes aren't perfectly clear. Estimates and best interpretations were given, but some genus/species and collector initials could be dubious due to script style. All four pages matched common recurring form types described in the prompt.",
+  "page_1": {
+    "Form Type": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "7 Jun 1978",
+    "TIME": "1100-1600",
+    "FIELD#": "WCS-0897",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "American Samoa",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila Island, S shore W of Pago Pago, Faga'alu Beach, reef area",
+      "LAT": "14.26733",
+      "LONG": "170.6860 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Sam. Off. Mar. Res: 5",
+      "COLLECTORS": "WC Starnes, CB Starnes",
+      "METHOD CAPTURE": "handnet, spear",
+      "DEPTH CAPTURE": "to 2m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2196",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "notes -> sheets v.064"
+  },
+  "page_2": {
+    "Form Type": "W.C. Starnes Collection Card",
+    "Coll. Act.#": "6897",
+    "Continent": "",
+    "Country": "Am. Samoa",
+    "Drainage/System/Subsyst.": "Pacific O.",
+    "Ocean-Region/Const.": "",
+    "ST": "",
+    "Co": "",
+    "Locality": "Tutuila I. Pago. S. shore beach rocks, reef, face",
+    "Date": "6/7/78",
+    "Time": "11-1600",
+    "Coll'rs": "W.C.S.",
+    "Method": "handnet/spear",
+    "H2O Temp": "85°",
+    "Current": "mod. tidal",
+    "Width": "",
+    "Depth": "1-3.0'",
+    "Color": "",
+    "Substrate": "coral- coral rock, coral rubble",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "most coral. head.",
+    "Species Records": [
+      {
+        "No. Spns.": "",
+        "Species": "50+ species not seen but not collected."
+      },
+      {
+        "No. Spns.": "",
+        "Species": "Eviota distynna - 2 USNM 8/8/3 Det S. Jewett"
+      },
+      {
+        "No. Spns.": "",
+        "Species": "E. keni - 1 USNM 8/8/3 Det S. Jewett"
+      }
+    ]
+  },
+  "page_3": {
+    "Form Type": "Free-form notes/species draft list",
+    "text": "Synodus sp. (Schultz)\n- Scorp?\nAdiox diadema\nCorythoichthys intestinalis\nCheilodipterus quinqelineatus\nPariupeneus ??\nHeniochus permutatus\nChaetodon citrinellus\nSalarias faciatus\nEupomacentrus albifasciatus\nDascyllus aruanus\nGobiidon (2 sp.)\n2G\nArothron nigropunctatus\nPuffer\nAsterrpteryx semipunctatus? smaller eleotrid goby\nEviota sp. - 1\n(also included: various ambiguous words like \"Sory?\", or hard-to-decipher species names such as \"Gobiodon (2 colog?)\" and \"Asterropteryx semipunctatus?\", possibly incomplete or repeated entries.)"
+  },
+  "page_4": {
+    "Form Type": "Species list card",
+    "Species List": [
+      {
+        "Number": "",
+        "Name": "Synodus sp. (Schultz)"
+      },
+      {
+        "Number": "",
+        "Name": "Scorpaenid"
+      },
+      {
+        "Number": "",
+        "Name": "Adiox diadema"
+      },
+      {
+        "Number": "",
+        "Name": "Corythoichthys intestinalis"
+      },
+      {
+        "Number": "",
+        "Name": "Cheilodipterus qunquelineata"
+      },
+      {
+        "Number": "",
+        "Name": "Pariupeneus??"
+      },
+      {
+        "Number": "",
+        "Name": "Heniochus permutatus"
+      },
+      {
+        "Number": "",
+        "Name": "Chaetodon citrinellus"
+      },
+      {
+        "Number": "",
+        "Name": "Salarias faciatua"
+      },
+      {
+        "Number": "",
+        "Name": "Eupomacentrus albifasciatus"
+      },
+      {
+        "Number": "",
+        "Name": "Dascyllus aruanus"
+      },
+      {
+        "Number": "",
+        "Name": "Gobiodon (2 sp.)"
+      },
+      {
+        "Number": "",
+        "Name": "2G"
+      },
+      {
+        "Number": "",
+        "Name": "Arothron nigropunctatus - puffer"
+      },
+      {
+        "Number": "",
+        "Name": "Asterropteryx semipunctatus? smaller eleotrid goby"
+      },
+      {
+        "Number": "",
+        "Name": "Eviota sp. - 1"
+      }
+    ]
+  }
+}

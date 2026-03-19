@@ -1,0 +1,119 @@
+```json
+{
+    "TRANSCRIPTION NOTES": "Page 1: Form identified as 'NCSM Aquatic/Marine Field Data Sheet'. Field labels mostly clear. Date field handwritten as '23 Mar 1978', time as '1130-1730', and Field# as 'WCS-1044'. Legibility is generally good. Some fields like 'LAT/LONG (deg/min/sec or decimal)' are left blank. The 'METHOD CAPTURE' field has multiple annotations: 'seine', '15ft', '4 mm mesh', 'electrofishing boat' and 'dip net', which are all transcribed together as they appear on and around the line. The words '4 mm mesh' are written above the line near 'seine', and 'electrofishing boat' and 'dip net' are written on the line. 'COLLECTOR(S)' has 'W. C. Starnes & R. C. Cashner' written below the line. 'MAX DEPTH (m)' and 'STREAM WIDTH (m)' values are written above the lines. The 'SALINITY (qualitative only)' field has 'nil' written on the line. 'ECOLOGICAL DATA' fields have values written clearly. 'ADD. NOTES' section on the front page is blank. Page 2: Form identified as the back of 'NCSM Aquatic/Marine Field Data Sheet', section 'ADD. NOTES/SPECIES LISTS ETC.'. Contains a numbered species list with columns for 'No.', 'Name', 'No.', and 'notes'. All entries are handwritten and legible. The numbers in the first 'No.' column appear to be a running count (1-12). The second 'No.' column contains counts for each species (e.g., 2, 2, 2, 1, 1, 6, 3, etc.). Species names are written in a mix of common and scientific formats. Some entries have additional notes (e.g., 'juv', 'adult ?', '~45mm').",
+    "page_1": {
+        "DATE": "23 Mar 1978",
+        "TIME": "1130-1730",
+        "FIELD#": "WCS-1044",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "DRAINAGE": "Cape Fear",
+                "RIVER/SYSTEM": "Northeast",
+                "CREEK/TRIBUTARY": "Orton"
+            },
+            "MARINE": {
+                "DRAINAGE": "",
+                "OCEAN": "",
+                "BAY/SOUND/ETC": "",
+                "NEAREST LANDMARK": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "Pond in Orton Plantation, off Rt. 133, 1/4 mi. S of Rt. 87. Brunswick Co., NC",
+            "LAT/LONG (deg/min/sec or decimal)": "",
+            "METHOD CAPTURE": "seine 15ft 4 mm mesh electrofishing boat dip net",
+            "COLLECTOR(S)": "W. C. Starnes & R. C. Cashner",
+            "H2O TEMP. (C)": "12",
+            "AIR TEMP. (C)": "11",
+            "CURRENT": "none",
+            "MAX DEPTH (m)": "1.0",
+            "STREAM WIDTH (m)": "",
+            "SALINITY (qualitative only)": "nil",
+            "COLOR": "brown, stained"
+        },
+        "ECOLOGICAL DATA": {
+            "SUBSTRATE": "organic muck, leaves",
+            "VEGETATION": "some emergent grasses; buttonbush",
+            "ENVIRONS/REMARKS": "pond created by dam on small stream in swamp; water tea colored"
+        },
+        "ACC.#": "",
+        "ADD. NOTES": ""
+    },
+    "page_2": {
+        "ADD. NOTES/SPECIES LISTS ETC.": [
+            {
+                "No.": "1",
+                "Name": "Lepomis macrochirus",
+                "No.": "2",
+                "notes": "adult ?"
+            },
+            {
+                "No.": "2",
+                "Name": "Lepomis microlophus",
+                "No.": "2",
+                "notes": ""
+            },
+            {
+                "No.": "3",
+                "Name": "Lepomis punctatus",
+                "No.": "2",
+                "notes": ""
+            },
+            {
+                "No.": "4",
+                "Name": "Lepomis gulosus",
+                "No.": "1",
+                "notes": ""
+            },
+            {
+                "No.": "5",
+                "Name": "Enneacanthus gloriosus",
+                "No.": "1",
+                "notes": ""
+            },
+            {
+                "No.": "6",
+                "Name": "Etheostoma olmstedi",
+                "No.": "6",
+                "notes": "juv"
+            },
+            {
+                "No.": "7",
+                "Name": "Esox niger",
+                "No.": "3",
+                "notes": "~45mm"
+            },
+            {
+                "No.": "8",
+                "Name": "Ameiurus natalis",
+                "No.": "2",
+                "notes": ""
+            },
+            {
+                "No.": "9",
+                "Name": "Aphredoderus sayanus",
+                "No.": "6",
+                "notes": ""
+            },
+            {
+                "No.": "10",
+                "Name": "Umbra pygmaea",
+                "No.": "3",
+                "notes": ""
+            },
+            {
+                "No.": "11",
+                "Name": "Gambusia affinis",
+                "No.": "50+",
+                "notes": ""
+            },
+            {
+                "No.": "12",
+                "Name": "Notemigonus crysoleucas",
+                "No.": "6",
+                "notes": ""
+            }
+        ]
+    }
+}
+```

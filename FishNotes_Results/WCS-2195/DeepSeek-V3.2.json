@@ -1,0 +1,123 @@
+```json
+{
+  "TRANSCRIPTION NOTES": "Page 1: NCSM Aquatic/Marine Field Data Sheet, front. The form has a printed heading 'NCSM AQUATIC/MARINE FIELD DATA SHEET' at top. Handwriting is generally clear. Some fields (e.g., 'METHOD CAPTURE', 'SALINITY') have text written above the printed line, which has been transcribed accordingly. 'REGIONAL DATA' section is filled as 'MARINE' (box checked). 'LOCALITY' field text spans the two printed lines. 'HABITAT/SITE' field appears to be empty. Page 2: NCSM Aquatic/Marine Field Data Sheet, back. Form has printed heading 'ADD. NOTES/SPECIES LISTS ETC. ON BACK' at top. Contains free-form notes and a species list. The species list has two columns: a numeric code or abbreviation and a species name/common name. Handwriting is clear. 'COLLECTING' and 'FIELD PARTY' text on the left side of the page are associated with the notes, not a formal field, and are included in the 'text' field. Page 3: W.C. Starnes Collections card. A small, structured card with printed fields. Handwriting is clear and all entries fit within the printed lines. The 'ST, Co' field (State, County) contains 'NC, Currituck' written on the line. The 'Comments' field is empty.",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet (front)",
+    "DATE": "5 Aug 1999",
+    "TIME": "1145-1230 / 1300-1400",
+    "FIELD#": "WCS-2599",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "DRAINAGE": "",
+        "SYSTEM": "",
+        "SUBSYSTEM": ""
+      },
+      "MARINE": {
+        "OCEAN-REGION": "Mid-Atlantic",
+        "CONSTITUENT": "N. Atlantic"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "Currituck Sound, approx 1.4km SSE of Point Harbor Bridge, NC",
+      "LAT/LONG": "36.06990° / -75.79920°",
+      "HABITAT/SITE": "",
+      "METHOD CAPTURE": "otter trawl, 10 ft headrope",
+      "STREAM WIDTH": "wide",
+      "MAX DEPTH": "2.2 m",
+      "CURRENT": "sluggish",
+      "SALINITY": "slight brackish",
+      "BOTTOM": "soft mud/sand",
+      "TEMPERATURE": "",
+      "OTHER (pH, O2, etc.)": ""
+    },
+    "ECOLOGICAL DATA": {
+      "EMBEDDEDNESS": "",
+      "COVER": "",
+      "POOL": "",
+      "RIFFLE": "",
+      "RUN": "",
+      "GRADIENT": "",
+      "SHORE": "",
+      "OTHER": ""
+    },
+    "ACC.#": ""
+  },
+  "page_2": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet (back)",
+    "text": "COLLECTING: otter trawl 15min tow FIELD PARTY: W. Starnes, J. Hogue, L. Thorpe",
+    "species_list": [
+      {
+        "code": "1",
+        "species": "Alosa aestivalis"
+      },
+      {
+        "code": "2",
+        "species": "Alosa pseudoharengus"
+      },
+      {
+        "code": "3",
+        "species": "Anchoa mitchilli"
+      },
+      {
+        "code": "4",
+        "species": "Menidia menidia"
+      },
+      {
+        "code": "5",
+        "species": "Fundulus heteroclitus"
+      },
+      {
+        "code": "6",
+        "species": "Fundulus majalis"
+      },
+      {
+        "code": "7",
+        "species": "Cyprinodon variegatus"
+      },
+      {
+        "code": "8",
+        "species": "Gobiosoma bosc"
+      },
+      {
+        "code": "9",
+        "species": "Micropogonias undulatus"
+      },
+      {
+        "code": "10",
+        "species": "Leiostomus xanthurus"
+      },
+      {
+        "code": "11",
+        "species": "Cynoscion regalis"
+      },
+      {
+        "code": "12",
+        "species": "Paralichthys dentatus"
+      }
+    ]
+  },
+  "page_3": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll. Act.#": "WCS-2599",
+    "Continent": "N. America",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Currituck Sound",
+    "Ocean-Region/Const.": "Mid-Atl / N. Atl",
+    "ST, Co": "NC, Currituck",
+    "Locality": "Currituck Sound, ~1.4km SSE Pt. Harbor Br.",
+    "Date": "5 Aug 1999",
+    "Time": "1145-1400",
+    "Coll'rs": "Starnes, Hogue, Thorpe",
+    "Method": "otter trawl",
+    "H2O Temp": "",
+    "Current": "sluggish",
+    "Width": "wide",
+    "Depth": "2.2m",
+    "Color": "",
+    "Substrate": "mud/sand",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": ""
+  }
+}
+```

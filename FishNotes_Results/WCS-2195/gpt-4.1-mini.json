@@ -1,0 +1,81 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+      "uncertainties": {
+        "PRINCIPAL DRAINAGE BASIN": "The number appears to be '0161-130', but could be misread",
+        "RIVER SUBBASINS": "Appears to be 'Ohio/Tenn./Duck' but handwriting makes 'Duck' less certain",
+        "LOCALITY": "The locality line has continuation and is hard to parse cleanly; interpreted as 'Garrison Fork at Haley Rd 6.6 mi mi E Shelbyville (0.6 mi above Duck r.)'",
+        "STREAM WIDTH": "Appears to be '40-50' but unit not explicitly given",
+        "MAX DEPTH": "Written as '4+' but unclear exact meaning",
+        "CURRENT": "Written as 'mod' which presumably stands for 'moderate'",
+        "COLOR": "Written as 'murky'",
+        "BOTTOM TYPE": "Listed as 'clay, rocks, rubble, silt / sand'",
+        "SHORE TYPE": "Written as 'field / brush'",
+        "METHOD CAPTURE": "Written as '12' seine' with some overwriting",
+        "COLLECTORS" and "PERMIT": "Both listed as 'See 2189' but actual collector names not present"
+      }
+    },
+    "page_2": {
+      "form_type": "Blank page",
+      "notes": "No content other than blank sheet"
+    }
+  },
+  "page_1": {
+    "DATE": "5 June 2000",
+    "TIME": "13-1400",
+    "FIELD#": "WCS-2195",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Tenn. / Miss.",
+          "RIVER SUBBASINS": "Ohio / Tenn. / Duck"
+        },
+        "COUNTRY": "USA",
+        "ST./PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Bedford",
+      "MAP SHEET": "",
+      "LOCALITY": "Garrison Fork at Haley Rd 6.6 mi mi E Shelbyville (0.6 mi above Duck r.)",
+      "LAT": "35.4863",
+      "LONG": "86.3352",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "See 2189",
+      "COLLECTORS": "See 2189",
+      "METHOD CAPTURE": "12' seine",
+      "DEPTH CAPTURE": "to 2.5'",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large upland creek",
+      "ELEV.": "",
+      "STREAM WIDTH": "40-50'",
+      "MAX DEPTH": "4+'",
+      "CURRENT": "mod",
+      "COLOR": "murky",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "clay, rocks, rubble, silt / sand",
+      "VEGETATION": "algae",
+      "SHORE TYPE": "field / brush"
+    },
+    "ACC.#": "6431",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_2": {
+    "text": ""
+  }
+}

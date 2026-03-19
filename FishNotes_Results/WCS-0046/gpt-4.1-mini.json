@@ -1,0 +1,81 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Handwritten cursive and overlapping printed lines cause some uncertainty in reading some locality details and drainage names, but all fields transcribed to best interpretation. Form identified as NCSM Aquatic/Marine Field Data Sheet.",
+    "page_2": "Handwritten cursive with some abbreviations; unclear if method was provided or left blank, and some shorthand notations in comments. Form identified as W.C. Starnes Collections card."
+  },
+  "page_1": {
+    "DATE": "7 Jan 1970",
+    "TIME": "",
+    "FIELD#": "WCS-0046",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Chesapeake Bay",
+        "RIVER SUBBASINS": "James / Craig C.",
+        "COUNTRY": "USA",
+        "ST/PROV.": "VA",
+        "SZ/PROV.": "0052-027"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Craig",
+      "MAP SHEET": "",
+      "LOCALITY": "Craig Creek at Rt 621, ca. 1.3 air mi W VA 311, 10 air mi NW Salem",
+      "LAT": "37.4081 / 36.1772",
+      "LONG": "",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, R.W. Bouchard",
+      "METHOD CAPTURE": "Seine / Cyclic",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "0046",
+      "Drainage/System": "James",
+      "ST": "Va",
+      "Co.": "Craig",
+      "Locality": "Craig Cr. at Rt. 621",
+      "Date": "7 Jan 1970",
+      "Time": "",
+      "Coll'rs": "W.C. Starnes, R.W. Bouchard",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Color": "",
+      "Shore": "",
+      "Comments": "Esox mager / p notygamma / M. vblathea"
+    }
+  }
+}

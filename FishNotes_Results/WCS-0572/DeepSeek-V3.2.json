@@ -1,0 +1,72 @@
+```json
+{
+    "TRANSCRIPTION NOTES": {
+        "notes": [
+            "Page 1 is a structured form 'NCSM AQUATIC/MARINE FIELD DATA SHEET'. Handwriting is generally clear. 'LOCALITY' text is small and slightly squeezed. 'LAT / LONG' coordinates use decimal degrees with 5 decimal places. 'METHOD CAPTURE' includes 'seine' and the length is written in a small hand next to the word 'seine'.",
+            "Page 2 is a 'W.C. Starnes' collection card. Handwriting is clear. Fields follow the printed labels. 'Coll. Act.#' corresponds to the 'FIELD#' from page 1. 'Date' field uses a different format (12 Aug 88) than the main form (12 AUG 1988). All other data is consistent with page 1."
+        ]
+    },
+    "page_1": {
+        "DATE": "12 AUG 1988",
+        "TIME": "",
+        "FIELD #": "WCS-11071",
+        "REGIONAL DATA": {
+            "FRESH WATER": {
+                "DRAINAGE": "Atlantic",
+                "SYSTEM / STREAM": "Cape Fear",
+                "SUB-SYSTEM / TRIBUTARY": "Haw"
+            },
+            "MARINE": {
+                "ZONE": "",
+                "REGION": "",
+                "SUB-REGION": ""
+            }
+        },
+        "LOCALE DATA / COLLECTING INFORMATION": {
+            "LOCALITY": "5.2 mi S of Saxapahaw, Alamance Co., NC on SR 1100 at SR 1101 bridge",
+            "LAT / LONG": "35.93333 / -79.35000",
+            "METHOD CAPTURE": "seine (15')",
+            "SPECIES LIST": "see back"
+        },
+        "ECOLOGICAL DATA": {
+            "STREAM WIDTH": "12 m",
+            "MAX DEPTH": "1.0 m",
+            "SUBSTRATE": "sand, silt",
+            "VEGETATION": "",
+            "CURRENT": "moderate",
+            "TEMPERATURE": "",
+            "CONDUCTIVITY": "",
+            "SALINITY": "",
+            "pH": "",
+            "O2": "",
+            "TURBIDITY": "",
+            "ADDITIONAL NOTES": ""
+        },
+        "ACC. #": "NCSM 10000",
+        "ADD. NOTES / SPECIES LISTS ETC.": ""
+    },
+    "page_2": {
+        "Coll. Act.#": "WCS-11071",
+        "Continent": "N. Amer.",
+        "Country": "USA",
+        "Drainage/System/Subsyst.": "Cape Fear / Haw R.",
+        "Ocean-Region/Const.": "",
+        "ST": "NC",
+        "Co": "Alamance",
+        "Locality": "5.2 mi S Saxapahaw at SR 1100 / 1101 bridge",
+        "Date": "12 Aug 88",
+        "Time": "",
+        "Coll'rs": "W.C. Starnes, T.J. Helfrich",
+        "Method": "seine",
+        "H2O Temp": "",
+        "Current": "mod",
+        "Width": "12 m",
+        "Depth": "1.0 m",
+        "Color": "",
+        "Substrate": "silt, sand",
+        "Veget.": "",
+        "Environs": "",
+        "Comments": ""
+    }
+}
+```

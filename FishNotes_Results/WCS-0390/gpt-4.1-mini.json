@@ -1,0 +1,89 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "W.C. Starnes Collections card",
+      "uncertain_fields": [
+        "Some difficulty reading the exact species names on the handwritten list due to cursive style.",
+        "Coll’rs list seems to be 'WCS, BETSON, McCormick', but 'BETSON' might be a less common name; could be a transcription error.",
+        "Some abbreviations like 'Slug' for Current may stand for 'Sluggish'."
+      ]
+    },
+    "page_2": {
+      "form_type": "Species list card (collection data sheet)",
+      "uncertain_fields": [
+        "Species names handwritten in cursive, some difficulty distinguishing letter formation.",
+        "Handwritten notes under Collectors line partially ambiguous for placement of names.",
+        "Notes at bottom about 'REPRODUCTION OCCURRING...' partly faint but legible."
+      ]
+    }
+  },
+  "page_1": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "390",
+      "Continent": "N. Am",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "",
+      "Ocean-Region/Const.": "NEUSE",
+      "ST": "N.C.",
+      "Co": "CRAVEN / PITT",
+      "Locality": "CREEPING SWAMP AT US43 ON CRAVEN / PITT LINE",
+      "Date": "6/28/75",
+      "Time": "",
+      "Coll’rs": "WCS, BETSON, McCormick",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "SLUG",
+      "Width": "50'",
+      "Depth": "5-6'",
+      "Color": "",
+      "Substrate": "MUD",
+      "Veget.": "",
+      "Environs": "WOODS",
+      "Comments": "Collected behind weir, not channeled river - high, muddy.",
+      "Species List": [
+        {"No": "1", "Species": "Esox Americanum", "Count": "9", "Notes": "w/r"},
+        {"No": "2", "Species": "Umbra Pygmaea", "Count": "27", "Notes": ""},
+        {"No": "3", "Species": "Gambusia Affinis", "Count": "3", "Notes": ""},
+        {"No": "4", "Species": "Chologaster Cornutus", "Count": "1", "Notes": ""},
+        {"No": "5", "Species": "Aphrododerus Sayanus", "Count": "8", "Notes": ""},
+        {"No": "6", "Species": "Acantharchus Pomotis", "Count": "", "Notes": ""},
+        {"No": "7", "Species": "Centrarchus Macropterus", "Count": "1", "Notes": ""},
+        {"No": "8", "Species": "Enneacanthus Gloriosus", "Count": "2", "Notes": ""},
+        {"No": "9", "Species": "E. Obesus", "Count": "", "Notes": ""},
+        {"No": "10", "Species": "Amia Calva", "Notes": "Observed by McCormick"}
+      ],
+      "Additional Notes": "Sample largely a 25' sq ft area in Vegetation."
+    }
+  },
+  "page_2": {
+    "System": "NEUSE",
+    "Date": "6/28/75",
+    "Collection #": "110-12",
+    "Locality": "CREEPING SWAMP AT US43 ON CRAVEN/PITT LINE",
+    "Co.": "CRAVEN / PITT",
+    "St.": "NC",
+    "Depth": "5-6",
+    "Width": "50'",
+    "Current": "SLUG",
+    "Shore": "WOODED",
+    "Temp": "",
+    "Substrate": "MUD",
+    "Collectors": "WCS, LDB, McCormick",
+    "Collection Data Notes": "COLL BEHIND STATE WEIR NOT CHANNELIZED RIVER HIGH MUDDY",
+    "Species List": [
+      {"No": "1", "Species": "Esox american", "No. coll'd": "2", "Cat. #": "n/12"},
+      {"No": "2", "Species": "Umbra pygmaea", "No. coll'd": "27", "Cat. #": "45-1-2"},
+      {"No": "3", "Species": "Gambusia affinis", "No. coll'd": "3", "Cat. #": "I"},
+      {"No": "4", "Species": "Chologaster coronatus", "No. coll'd": "1", "Cat. #": ""},
+      {"No": "5", "Species": "Aphrododerus sayanus", "No. coll'd": "8", "Cat. #": ""},
+      {"No": "6", "Species": "Acantharchus pomotis", "No. coll'd": "1", "Cat. #": "164-1-2"},
+      {"No": "7", "Species": "Centrarchus macropterus", "No. coll'd": "1", "Cat. #": ""},
+      {"No": "8", "Species": "Enneacanthus gloriosus", "No. coll'd": "2", "Cat. #": "I"},
+      {"No": "9", "Species": "E. obesus", "No. coll'd": "37", "Cat. #": "164-7-4"},
+      {"No": "10", "Species": "Amia calva", "Notes": "observed by McCormick"}
+    ],
+    "Signature": "Dr. WCS",
+    "Signature Date": "7/24/75",
+    "Additional Notes": "REPRODUCTION OCCURRING SAMPLE LARGELY A 25' sq AREA IN VEGETATION 216/83"
+  }
+}

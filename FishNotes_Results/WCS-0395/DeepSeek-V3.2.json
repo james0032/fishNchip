@@ -1,0 +1,98 @@
+```json
+{
+    "TRANSCRIPTION NOTES": {
+        "page_1": {
+            "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+            "notes": [
+                "DATE field: '12 Jun 1998' is transcribed as written; month is clearly 'Jun' (June).",
+                "LOCALITY field: 'S.W. Fork' likely stands for 'Southwest Fork', but transcribed exactly as written 'S.W. Fork'.",
+                "LAT/LONG, LAT/LONG (Start/End): Decimal points are clear, transcribed with 5 decimal places as written. No ambiguity.",
+                "METHOD CAPTURE field: 'seine 30' is transcribed as written; likely refers to a 30 ft seine, but no unit given.",
+                "STREAM WIDTH, MAX DEPTH, CURRENT, SALINITY, CLARITY, COLOR, SUBSTRATE, HABITAT TYPE fields: Values are clearly written above or on the line.",
+                "ACC. #: '1999-001' clearly written.",
+                "ADD. NOTES/SPECIES LISTS ETC.: Text transcribed verbatim. Handwriting is generally legible, though 'shallow' and 'boulders' have some scrawl but are clear."
+            ]
+        },
+        "page_2": {
+            "form_type": "W.C. Starnes Collections Card",
+            "notes": [
+                "ST field: Handwritten text appears to be 'FL', possibly the state abbreviation for Florida, but it is somewhat faint and placed near 'Coll.'s'. Transcribed as seen.",
+                "Co field: Handwritten text is unclear; appears to be an abbreviation starting with 'Al?'. Not transcribed due to illegibility.",
+                "Locality field: Transcription is direct. 'S. W. Fork' transcribed as written.",
+                "Date field: '12 June 1998' transcribed as written; format differs from page 1 ('Jun' vs 'June').",
+                "Time field: '0830' is clear.",
+                "Coll's field: 'J. D. Williams' is clear.",
+                "Method field: 'Seine' is clear.",
+                "H2O Temp, Current, Width, Depth fields: Values are clear.",
+                "Color field: Value is clear.",
+                "Substrate field: 'Sand/boulders' is clear.",
+                "Veget. field: Value is clear.",
+                "Environs field: Value is clear.",
+                "Comments field: Empty, as nothing is written in that box."
+            ]
+        }
+    },
+    "page_1": {
+        "DATE": "12 Jun 1998",
+        "TIME": "",
+        "FIELD#": "WCS-1998",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "DRAINAGE": "",
+                "BASIN": "Loxahatchee River",
+                "SYSTEM": "S.W. Fork",
+                "SUBSYSTEM": ""
+            },
+            "MARINE": {
+                "WATERBODY": "",
+                "COASTAL REGION": "",
+                "SUBSECTION": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "COUNTRY": "U.S.A.",
+            "STATE": "FL",
+            "COUNTY": "Palm Beach",
+            "LOCALITY": "S.W. Fork of Loxahatchee River. About 2.0 air miles SE of jet. of Pratt Whitney Rd and CR 706",
+            "LAT/LONG": "26.97750 / -80.24583",
+            "LAT/LONG (Start/End)": "26.97667 / -80.24667",
+            "METHOD CAPTURE": "seine 30"
+        },
+        "ECOLOGICAL DATA": {
+            "STREAM WIDTH": "2.0 m",
+            "MAX DEPTH": "0.8 mt",
+            "CURRENT": "moderate",
+            "SALINITY": "fresh",
+            "CLARITY": "clear",
+            "COLOR": "dark brown",
+            "SUBSTRATE": "sand / boulders",
+            "HABITAT TYPE": "pool"
+        },
+        "ACC. #": "1999-001",
+        "ADD. NOTES/SPECIES LISTS ETC.": "shallow run at tail of pool over boulders"
+    },
+    "page_2": {
+        "Coll. Act. #": "WCS-1998",
+        "Continent": "N. America",
+        "Country": "USA",
+        "Drainage/System/Subsyst.": "Loxahatchee R.",
+        "Ocean-Region/Const.": "",
+        "ST": "FL",
+        "Co": "",
+        "Locality": "S. W. Fork of Loxahatchee River, about 2.0 air miles SE of jet. of Pratt Whitney Rd and CR 706",
+        "Date": "12 June 1998",
+        "Time": "0830",
+        "Coll's": "J. D. Williams",
+        "Method": "Seine",
+        "H2O Temp": "",
+        "Current": "moderate",
+        "Width": "2.0 m",
+        "Depth": "0.8 m",
+        "Color": "dark brown",
+        "Substrate": "sand/boulders",
+        "Veget.": "",
+        "Environs": "pool",
+        "Comments": ""
+    }
+}
+```

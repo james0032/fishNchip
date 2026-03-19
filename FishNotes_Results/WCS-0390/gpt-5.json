@@ -1,0 +1,172 @@
+{
+  "page_1": {
+    "W. C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "390",
+      "Continent": "N. Am",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "",
+      "Ocean-Region/Const.": "NEUSE",
+      "ST": "N.C.",
+      "Co": "CRAVEN/PITT",
+      "Locality": "CREEPING SWAMP AT US 43 ON CRAVEN/PITT LINE",
+      "Date": "6/28/75",
+      "Time": "",
+      "Coll'rs": "WCS, BETSON, McCORMICK",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "SLUG",
+      "Width": "50",
+      "Depth": "5-6",
+      "Color": "",
+      "Substrate": "MUD",
+      "Veget.": "",
+      "Environs": "WOODS",
+      "Comments": "Collected behind weir, not channelized river - high, muddy. Sample largely a 25' x 9' area in vegetation.",
+      "species_list": [
+        {
+          "no.": "1",
+          "species": "Esox americanus",
+          "count": "2",
+          "notes": "w/r"
+        },
+        {
+          "no.": "2",
+          "species": "Umbra pygmaea",
+          "count": "27",
+          "notes": ""
+        },
+        {
+          "no.": "3",
+          "species": "Gambusia affinis",
+          "count": "3",
+          "notes": ""
+        },
+        {
+          "no.": "4",
+          "species": "Chologaster cornuta",
+          "count": "1",
+          "notes": ""
+        },
+        {
+          "no.": "5",
+          "species": "Aphredoderus sayanus",
+          "count": "8",
+          "notes": ""
+        },
+        {
+          "no.": "6",
+          "species": "Acantharchus pomotis",
+          "count": "1",
+          "notes": ""
+        },
+        {
+          "no.": "7",
+          "species": "Centrarchus macropterum",
+          "count": "1",
+          "notes": ""
+        },
+        {
+          "no.": "8",
+          "species": "Enneacanthus gloriosus",
+          "count": "2",
+          "notes": ""
+        },
+        {
+          "no.": "9",
+          "species": "E. obesus",
+          "count": "37",
+          "notes": ""
+        },
+        {
+          "no.": "10",
+          "species": "Amia calva",
+          "count": "",
+          "notes": "observed by McCormick"
+        }
+      ]
+    }
+  },
+  "page_2": {
+    "System": "NEUSE",
+    "Date": "6/28/75",
+    "Collection #": "10-12",
+    "Locality": "CREEPING SWAMP AT US 43",
+    "ON": "CRAVEN/PITT LINE",
+    "Co.": "CRAVEN/PITT",
+    "St.": "NC",
+    "Depth": "5-6",
+    "Width": "50'",
+    "Current": "SLUG",
+    "Shore": "WOODED",
+    "Temp": "",
+    "Substrate": "MUD",
+    "Collectors": "WCS LDB McCormick",
+    "Collection Data": "Coll behind state weir not channelized river high muddy",
+    "species_list": [
+      {
+        "No.": "1",
+        "Species": "Esox americanus",
+        "No. coll'd": "2",
+        "Cat. #": "n/r"
+      },
+      {
+        "No.": "2",
+        "Species": "Umbra pygmaea",
+        "No. coll'd": "27",
+        "Cat. #": "45-1-2"
+      },
+      {
+        "No.": "3",
+        "Species": "Gambusia affinis",
+        "No. coll'd": "3",
+        "Cat. #": "I"
+      },
+      {
+        "No.": "4",
+        "Species": "Chologaster cornuta",
+        "No. coll'd": "1",
+        "Cat. #": "I"
+      },
+      {
+        "No.": "5",
+        "Species": "Aphredoderus sayanus",
+        "No. coll'd": "8",
+        "Cat. #": ""
+      },
+      {
+        "No.": "6",
+        "Species": "Acantharchus pomotis",
+        "No. coll'd": "1",
+        "Cat. #": ""
+      },
+      {
+        "No.": "7",
+        "Species": "Centrarchus macropterus",
+        "No. coll'd": "1",
+        "Cat. #": "164-1-2"
+      },
+      {
+        "No.": "8",
+        "Species": "Enneacanthus gloriosus",
+        "No. coll'd": "2",
+        "Cat. #": "I"
+      },
+      {
+        "No.": "9",
+        "Species": "E. obesus",
+        "No. coll'd": "37",
+        "Cat. #": "164-7-4"
+      },
+      {
+        "No.": "10",
+        "Species": "Amia calva",
+        "No. coll'd": "1",
+        "Cat. #": "",
+        "notes": "observed by McCormick"
+      }
+    ],
+    "Det": "WCS 7/29/75",
+    "text": "REPRODUCTION OCCURING SAMPLE LARGELY A 25' x 9' AREA IN VEGETATION 2/6/43"
+  },
+  "TRANSCRIPTION NOTES": "Form types: page_1 is a W. C. Starnes Collections card; page_2 is a species list/collection data sheet. Several handwriting uncertainties: collector name on page_1 appears as 'BETSON' while page_2 shows initials 'LDB'; they likely refer to the same person. The abbreviation for current is written 'SLUG' (interpreted as sluggish). On page_1 the note next to Esox americanus looks like 'w/r'; on page_2 the corresponding Cat. # appears as 'n/r'. Species 7 spelling appears as 'macropterus' on page_2 but looks like 'macropterum' on page_1; transcribed as written on each page. Page_2 'Collection #' looks like '10-12' but could be '110-12'; '10-12' was used. Some 'Cat. #' entries show a single 'I'; transcribed literally. Bottom note date-like figure '2/6/43' is uncertain. Counts and locality text were cross-checked between pages, but only what is visible was transcribed."
+}

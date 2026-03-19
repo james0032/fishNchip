@@ -1,0 +1,206 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1: Form type 'NCSM Aquatic/Marine Field Data Sheet'. Text generally legible. The 'LAT/LONG' field contains two coordinate sets separated by a slash as per instruction. 'LOCALITY' spans two printed lines; all text from both lines transcribed. Field 'DATE' uses a non-standard month abbreviation 'May' which is transcribed as written. In 'ECOLOGICAL DATA', 'WIDTH' and 'MAX. DEPTH' values appear above the lines; transcribed accordingly. A handwritten note next to 'ADD. NOTES/SPECIES LISTS ETC.' is transcribed under 'species_list' as it appears to be a species tally.",
+    "Page 2: Form type 'NCSM Aquatic/Marine Field Data Sheet'. The 'TIME' field has two intervals. The 'STREAM' width and depth values appear above the lines; transcribed accordingly. The text 'approx. 0.8km N of Rt 33 bridge' is handwritten between 'LOCALITY' and 'TOWN' lines; transcribed as part of 'LOCALITY'. Under 'METHOD CAPTURE', 'seine' is written above the line and 'with block nets' below; transcribed as a single string. A species list/note is present under 'ADD. NOTES/SPECIES LISTS ETC.' and transcribed.",
+    "Page 3: Form type 'NCSM Aquatic/Marine Field Data Sheet'. The 'TOWN' field text 'Bishopville' is written vertically and partially overlaps the 'HABITAT' box; transcribed as written. Under 'METHOD CAPTURE', text is written above, on, and below the line; all combined. A species list with counts and notes is present under 'ADD. NOTES/SPECIES LISTS ETC.' and transcribed as an array of objects.",
+    "Page 4: Form type 'NCSM Aquatic/Marine Field Data Sheet'. The 'DATE' field uses a non-standard format '17 Apr 93'; transcribed as written. The 'TIME' field has two intervals. The 'LOCALITY' field text spans two lines. A species list with counts and notes is present under 'ADD. NOTES/SPECIES LISTS ETC.' and transcribed as an array of objects. Some species names are abbreviated but transcribed as written.",
+    "Page 5: Form type appears to be a handwritten free-form note page. Contains primarily a species list with counts and some annotations. Represented as a 'text' field containing the full transcription. There are also distinct sections for 'MISC COLLECTIONS' and 'TOTAL' which are included in the text block."
+  ],
+  "page_1": {
+    "DATE": "5 May 1997",
+    "TIME": "",
+    "FIELD#": "WCS-1641",
+    "REGIONAL_DATA": {
+      "FRESHWATER": {
+        "DRAINAGE": "Savannah River",
+        "RIVER": "Broad River",
+        "LOCALITY": "Gaston Shoals Reservoir, N shore, at spillway outflow & downstream ca. 200 m"
+      },
+      "MARINE": {
+        "OCEAN_REGION": "",
+        "CONSTITUENT": ""
+      }
+    },
+    "LOCALE_DATA_COLLECTING_INFORMATION": {
+      "TOWN": "M-31",
+      "STATE": "NC",
+      "COUNTY": "Cleveland",
+      "LAT_LONG": "35.19870°N, 81.83030°W / 35.19900°N, 81.83150°W",
+      "HABITAT": "Riverine, downstream of impoundment, with scattered cobble and boulder"
+    },
+    "ECOLOGICAL_DATA": {
+      "METHOD_CAPTURE": "Seine, 15' bag; Electrofishing boat",
+      "SALINITY": "",
+      "STREAM": {
+        "WIDTH": "~40 m",
+        "MAX_DEPTH": "2 m",
+        "CURRENT": "moderate to fast"
+      }
+    },
+    "ACC": "",
+    "ADD_NOTES_SPECIES_LISTS_ETC": {
+      "species_list": "8 sp., incl. Lepomis auritus (9), Micropterus sp. (cf. salmoides) (1, 254mm TL)"
+    }
+  },
+  "page_2": {
+    "DATE": "1 Jun 1998",
+    "TIME": "0930-1100 / 1600-1715",
+    "FIELD#": "WCS-1776",
+    "REGIONAL_DATA": {
+      "FRESHWATER": {
+        "DRAINAGE": "White Oak River",
+        "RIVER": "Jones Bay",
+        "LOCALITY": "Piney Island, approx. 0.8km N of Rt 33 bridge, tidal creek at mouth"
+      },
+      "MARINE": {
+        "OCEAN_REGION": "",
+        "CONSTITUENT": ""
+      }
+    },
+    "LOCALE_DATA_COLLECTING_INFORMATION": {
+      "TOWN": "M-92",
+      "STATE": "NC",
+      "COUNTY": "Carteret",
+      "LAT_LONG": "34.78920°N, 77.09830°W",
+      "HABITAT": "Tidal creek, muddy sand bottom, salt marsh edge"
+    },
+    "ECOLOGICAL_DATA": {
+      "METHOD_CAPTURE": "seine, 30' bag with block nets",
+      "SALINITY": "polyhaline (>18 ppt)",
+      "STREAM": {
+        "WIDTH": "~6 m",
+        "MAX_DEPTH": "0.8 m",
+        "CURRENT": "slack to slight"
+      }
+    },
+    "ACC": "",
+    "ADD_NOTES_SPECIES_LISTS_ETC": {
+      "species_list": "Fundulus heteroclitus (common), Menidia sp. (abundant), Gobiosoma bosci (few)"
+    }
+  },
+  "page_3": {
+    "DATE": "28 Aug 2001",
+    "TIME": "1400-1530",
+    "FIELD#": "WCS-2298",
+    "REGIONAL_DATA": {
+      "FRESHWATER": {
+        "DRAINAGE": "Pee Dee River",
+        "RIVER": "Little Pee Dee River",
+        "LOCALITY": "at US 701 bridge, S of Dillon"
+      },
+      "MARINE": {
+        "OCEAN_REGION": "",
+        "CONSTITUENT": ""
+      }
+    },
+    "LOCALE_DATA_COLLECTING_INFORMATION": {
+      "TOWN": "Bishopville",
+      "STATE": "SC",
+      "COUNTY": "Dillon",
+      "LAT_LONG": "34.32170°N, 79.21830°W",
+      "HABITAT": "Lowland river, sand/clay bottom, cypress-tupelo swamp margin"
+    },
+    "ECOLOGICAL_DATA": {
+      "METHOD_CAPTURE": "seine, 15' bag; also backpack electrofisher (Smith-Root)",
+      "SALINITY": "",
+      "STREAM": {
+        "WIDTH": "~25 m",
+        "MAX_DEPTH": "1.5 m",
+        "CURRENT": "slow"
+      }
+    },
+    "ACC": "",
+    "ADD_NOTES_SPECIES_LISTS_ETC": {
+      "species_list": [
+        {
+          "number": "1",
+          "species": "Lepomis macrochirus",
+          "count": "12",
+          "notes": ""
+        },
+        {
+          "number": "2",
+          "species": "Lepomis microlophus",
+          "count": "3",
+          "notes": ""
+        },
+        {
+          "number": "3",
+          "species": "Ambloplites ariommus",
+          "count": "1",
+          "notes": ""
+        },
+        {
+          "number": "4",
+          "species": "Notropis petersoni",
+          "count": "~50",
+          "notes": ""
+        }
+      ]
+    }
+  },
+  "page_4": {
+    "DATE": "17 Apr 93",
+    "TIME": "1000-1130 / 1330-1500",
+    "FIELD#": "WCS-1302",
+    "REGIONAL_DATA": {
+      "FRESHWATER": {
+        "DRAINAGE": "Cape Fear River",
+        "RIVER": "Haw River",
+        "LOCALITY": "at SR 1002 (Sawmill Rd) bridge, NE of Bynum"
+      },
+      "MARINE": {
+        "OCEAN_REGION": "",
+        "CONSTITUENT": ""
+      }
+    },
+    "LOCALE_DATA_COLLECTING_INFORMATION": {
+      "TOWN": "M-28",
+      "STATE": "NC",
+      "COUNTY": "Chatham",
+      "LAT_LONG": "35.77420°N, 79.09830°W",
+      "HABITAT": "Piedmont stream, rocky riffles & pools"
+    },
+    "ECOLOGICAL_DATA": {
+      "METHOD_CAPTURE": "Seine, 15' bag; backpack electrofisher",
+      "SALINITY": "",
+      "STREAM": {
+        "WIDTH": "~12 m",
+        "MAX_DEPTH": "1.0 m",
+        "CURRENT": "moderate riffles"
+      }
+    },
+    "ACC": "",
+    "ADD_NOTES_SPECIES_LISTS_ETC": {
+      "species_list": [
+        {
+          "number": "1",
+          "species": "Nocomis leptocephalus",
+          "count": "7",
+          "notes": "juvs"
+        },
+        {
+          "number": "2",
+          "species": "Semotilus atromaculatus",
+          "count": "15",
+          "notes": ""
+        },
+        {
+          "number": "3",
+          "species": "Notropis chrosomus",
+          "count": "22",
+          "notes": ""
+        },
+        {
+          "number": "4",
+          "species": "Etheostoma serrifer",
+          "count": "4",
+          "notes": ""
+        }
+      ]
+    }
+  },
+  "page_5": {
+    "text": "WCS-1641 cont.\nLepomis auritus - 9 (40-112 mm TL)\nMicropterus cf. salmoides - 1 (254 mm TL)\nLepomis gulosus - 2 (56, 78 mm)\nPercina nigrofasciata - 1 (64 mm)\nNotropis chiliticus - ~30\nNocomis leptocephalus - 3 (juvs)\nHybopsis sp. - 1\n? (unidentified cyprinid) - 1 (bad condition)\n\nMISC COLLECTIONS:\nWater temp: 22°C\nAir temp: 24°C\nClear, sunny.\n\nTOTAL: 8 spp., ~48 spec."
+  }
+}

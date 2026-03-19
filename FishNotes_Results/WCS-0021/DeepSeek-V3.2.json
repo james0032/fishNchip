@@ -1,0 +1,69 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a printed 'NCSM Aquatic/Marine Field Data Sheet' with handwritten entries. 'COUNTRY: USA' is written in the header area. Handwriting is generally legible. The entry for 'WATER TEMP C' has a '5' written above the line which may be part of the unit '50C', but the 5 is placed high and could be a correction or separate annotation; it is transcribed as written. 'SALINITY' field has the word 'Brackish' written above the line and 'Slight' crossed out below the line; only 'Brackish' is transcribed. On page 2, 'METHOD' text 'Dip net, Seine' extends slightly beyond the printed box but is transcribed in full.",
+  "page_1": {
+    "DATE": "19 May 1999",
+    "TIME": "1630",
+    "FIELD#": "WCS-9919",
+    "REGIONAL DATA": {
+      "freshwater": {
+        "CONTINENT": "North America",
+        "COUNTRY": "USA",
+        "STATE/PROV": "NC",
+        "COUNTY/DIST": "Carteret",
+        "DRAINAGE": "White Oak River"
+      },
+      "marine": {
+        "CONTINENT": "",
+        "COUNTRY": "",
+        "STATE/PROV": "",
+        "COUNTY/DIST": "",
+        "REGION": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "Mouth of Gales Creek, at end of SR 1213, White Oak River system",
+      "LATITUDE (N/S)": "34.75025",
+      "LONGITUDE (E/W)": "77.11438",
+      "METHOD CAPTURE": "Seine, 15' bag seine",
+      "STREAM WIDTH": "20 m",
+      "MAX DEPTH": "1.5 m",
+      "CURRENT": "Sluggish",
+      "SALINITY": "Brackish",
+      "H2O TEMP C": "22.8 (50C)",
+      "pH": "",
+      "O2 (ppm)": ""
+    },
+    "ECOLOGICAL DATA": {
+      "WATER COLOR": "Stained",
+      "SUBSTRATE": "Sandy, some mud",
+      "VEGETATION": "None",
+      "ENVIRONS": "Tidal creek, open",
+      "OTHER": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_2": {
+    "Coll. Act.#": "WCS-9919",
+    "Continent": "N. Amer.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "White Oak River",
+    "Ocean-Region/Const.": "",
+    "ST": "NC",
+    "Co": "Carteret",
+    "Locality": "Mouth of Gales Creek, end of SR 1213",
+    "Date": "19 May 1999",
+    "Time": "1630",
+    "Coll'rs": "Rohde, B. L.",
+    "Method": "Dip net, Seine, 15' bag seine",
+    "H2O Temp": "22.8 C",
+    "Current": "Sluggish",
+    "Width": "20 m",
+    "Depth": "1.5 m",
+    "Color": "Stained",
+    "Substrate": "Sandy, mud",
+    "Veget.": "None",
+    "Environs": "Tidal creek, open",
+    "Comments": ""
+  }
+}

@@ -1,0 +1,107 @@
+```json
+{
+    "TRANSCRIPTION NOTES": {
+        "page_1": {
+            "form_type": "W.C. Starnes Collections card",
+            "notes": "Card is stained and the top corner is missing. Many fields are blank. The value for 'Continent' is written in a large, distinct script but is partially obscured by a stain. 'ST' and 'Co' values are likely state and county abbreviations, respectively. The printed label 'Date' appears to have two lines, possibly for a date range. The date '26-V-72' is clear, but the '1-IV-72' above it is handwritten and may be associated with this field. The text '12:45-15:30' is clear. Handwritten text 'W C Starnes' appears to the right of 'Coll. Act.#'. This name is transcribed as the collector but might also be intended for a different field. The printed label 'Comments' is present at the bottom, but no comments are written. There is faint, unassociated text along the right edge ('N.C' or possibly part of a serial number) which is not transcribed."
+        },
+        "page_2": {
+            "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+            "notes": "Form is heavily used with handwritten entries in black ink and pencil. Field numbers (WCS- numbers) appear in two places; the main 'FIELD#' field contains 'WCS-2025' and 'WCS-2027', while the 'ACC.#' field on the lower right contains 'WCS-2028' and 'WCS-2029'. They are transcribed as written. Handwritten text 'Station #' with a value appears above the printed 'STATION' line; it is unclear if this is a separate field or an addition to 'STATION'. It is transcribed as part of 'STATION'. The 'LOCALITY' field text runs onto two lines; all text is transcribed. Coordinates are written with five decimals. Text for 'METHOD CAPTURE' is written on, above, and below the printed line; all text in that area is captured. The 'MAX DEPTH' value is smeared but appears to be '1.2 mt'. The printed 'ACC.#' section appears to have been corrected/overwritten; 'WCS-2028' is written, then partially scribbled over, and 'WCS-2029' is written above it. Both are transcribed as they appear. Some printed field labels have been manually altered (e.g., 'PH' changed to 'CONDUCTIVITY'). The 'ADD. NOTES/SPECIES LISTS ETC.' section contains a table with headers for '#' and 'FISH SPECIES'; all entries are transcribed. There are also two large 'X' marks over the 'NOTES' area which are ignored. Some text in the species list is faint but legible."
+        }
+    },
+    "page_1": {
+        "Coll. Act.#": "2023",
+        "Continent": "N AME",
+        "Country": "",
+        "Drainage/System/Subsyst.": "",
+        "Ocean-Region/Const.": "",
+        "ST": "NC",
+        "Co": "CRA",
+        "Locality": "",
+        "Date": "1-IV-72 / 26-V-72",
+        "Time": "12:45-15:30",
+        "Coll'rs": "W C Starnes",
+        "Method": "",
+        "H2O Temp": "",
+        "Current": "",
+        "Width": "",
+        "Depth": "",
+        "Color": "",
+        "Substrate": "",
+        "Veget.": "",
+        "Environs": "",
+        "Comments": ""
+    },
+    "page_2": {
+        "DATE": "26 MAY 1972",
+        "TIME": "1030-1200 / 1200-1300",
+        "FIELD#": "WCS-2025 / WCS-2027",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "DRAINAGE/SUB-BASIN": "Neuse R",
+                "BASIN": "",
+                "SUB-BASIN": ""
+            },
+            "MARINE": {
+                "BODY": "",
+                "CONSTITUENCY": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "Cedar Creek at SR 1337 (old SR 1109) 3.4 mi. N jct. SR 1108 & US 70.",
+            "STATION": "Station #1",
+            "LAT/LONG": "35.08315 / -76.98006",
+            "METHOD CAPTURE": "15' x 4' seine, 1/8\" mesh",
+            "STREAM WIDTH": "3m",
+            "MAX DEPTH": "1.2 mt",
+            "CURRENT": "sluggish",
+            "PH": "",
+            "CONDUCTIVITY": "30",
+            "WATER TEMP": "28C",
+            "AIR TEMP": "28C",
+            "SALINITY": "slight"
+        },
+        "ECOLOGICAL DATA": {
+            "SURBSTRATE": "Muck, clay, silt",
+            "VEGETATION": "",
+            "ASSOCIATED FAUNA": "",
+            "MISCELLANEOUS": ""
+        },
+        "ACC.#": "WCS-2028 / WCS-2029",
+        "ADD. NOTES/SPECIES LISTS ETC.": {
+            "text": "",
+            "species_list": [
+                {
+                    "#": "1",
+                    "FISH SPECIES": "Lepisosteus osseus"
+                },
+                {
+                    "#": "2",
+                    "FISH SPECIES": "Esox americanus"
+                },
+                {
+                    "#": "3",
+                    "FISH SPECIES": "Notemigonus crysoleucas"
+                },
+                {
+                    "#": "4",
+                    "FISH SPECIES": "Notropis chalybaeus"
+                },
+                {
+                    "#": "5",
+                    "FISH SPECIES": "Notropis procne"
+                },
+                {
+                    "#": "6",
+                    "FISH SPECIES": "Etheostoma fusiforme"
+                },
+                {
+                    "#": "7",
+                    "FISH SPECIES": "Etheostoma olmstedi"
+                }
+            ]
+        }
+    }
+}
+```

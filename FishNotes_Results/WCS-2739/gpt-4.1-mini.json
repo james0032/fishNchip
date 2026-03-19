@@ -1,0 +1,101 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "The form is an NCSM Aquatic/Marine Field Data Sheet. Some handwriting is difficult to read, particularly the locality notes and some ecological data notes. Crossed-out and scribbled text ignored as requested. 'Method capture' field includes two lines of text that required careful interpretation. 'Collectors' field gives a relative reference to another field number. Latitude and longitude appear to be starting coordinates only. The locality field spans two printed lines; both parts included.",
+    "page_2": "This page appears to be free-form notes listing fish species with rough counts and additional notes. Several abbreviations are unclear; some fish species names are partially abbreviated or misspelled but transcribed as written. Some species have additional numbers and notes that may be related to voucher tags or other sample notes. Handwriting legible but some words ambiguous. Transcribed faithfully with no guessing beyond matching apparent words."
+  },
+  "page_1": {
+    "DATE": "24 July 2009",
+    "TIME": "1020-1106",
+    "FIELD#": "WCS-2739",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "Rio Grande de",
+        "BASIN (entering sea)": "Manati",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "Puerto Rico",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Mun. Ciales",
+      "LOCALITY": "Rio Cialitos near PR 6685 / 1461 yet / La Cialis Crit to Rio Manati ~100 m above mouth",
+      "LAT": "18.34728 n",
+      "LONG": "66.901 w",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Same as 2720",
+      "METHOD CAPTURE": "2 bp Shocker / to 6.3 mm",
+      "PRESERVATIVE": "formale ether"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland creek",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "cobble",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "Small / large rubble-gravel, sand silt",
+      "VEGETATION": "~",
+      "SHORE TYPE": "incised, grassy"
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC.": "NCSU stn# 42J"
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "name": "Duguila",
+        "count": "4-5",
+        "notes": "nr"
+      },
+      {
+        "name": "Aznometron",
+        "count": "common",
+        "notes": "(~ 2 rastil)"
+      },
+      {
+        "name": "Lepomis aurtis",
+        "count": "2-3",
+        "notes": "juvenile"
+      },
+      {
+        "name": "Tilopia",
+        "count": "1-7",
+        "notes": "restricted"
+      },
+      {
+        "name": "Gobomon",
+        "count": "common",
+        "notes": "(few in)"
+      },
+      {
+        "name": "Alvane",
+        "count": "1",
+        "notes": "(in)"
+      },
+      {
+        "name": "Sicydan",
+        "count": "1",
+        "notes": "soft rest"
+      }
+    ],
+    "voucher_tags": {
+      "6-10-f.50": "Sycidania 30 (1st 1-3 possibly punctatum)",
+      "6-50": "tilopia jui",
+      "630": "possible of punctatum?"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a typed species list card headed by 'TENNESSEE/FRENCH BROAD'. Page 2 is a W.C. Starnes Collections card. Uncertainties: On page 2, the second collector is handwritten as 'M. Bryon' (could be Bryon, Byon, Lyons, etc.) and the third as 'J. Berta' (could be Berta, Betts, etc.). Handwritten Drainage/System/Subsyst. includes an exclamation mark 'Tenn.!'. Locality on page 2 spans two lines: 'Laurel Cr. - Big Laurel Cr. S' and 'Belva' which have been combined. No fields were inferred beyond what is visible. All blank form fields are represented as empty strings.",
+  "page_1": {
+    "header": {
+      "Drainage": "TENNESSEE/FRENCH BROAD",
+      "Coll#": "1362",
+      "Locality": "Laurel Cr. & Big Laurel Cr. S of Belva, Madison Co., N.C.",
+      "Date": "23 Sept 1978",
+      "Collector": "R. Bryant"
+    },
+    "species_list": [
+      {
+        "Number": "01",
+        "Species": "Etheostoma rufilineatum",
+        "Count": "12"
+      }
+    ],
+    "Det": "RTB"
+  },
+  "page_2": {
+    "Coll. Act.#": "1362",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Tenn.!",
+    "Ocean-Region/Const.": "Fr. Broad",
+    "ST": "N.C.",
+    "Co": "Madison",
+    "Locality": "Laurel Cr. - Big Laurel Cr. S Belva",
+    "Date": "23 Sept 1978",
+    "Time": "",
+    "Coll'rs": "R. Bryant, M. Bryon, J. Berta",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "12 - Etheostoma rufilineatum Acqd- 5/10/81"
+  }
+}

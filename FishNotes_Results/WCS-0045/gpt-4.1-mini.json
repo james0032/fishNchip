@@ -1,0 +1,85 @@
+{
+  "page_1": {
+    "DATE": "6 Jun 1970",
+    "TIME": "",
+    "FIELD#": "WCS-0045",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Miss.",
+        "RIVER SUBBASINS": "Ohio (Kennedy) New Little",
+        "COUNTRY": "USA",
+        "ST./PROV.": "VA",
+        "ST./PROV. CODE": "0161 - 309"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Floyd",
+      "MAP SHEET": "",
+      "LOCALITY": "Corneil Co. at Rt. 663, (or Rt 7052) at sewers, 7.1 air mi NNW Floyd",
+      "LAT": "37.00580 N",
+      "LONG": "80.3786 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, R.W. Bouchard",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "(small/large stream, upland/lowland, swamp; beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "Rt 663 is across river & doesn't cross Corneil Co.",
+    "margin_notes": "data paper 6/9/00 accuracy to tropes"
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "0045..V..",
+      "Drainage/System": "Ohio/Kennedy/Miss. Va.",
+      "Co.": "Floyd",
+      "Locality": "Corneil Co. at Rt. 663",
+      "Date": "6 Jun.1970",
+      "Time": "",
+      "Coll'rs": "W.C. Starnes, R. W. Bouchard",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Color": "",
+      "Shore": "",
+      "Comments": "N. platyphts"
+    },
+    "species_list_attached": false
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Some handwritten words were difficult to decipher; 'Corneil Co.' and 'Rt 663' assumed but uncertain if spelled correctly. The coordinates and locality involved legibility challenges, especially the county name and inlet for the locality.",
+    "page_2": "The abbreviated genus or species name 'N. platyphts' (likely 'platyphtalmus' or similar) is unclear. Also, some abbreviations or shorthand (e.g. 'Kennedy' for the subbasin, exact floodplain term) are guesswork based on context. No species list attached despite note.",
+    "Form Type Page 1": "NCSM Aquatic/Marine Field Data Sheet",
+    "Form Type Page 2": "W.C. Starnes Collections card"
+  }
+}

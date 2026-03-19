@@ -1,0 +1,25 @@
+{
+  "TRANSCRIPTION NOTES": "Form type: W.C. Starnes Collections card. Handwriting was mostly legible but some portions, such as the locality ('Coosa R. at Minnawanga Cr.'), have unclear or stylized cursive. The 'Color' and 'Shore' fields seem to have entry alignment that could be interpreted as a single or split field; both values were assigned as they appeared. Species in the comments field: 'C. callista', 'E. brevistrum', and 'Percina sp.' are preserved as written, but their scientific spelling from the script is hard to confirm, and personal initials are confirmed as 'WCS' and 'J. Henderson'. Overall, all fields are transcribed as directly as possible.",
+  "page_1": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "8261"
+    },
+    "Drainage/System": "Mobile/Coosa",
+    "St.": "AL",
+    "Co.": "Polk",
+    "Locality": "Coosa R. at Minnawanga Cr.",
+    "Date": "6/16/1977",
+    "Time": "",
+    "Coll'rs": "WCS, J. Henderson",
+    "Method": "hood net",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Color": "",
+    "Shore": "E. brevistrum",
+    "Veget": "",
+    "Comments": "C. callista\nPercina sp.\n(species list attached)"
+  }
+}

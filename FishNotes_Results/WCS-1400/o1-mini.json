@@ -1,0 +1,72 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1 identified as a species list card with typed header and species tally.",
+    "Page 2 identified as a W. C. Starnes Collections card.",
+    "On page 2, the ST field is scribbled and interpreted as 'Ore.' for Oregon.",
+    "Veget. field on page 2 reads as 'alders in pools'; handwriting could be ambiguous.",
+    "Environs field on page 2 transcribed as 'ripar. brush, conif. forest' based on abbreviations.",
+    "Comments field on page 2 combines two lines; 'addtl spm ret. by CRG' interpreted as 'additional specimens retained by CRG'.",
+    "Collector names in Coll'rs on page 2 separated by ' / ' for clarity."
+  ],
+  "page_1": {
+    "FormType": "Species list card",
+    "Header": {
+      "Survey": "UMPQUA/S UMPQUA",
+      "Coll.#": "1400",
+      "Locality": "South Umpqua R. ¼ mi below (W) I-5, Douglas Co., Ore.",
+      "Date": "27 June 1981",
+      "Collectors": "W & L Starnes, C. Gilbert, G. Burgess"
+    },
+    "SpeciesList": [
+      {
+        "No": "01",
+        "Species": "Ptychocheilus umpquae",
+        "Count": "13",
+        "Notes": "(2 UT)"
+      },
+      {
+        "No": "02",
+        "Species": "Rhinichthys evermanni",
+        "Count": "10",
+        "Notes": "(1 \" )"
+      },
+      {
+        "No": "03",
+        "Species": "Catostomus macrocheilus",
+        "Count": "6",
+        "Notes": "juv"
+      },
+      {
+        "No": "04",
+        "Species": "Cottus perplexus",
+        "Count": "22",
+        "Notes": "(4 UT)"
+      }
+    ],
+    "Determination": "Det WCS 12/81"
+  },
+  "page_2": {
+    "FormType": "W.C. Starnes Collections card",
+    "Coll. Act.#": "1400",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Umpqua/",
+    "Ocean-Region/Const.": "S. Umpqua",
+    "ST": "Ore.",
+    "Co": "Douglas",
+    "Locality": "South Umpqua R. - ¼ mi below I-5",
+    "Date": "27 Jun",
+    "Time": "1530-1700",
+    "Coll'rs": "C. Gilbert / W & L S. / G. Burgess",
+    "Method": "25' seine",
+    "H2O Temp": "~65°",
+    "Current": "fast",
+    "Width": "100'+",
+    "Depth": "1-4'",
+    "Color": "murky",
+    "Substrate": "boulder-cobble, bedrock",
+    "Veget.": "alders in pools",
+    "Environs": "ripar. brush, conif. forest",
+    "Comments": "R. evermanni from fast water w/ large cobbles - many addtl spm ret. by CRG"
+  }
+}

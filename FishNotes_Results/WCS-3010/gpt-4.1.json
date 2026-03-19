@@ -1,0 +1,80 @@
+{
+  "TRANSCRIPTION NOTES": "Form type on page 1 is the NCSM Aquatic/Marine Field Data Sheet. All handwritten fields were generally legible, though some species names and a few handwritten notes (e.g., collector initials, current, habitat descriptions) on both pages required interpretation due to cursive script and some ambiguity. The symbol for 'few' is represented as written. The continued field for latitude/longitude includes both decimal and degree-minute-second notations; both are included as seen. Crossed-out or ambiguous species name on page 2 is omitted as directed.",
+  "page_1": {
+    "DATE": "3 Sep 2013",
+    "TIME": "1460-1530",
+    "FIELD#": "WCS-3010",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Chesapeake Bay",
+          "RIVER SUBBASINS": "Potomac"
+        },
+        "COUNTRY": "USA",
+        "ST./PROV.": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Stafford",
+      "MAP SHEET": "6.9",
+      "LOCALITY": "Potomac Creek, lower tidal reach, 6.5-8.2 mi. ENE ctr. Fredericksburg",
+      "LAT": "38.84777 - 38.34866 N",
+      "LONG": "72.35874 - 72.34872 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NBGF",
+      "COLLECTORS": "WC Starnes, GM Hogue, MG Gatus, J. Odumike",
+      "METHOD CAPTURE": "EFB",
+      "DEPTH CAPTURE": "to 2m",
+      "PRESERVATIVE": "formalin 24hr"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large tidal creek",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "3m",
+      "CURRENT": "tidal",
+      "COLOR": "turbid/clear",
+      "TEMP": "slight",
+      "SALINITY": "mud.",
+      "TIDE": "",
+      "BOTTOM TYPE": "sand/silt",
+      "VEGETATION": "heavy higher/tidal; some mud flat",
+      "SHORE TYPE": "forest/falls, residential"
+    },
+    "ACC.#": "12926",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "Photos 1-5 waypoint 20 & 21"
+  },
+  "page_2": {
+    "species_list": [
+      { "species": "Anguilla", "count": "Comm", "notes": "" },
+      { "species": "Dor. Copod", "count": "''", "notes": "" },
+      { "species": "C. campo", "count": "''", "notes": "" },
+      { "species": "Car. omatus", "count": "''", "notes": "" },
+      { "species": "Hybog. regol3", "count": "few", "notes": "" },
+      { "species": "Notemigonus", "count": "Comm", "notes": "" },
+      { "species": "Notr. hudsonius", "count": "few", "notes": "" },
+      { "species": "E. oblongus ?", "count": "2", "notes": "obsv'd?" },
+      { "species": "Am. Catos", "count": "Comm", "notes": "" },
+      { "species": "A. nebulosus", "count": "''", "notes": "" },
+      { "species": "Ict. punctatus", "count": "''", "notes": "" },
+      { "species": "M. berglina", "count": "abund.", "notes": "" },
+      { "species": "M. ammocan", "count": "''", "notes": "small" },
+      { "species": "M. saxi.", "count": "few", "notes": "juvs" },
+      { "species": "L. macro.", "count": "1", "notes": "" },
+      { "species": "Mf. salmoides", "count": "common", "notes": "" },
+      { "species": "E. olmstedi", "count": "1", "notes": "" },
+      { "species": "P. flavescens", "count": "Common.", "notes": "" },
+      { "species": "Channa argus", "count": "few", "notes": "" }
+    ]
+  }
+}

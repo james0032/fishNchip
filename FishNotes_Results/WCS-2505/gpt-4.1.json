@@ -1,0 +1,125 @@
+{
+  "TRANSCRIPTION NOTES": "Legibility issues on pages 2 and 4: handwriting faint and some words are unclear or abbreviated, especially in species names. Forms on page 1 and 3 are NCSM Aquatic/Marine Field Data Sheets; page 2 appears to be free-form tally/notes card; page 4 is a distinguishing characteristics page, handwritten. Checked for carets and connecting lines for field continuations. Some crossings-out were ignored. Page 3 includes both form fields and species list; page 4 is entirely species distinguishing characteristics. Some species names and measurements on page 4 uncertain due to handwriting, but most genus and species names clearly separated.",
+  
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "23 Oct 2004",
+    "TIME": "1645-1745",
+    "FIELD#": "WCS-2505 = 125 1771",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Amer",
+        "PRINCIPAL DRAINAGE": "Cape Fear",
+        "BASIN (entering sea)": "Cape Fear",
+        "RIVER SUBBASINS": "Deep",
+        "COUNTRY": "USA",
+        "ST/PROV.": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Randolph",
+      "MAP SHEET": "",
+      "LOCALITY": "Fork C. @ Riverside Rd, 4.2 mi NW Robbins",
+      "LAT": "",
+      "LONG": "",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NC-0579",
+      "COLLECTORS": "Sun 2503",
+      "METHOD CAPTURE": "12' Seine",
+      "DEPTH CAPTURE": "To 4' (max)",
+      "PRESERVATIVE": "formal"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "med., Piedmont Creek",
+      "ELEV.": "20-30'",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "4'",
+      "CURRENT": "mod.",
+      "COLOR": "light tannic",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "gravel, sand, silt",
+      "VEGETATION": "",
+      "SHORE TYPE": "wooded"
+    },
+    "ACC.#": "11549",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "see page_2"
+  },
+
+  "page_2": {
+    "form_type": "Handwritten tally/notes card",
+    "species_list": [
+      {"name": "Noc. leptocephalus", "count": "", "notes": "Common"},
+      {"name": "N. hudsonius", "count": "", "notes": "Common"},
+      {"name": "N. procne", "count": "", "notes": "Few, some noted"},
+      {"name": "N. scapticius", "count": "", "notes": "Common, it's external"},
+      {"name": "Luxilus albolus", "count": "", "notes": ""},
+      {"name": "Max. yoy", "count": "", "notes": "8 to REJ"},
+      {"name": "Coll.", "count": "5", "notes": ""},
+      {"name": "Mac.", "count": "1", "notes": ""},
+      {"name": "Pap.", "count": "7", "notes": ""},
+      {"name": "Scart. sp.", "count": "2", "notes": ""},
+      {"name": "E. oblongus", "count": "3 / 2", "notes": ""},
+      {"name": "A. sayanus", "count": "1-2", "notes": ""},
+      {"name": "L. auritus", "count": "", "notes": "common"},
+      {"name": "E. olmstedi", "count": "", "notes": "common"},
+      {"name": "P. crassa", "count": "", "notes": "few"}
+    ],
+    "text": "Jenkins took formal-preserved species to Rand. College. (to return later to NCSM). 12/16/04. Written for BBS info for cataloging. # this nos. ? get from Jenkins."
+  },
+
+  "page_3": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet — handwritten/typed mixture",
+    "Survey": "NC",
+    "Drainage": "Cape Fear",
+    "Locality": "Fork Creek, Riverside Rd bridge / 4.2 mi NW Robbins / 4.8 Deep R. RM 1.37-1.52, 6.55 mi NNE c't Robbins",
+    "County": "Randolph",
+    "Quadrangle": "Bennett",
+    "Water": "clear",
+    "Vegetation": "much S. alnea; Grp & Grn-stone runs riffle",
+    "Elevation": "",
+    "Flow N": "",
+    "Width": "25-40'",
+    "Bottom": "gravel, silt, sand",
+    "Current": "80-90%",
+    "Shore": "wooded",
+    "Distance from shore": "",
+    "Temperature_Air": "",
+    "Temperature_Water": "all cloud",
+    "Depth of Capture": "to 4'",
+    "Depth of Water": "to 4'",
+    "Method of Capture": "12' seine (WCS2505)",
+    "Date": "23 Oct 2004",
+    "Time": "1645-1745",
+    "Collected by": "Jenkins, W.C. Starnes, B.H. Tracy",
+    "Orig. preserver (suckers)": "form (suckers), preserved",
+    "General notes": "sampled ~250m with only mucky RM 1.51. Next bridge up is RM 3.61. 1 fell in, lamphreys missing, relatively few seining, mostly shallow stretches. Clean, most 'flat' (shallow) pools. Stream is Deep R trib at DR RM 58.7; old Hiffs Dam, Below Barmour Dam.",
+    "species_list": [
+      {"name": "Erimyzon oblongus", "count": "2 yg", "notes": "TL 58.17, 58.41, 72.9"},
+      {"name": "Moxostoma collapsum", "count": "5 yg", "notes": "69.90, 64.68, 73.96, 71.04, 74.85"},
+      {"name": "M. macrolepictum", "count": "1 yg", "notes": "73.54, 91.01, 92.25, 98.96"},
+      {"name": "M. papillossum", "count": "7 yg", "notes": "71.91, 57.45, 71.47, 67.38, 54.18, 61.12"},
+      {"name": "Scartomyzon braesius", "count": "2 yg", "notes": "68.17, 74.85, 72.9"}
+    ],
+    "additional_species": [
+      "Noc. leptocephalus","Luxilus albolus","Notropis procne","N. hudsonius",
+      "Aphredoderes sayanus","Fundulus rathbuni","Lepomis auritus","L. macrospinus",
+      "Etheostoma olmstedi","Percina crassa"
+    ]
+  },
+
+  "page_4": {
+    "form_type": "Species distinguishing characteristics card",
+    "text": "REJ 1971, p.2 of 2\n\noblongus (Erimyzon oblongus)\n- max is to small\n- mouth slits extend past end\n- large spots mid-lateral (dark)\n- head large\n- 3-4 lateral scale rows below mid-lateral spot\n- all abdominal scales present\n- D fin concave\n\nmacrolepictum\n- max is small\n- mouth slits extend past end\n- only abdominal scales present\n- head large\n- D fin concave\n- as in collapsum\n\npapillossum\n- max is small\n- mouth slits extend past end\n- head large\n- none (may be slit, if so 3-6 crosses, but short)\n- D fin concave (slight)\n\ncollapsum\n- genus Erimyzon (Erimyzon collapsum)\n- body 45-65 mm\n- overall 35-45 mm common\n- last spot present\n- D fin margin in papillossum\n- pigmentation form quadrilateral bar going back/abdominal margin\n- reduces S fin (D&P fin) (D&P fin red)\n- all abdominal scales present\n- uniform of scales present, just behind margin\n- weak pigmentation streaks\n- strong support of maxillary (lip)\n- short upper part of maxillary (lip)\n- posterior margin in mouth small\n\nnotes: A fin concave (ventral); S fin black stripe, rounded abdominal attachment; head short, mouth small; collapsum—margin form A fin, head short, mouth small. Compare pattern from margin. All species: S fin margin present; D fin concave, margin present. C fin black stripe. A fin black stripe. 'collapsum'—margin form A fin, head short, mouth short (compare pattern from margin)."
+  }
+}

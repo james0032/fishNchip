@@ -1,0 +1,64 @@
+{
+  "TRANSCRIPTION NOTES": "Certain handwritten portions, especially species names and notes, were somewhat difficult to read due to overwriting and unclear script. Uncertainties include: some species names (e.g., 'L. auritus' vs. possible 'L. amitus'), unclear counts, and extraneous notes in the general notes section. Form type on page 1 is 'NCSM FIELD DATA RECORD' (Smithsonian Oceanographic Sorting Center variant), Page 2 contains free-form notes and species photos/collector info.",
+  "page_1": {
+    "FIELD DATA RECORD": {
+      "DATE": "20 Mar 1997",
+      "FIELD NO.": "WCS # 1949",
+      "STA. NO.": "*",
+      "COLL. BY": "W.C. Starnes, R.S. Jenkins, Af. Fitzpatrick, L. Fullbright, J. Twynham, C.R. Rivara, Con. Williams, J. Negus, Bart Carter, Mark Fry, Steve Farley",
+      "CHART": "Bart Carter, Mark Fry, Steve Farley",
+      "LOCALITY": "TN, Monroe Co., lower site, embayment, Tellico Res., Little Tennessee R., 8.3 km SE of Lenoir City (Town/ Little Tenn. R.)",
+      "LAT/LONG": "35.5372, -84.0912",
+      "ECOL. HABITAT": "& inflow to reservoir",
+      "VEGETATION": "",
+      "BOTTOM": "silt, sand, detritus, lysed",
+      "TYPE SHORE": "",
+      "DIST. SHORE": "",
+      "AREA SAMPLED": "300+ m",
+      "WATER TEMP.": "",
+      "SALINITY": "",
+      "TURBIDITY": "slight - moderate",
+      "CURRENT": "sluggish - moderate",
+      "TIDE": "",
+      "DEPTH WATER": "",
+      "DEPTH CAPTURE": "1 - 5 ft",
+      "METHOD CAPTURE": "boat shocker",
+      "PRESERVATIVE": "formalin",
+      "PHOTOGRAPHS": "yes - see rev.",
+      "GENERAL NOTES": "X = RES 7509\nLamprota appendix - 5 (2 comments)\nCyprinus carpio - 30+ (1 ret) 'mirror'\nIctiobus bubalus - 30+ (4 ret)\nI. niger - 40+ (several, 9 ret)\nMox. anisurum - 4 RES (fully tub. 3) 18\nM. erythrurum - 15+ (7 NCSM/6 RES) (3 dec. tub.)\nM. duquesnei - 1 juv. RES/2 juvs NCSM\nIct. punctatus - 1 NLR\nMacropterus salmonides - 5+ NLR\nL. macrochirus - 3-4 NLR\nL. auritus - (2 NCSM) Dec 97-5-4"
+    }
+  },
+  "page_2": {
+    "photos_and_notes": {
+      "PHOTOS": [
+        {
+          "species": "Mox. anisurum",
+          "sex": "male",
+          "length": "375 mm SL"
+        },
+        {
+          "species": "I. niger",
+          "sex": "male",
+          "length": "300 SL"
+        }
+      ],
+      "COLLECTORS": [
+        "Bart Carter",
+        "Mark Fry (TWR)",
+        "Steve Fraley UT"
+      ],
+      "ADDITIONAL PHOTOS": [
+        {
+          "species": "Mox. anisurum",
+          "sex": "male",
+          "length": "375 mm SL"
+        },
+        {
+          "species": "I. niger",
+          "sex": "male",
+          "length": "300 SL"
+        }
+      ]
+    }
+  }
+}

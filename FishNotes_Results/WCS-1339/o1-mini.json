@@ -1,0 +1,48 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 identified as a species list card (typed). Page 2 identified as a W.C. Starnes Collections card. Blank fields on page 2 (Time, H2O Temp, Current, Width, Depth, Color, Substrate, Veget., Environs) were transcribed as empty strings. All handwritten and printed text legible and transcribed as shown.",
+  "page_1": {
+    "Form Type": "Species List Card",
+    "Basin/Drainage/Subsystem": "TENNESSEE/FRENCH BROAD/NOLICHUCKY",
+    "Coll#": "1339",
+    "Location": "Nolichucky R. at Steele I. (RM 19.7), Greene Co., Tn.",
+    "Date": "24 June 1978",
+    "Collectors": "R. Bryant, M. Crawford",
+    "Species List": [
+      {
+        "Number": "01",
+        "Species": "Hybopsis aestivalis",
+        "Count": "10"
+      },
+      {
+        "Number": "02",
+        "Species": "Phenacobius uranops",
+        "Count": "5"
+      }
+    ],
+    "Determination": "RTB 1978"
+  },
+  "page_2": {
+    "Form Type": "W.C. Starnes Collections",
+    "Coll. Act.#": "1339",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Tenn. R.",
+    "Ocean-Region/Const.": "French Broad/Nolichucky",
+    "ST": "Tn.",
+    "Co": "Greene",
+    "Locality": "Nolichucky R. - Steele I. (RM 19.7)",
+    "Date": "24 June 1978",
+    "Time": "",
+    "Coll'rs": "R. Bryant, M. Crawford",
+    "Method": "Seine",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "Hybopsis aestivalis - 10\nPhenacobius uranops 5\nAcc'd 4/14/81"
+  }
+}

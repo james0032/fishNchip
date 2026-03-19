@@ -1,0 +1,100 @@
+{
+  "page_1": {
+    "form_type": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES - AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "18 Jun 1978",
+    "TIME": "1500",
+    "FIELD#": "WCS-0918",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "0700-001",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "Am. Samoa",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "south shore",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila Island, freshwater stream (ditch) entering sea at Utulei beach / S coast at Utulei beach",
+      "LAT": "14.2806 S",
+      "LONG": "170.6750 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Eo 0847",
+      "COLLECTORS": "W C & L B Starnes",
+      "METHOD CAPTURE": "hand net",
+      "DEPTH CAPTURE": "0.3 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "216",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. STARNES COLLECTIONS CARD",
+    "Drainage/System": "Pacific O.",
+    "Coll.#": "918",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "Tutuila Is., freshwater stream entering sea at Utulei beach",
+    "Date": "6/18/78",
+    "Time": "1500",
+    "Coll'rs": "W. + L.S.",
+    "Method": "hand net",
+    "H2O Temp": "85°",
+    "Current": "slow",
+    "Width": "4-5'",
+    "Depth": "~1'",
+    "Color": "",
+    "Substrate": "cobble",
+    "Veget.": "grass, algae",
+    "Environs": "",
+    "Shore": "ditch",
+    "Comments": "-14.2828 170.6824"
+  },
+  "page_3": {
+    "text": "Poecilia [illegible] ?\nStiphodon elegans (striped)\nStenogobius genivittatus (vert. bars)"
+  },
+  "page_4": {
+    "form_type": "Species list card",
+    "header": "0918 x",
+    "species_list": [
+      {
+        "species": "Poecilia (species illegible)",
+        "count_or_notes": ""
+      },
+      {
+        "species": "Stiphodon elegans",
+        "count_or_notes": "striped"
+      },
+      {
+        "species": "Stenogobius genivittatus",
+        "count_or_notes": "vert. bars"
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": "Overall legibility was fair with several uncertain characters. Page 1 is the NCSM Aquatic/Marine Field Data Sheet. The locality text was written across multiple lines and partially overwritten; I transcribed it as “Tutuila Island, freshwater stream (ditch) entering sea at Utulei beach / S coast at Utulei beach.” The LAT/LONG on page 1 were difficult to read; interpreted as 14.2806 S and 170.6750 W (uncertain last digits). Permit read as “Eo 0847” (letters may be uncertain). ACC.# looked like 216 but could be 276. Page 2 is a W.C. Starnes collections card; some small fields not used may exist on the printed card (e.g., Environs) but were blank. A pair of coordinates “-14.2828 170.6824” was handwritten on the card without a specific field; placed into Comments. Page 3 contained faint handwritten species notes; the first species name was not legible other than the genus Poecilia and a question mark. Page 4 is a cleaned species list card that clarifies the notes; it explicitly states the Poecilia species is illegible and gives notes for the other two species."
+}

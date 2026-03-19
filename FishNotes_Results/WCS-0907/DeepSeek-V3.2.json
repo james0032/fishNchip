@@ -1,0 +1,98 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a structured 'NCSM Aquatic/Marine Field Data Sheet' with pre-printed labels. All writing is clear and legible. Fields were associated with their printed labels. The 'ECOLOGICAL DATA' section was left blank, as were 'ACC.#', 'NEXT ACC.#', and 'METHOD OF CAPTURE: Notes on gear'. The 'METHOD OF CAPTURE' field uses abbreviations (seine, electro). Page 2 is a handwritten species list with two columns (number/name and count/notes). All writing is clear and legible. Page 3 is the reverse side of a form, containing free-form notes. The heading 'ADD. NOTES/SPECIES LISTS ETC.' is pre-printed. Some text is underlined. All writing is clear and legible.",
+  "page_1": {
+    "DATE": "13 JUL 1991",
+    "TIME": "0930 - 1130",
+    "FIELD #": "WCS-3911",
+    "REGIONAL DATA": {
+      "Freshwater": {
+        "Continent": "N. America",
+        "Country": "USA",
+        "State": "NC",
+        "County": "Hyde",
+        "Drainage/System/Subsystem": "Lake Mattamuskeet / canal at Rt. 94"
+      },
+      "Marine": {
+        "Ocean/Region/Constituent": "",
+        "Offshore/Inshore": "",
+        "County": "",
+        "Near/Far": "",
+        "Specific Locality": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "Main Canal on NC 94, N of Lake Landing",
+      "Lat/Long": "35.50056° / -76.21833°",
+      "METHOD OF CAPTURE": "seine / electro",
+      "METHOD OF CAPTURE: Notes on gear": "",
+      "Stream Width": "7 m",
+      "Max Depth": "1.5 m",
+      "Current": "sluggish",
+      "Salinity": "fresh"
+    },
+    "ECOLOGICAL DATA": "",
+    "ACC.#": "",
+    "NEXT ACC.#": ""
+  },
+  "page_2": {
+    "text": "WCS-3911",
+    "species_list": [
+      {
+        "number_name": "1. Lepomis auritus",
+        "count_notes": "1"
+      },
+      {
+        "number_name": "2. Lepomis gulosus",
+        "count_notes": "9"
+      },
+      {
+        "number_name": "3. Lepomis punctatus",
+        "count_notes": "21"
+      },
+      {
+        "number_name": "4. Lepomis macrochirus",
+        "count_notes": "2"
+      },
+      {
+        "number_name": "5. Lepomis microlophus",
+        "count_notes": "1"
+      },
+      {
+        "number_name": "6. Pomoxis annularis",
+        "count_notes": "1"
+      },
+      {
+        "number_name": "7. Micropterus salmoides",
+        "count_notes": "1"
+      },
+      {
+        "number_name": "8. Notemigonus crysoleucas",
+        "count_notes": "1"
+      },
+      {
+        "number_name": "9. Notropis petersoni",
+        "count_notes": "2"
+      },
+      {
+        "number_name": "10. Dorosoma cepedianum",
+        "count_notes": "2"
+      },
+      {
+        "number_name": "11. Gambusia holbrooki",
+        "count_notes": "many",
+        "extra": "100 est."
+      },
+      {
+        "number_name": "12. Menidia beryllina",
+        "count_notes": "1"
+      },
+      {
+        "number_name": "13. Aphredoderus sayanus",
+        "count_notes": "2"
+      }
+    ]
+  },
+  "page_3": {
+    "text": "ADD. NOTES/SPECIES LISTS ETC.\n\nLake Mattamuskeet main drainage canal adjacent to NC 94, just N of Lake Landing. Canal is ~7 m wide, 1.5 m deep. Marginally vegetated, muddy/silty bottom. Sluggish current, fresh, turbid. Conductivity = 100 μS. Seine and electrofishing."
+  }
+}

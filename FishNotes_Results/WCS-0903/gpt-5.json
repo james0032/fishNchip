@@ -1,0 +1,88 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "8 Jun 1989",
+    "TIME": "",
+    "FIELD#": "WCS-0903",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila Island area (purchased at market in Pago Pago)",
+      "LAT": "14.3333 S",
+      "LONG": "170.6266 W",
+      "OTHER COORDS": "map 2",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "n/a",
+      "COLLECTORS": "WC Starnes; Comm. Fisherman"
+    },
+    "METHOD CAPTURE": "",
+    "DEPTH CAPTURE": "",
+    "PRESERVATIVE": "",
+    "ECOLOGICAL DATA": {
+      "Notes": "Purchased by WC Starnes 6/8/89; 1 - Decapterus",
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Drainage/System": "Pacific; Tutuila",
+    "W.C. STARNES": "",
+    "Coll#": "0903",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "purchased at market - Pago Pago",
+    "Date": "6/8/89",
+    "Time": "",
+    "Coll'rs": "",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Shore": "",
+    "Comments": "",
+    "species_list": [
+      {
+        "No. Spns.": "",
+        "Species": "Decapterus macrosoma ?"
+      }
+    ]
+  },
+  "page_3": {
+    "text": "0903x\nDecapterus macrosoma"
+  },
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet. DATE appears as 8 Jun 1989 but handwriting is somewhat stylized; confirmed by date written near ECOLOGICAL DATA (6/8/89). A small annotation near the top right (looks like “2/4462”) was present but not tied to a field, so it was not captured. Latitude/Longitude read as 14.3333 S and 170.6266 W; decimals are faint and could be slightly different. A small note 'map 2' was written near the coordinates and recorded in OTHER COORDS. Collectors line reads like 'WC Starnes' followed by 'Comm. Fisherman'; initials were a bit cramped. 'ECOLOGICAL DATA' area included the note 'Purchased by WC Starnes 6/8/89' and '1 - Decapterus'; these were placed in a Notes field within that section. ACC.# read as 2176.\nPage 2 is a W.C. Starnes collections card. 'Drainage/System' shows 'Pacific' with an added 'Tutuila' written nearby; both transcribed separated by a semicolon. Coll# clearly 0903. Locality reads 'purchased at market - Pago Pago'. Bottom note species reads 'Decapterus macrosoma ?' with a question mark; no count given.\nPage 3 is a small species note card containing only '0903x' and 'Decapterus macrosoma'; treated as free-form text because there are no printed columns."
+}

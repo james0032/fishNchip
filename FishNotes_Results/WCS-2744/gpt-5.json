@@ -1,0 +1,65 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "25 July 2009",
+    "TIME": "",
+    "FIELD#": "WCS-2744",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "*(or Rio Puerto Nuevo?)",
+        "PRINCIPAL DRAINAGE": "Rio Piedras",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "Rio Piedras",
+        "COUNTRY": "Puerto Rico",
+        "ST/PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Mun: San Juan",
+      "MAP SHEET": "***",
+      "LOCALITY": "along Matadero and PR Rt 22, in W-central San Juan",
+      "LAT": "18.4179 N",
+      "LONG": "66.6975 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Augustin Engman, Martin Perales",
+      "METHOD CAPTURE": "bp shocker",
+      "DEPTH CAPTURE": "?",
+      "PRESERVATIVE": "EtOH / ethanol"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "lower reach of coastal river",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "~1.5 ppt",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "** there is question in the collectors' minds as to the precise name. Dormitator (some photos) - 4 spms. prob. Puerto Nuevo ? watershed?"
+  },
+  "page_2": {
+    "text": "Vial/tag #s\nH33-36 - Dormitator"
+  },
+  "TRANSCRIPTION NOTES": [
+    "Form type on page 1: NCSM Aquatic/Marine Field Data Sheet. Page 2: free-form note (back).",
+    "Top-right of page 1 has a handwritten '8/5/09' check mark not tied to a labeled field.",
+    "Some handwriting was difficult to read. Uncertain/approximate fields include: CONTINENT note '(or Rio Puerto Nuevo?)'; LOCALITY wording (interpreted as 'along Matadero and PR Rt 22, in W-central San Juan'); COLLECTORS names ('Augustin Engman' could be spelled differently); SALINITY value read as '~1.5 ppt' (could be another number); PRESERVATIVE interpreted as 'EtOH / ethanol'.",
+    "Crossed-out text in LOCALITY and other areas was ignored per instructions."
+  ]
+}

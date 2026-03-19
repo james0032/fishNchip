@@ -1,0 +1,58 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a structured 'NCSM Aquatic/Marine Field Data Sheet' form with a section of free-form notes on the back. Most handwriting is legible, but some entries are faint or abbreviated. Specific uncertainties: The 'FIELD#' prefix (likely 'WCS-') and number are smudged and partially overwritten; the first digit of the number is ambiguous, transcribed as '2', but could be '3'. The first 'LONG' coordinate is very lightly written. The first 'SALINITY' value appears to be a very faint '0'. The species list is handwritten in note form, not a structured table, and is transcribed as a 'text' block.",
+  "page_1": {
+    "DATE": "14 JUL 1983",
+    "TIME": "1010-1500",
+    "FIELD#": "WCS-2071",
+    "REGIONAL DATA": {
+      "FRESH WATER": {
+        "CONT": "N",
+        "OCEAN-REGION": "",
+        "DRAINAGE": "Neuse River",
+        "PROVINCE": "",
+        "SUB": "",
+        "STATE": "NC",
+        "COUNTY": "Wake Co.",
+        "NEAREST TOWN": "Raleigh"
+      },
+      "MARINE": {
+        "CONT": "",
+        "OCEAN-REGION": "",
+        "DRAINAGE": "",
+        "PROVINCE": "",
+        "SUB": "",
+        "STATE": "",
+        "COUNTY": "",
+        "NEAREST TOWN": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "NC 50 Bridge over Neuse River (old US1 bridge).",
+      "LAT / LONG": "35°49'31\"N / 35°49'31\"N",
+      "LAT / LONG 2": "78°38'06\"W / 78°38'06\"W",
+      "METHOD CAPTURE": "Electrofishing from boat. 500 m reach sampled.",
+      "STREAM WIDTH": "75 m",
+      "MAX DEPTH": "3.0 mt",
+      "CURRENT": "Slow",
+      "SALINITY": "0  / ",
+      "SUBSTRATE": "silt, sand, some gravel & rubble",
+      "VEGETATION (type & % cover)": "none"
+    },
+    "ECOLOGICAL DATA": {
+      "AQUATIC ENVIRONS": "",
+      "AQUATIC VEGETATION": "",
+      "WATER COLOR": "Muddy (post rain)",
+      "pH": "",
+      "CONDUCTIVITY": "",
+      "H2O TEMP": "26.8°C",
+      "O2 (ppm)": "",
+      "TURBIDITY": "",
+      "OTHER": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "See reverse."
+  },
+  "page_2": {
+    "text": "Species collected: 14 July 1983\n1. Lepisosteus osseus (Longnose Gar) - 1 (ad.)\n2. Dorosoma cepedianum (Gizzard Shad) - 3 (juv.)\n3. Cyprinus carpio (Carp) - 2 (ad.)\n4. Notropis amoenus (Comely Shiner) - 12\n5. Notropis chalybaeus (Ironcolor Shiner) - 7\n6. Notropis scepticus (Sandbar Shiner) - 25\n7. Notemigonus crysoleucas (Golden Shiner) - 4\n8. Pimephales notatus (Bluntnose Minnow) - 3\n9. Ameiurus natalis (Yellow Bullhead) - 1 (ad.)\n10. Lepomis auritus (Redbreast Sunfish) - 15\n11. Lepomis macrochirus (Bluegill) - 8\n12. Lepomis microlophus (Redear Sunfish) - 1\n13. Micropterus salmoides (Largemouth Bass) - 2 (juv.)\n14. Etheostoma olmstedi (Tessellated Darter) - 5\nTotal: 14 species\nTotal individuals: 89"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a 'SI-806a FIELD DATA RECORD' (Smithsonian Oceanographic Sorting Center). Handwriting is dense and occasionally difficult to read, especially with crossouts and insertions. Areas of uncertainty: Some species names and notes in the general notes section were hard to distinguish, especially where text overlaps. Crossed-out text has been omitted per instructions. The field for TURBIDITY was unclear but appears to be empty. Page 2 is a freeform photographic log, legible except for the small subscript which is estimated as '280'.",
+  "page_1": {
+    "FORM_TYPE": "SI-806a FIELD DATA RECORD",
+    "DATE": "20 Mar 1997",
+    "FIELD NO.": "WCS 1948",
+    "STA. NO.": "X",
+    "COLLECTED BY": "W.C. Starnes, R.S. Jenkins, B. Fitzpatrick, J. Fullbright, S. Fraley, TWRA Crew",
+    "CHART": "",
+    "LOCALITY": "TN, Blount-Monroe Co.s, Little Tennessee R.; head E. Tellico Res., above Cochran Cr. (Transp. jct., Tenn. 360)",
+    "LAT": "35.5792",
+    "LONG": "84.0571",
+    "ECOL. HABITAT": "Flowing, head of reservoir",
+    "VEGETATION": "",
+    "BOTTOM": "rocks, silt",
+    "TYPE SHORE": "",
+    "DIST. SHORE": "",
+    "AREA SAMPLED": "",
+    "WATER TEMP.": "",
+    "SALINITY": "",
+    "TURBIDITY": "",
+    "CURRENT": "mod.",
+    "TIDE": "",
+    "DEPTH WATER": "",
+    "METHOD CAPTURE": "electroshock boat",
+    "PRESERVATIVE": "formalin",
+    "PHOTOGRAPHS": "7/35, S. vit. Preserved, Carpiodes, S. can. Preserved",
+    "GENERAL NOTES": [
+      {
+        "species": "Lompotyopsis appendicina",
+        "count": "",
+        "notes": "NCSM, X, REJ-1510"
+      },
+      {
+        "species": "Notropis (net)",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "Cyprinella camura",
+        "count": "",
+        "notes": "SEV. N/R"
+      },
+      {
+        "species": "Nocomis Leptocephalus",
+        "count": "",
+        "notes": "Odd ret. n/r"
+      },
+      {
+        "species": "Ictiobus bubalus",
+        "count": "",
+        "notes": "Many n/r"
+      },
+      {
+        "species": "I. niger",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "species": "Moxostoma anisurum",
+        "count": "1",
+        "notes": "large, NCSM"
+      },
+      {
+        "species": "Moxostoma carinatum",
+        "count": "34",
+        "notes": "REJ"
+      },
+      {
+        "species": "Moxostoma duquesnei",
+        "count": "many",
+        "notes": "REJ & WCSm (2m)"
+      },
+      {
+        "species": "Moxostoma erythrurum",
+        "count": "",
+        "notes": "SEV. N/R"
+      },
+      {
+        "species": "Moxostoma breviceps",
+        "count": "1",
+        "notes": "REJ"
+      },
+      {
+        "species": "Carpiodes cyprinus",
+        "count": "4",
+        "notes": "NCSM 890"
+      },
+      {
+        "species": "Stizostedion canadense",
+        "count": "3",
+        "notes": "NCSM"
+      },
+      {
+        "species": "Stizostedion vitreum",
+        "count": "7-8",
+        "notes": "NCSM"
+      },
+      {
+        "species": "Peoca flavescens",
+        "count": "4",
+        "notes": "NCSM, rest to TWRA"
+      }
+    ]
+  },
+  "page_2": {
+    "text": "Photo:\nCarpiodes cyprinus - 1 280 mm SL FM\n280 C. cyprinus ♂♂"
+  }
+}

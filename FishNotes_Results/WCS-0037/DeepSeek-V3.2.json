@@ -1,0 +1,140 @@
+```json
+{
+    "TRANSCRIPTION NOTES": {
+        "page_1": "Form type: NCSM Aquatic/Marine Field Data Sheet. Most fields are legible. 'REGIONAL DATA - Freshwater' subsection and some 'ECOLOGICAL DATA' fields have smudged handwritten values that are difficult to read. 'METHOD CAPTURE' text is written above the line.",
+        "page_2": "Form type: NCSM Aquatic/Marine Field Data Sheet (back). The 'ADD. NOTES/SPECIES LISTS ETC.' section contains structured notes about habitats and a species list with numbers, scientific names, counts, and a 'TOT' column. A small free-form annotation is written at the top-left corner. The numbers in the species list appear to be written in separate boxes/columns. 'TOT' column likely means 'total count'.",
+        "page_3": "Form type: Species List Card. This is a structured list with columns for 'Number', 'Species', 'Count', and 'Notes'. All entries are typed. The 'Number' column contains the 'WCS-' prefix for some entries but not all. 'Notes' column includes numbers and abbreviations (e.g., '2 ad.', '10 juv.', '1 skel.').",
+        "general": "No crossed-out text observed. All text appears to be relevant data."
+    },
+    "page_1": {
+        "DATE": "2 SEP 1987",
+        "TIME": "0800-1000",
+        "FIELD#": "WCS-12194",
+        "REGIONAL DATA": {
+            "Freshwater": {
+                "STATE": "TN",
+                "CO": "Sevier",
+                "DRAINAGE": "Pigeon R."
+            },
+            "Marine": {
+                "REGION": "",
+                "CONST": "",
+                "OTHER": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "Cove Cr., trib to W. Prong Little Pigeon R., along US441 at park boundary, GSMNP",
+            "LAT/LONG": "35 39.8'N / 35 40.2'N",
+            "METHOD CAPTURE": "seine, 1.8 m x 1.2 m, 1.6 mm mesh",
+            "COLL'RS": "W.C. Starnes, G. D. Smart, & R. S. Beeman"
+        },
+        "ECOLOGICAL DATA": {
+            "STREAM WIDTH": "1.3",
+            "MAX DEPTH": "0.4",
+            "CURRENT": "moderate",
+            "SALINITY": "",
+            "H2O TEMP": "16",
+            "AIR TEMP": "",
+            "COLOR": "clear",
+            "SUBSTRATE": "grav-boul",
+            "VEGET": "",
+            "ENVIRONS": "",
+            "WEATHER": ""
+        },
+        "ACC.#": "",
+        "ADD. NOTES/SPECIES LISTS ETC.": "(SEE BACK)"
+    },
+    "page_2": {
+        "ADD. NOTES/SPECIES LISTS ETC.": {
+            "text": "Habitat: small stream, heavily wooded, some undercut banks. No. indiv. measured & released unless otherwise noted. All from single seine haul unless otherwise noted.",
+            "SPECIES LIST": [
+                {
+                    "Number": "1",
+                    "Name": "Etheostoma jordani",
+                    "Count": "1",
+                    "TOT": ""
+                },
+                {
+                    "Number": "2",
+                    "Name": "Etheostoma cinereum",
+                    "Count": "5",
+                    "TOT": "17"
+                },
+                {
+                    "Number": "3",
+                    "Name": "Percina gymnocephala",
+                    "Count": "1",
+                    "TOT": "2"
+                },
+                {
+                    "Number": "4",
+                    "Name": "Semotilus atromaculatus",
+                    "Count": "3",
+                    "TOT": ""
+                },
+                {
+                    "Number": "5",
+                    "Name": "Salmo trutta",
+                    "Count": "",
+                    "TOT": ""
+                }
+            ]
+        },
+        "FREE FORM NOTE": {
+            "text": "Note at top-left: 'See 1982 survey data for same site'"
+        }
+    },
+    "page_3": {
+        "SPECIES LIST": [
+            {
+                "Number": "WCS-11487",
+                "Species": "Etheostoma jordani",
+                "Count": "2",
+                "Notes": ""
+            },
+            {
+                "Number": "WCS-11488",
+                "Species": "Etheostoma cinereum",
+                "Count": "2 ad.",
+                "Notes": ""
+            },
+            {
+                "Number": "WCS-11489",
+                "Species": "Etheostoma cinereum",
+                "Count": "10 juv.",
+                "Notes": ""
+            },
+            {
+                "Number": "WCS-11490",
+                "Species": "Etheostoma simoterum",
+                "Count": "1",
+                "Notes": ""
+            },
+            {
+                "Number": "WCS-11491",
+                "Species": "Percina gymnocephala",
+                "Count": "1 skel.",
+                "Notes": ""
+            },
+            {
+                "Number": "WCS-11492",
+                "Species": "Cyprinella galactura",
+                "Count": "4",
+                "Notes": ""
+            },
+            {
+                "Number": "",
+                "Species": "Semotilus atromaculatus",
+                "Count": "4",
+                "Notes": ""
+            },
+            {
+                "Number": "",
+                "Species": "Salmo trutta",
+                "Count": "1",
+                "Notes": ""
+            }
+        ]
+    }
+}
+```

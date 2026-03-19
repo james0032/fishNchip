@@ -1,0 +1,45 @@
+{
+  "TRANSCRIPTION NOTES": "All fields were clear and legible. Both pages are standard collection cards (W.C. Starnes Collections and a typed species list/specimen card). No smearing, overwriting, or ambiguous handwriting. All handwritten text was associated with specific fields. No uncategorized notes.",
+  "page_1": {
+    "TENNESSEE/FRENCH BROAD": "",
+    "Coll#": "1362",
+    "Location": {
+      "Locality": "Laurel Cr. & Big Laurel Cr. S of Belva, Madison Co.; N.C.",
+      "Date": "23 Sept 1978.",
+      "Collector": "R. Bryant."
+    },
+    "Species List": [
+      {
+        "number": "01",
+        "name": "Etheostoma rufilineatum",
+        "count": "12"
+      }
+    ],
+    "Det": "RTB"
+  },
+  "page_2": {
+    "- W. C. STARNES COLLECTIONS-": "",
+    "Coll. Act.#": "1362",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Tenn./",
+    "Ocean-Region/Const.": "Fr. Broad",
+    "ST": "N.C.",
+    "Co": "Madison",
+    "Locality": "Laurel Cr. - Big Laurel Cr. S",
+    "Date": "23 Sept 1978",
+    "Time": "",
+    "Coll'rs": "R. Bryant, M. Ryan, J. Beata",
+    "Belva": "",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "12 - Etheostoma rufilineatum\nAqel - 5/10/81"
+  }
+}

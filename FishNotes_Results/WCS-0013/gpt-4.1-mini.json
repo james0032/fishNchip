@@ -1,0 +1,86 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "NCSM Aquatic/Marine Field Data Sheet. Some parts moderately difficult to decipher, especially smaller handwriting and where lines intersect. Some latitude and longitude values ambiguous due to overwritten numbers. Some abbreviations in METHOD CAPTURE.",
+    "page_2": "W.C. Starnes Collections card. Handwritten text is dense and somewhat hard to read, but mostly legible. Some abbreviations used (e.g. 'Coll'rs'). Date and certain locality elements confirmed from page 1.",
+    "page_3": "Free-form notes. Handwriting moderately difficult; some words tentative but likely correct based on context. No clear association with form fields on pages 1 and 2."
+  },
+  "page_1": {
+    "DATE": "28 Jul 1969",
+    "TIME": "",
+    "FIELD#": "WCS - 0013",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Albemarle",
+          "RIVER SUBBASINS": "Chowan / Pasquotank"
+        },
+        "COUNTRY": "",
+        "ST./PROV.": "Virginia",
+        "OTHER": "0054-014"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": "op graved 4/14/2000"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Southampton",
+      "MAP SHEET": "",
+      "LOCALITY": "Nottoway R. at VA 35 1 mi w Courtland",
+      "LAT": "36.7179 N",
+      "LONG": "77.0752 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W. C. Starnes",
+      "METHOD CAPTURE": "4' seine"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "mdl. cycled river",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "C. onalistrus, L. albeoles, E. vitreum, P. roanoka"
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "0013",
+      "Drainage/System": "Chowan",
+      "St": "Va",
+      "Co": "Southhampton",
+      "Locality": "Nottoway R. W. of Courtland",
+      "Date": "20 Jul 1969",
+      "Time": "",
+      "Coll'rs": "WCS",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Veget": "",
+      "Color": "",
+      "Shore": "",
+      "Comments": "C. onalistrus, L. albeoles, P. roano (species list attached)",
+      "Additional notes": "1st moon landing day"
+    }
+  },
+  "page_3": {
+    "text": "On day off (for moon landing) from Ft. Eustis. Went fishing w/ fellow from Courtland who happened by. Caught some [unclear but likely rock] bass. I took me home for steak dinner (cute daughter)."
+  }
+}

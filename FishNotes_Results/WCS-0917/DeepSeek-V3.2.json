@@ -1,0 +1,44 @@
+```json
+{
+    "TRANSCRIPTION NOTES": "All pages are from a 'NCSM Aquatic/Marine Field Data Sheet' form. The handwriting is generally clear. The first page is the main form front, the second page is the 'ADD. NOTES/SPECIES LISTS ETC.' back. The 'FIELD#' is unclear on whether the last digit is a '2' or a '7'; transcribed as '2'. The 'Lat/Long' coordinates have a possible digit ambiguity in the third decimal place (looks like '.1' or '.7'); transcribed as '.1'. The 'Stream Width' and 'Max Depth' values appear to be written directly over the labels, not above the line. No text is crossed out.",
+    "page_1": {
+        "DATE": "4-5 Jun 1995",
+        "TIME": "0800-1400",
+        "FIELD#": "WCS-1512",
+        "REGIONAL DATA": {
+            "FRESH WATER": {
+                "Drainage": "Cumberland R.",
+                "System": "Harpeth R.",
+                "Subsystem": ""
+            },
+            "MARINE": {
+                "Ocean Region": "",
+                "Constituent": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "Tennessee River drainage, Stones R., at Tune, on Co Rd 22, 0.4 rd. mi. S jct. with Co Rd 25, Cannon Co., Tennessee.",
+            "Lat/Long": "35.95466 / 35.95468",
+            "Method Capture": "backpack electrofisher",
+            "STREAM WIDTH": "5",
+            "MAX DEPTH": "0.8",
+            "CURRENT": "fast",
+            "SALINITY": "",
+            "SUBSTRATE": "bedrock ledge, bedrock pools & runs"
+        },
+        "ECOLOGICAL DATA": {
+            "TEMPERATURE": "20.6",
+            "COLOR": "",
+            "VISIBILITY": "",
+            "CONDUCTIVITY": "",
+            "pH": "",
+            "VEGETATION": "sparse riparian"
+        },
+        "ACC.#": "",
+        "ADD. NOTES/SPECIES LISTS ETC. on back": "(yes)"
+    },
+    "page_2": {
+        "ADD. NOTES/SPECIES LISTS ETC.": "Species & No's (counts):\n[1] Etheostoma fonticola 2\n[2] Etheostoma chlorosomum 10\n[3] Notropis boops 2\n[4] Lepomis megalotis 7\n[5] Percina caprodes 14\n[6] Notropis photogenis 3\n[7] Campostoma oligolepis 25+\n[8] Etheostoma flabellare 3\n[9] Etheostoma zonale 8\n[10] Noturus miurus 1\n[11] Etheostoma caeruleum 1\n[12] Percina phoxocephala 10\n[13] Hyperitelium nigricans 10"
+    }
+}
+```

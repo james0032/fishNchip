@@ -1,0 +1,214 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "7 July 1979",
+    "TIME": "1900-2200",
+    "FIELD#": "WCS-1094",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "0085-003",
+        "BASIN (entering sea)": "Pamlico",
+        "RIVER SUBBASINS": "Tar",
+        "COUNTRY": "USA",
+        "ST./PROV.": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Franklin/Vance",
+      "MAP SHEET": "(Grissom Rd)",
+      "LOCALITY": "Tar R. @ Rt 1101, Vance-Franklin-Granville- Vance co line corner, 1.1 air mi SSW Henderson",
+      "LAT": "36.1751 N",
+      "LONG": "78.4970 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NCWRC",
+      "COLLECTORS": "WC & LB Starnes",
+      "METHOD CAPTURE": "1/2 seine",
+      "DEPTH CAPTURE": "+ to 1 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. STARNES COLLECTIONS card",
+    "Coll#": "1094",
+    "Drainage/System": "Pamlico/Tar",
+    "ST./Co": "NC Vance, Franklin",
+    "Locality": "Tar R.: Rt 1101.: Vance-Franklin-Granville Co. line corner",
+    "Date": "7 July 1979",
+    "Time": "19-2200",
+    "Coll'rs": "W. & L. S.",
+    "Method": "seine",
+    "H2O Temp": "75°",
+    "Current": "mod",
+    "Width": "40'+",
+    "Depth": "1-5'+",
+    "Color": "",
+    "Substrate": "sand; detritus; some gravel",
+    "Veget.": "",
+    "Shore": "steep",
+    "Environs": "",
+    "Comments": "N. furiosus from gravel area ~20 ft above bridge (w/ detritus) (over) (species list attached)"
+  },
+  "page_3": {
+    "text": "A. cavifrons - habitat clumps in 1 deep area w/ current. Sand removal operation 200 yds upstream of bridge may have impacted gravel habitat; did not have time to check above dredge hole. - Large Noturus - bucket (w/ plastic strap thru gills) L. m. Gillson"
+  },
+  "page_4": {
+    "header": {
+      "Region": "PAMILICO/TAR",
+      "Coll#": "1094",
+      "Locality": "Tar R.-Rt 1101, near Vance-Franklin-Granville county line corner, Vance-Franklin Co., N.C.",
+      "Date": "7 July 1979",
+      "Collectors": "W. & L. Starnes"
+    },
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Nocomis leptocephalus",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "02",
+        "name": "Notropis albeolus",
+        "count": "4",
+        "notes": ""
+      },
+      {
+        "number": "03",
+        "name": "N. amoenus",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "04",
+        "name": "N. analostanus",
+        "count": "18",
+        "notes": ""
+      },
+      {
+        "number": "05",
+        "name": "N. ardens",
+        "count": "4",
+        "notes": ""
+      },
+      {
+        "number": "06",
+        "name": "N. procne",
+        "count": "17",
+        "notes": ""
+      },
+      {
+        "number": "07",
+        "name": "Hypentelium nigricans",
+        "count": "3",
+        "notes": ""
+      },
+      {
+        "number": "08",
+        "name": "Moxostoma anisurum",
+        "count": "2",
+        "notes": "(1 jug, 1 large spn cont.)"
+      }
+    ]
+  },
+  "page_5": {
+    "header": {
+      "Region": "PAMILICO/TAR",
+      "Coll#": "1094 (cont'd)"
+    },
+    "species_list": [
+      {
+        "number": "09",
+        "name": "Moxostoma papilloseum",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "10",
+        "name": "Noturus furiosus",
+        "count": "1",
+        "notes": "(98 mm SL)"
+      },
+      {
+        "number": "11",
+        "name": "N. insignis",
+        "count": "5",
+        "notes": ""
+      },
+      {
+        "number": "12",
+        "name": "Ambloplites cavifrons",
+        "count": "3",
+        "notes": ""
+      },
+      {
+        "number": "13",
+        "name": "Lepomis auritus",
+        "count": "7",
+        "notes": ""
+      },
+      {
+        "number": "14",
+        "name": "L. macrochirus",
+        "count": "4",
+        "notes": ""
+      },
+      {
+        "number": "15",
+        "name": "Micropterus salmoides",
+        "count": "1",
+        "notes": "(juv)"
+      },
+      {
+        "number": "16",
+        "name": "Etheostoma nigrum",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "17",
+        "name": "E. vitreum",
+        "count": "5",
+        "notes": ""
+      },
+      {
+        "number": "18",
+        "name": "Percina peltata",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "19",
+        "name": "P. roanoka",
+        "count": "12",
+        "notes": "Crassa ?  Det. WCS 12/79"
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": "Form types: page 1 is the NCSM Aquatic/Marine Field Data Sheet; page 2 is a W.C. Starnes Collections card; page 3 is free‑form notes (card back); pages 4–5 are typed species list cards. Several handwritten elements were faint or ambiguous: Page 1 — 'PRINCIPAL DRAINAGE' had a small code that looks like '0085-003'; 'MAP SHEET' appears to read '(Grissom Rd)'; 'METHOD CAPTURE' looks like '1/2 seine' (uncertain if '1/2' or '2'); 'DEPTH CAPTURE' reads '+ to 1 m'; locality line included multiple county names and '1.1 air mi SSW Henderson'. Page 2 — 'ST./Co' interpreted as 'NC Vance, Franklin'; substrate line read as 'sand; detritus; some gravel'; shore appears to read 'steep'; the 'Comments' line interpreted as 'N. furiosus from gravel area ~20 ft above bridge (w/ detritus)'; handwriting was cramped. Page 3 — free‑form notes were difficult to read; transcribed as best as possible; the ending name 'L. m. Gillson' is uncertain. Page 5 — species 09 spelled 'Moxostoma papilloseum' on card (spelling uncertain); species 19 had 'P. roanoka' circled with handwritten 'Crassa ?'; 'Det. WCS 12/79' appears at the bottom of the card."
+}

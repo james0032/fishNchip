@@ -1,0 +1,159 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Some handwritten fields were difficult to read, particularly in the ECOLOGICAL DATA section. The locality section spans two lines and is recorded accordingly.",
+    "page_2": "Some species names were difficult to decipher due to handwriting quality. Added notes are noted accordingly."
+  },
+  "page_1": {
+    "DATE": "3 Sep 2013",
+    "TIME": "1460-1530",
+    "FIELD#": "WCS-3010",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "Chesapeake Bay",
+        "RIVER SUBBASINS": "Potomac",
+        "COUNTRY": "USA",
+        "ST/PROV": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Stafford",
+      "MAP SHEET": "6.9",
+      "LOCALITY": "Potomac Creek lower tidal marsh, 65.92' N",
+      "LAT": "38.84777",
+      "LONG": "77.35874",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NBG.F",
+      "COLLECTORS": "W.C. Starnes, G.M. Hayes, M.G. Butans, J. Odemirh",
+      "METHOD CAPTURE": "EFB",
+      "DEPTH CAPTURE": "2 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Large tidal creek",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "3 m",
+      "CURRENT": "Tidal",
+      "COLOR": "",
+      "TEMP": "Slight",
+      "SALINITY": "mud",
+      "TIDE": "",
+      "BOTTOM TYPE": "Sand/silt",
+      "VEGETATION": "heavy vegetation, some marsh",
+      "SHORE TYPE": "foreshores, ravines"
+    },
+    "ACC.#": "12926",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "text": "",
+    "species_list": [
+      {
+        "name": "Anguilla",
+        "count": "",
+        "notes": "Common"
+      },
+      {
+        "name": "Dorsocapitis",
+        "count": "",
+        "notes": "Common"
+      },
+      {
+        "name": "C. campo",
+        "count": "",
+        "notes": "Common"
+      },
+      {
+        "name": "C. amitus",
+        "count": "",
+        "notes": "Few"
+      },
+      {
+        "name": "Hydrobiomus",
+        "count": "",
+        "notes": "Few"
+      },
+      {
+        "name": "Notrogenis",
+        "count": "",
+        "notes": "Common"
+      },
+      {
+        "name": "Notophthalmus",
+        "count": "",
+        "notes": "Few"
+      },
+      {
+        "name": "S. obliques",
+        "count": "",
+        "notes": "Obscure?"
+      },
+      {
+        "name": "Anisotremus",
+        "count": "",
+        "notes": "Common"
+      },
+      {
+        "name": "D. nebulosis",
+        "count": "",
+        "notes": "Common"
+      },
+      {
+        "name": "F. dentatus",
+        "count": "",
+        "notes": "Common"
+      },
+      {
+        "name": "M. boggiani",
+        "count": "",
+        "notes": "Aboard"
+      },
+      {
+        "name": "M. amurensis",
+        "count": "",
+        "notes": "Common"
+      },
+      {
+        "name": "M. sax",
+        "count": "",
+        "notes": "Few juvs"
+      },
+      {
+        "name": "L. macrochirus",
+        "count": "",
+        "notes": "1"
+      },
+      {
+        "name": "M. salmanta",
+        "count": "",
+        "notes": "Common"
+      },
+      {
+        "name": "E. olmstadi",
+        "count": "",
+        "notes": "1"
+      },
+      {
+        "name": "P. flavascens",
+        "count": "",
+        "notes": "Common"
+      },
+      {
+        "name": "Channa argus",
+        "count": "",
+        "notes": "Few"
+      }
+    ]
+  }
+}

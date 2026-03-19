@@ -1,0 +1,45 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a structured 'NCSM Aquatic/Marine Field Data Sheet' with handwritten entries. The top line includes 'North Carolina' printed but crossed out and 'Baja California Sur' handwritten above it. The 'SALINITY' field value appears to be 'slight?' with a question mark, indicating some uncertainty. The 'ECOLOGICAL DATA' section for 'SUBSTRATE' has the word 'rock' followed by an uncertain character and the letter 'R', possibly an abbreviation or incomplete word. 'AQUATIC VEG' has an ambiguous entry that looks like '0' or possibly 'none' but is transcribed as '0'. 'ADD. NOTES/SPECIES LISTS ETC.' has a note that is mostly clear but the word before 'area' is smudged and difficult to read; it is transcribed as 'in area'. The signature/name at the bottom is 'Wayne C. Starnes'.",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "4 Oct 1997",
+    "TIME": "0930-1145",
+    "FIELD#": "WCS-10318",
+    "REGIONAL DATA": {
+      "OCEAN": "Gulf of Calif.",
+      "SEA": "",
+      "STREAM": "",
+      "DRAINAGE": "Mulege",
+      "SUB-DRAINAGE": "",
+      "ISLAND(S)": ""
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTRY": "Mexico",
+      "STATE / PROVINCE": "Baja California Sur",
+      "COUNTY / DISTRICT": "Mulege",
+      "LOCALITY": "Stream entering Bahia Concepcion just south of Punta Arenas",
+      "LOCATION DESCRIPTORS (road, landmark, etc.)": "",
+      "LAT/LONG": "26.66753°N 111.81533°W",
+      "METHOD CAPTURE": "seine, 15'",
+      "STREAM WIDTH": "3-6 mt",
+      "MAX DEPTH": "1.5-2 mt",
+      "CURRENT": "slow",
+      "COLOR/CLARITY": "clear",
+      "SALINITY": "slight?",
+      "WATER TEMP": "29C",
+      "AIR TEMP": "31C",
+      "WEATHER": ""
+    },
+    "ECOLOGICAL DATA": {
+      "HABITAT": "stream mouth/estuary",
+      "BANKS": "steep",
+      "CANOPY": "none",
+      "SUBSTRATE": "rock?R",
+      "AQUATIC VEG": "0",
+      "EMERGENT VEG": "mangrove"
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC.": "Collected mostly in area just upstream of mangrove line. 11 spp. collected.",
+    "ADD. NOTES/SPECIES LISTS ETC._signature": "Wayne C. Starnes"
+  }
+}

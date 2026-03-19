@@ -1,0 +1,73 @@
+{
+  "TRANSCRIPTION NOTES": "The submitted PDF is a scanned field data sheet used by a wildlife biologist to record fish population surveys. It is a pre-printed form titled 'NCSM Aquatic/Marine Field Data Sheet' with handwritten entries. The front side contains structured form fields, and the back side contains additional notes and a species list. All handwritten text is legible and clearly associated with the printed fields. No crossed-out text or significant legibility issues were encountered.",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet (Front)",
+    "DATE": "05 Aug 2000",
+    "TIME": "1440-1600",
+    "FIELD#": "WCS-4059",
+    "REGIONAL DATA": {
+      "freshwater": {
+        "DRAINAGE/SUB": "Roanoke River Drain. / Back Cr. trib. to Tillery Res."
+      },
+      "marine": {
+        "OCEAN-REGION": "",
+        "ESTUARY/EMB.": "",
+        "COASTAL FEAT.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "Pee Dee R. Tillery Res. Back Cr. (NCSM 3930, 3931), Montgomery Co., NC at Lake Tillery Baptist Church Camp, on SR 1345, 0.4 mi. S. jct. SR 1346"
+    },
+    "ECOLOGICAL DATA": {
+      "LAT/LONG": "35.38687 / 79.61292",
+      "METHOD CAPTURE": "Seine 25' x 4' (1/8\" mesh) and backpack electrofisher. Water level extremely low, pools small and isolated.",
+      "WATER TEMP": "26.5",
+      "AIR TEMP": "28",
+      "pH": "6.5",
+      "D.O.": "",
+      "COND.": "",
+      "STREAM WIDTH": "1-2.5 m",
+      "MAX DEPTH": "0.5 m",
+      "CURRENT": "slow to none",
+      "SALINITY": "",
+      "COLOR": "",
+      "SUBSTRATE": "Silt, sand, gravel, rocks, woody debris.",
+      "VEGETATION": "Grass, shrubs, and trees overhanging.",
+      "ENVIRONS": "Small to large isolated pools in dry stream bed, adjacent to church camp, forested buffer."
+    },
+    "ACC.#": "2001-001-001",
+    "ADD. NOTES/SPECIES LISTS ETC. on back.": "See page 2 (back)"
+  },
+  "page_2": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet (Back)",
+    "text": "Pee Dee R. Tillery Res. Back Cr. (NCSM 3930, 3931) Montgomery Co., NC at Lake Tillery Baptist Church Camp, on SR 1345, 0.4 mi. S. jct. SR 1346. Back Cr. trib. to Tillery Res., Roanoke R. Dr.",
+    "SPECIES LIST": [
+      {
+        "number": "1",
+        "name": "Lepomis auritus",
+        "count": "5"
+      },
+      {
+        "number": "2",
+        "name": "Etheostoma olmstedi",
+        "count": "15"
+      },
+      {
+        "number": "3",
+        "name": "Notropis procne",
+        "count": "1"
+      },
+      {
+        "number": "4",
+        "name": "Notropis chalybaeus",
+        "count": "2"
+      },
+      {
+        "number": "5",
+        "name": "Gambusia holbrooki",
+        "count": "2"
+      }
+    ],
+    "coll'rs": "J. McRae, R. H. Jr."
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "page_1": {
+    "form_type": "SI-806a Field Data Record",
+    "DATE": "20 Mar 1997",
+    "FIELD NO.": "WCS # 1147",
+    "STA. NO.": "*",
+    "COL. BY": "W.C. Starnes, R.S. Jenkins, H. Fitzgerald, L. Fullbright, [illegible], [illegible] Rivers, [illegible] Williams, J. Neves",
+    "CHART": "Bart Carter, Mark Fazy?, Steve Fraley",
+    "LOCALITY": "TN, Monroe Co., [illegible] embayment, Tellico Res., Little Tennessee R., [illegible] (Tenn./Little Tenn. R.)",
+    "LAT": "35.53[illegible] N",
+    "LONG": "84.09[illegible] W",
+    "ECOL. HABITAT": "inflow to reservoir",
+    "VEGETATION": "",
+    "BOTTOM": "silt, sand, detritus, logs etc.",
+    "TYPE SHORE": "",
+    "DIST. SHORE": "",
+    "AREA SAMPLED": "360+ m",
+    "WATER TEMP.": "",
+    "SALINITY": "",
+    "TURBIDITY": "slight",
+    "CURRENT": "slg - mod.",
+    "TIDE": "",
+    "DEPTH WATER": "1.5 ft",
+    "METHOD CAPTURE": "boat shocker",
+    "PRESERVATIVE": "freeze",
+    "PHOTOGRAPHS": "yes - see rev.",
+    "GENERAL NOTES": "K = RES 750 g",
+    "species_list": [
+      {
+        "name": "Lampetra appendix",
+        "count": "5",
+        "notes": "(2 ammocetes)"
+      },
+      {
+        "name": "Cyprinus carpio",
+        "count": "30+",
+        "notes": "1 ret; 'mirror'"
+      },
+      {
+        "name": "Ictiobus bubalus",
+        "count": "30+",
+        "notes": "[ret?]"
+      },
+      {
+        "name": "Ictiobus niger",
+        "count": "40+",
+        "notes": "sev. ret."
+      },
+      {
+        "name": "Moxostoma anisurum",
+        "count": "4",
+        "notes": "-> RES; fully tub."
+      },
+      {
+        "name": "Moxostoma erythrurum",
+        "count": "15+",
+        "notes": "NCSM; 6 - RES; 1/3 dev. tub."
+      },
+      {
+        "name": "Moxostoma duquesnei",
+        "count": "1",
+        "notes": "juv.; + RES; juvs - NCSM"
+      },
+      {
+        "name": "Ictalurus punctatus",
+        "count": "1",
+        "notes": "NLR"
+      },
+      {
+        "name": "Micropterus salmoides",
+        "count": "5+",
+        "notes": "NLR"
+      },
+      {
+        "name": "Lepomis macrochirus",
+        "count": "3-4",
+        "notes": "NLR"
+      },
+      {
+        "name": "Lepomis auritus",
+        "count": "",
+        "notes": "(2 NCSM) Dec 97-5-4"
+      }
+    ]
+  },
+  "page_2": {
+    "text": "Photos: Mox. anisurum ♂ 375 mm SL; I. niger ♂ 300 SL\n\nBart Carter\nMark Fazy (TWRA)\nSteve Fraley UT\n\nPhotos: 375 SL M. anisurum ♂; 300 SL I. niger ♂"
+  },
+  "TRANSCRIPTION NOTES": "Form type identified as SI-806a Field Data Record. Numerous entries are difficult to read; uncertain words are marked [illegible]. Several collector names beyond W.C. Starnes and R.S. Jenkins are only partly legible. Locality contains unclear words; coordinates were present but only partially legible, so bracketed with [illegible]. Turbidity likely had an additional descriptor after 'slight' that could not be read. Depth water interpreted as '1.5 ft'. Species list transcribed from the GENERAL NOTES section; some scientific names and annotations are uncertain due to handwriting (e.g., RES, NLR, NCSM, tub., ret., juv.). Page 2 consists of free-form notes about photographs and collaborators; repeated photo notes retained."
+}

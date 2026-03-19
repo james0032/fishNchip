@@ -1,0 +1,76 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: \n- Some handwritten elements (collector's name, locality details, additional notes) are partially stylized and slightly challenging, but appear interpretable.\n- The collector's name appears as 'RWS Boardman' or similar; handwriting ambiguous but most likely this name.\n- Field 'LOCALITY' includes extra coordinates and directions below and to the right of the provided lines; all preserved within the field.\n- There are parenthetical notes with distances and references to roads; all preserved as best aligned with their visual association.\n- Accession number has a cross-out in the field but the value '2176' is clearly written.\n- Form type for page 1: 'NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET'.\n\nPage 2:\n- Legibility is good; some field delimiters (dotted lines) make handwritten entries stretched and not always clearly aligned with the label — interpreted based on proximity.\n- Locality field includes superscript 'B.C.' which appears related to 'Sequatchie R.' above — transcribed as is.\n- Comments section references a date 'Apr 12/69' in parentheses.\n- Form type for page 2: 'W.C. STARNES COLLECTIONS card'.",
+  "page_1": {
+    "Form Type": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "9 Jul 1969",
+    "TIME": "",
+    "FIELD#": "WCS-0037",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Miss.",
+        "BASIN (entering sea)": "Miss.",
+        "RIVER SUBBASINS": "Ohio/Tenn/Sequatchie",
+        "COUNTRY": "USA",
+        "ST/PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Bledsoe",
+      "MAP SHEET": "",
+      "LOCALITY": "Sequatchie R. typical locality under br. (copd. local 6.9mi, BC 0360, about 4 mi ca 13 air mi NNE of Pikeville)",
+      "LAT": "35.7382 N",
+      "LONG": "BC 0360 W / (see annotation for dual value in notes)",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "RWS Boardman",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "Apr 12/69"
+  },
+  "page_2": {
+    "Form Type": "W.C. STARNES COLLECTIONS card",
+    "Coll.#": "0037",
+    "Drainage/System": "",
+    "St.": "",
+    "Co.": "",
+    "Locality": "Sequatchie R. B.C.",
+    "Date": "7/9/69",
+    "Time": "",
+    "Coll'rs": "",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Comments": "Apr 12/69 (species list attached)"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "The handwriting is mostly clear, but some species names appear abbreviated or may have minor legibility issues. The first line is understood to be a tally of fish species collected.",
+    "page_2": "Some words are abbreviated or unclear, particularly under comments. The layout follows the W.C. Starnes Collections card format."
+  },
+  "page_1": {
+    "ALBEMARLE/ROANOKE/DAN R.": "",
+    "Coll#": "1096",
+    "Locality": "Pinch Out Cr. - NC 66 @ 3 mi E NC 89 jct, Stokes Co., N.C. 8 July 1979.",
+    "Collectors": "W. & L. Starnes",
+    "Species List": [
+      {
+        "Number": "01",
+        "Name": "Campostoma anomalum",
+        "Count": "1"
+      },
+      {
+        "Number": "02",
+        "Name": "Clinostomus funduloides",
+        "Count": "6"
+      },
+      {
+        "Number": "03",
+        "Name": "Nocomis leptocephalus",
+        "Count": "3"
+      },
+      {
+        "Number": "04",
+        "Name": "Notropis chiliticcus",
+        "Count": "9"
+      },
+      {
+        "Number": "05",
+        "Name": "Phoxinous oreas",
+        "Count": "2"
+      },
+      {
+        "Number": "06",
+        "Name": "Semotilus atromaculatus",
+        "Count": "1"
+      },
+      {
+        "Number": "07",
+        "Name": "Hypertelium roanokense",
+        "Count": "1"
+      },
+      {
+        "Number": "08",
+        "Name": "Noturus insignis",
+        "Count": "1"
+      },
+      {
+        "Number": "09",
+        "Name": "Lepomis cyanellus",
+        "Count": "1"
+      },
+      {
+        "Number": "10",
+        "Name": "Etheostoma flabellare",
+        "Count": "7"
+      }
+    ]
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": "",
+    "Coll#": "1096",
+    "Drainage/System": "Albemarle/Roanoke, St. Co., Stokes",
+    "Locality": "Pinch Out Cr. - NC 66 @ 3 mi E NC 89 jct.",
+    "Date": "8 July 1979",
+    "Time": "16:00",
+    "Collectors": "W. & L. S.",
+    "Method": "seine",
+    "H2O Temp": "hot",
+    "Current": "sluggish",
+    "Width": "12 / 15",
+    "Depth": "2",
+    "Substrate": "rubble-sand-silt",
+    "Color": "",
+    "Vegetation": "",
+    "Shore": "jellbush, woods",
+    "Comments": ""
+  }
+}

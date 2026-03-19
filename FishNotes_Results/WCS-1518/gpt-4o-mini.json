@@ -1,0 +1,168 @@
+{
+  "TRANSCRIPTION NOTES": "First page is a field data record. Some handwritten text is difficult to read, particularly species names. Second page presents a species list without clear pre-printed field labels. Overall legibility is decent but some counts and species names could be misspelled or miscounted.",
+  "page_1": {
+    "DATE": "16 18 Feb 1985",
+    "FIELD NO.": "WCS #15-18",
+    "TIME": "X  1130",
+    "STA. NO.": "",
+    "COLL. BY": "W. Starnes, M. Stiassny, J. Martinez, P. Buckhead",
+    "LAT": "8.000 N",
+    "LONG": "77.0321 W",
+    "CHART": "",
+    "LOCALITY": "Panama: Darien Prov. Rio Pucuto, just above conf. w/ Rio Tuira (Pacific)",
+    "ECOLOGICAL HABITAT": "small upland river 7-12 m wide @ 96 m a.s.l.",
+    "VEGETATION": "riparian grasses etc.",
+    "BOTTOM": "boulders, bedrock, sand, small cobble, riffles",
+    "TYPE SHORE": "forest",
+    "DIST. SHORE": "",
+    "AREA SAMPLED": "@ 18.5",
+    "WATER TEMP.": "",
+    "SALINITY": "",
+    "TURBIDITY": "Clear",
+    "CURRENT": "mod, fast",
+    "TIDE": "",
+    "DEPTH WATER": "2-2.5 m",
+    "DEPTH CAPTURE": "",
+    "METHOD CAPTURE": "seining, gillnet anadyr",
+    "PRESERVATIVE": "formal",
+    "PHOTOGRAPHS": "",
+    "GENERAL NOTES": "MLJ # 88-4\n* collected nite Feb 16 & 17\nDay  7/18",
+    "species": [
+      {
+        "number": "",
+        "name": "Cichlidae",
+        "count": "12",
+        "notes": "tiny cichlids"
+      },
+      {
+        "number": "",
+        "name": "C. fuyerae",
+        "count": "3",
+        "notes": ""
+      },
+      {
+        "number": "",
+        "name": "Calomys",
+        "count": "x2",
+        "notes": "(+10 small) +2"
+      },
+      {
+        "number": "",
+        "name": "Ae. coxae",
+        "count": "x2",
+        "notes": "(+10 juveniles) +5"
+      },
+      {
+        "number": "Eugerina",
+        "count": "+27 (3 JAM)",
+        "notes": ""
+      },
+      {
+        "number": "",
+        "name": "Gephyrochus",
+        "count": "x25",
+        "notes": ""
+      },
+      {
+        "number": "",
+        "name": "Hemimystus",
+        "count": "? x2",
+        "notes": ""
+      },
+      {
+        "number": "",
+        "name": "Creagrutus",
+        "count": "x3",
+        "notes": "50+ (4 JAM)"
+      },
+      {
+        "number": "",
+        "name": "Teugeriens",
+        "count": "(3 JAM)",
+        "notes": ""
+      },
+      {
+        "number": "",
+        "name": "Rhabdoco",
+        "count": "x17",
+        "notes": ""
+      },
+      {
+        "number": "",
+        "name": "Cleidona",
+        "count": "x24",
+        "notes": ""
+      },
+      {
+        "number": "",
+        "name": "Brycon",
+        "count": "x18",
+        "notes": ""
+      }
+    ]
+  },
+  "page_2": {
+    "species": [
+      {
+        "number": "",
+        "name": "Loricariidae",
+        "count": "x3",
+        "notes": "3-4 species"
+      },
+      {
+        "number": "",
+        "name": "Siggarithidae",
+        "count": "x1",
+        "notes": ""
+      },
+      {
+        "number": "",
+        "name": "Cercinidae",
+        "count": "x1",
+        "notes": ""
+      },
+      {
+        "number": "",
+        "name": "Gobitidae",
+        "count": "x3",
+        "notes": ""
+      },
+      {
+        "number": "",
+        "name": "Amiantis",
+        "count": "x8",
+        "notes": ""
+      },
+      {
+        "number": "",
+        "name": "Rhamdia",
+        "count": "x2",
+        "notes": ""
+      },
+      {
+        "number": "",
+        "name": "Pineladus",
+        "count": "x1",
+        "notes": "?"
+      },
+      {
+        "number": "",
+        "name": "Pinedella",
+        "count": "x13",
+        "notes": ""
+      },
+      {
+        "number": "",
+        "name": "Stigmatogobius",
+        "count": "5 (JAM space)",
+        "notes": ""
+      },
+      {
+        "number": "",
+        "name": "Other loricariids",
+        "count": "28",
+        "notes": "(3 + sp.) (JAM 60)"
+      }
+    ]
+  }
+}

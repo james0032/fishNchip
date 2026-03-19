@@ -1,0 +1,111 @@
+```json
+{
+    "TRANSCRIPTION NOTES": {
+        "page_1": "Form identified as 'NCSM Aquatic/Marine Field Data Sheet'. Handwriting is mostly clear. No significant illegibility issues. Date is fully written, field number follows expected format.",
+        "page_2": "Form identified as 'NCSM Aquatic/Marine Field Data Sheet (Back Page)'. Contains 'ADD. NOTES/SPECIES LISTS ETC.'. Most fields blank. Legibility good.",
+        "page_3": "Form identified as 'W.C. Starnes Collections Card'. Most fields blank. Legibility good.",
+        "page_4": "Form identified as 'W.C. Starnes Collections Card'. Most fields blank. Legibility good."
+    },
+    "page_1": {
+        "DATE": "17 APR 1996",
+        "TIME": "0900 - 1100",
+        "FIELD#": "WCS-1939",
+        "REGIONAL DATA": {
+            "freshwater": {
+                "OCEAN": "",
+                "COUNTRY": "",
+                "STATE": "",
+                "COUNTY": "Wake",
+                "QUAD": "",
+                "RIVER SYSTEM": "",
+                "DRAINAGE": ""
+            },
+            "marine": {
+                "OCEAN": "",
+                "COUNTRY": "",
+                "STATE": "",
+                "COUNTY": "",
+                "AREA": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "Crabtree Creek just above US 1 bridge, Raleigh. Site is approx. 100 m upstream of bridge where stream flows under old RR track.",
+            "LATITUDE/LONGITUDE": "",
+            "SITE DESCRIPTION": "",
+            "METHOD CAPTURE": "seine 6 ft"
+        },
+        "ECOLOGICAL DATA": {
+            "STREAM WIDTH": "15 m",
+            "MAX DEPTH": "0.8 m",
+            "CURRENT": "sluggish",
+            "SALINITY": "slight",
+            "SALINITY %": "",
+            "pH": "",
+            "CONDUCTIVITY": "",
+            "CLOUD COVER": "",
+            "WIND": "",
+            "AIR TEMP": "",
+            "WATER TEMP": "15 C",
+            "SUBSTRATE": "mud/silt; some sand. Leaves.",
+            "VEGETATION": "",
+            "OTHER": ""
+        },
+        "ACC.#": "1996-03-12-2",
+        "PHOTO#": "",
+        "COLL'RS": "Starnes",
+        "MISC": ""
+    },
+    "page_2": {
+        "ADD. NOTES/SPECIES LISTS ETC.": {
+            "text": "Benthos: crayfish common, some snails, clams.",
+            "species_list": []
+        }
+    },
+    "page_3": {
+        "Coll. Act.#": "1939",
+        "Continent": "N. Amer.",
+        "Country": "USA",
+        "Drainage/System/Subsyst.": "Neuse",
+        "Ocean-Region/Const.": "",
+        "ST": "NC",
+        "Co": "Wake",
+        "Locality": "Crabtree Creek just above US 1 bridge, Raleigh.",
+        "Date": "17 Apr 1996",
+        "Time": "0900-1100",
+        "Coll'rs": "Starnes",
+        "Method": "6ft seine",
+        "H2O Temp": "15 C",
+        "Current": "sluggish",
+        "Width": "15 m",
+        "Depth": "0.8 m",
+        "Color": "",
+        "Substrate": "mud/silt",
+        "Veget.": "",
+        "Environs": "",
+        "Comments": "salinity slight"
+    },
+    "page_4": {
+        "Coll. Act.#": "1939",
+        "Continent": "",
+        "Country": "",
+        "Drainage/System/Subsyst.": "",
+        "Ocean-Region/Const.": "",
+        "ST": "",
+        "Co": "",
+        "Locality": "",
+        "Date": "",
+        "Time": "",
+        "Coll'rs": "",
+        "Method": "",
+        "H2O Temp": "",
+        "Current": "",
+        "Width": "",
+        "Depth": "",
+        "Color": "",
+        "Substrate": "",
+        "Veget.": "",
+        "Environs": "",
+        "Comments": ""
+    }
+}
+```

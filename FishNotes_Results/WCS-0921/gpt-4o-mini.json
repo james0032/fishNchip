@@ -1,0 +1,80 @@
+{
+  "TRANSCRIPTION NOTES": "Handwriting was mostly legible, but some areas could be unclear due to smudges or ambiguous characters. The method of capture was partially obscured. The collection number is referenced differently across the pages. Identified forms: NCSM Aquatic/Marine Field Data Sheet, W.C. Starnes Collections card.",
+  "page_1": {
+    "DATE": "19 Jun 1978",
+    "TIME": "",
+    "FIELD#": "WCS-0921",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I. / Pago Pago Harbor at oil jetty",
+      "LAT": "14.8882370",
+      "LONG": "170.6190",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Sec 6897",
+      "COLLECTORS": "W.C. & L.B. Starnes",
+      "METHOD CAPTURE": "angling",
+      "DEPTH CAPTURE": "To 2 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small/large stream, upland/lowland, swamp; beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": "",
+      "ACC.#": "2176",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  },
+  "page_2": {
+    "Drainage/System": "Pacific O.",
+    "Col.": "W.C. Starnes",
+    "Coll.#": "0921",
+    "Co.": "Am. Samoa",
+    "St": "",
+    "Locality": "Tutuila. Pago Pago Harbor at oil jetty.",
+    "Date": "6/19/78",
+    "Time": "",
+    "Coll'rs": "W.S. Starnes",
+    "H2O Temp.": "85°",
+    "Current": "",
+    "Width": "",
+    "Depth": "20'",
+    "Substrate": "",
+    "Veget.": "",
+    "Shore": "",
+    "Comments": "",
+    "No. Spns.": "",
+    "Species": ""
+  },
+  "page_3": {
+    "text": "0921v\n2 Caranx"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "TRANSCRIPTION NOTES": "The fields were mostly legible apart from minor smudges. The forms are W.C. Starnes Collections cards along with a species list. Some entries have minor unclear characters. All handwritten elements were transcribed to the best visibility.",
+  "page_1": {
+    "Coll#": "851",
+    "Locality": "Allen Cr. at US 127 7 mi SW Liberty, Casey Co., Ky.",
+    "Date": "23 Oct 1977",
+    "Coll'rs": "W. & L. Starnes",
+    "Species List": [
+      {
+        "No": "01",
+        "Species": "Campostoma anomalum",
+        "Count": "2 d/c"
+      },
+      {
+        "No": "02",
+        "Species": "Notropis ardens",
+        "Count": "3"
+      },
+      {
+        "No": "03",
+        "Species": "N. cornutus",
+        "Count": "1"
+      },
+      {
+        "No": "04",
+        "Species": "Fundulus catenatus",
+        "Count": "13"
+      },
+      {
+        "No": "05",
+        "Species": "Etheostoma barbouri",
+        "Count": "2"
+      },
+      {
+        "No": "06",
+        "Species": "E. bellum",
+        "Count": "4"
+      },
+      {
+        "No": "07",
+        "Species": "E. caeruleum",
+        "Count": "3 d/c"
+      },
+      {
+        "No": "08",
+        "Species": "E. flabellare",
+        "Count": "10"
+      },
+      {
+        "No": "09",
+        "Species": "E. spectabile",
+        "Count": "1 d/c"
+      }
+    ]
+  },
+  "page_2": {
+    "System": "??",
+    "Co": "??",
+    "St": "KY",
+    "Locality": "Allen Cr. at US 127 8 mi SW of Liberty",
+    "Date": "10/22/77",
+    "Time": "16-1700",
+    "Coll'rs": "W. & L. Starnes",
+    "Method": "",
+    "H2O Temp": "55°",
+    "Current": "",
+    "Width": "10-15'",
+    "Depth": "5-3'",
+    "Substrate": "Chert, Slate",
+    "Environs": "Brush, Grass",
+    "Species List": []
+  },
+  "page_3": {
+    "Contour": "N. AM",
+    "Country": "USA",
+    "ST": "KY",
+    "Co": "Casey",
+    "Locality": "Allen CR AT US 127 7 mi SW of Liberty",
+    "Date": "10/22/77",
+    "Time": "16, 1700",
+    "Coll'rs": "W. & L. S.",
+    "Method": "Seine",
+    "H2O Temp": "55°",
+    "Current": "",
+    "Width": "10-15'",
+    "Depth": "5-3'",
+    "Color": "",
+    "Substrate": "Chert, Slate",
+    "Veget.": "",
+    "Environs": "Brush, Grass",
+    "Comments": "",
+    "Species List": []
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "page_1": {
+    "text": "GREAT BASIN/LAHONTAN/WALKER Coll# 1375 Hot Cr. ½ mi below Fales Hot Springs, @ 2 mi E Cal. 108 jct by US 395, Mono Co., Cal. 14 June 1981. 01 - Catostomus tahoensis 31 Det WCS 8/81"
+  },
+  "page_2": {
+    "W. C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "1375",
+      "Drainage/System/Subsyst.": "Great Basin / Lahontan / Walker",
+      "Continent": "N. Am.",
+      "Country": "USA",
+      "Ocean-Region/Const.": "",
+      "ST": "Cal.",
+      "Co": "Mono",
+      "Locality": "Fales Hot Springs",
+      "Date": "14 June 1981",
+      "Time": "",
+      "Coll'rs": "W. C. S.",
+      "Method": "",
+      "H2O Temp": "80°",
+      "Current": "mod.",
+      "Width": "3-4'",
+      "Depth": "1'",
+      "Color": "clear",
+      "Substrate": "boulder, sand, silt",
+      "Veget.": "algae",
+      "Environs": "roadside gully",
+      "Comments": ""
+    }
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Typewritten form with a typed species list. All text legible.",
+    "page_2": "W.C. Starnes Collections card with handwritten entries. Some overwritten text near Locality and Date removed as instructed (crossed-out). Ordering and placement of text considered carefully due to annotations.",
+    "General": "No fields left blank because all provided with values or empty strings where no data."
+  }
+}

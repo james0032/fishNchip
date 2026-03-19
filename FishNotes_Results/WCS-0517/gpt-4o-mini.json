@@ -1,0 +1,50 @@
+{
+  "TRANSCRIPTION NOTES": "Forms are legible with no smearing. The handwritten text is mostly clear; however, the method of capture is left blank, as it was not provided. Identified forms as W.C. Starnes Collections cards.",
+  "page_1": {
+    "Coll.#": "517",
+    "Drainage/System": "Tenn./Clinch",
+    "ST": "Tn.",
+    "Co": "Campbell",
+    "Locality": "Clinch R.-(Norris Reservoir) at Cove Cr. embayment",
+    "Date": "9 Dec 1975",
+    "Time": "",
+    "Coll'rs": "TVA",
+    "Method": "",
+    "H2O Temp.": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Color": "",
+    "Veget.": "",
+    "Comments": "species list attached",
+    "Species": [
+      {
+        "number": "01",
+        "name": "Stizostedion vitreum",
+        "count": "1",
+        "notes": ""
+      }
+    ]
+  },
+  "page_2": {
+    "Coll.#": "517",
+    "Drainage/System": "Tenn./Clinch",
+    "ST": "Tn.",
+    "Co": "Campbell",
+    "Locality": "Clinch R. (Norris Res.) - Cove G. embayment",
+    "Date": "9 Dec 1975",
+    "Time": "",
+    "Coll'rs": "TVA",
+    "Method": "",
+    "H2O Temp.": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Color": "",
+    "Veget.": "",
+    "Comments": "",
+    "Species": []
+  }
+}

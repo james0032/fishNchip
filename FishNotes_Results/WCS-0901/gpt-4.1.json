@@ -1,0 +1,97 @@
+{
+  "TRANSCRIPTION NOTES": "All pages largely legible, but some handwriting hard to interpret. Questionable or ambiguous text: first word under 'Continent' and some locality details ('Algae', 'Pago Pago'); possible misreading of certain abbreviations or overwritten areas. On page 2, some field demarcations are imprecise due to the freeform card layout. Only a single species written in small, light handwriting on pages 3 and 4. Forms identified: Page 1 is the standard NCSM Aquatic/Marine Field Data Sheet, Page 2 is a W.C. Starnes Collections Card, Pages 3 and 4 are species list/note cards.",
+  "page_1": {
+    "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET": {
+      "DATE": "8 Jun 1978",
+      "TIME": "~1600",
+      "FIELD#": "WCS-0901",
+      "REGIONAL DATA": {
+        "FOR FRESHWATER ONLY": {
+          "CONTINENT": "Offshore Is. - Pacific",
+          "PRINCIPAL DRAINAGE": "",
+          "BASIN (entering sea)": "",
+          "RIVER SUBBASINS": ""
+        },
+        "FOR MARINE ONLY": {
+          "OCEAN": "",
+          "OCEAN SUBBASIN": "",
+          "COUNTRY (if coastal collection)": "",
+          "ST./PROV.": ""
+        },
+        "COUNTRY": "Amer. Samoa",
+        "ST./PROV.": ""
+      },
+      "LOCALE DATA/COLLECTING INFORMATION": {
+        "COUNTIES": "",
+        "MAP SHEET": "South shore, Fagatouta",
+        "LOCALITY": "Tutuila I., stream entering sea at Algae E of Pago Pago",
+        "LAT": "14° 2700 S",
+        "LONG": "170.6900 W",
+        "OTHER COORDS": "",
+        "VESSEL": "",
+        "CRUISE": "",
+        "STA#": "",
+        "PERMIT": "Soc. 0847",
+        "COLLECTORS": "WC & CB Starnes",
+        "METHOD CAPTURE": "Seine 12'",
+        "DEPTH CAPTURE": "to 2'",
+        "PRESERVATIVE": ""
+      },
+      "ECOLOGICAL DATA": {
+        "GENERAL HABITAT": "",
+        "ELEV.": "",
+        "STREAM WIDTH": "",
+        "MAX DEPTH": "",
+        "CURRENT": "",
+        "COLOR": "",
+        "TEMP": "",
+        "SALINITY": "",
+        "TIDE": "",
+        "BOTTOM TYPE": "",
+        "VEGETATION": "",
+        "SHORE TYPE": ""
+      },
+      "ACC.#": "2126",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTION CARD": {
+      "Drainage/System": "Pacific O.",
+      "Coll.#": "-0901",
+      "Co.": "Am. Samoa",
+      "St": "",
+      "Locality": "Tutuila I. stream entering ocean at algae (south shore) (Fagatouta)",
+      "Date": "6/8/78",
+      "Time": "~1600",
+      "Coll'rs": "W.C. & C.B.S.",
+      "Method": "s. line",
+      "H2O Temp.": "~75°",
+      "Current": "mod.",
+      "Width": "6-10'",
+      "Depth": "5-2'",
+      "Color": "",
+      "Substrate": "cobble",
+      "Veget.": "",
+      "Environs": "",
+      "Shore": "jungles",
+      "Comments": "no aquatic inverts seen",
+      "No. Spns.": "",
+      "Species": "",
+      "No. Spns._1": "",
+      "Species_1": "",
+      "text": "Some juveniles seen",
+      "LAT/LONG": "14.2877 S / 170.6531 W"
+    }
+  },
+  "page_3": {
+    "text": "Kuhlia salelea"
+  },
+  "page_4": {
+    "Species list": [
+      {
+        "0901x": "Kuhlia salelea"
+      }
+    ]
+  }
+}

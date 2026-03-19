@@ -1,0 +1,82 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "NCSM Aquatic/Marine Field Data Sheet. Some handwritten text is difficult to decipher, particularly river subbasins and collectors. Some crossed out text was ignored.",
+    "page_2": "W.C. Starnes Collections card. Some handwritten text is very faint and unclear, including 'Coll#' and parts of Comments. Several abbreviations and shorthand used.",
+    "general": "Attempted to transcribe all handwritten text visible; uncertainty on some abbreviations and names, e.g. 'Probably' and possibly a scientific name or personal names under Collector(s)."
+  },
+  "page_1": {
+    "DATE": "5 Oct 1971",
+    "TIME": "",
+    "FIELD#": "WCS-0068",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "6101 - 131",
+        "BASIN (entering sea)": "Miss.",
+        "RIVER SUBBASINS": "Ohio / Tenn / Duck / Buffalo",
+        "COUNTRY": "USA",
+        "ST./PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Lewis",
+      "MAP SHEET": "",
+      "LOCALITY": "Trace Co. (no further data)",
+      "LAT": "35.4630 N",
+      "LONG": "87.6218 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Probably B. D. Ferrier et al. / but Steve P. has no unknown",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "Augard 1971 - at U. TN",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "068",
+      "Drainage/System": "TN",
+      "St#": "Lewis",
+      "Co": "",
+      "Locality": "Trace Co",
+      "Date": "",
+      "Time": "",
+      "Coll'rs": "",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Color": "",
+      "Shore": "",
+      "Comments": "430 10/1? (species list attached)"
+    }
+  }
+}

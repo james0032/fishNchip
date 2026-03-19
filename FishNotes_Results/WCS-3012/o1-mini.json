@@ -1,0 +1,91 @@
+{
+  "TRANSCRIPTION NOTES": "Uncertain readings: LOCALITY 'Kane Co.' (handwriting unclear), vegetation species 'curtophyllum' (exact spelling uncertain), species list abbreviations (e.g. L. gibbosis, L. microdorph., M. salmoch.) were difficult to read.",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "4 Sept 2013",
+    "TIME": "0730-1130",
+    "FIELD#": "WCS-3012",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Chesapeake Bay",
+          "RIVER SUBBASINS": "Potomac"
+        },
+        "COUNTRY": "USA",
+        "ST./PROV.": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Fairfax / Prince William",
+      "MAP SHEET": "",
+      "LOCALITY": "Powell Cr lower tidal portion Kane Co. and Belmont Bay area of Potomac R.",
+      "LATITUDE": "38.64600 / 38.63827",
+      "LONGITUDE": "77.19654 / 77.21278",
+      "OTHER COORDS": "ca. 25-2.4 ft. on ani ESE; ctns woodridge",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "VDGIF",
+      "COLLECTORS": "See. 3010",
+      "METHOD CAPTURE": "EF boat",
+      "DEPTH CAPTURE": "to 2 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "tidal creek & adjacent embayment",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "2-3 m",
+      "CURRENT": "slug",
+      "COLOR": "very clear",
+      "TEMP": "",
+      "SALINITY": "low",
+      "TIDE": "",
+      "BOTTOM TYPE": "silt & sand",
+      "VEGETATION": "abundant hydrilla, some curtophyllum & other",
+      "SHORE TYPE": "wooded"
+    },
+    "ACC.#": "12926",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "text": "Some as 3010\nExcept:\nNo Hybess, Erimyzon, M. 5 of\nbut plus:",
+    "species_list": [
+      {
+        "species": "L. macro.",
+        "abundance": "common"
+      },
+      {
+        "species": "L. gibbosis",
+        "abundance": "''"
+      },
+      {
+        "species": "L. microdorph.",
+        "abundance": "few"
+      },
+      {
+        "species": "M. salmoch.",
+        "abundance": "abundant"
+      },
+      {
+        "species": "Channa",
+        "abundance": "2"
+      },
+      {
+        "species": "F. diaph.",
+        "abundance": "abund."
+      },
+      {
+        "species": "Pom. nigro.",
+        "abundance": "common"
+      }
+    ]
+  }
+}

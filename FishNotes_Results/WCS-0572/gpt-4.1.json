@@ -1,0 +1,81 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: On the species list card, 'Percina aurantiaca' has a handwritten note — likely 'Leon Bern 8/81' which is somewhat unclear. Parentheses are used for some values, preserved as is. Form type: Species list card. Page 2: Handwriting for substrate and environs sometimes unclear but confident in the reading. The comment for '1 - E. cinereum ret.' is interpreted as '1 E. cinereum retained'. Form type: W.C. Starnes Collections card.",
+  "page_1": {
+    "Header": {
+      "Location": "TENNESSEE/LITTLE R.",
+      "Coll#": "572"
+    },
+    "Locale & Date": {
+      "Description": "Little R. at US 411 E Maryville, Blount Co., Tn.",
+      "Date": "18 Apr 1976.",
+      "Collectors": "W & L Starnes"
+    },
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Etheostoma blenniodes",
+        "count": "20+",
+        "notes": "(observed)*"
+      },
+      {
+        "number": "02",
+        "name": "E. cinereum",
+        "count": "25+",
+        "notes": "( \" )(1 ret)"
+      },
+      {
+        "number": "03",
+        "name": "E. simoterum",
+        "count": "50+",
+        "notes": "\""
+      },
+      {
+        "number": "04",
+        "name": "Percina aurantiaca",
+        "count": "10+",
+        "notes": "\"  Leon Bern 8/81"
+      },
+      {
+        "number": "05",
+        "name": "P. macrocephala",
+        "count": "3+",
+        "notes": "\""
+      }
+    ],
+    "Footnotes": "*snorkeling obsv."
+  },
+  "page_2": {
+    "Header": {
+      "W.C. STARNES COLLECTIONS": "",
+      "Coll. Act.#": "572"
+    },
+    "Drainage/System Data": {
+      "Continent": "N. Am",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "Tenn./Little",
+      "Ocean-Region/Const.": ""
+    },
+    "Locale Data": {
+      "ST": "TN.",
+      "Co": "Blount",
+      "Locality": "Little R. US 411 E Maryville"
+    },
+    "Date & Collector": {
+      "Date": "18 Apr 1976",
+      "Time": "",
+      "Coll'rs": "W. & L. Starnes"
+    },
+    "Field Data": {
+      "Method": "handnet",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Color": ""
+    },
+    "Substrate": "boulder",
+    "Veget.": "",
+    "Environs": "poolrun - rip bush.",
+    "Comments": "1 - E. cinereum ret.\n5 spp. observed (see sp. list)"
+  }
+}

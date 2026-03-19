@@ -1,0 +1,110 @@
+{
+  "TRANSCRIPTION NOTES": "All text is legible and confidently transcribed. This appears to be a single NCSM Aquatic/Marine Field Data Sheet with data recorded on both sides (page_1 and page_2).",
+  "page_1": {
+    "DATE": "1 Dec 2013",
+    "TIME": "1500-1730",
+    "FIELD#": "WCS-12319",
+    "REGIONAL DATA": {
+      "freshwater": {
+        "DRAINAGE (SUB)": "Cape Fear"
+      },
+      "marine": {
+        "OCEAN/REGION": "",
+        "OCEAN/DISTRICT": ""
+      }
+    },
+    "LOCALE DATA / COLLECTING INFORMATION": {
+      "LOCALITY": "South River at SR 1001 (Cooly Rd), ca. 2.3 mi SSW Kenansville, ca. 1.9 mi above SR 1111 br.",
+      "LAT (N)": "34.95966 / ",
+      "LONG (W)": "77.99842 / ",
+      "CO": "Duplin",
+      "ST": "NC",
+      "METHOD/CAPTURE": "Seine 20', electrofishing",
+      "STREAM WIDTH": "12 m",
+      "MAX DEPTH": "1.0 m",
+      "CURRENT": "slow",
+      "SALINITY": ""
+    },
+    "ECOLOGICAL DATA": {
+      "WATER TEMP": "12.8 C",
+      "AIR TEMP": "",
+      "pH": "",
+      "CONDUCTIVITY": "",
+      "BOTTOM": "Sand/silt",
+      "VEGETATION": "",
+      "WATER COLOR": "brown",
+      "ENVIRONS (SHORE, ETC.)": "Cypress swamp",
+      "WEATHER": "",
+      "OTHER": ""
+    },
+    "ACC. #": "",
+    "SPECIMENS COLLECTED: (NO., SPECIES, REMARKS)": "Fish: see back"
+  },
+  "page_2": {
+    "ADD. NOTES/SPECIES LISTS ETC.": {
+      "text": "Continued from other side...",
+      "species_list": [
+        {
+          "number": "1",
+          "species": "Notemigonus crysoleucas",
+          "count": "4",
+          "remarks": ""
+        },
+        {
+          "number": "2",
+          "species": "Lepomis auritus",
+          "count": "38",
+          "remarks": ""
+        },
+        {
+          "number": "3",
+          "species": "Lepomis macrochirus",
+          "count": "11",
+          "remarks": ""
+        },
+        {
+          "number": "4",
+          "species": "Enneacanthus gloriosus",
+          "count": "1",
+          "remarks": ""
+        },
+        {
+          "number": "5",
+          "species": "Esox americanus",
+          "count": "12",
+          "remarks": ""
+        },
+        {
+          "number": "6",
+          "species": "Ameiurus nebulosus",
+          "count": "3",
+          "remarks": ""
+        },
+        {
+          "number": "7",
+          "species": "Gambusia holbrooki",
+          "count": "1",
+          "remarks": ""
+        },
+        {
+          "number": "8",
+          "species": "Centrarchus macropterus",
+          "count": "2",
+          "remarks": ""
+        },
+        {
+          "number": "9",
+          "species": "Lepomis marginatus",
+          "count": "1",
+          "remarks": ""
+        },
+        {
+          "number": "10",
+          "species": "Umbra pygmaea",
+          "count": "1",
+          "remarks": ""
+        }
+      ]
+    }
+  }
+}

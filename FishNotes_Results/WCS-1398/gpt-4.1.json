@@ -1,0 +1,77 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: The word 'Richardsonius' appeared below the crossed-out text (presumably an older genus name) for species 03, so only 'Richardsonius balteatus' is transcribed, ignoring the scribbled-out synonym above. The note '131 (16 ret., 115 UT)' was transcribed exactly as written in the count/notes column. Other species were clearly listed. Page 2: Handwriting is legible but cursive for some fields, especially in 'Environs', 'Comments', and collector initials. The 'Current' field value consists of two numbers, which are separated by a slash to preserve both entries, as per instructions. Card type is 'W.C. Starnes Collections card' on page 2, 'Species list card' on page 1.",
+  "page_1": {
+    "Collection": "COLUMBIA/WILLAMETTE/MARYS",
+    "Coll#": "1398",
+    "Locality": "Marys R. S Philomath, Benton Co., Ore.",
+    "Date": "26 June 1981",
+    "Collectors": "W & L Starnes, C. Gilbert, G. Burgess",
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Salmo gairdneri",
+        "count_notes": "2"
+      },
+      {
+        "number": "02",
+        "name": "Ptychocheilus oregonensis",
+        "count_notes": "6"
+      },
+      {
+        "number": "03",
+        "name": "Richardsonius balteatus",
+        "count_notes": "131 (16 ret., 115 UT)"
+      },
+      {
+        "number": "04",
+        "name": "Rhinichthys osculus",
+        "count_notes": "10"
+      },
+      {
+        "number": "05",
+        "name": "Catostomus macrocheilus",
+        "count_notes": "3"
+      },
+      {
+        "number": "06",
+        "name": "Percopsis transmontana",
+        "count_notes": "20 (5 UT)"
+      },
+      {
+        "number": "07",
+        "name": "Cottus perplexus",
+        "count_notes": "18"
+      },
+      {
+        "number": "08",
+        "name": "C. rhotheus",
+        "count_notes": "28"
+      }
+    ],
+    "Determiner": "Det WCS 8/81"
+  },
+  "page_2": {
+    "Form": "W.C. STARNES COLLECTIONS",
+    "Coll. Act.#": "1398",
+    "Continent": "N. Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Columbia",
+    "Ocean-Region/Const.": "Willamette/Marys",
+    "ST": "Ore.",
+    "Co": "Benton",
+    "Locality": "Marys R. S Philomath",
+    "Date": "26 Jun 1981",
+    "Time": "post 20-2200",
+    "Coll'rs": "W. & L.S., C. Gilbert, G. Burgess",
+    "Method": "seine 25'",
+    "H2O Temp": "65",
+    "Current": "20-40 / 1-4+",
+    "Width": "",
+    "Depth": "",
+    "Color": "murky",
+    "Substrate": "gravel-sand",
+    "Veget.": "",
+    "Environs": "riparian tree-bush",
+    "Comments": "Percopsis - black white over sand-silt"
+  }
+}

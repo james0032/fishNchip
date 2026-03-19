@@ -1,0 +1,83 @@
+{
+  "page_1": {
+    "AQUATIC/MARINE FIELD DATA SHEET": {
+      "DATE": "8 Jan 198x",
+      "TIME": "1230-1630",
+      "FIELD#": "WCS-",
+      "REGIONAL DATA": {
+        "FOR FRESHWATER ONLY": {
+          "CONTINENT": "",
+          "PRINCIPAL DRAINAGE BASIN (entering sea)": "",
+          "RIVER SUBBASINS": "",
+          "COUNTRY": "",
+          "ST./PROV.": ""
+        },
+        "FOR MARINE ONLY": {
+          "OCEAN": "Pacific",
+          "OCEAN SUBBASIN": "",
+          "COUNTRY (if coastal collection)": "Am. Samoa",
+          "ST./PROV.": ""
+        }
+      },
+      "LOCALE DATA/COLLECTING INFORMATION": {
+        "COUNTIES": "",
+        "MAP SHEET": "W",
+        "LOCALITY": "Tutuila I., S shore E of Pago Pago, reef area at Alega",
+        "LAT": "",
+        "LONG": "",
+        "OTHER COORDS": "",
+        "VESSEL": "",
+        "CRUISE": "",
+        "STA#": "",
+        "PERMIT": "See OPP",
+        "COLLECTORS": "WC & LB Starnes",
+        "METHOD CAPTURE": "angling; handnet",
+        "DEPTH CAPTURE": "5 m",
+        "PRESERVATIVE": ""
+      },
+      "ECOLOGICAL DATA": {
+        "GENERAL HABITAT": "",
+        "(small/ large stream, upland/lowland, swamp; beach, etc.)": "",
+        "ELEV.": "",
+        "STREAM WIDTH": "",
+        "MAX DEPTH": "",
+        "CURRENT": "",
+        "COLOR": "",
+        "TEMP": "",
+        "SALINITY": "",
+        "TIDE": "",
+        "BOTTOM TYPE": "",
+        "VEGETATION": "",
+        "SHORE TYPE": ""
+      },
+      "ACC.#": "2176",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  },
+  "page_2": {
+    "W.C. Starnes Collections card": {
+      "Drainage/System": "Region ? Pac ?",
+      "ST": "",
+      "Co.": "Am. Samoa",
+      "Locality": "Tutuila I., (E of Pago Pago) at Alega (coral reef)",
+      "Date": "6/8/78",
+      "Time": "0900",
+      "Coll'rs": "W.C. Starnes",
+      "Method": "angling; snorkel handnet",
+      "H2O Temp": "85°",
+      "Current": "mod",
+      "Width": "",
+      "Depth": "1-5'",
+      "Color": "",
+      "Substrate": "coral; rock; coral",
+      "Veget.": "",
+      "Environs": "",
+      "Shore": "rocky sand",
+      "Comments": "",
+      "No. spns": "",
+      "Species": "",
+      "Other numbers/marks": "142886; I.D.C. 501"
+    }
+  },
+  "TRANSCRIPTION NOTES": "Page 1 is the NCSM Aquatic/Marine Field Data Sheet. Handwriting is faint/overwritten in multiple places. The year in DATE is unclear; it looks like '1987' or '1982' but appears written as '198x', so transcribed literally. A stray annotation in the upper margin ('0900 2/1/82' or similar) was not tied to a specific field and was not entered. FIELD# shows 'WCS-' with no legible numerals. LOCALITY clearly reads 'Tutuila I., S shore E of Pago Pago, reef area at Alega.' LAT/LONG unreadable. Permit note interpreted as 'See OPP' (letters uncertain). Method capture shows 'angling' and a second term that looks like 'handnet'; any mention of 'seine' appears crossed out. Depth capture '5 m' is clear. ACC.# reads 2176.\nPage 2 is a W.C. Starnes collections card (back). Several labels are truncated by the scan; many entries faint. Readings include: Date '6/8/78'; Time '0900'; H2O Temp '85°'; Depth '1-5''; Current 'mod'; Substrate mentions 'coral' and 'rock'; Shore looks like 'rocky sand'. Method appears to be 'angling; snorkel handnet'. Two numbers on the margin read '142886' and 'I.D.C. 501'. Where handwriting was illegible, fields were left blank."
+}

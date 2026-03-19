@@ -1,0 +1,62 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a 'NCSM Aquatic/Marine Field Data Sheet' with clear handwriting, mostly legible. The 'LOCALITY' and 'HABITAT' field entries are very small and may be abbreviated. The printed phrase 'Field data sheet for collection of aquatic & marine vertebrates' at the top of the form is not a field label and was not transcribed. The form sections are transcribed as nested objects. Page 2 is a 'W.C. Starnes Collections Card' with generally legible handwriting. For the 'Lat/Long' field, a faint, possibly crossed-out entry ('30 16.43 N / 88 03.56') was ignored in favor of the clearer, circled entry that aligns with the NCSM sheet. The printed form title and 'Starnes' on the top edge are not transcribed as field values.",
+  "page_1": {
+    "DATE": "01 APR 1987",
+    "TIME": "0830-1100",
+    "FIELD#": "WCS-1294",
+    "REGIONAL DATA": {
+      "freshwater": {
+        "DRAINAGE/SYSTEM/SUB SYSTEM": "Pine Log Cr drainage",
+        "STREAM NAME": "Pine Log Cr at Hwy 98",
+        "COUNTY": "Bay"
+      },
+      "marine": {
+        "OCEAN/REGION": "N Gulf of Mexico",
+        "BAY/INLET": "",
+        "NEAREST ISLAND": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "Pine Log Cr at Hwy 98, ca 5 mi SE Panama City (W of Millville)",
+      "LAT/LONG": "30 16.43 N / 88 03.56",
+      "STATE": "Florida",
+      "METHOD CAPTURE": "Seine ( 2 x 12 ft 1/8\" mesh) / Backpack electrofisher",
+      "COLLECTORS": "R. H. Moore, H. L. Jelks, D. A. Stout"
+    },
+    "ECOLOGICAL DATA": {
+      "HABITAT": "Stream ca 15-20 ft wide, sand, gravel & detritus bottom; overhanging grass & brush",
+      "STREAM WIDTH (m)": "15-20",
+      "MAX DEPTH (m)": "0.6",
+      "CURRENT": "moderate",
+      "SUBSTRATE": "SAND/GRAVEL/DETRITUS",
+      "VEGETATION": "OVRHNG GRASS & BRUSH",
+      "COVER": "",
+      "SALINITY": "slight"
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_2": {
+    "Coll. Act.#": "1294",
+    "Continent": "N.Amer.",
+    "Country": "U.S.A.",
+    "Drainage/System/Subsyst.": "Pine Log Cr drainage",
+    "Ocean-Region/Const.": "",
+    "ST": "FL",
+    "Co": "Bay",
+    "Locality": "Pine Log Cr at Hwy 98, ca. 5 mi SE Panama City (W of Millville)",
+    "Date": "1 Apr 87",
+    "Time": "0830-1100",
+    "Coll'rs": "R.H. Moore, H.L. Jelks, D.A. Stout",
+    "Method": "Seine / Backpack Electrofisher",
+    "H2O Temp": "",
+    "Current": "moderate",
+    "Width": "15-20 ft",
+    "Depth": "0.6 m",
+    "Color": "",
+    "Substrate": "Sand / gravel / detritus",
+    "Veget.": "overhanging grass",
+    "Environs": "",
+    "Comments": "Slight salinity. Stream ca 15-20 ft wide, sand, gravel & detritus bottom."
+  }
+}

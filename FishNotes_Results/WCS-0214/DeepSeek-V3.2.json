@@ -1,0 +1,43 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: All handwriting is clear and legible. All text is easily associated with its corresponding form field. Form type: NCSM Aquatic/Marine Field Data Sheet. Page 2: Text appears to be a continuation of species notes. All handwriting is legible. The word after 'RIVULUS' is likely 'harti' or 'hardi', but script is slightly ambiguous; transcribed as written. Form type: Handwritten species list / notes.",
+  "page_1": {
+    "DATE": "1 NOV 1979",
+    "TIME": "0830-1100",
+    "FIELD#": "WCS-1579",
+    "REGIONAL DATA": {
+      "freshwater": {
+        "PROVINCE": "Guyana",
+        "DRAINAGE": "Essequibo",
+        "SUBDRAINAGE": "Mazaruni River"
+      },
+      "marine": {
+        "OCEAN REGION": "",
+        "COUNTRY": "",
+        "STATE/PROV": "",
+        "COUNTY": ""
+      }
+    },
+    "LOCALE DATA / COLLECTING INFORMATION": {
+      "LOCALITY": "1.5 km. S. of Kartabo Station on trail from clearing to Mazaruni River.",
+      "LAT/LONG": "6.40000 / 58.68333",
+      "METHOD CAPTURE": "backpack electrofisher",
+      "STREAM WIDTH": "12 m.",
+      "MAX DEPTH": "1.5 m."
+    },
+    "ECOLOGICAL DATA": {
+      "CURRENT": "moderate",
+      "SUBSTRATE": "sand",
+      "VEGETATION": "none",
+      "SALINITY": "",
+      "pH": "",
+      "AIR TEMP": "",
+      "WATER TEMP": "22 C",
+      "ADDITIONAL NOTES": "small forest stream"
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC. (ON BACK)": "SEE BACK"
+  },
+  "page_2": {
+    "text": "WCS-1579 (CONT.)\nRIVULUS hardi 4\nSYNBRANCHUS MARMORATUS 1\nRhamdia sebae 1\nAncistrus sp. 1"
+  }
+}

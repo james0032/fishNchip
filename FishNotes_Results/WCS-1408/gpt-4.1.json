@@ -1,0 +1,62 @@
+{
+  "TRANSCRIPTION NOTES": "All text was clearly legible. No ambiguous characters or overwriting. Form types: Page 1 is a typed species list card, Page 2 is a W.C. Starnes Collections card. No free-form or mixed content. All handwritten and typed content was successfully associated with labeled fields.",
+  "page_1": {
+    "title": "CHEHALIS /BLACK",
+    "Coll#": "1408",
+    "Location": "Waddell Cr. 3 mi NW Littlerock, Thurston Co., Wa.",
+    "Date": "2 July 1981",
+    "Collectors": "W & L Starnes",
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Salmo clarki clarki",
+        "count": "4",
+        "notes": ""
+      },
+      {
+        "number": "02",
+        "name": "S. gairdneri",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "03",
+        "name": "Cottus gulosus",
+        "count": "4",
+        "notes": ""
+      },
+      {
+        "number": "04",
+        "name": "C. rhotheus",
+        "count": "5",
+        "notes": ""
+      }
+    ],
+    "Det": "WCS 8/81"
+  },
+  "page_2": {
+    "W. C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "1408",
+      "Continent": "N. Am.",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "Chehalis / Black",
+      "Ocean-Region/Const.": "",
+      "ST": "Wa.",
+      "Co": "Thurston",
+      "Locality": "Waddell G. 3 mi NW Littlerock",
+      "Date": "2 July 1981",
+      "Time": "",
+      "Coll'rs": "W. & L. S.",
+      "Method": "angle seine",
+      "H2O Temp": "65°",
+      "Current": "mod fast",
+      "Width": "2-5'",
+      "Depth": ".5-3'",
+      "Color": "clear",
+      "Substrate": "cobble-gravel-sand",
+      "Veget.": "",
+      "Environs": "Conif. forest",
+      "Comments": "several S. gairdneri n/r."
+    }
+  }
+}

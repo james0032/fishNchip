@@ -1,0 +1,106 @@
+{
+  "page_1": {
+    "card_type": "Species list card",
+    "header": {
+      "Drainage/System": "COLUMBIA/WILLAMETTE",
+      "Coll#": "1402",
+      "Locality": "Willamette R. -E side Kiger I. off US 99W 2 mi S Corvallis, Benton Co., Ore.",
+      "Date": "28 June 1981",
+      "Collectors": "W & L Starnes, C. Gilbert"
+    },
+    "species_list": [
+      {
+        "no": "01",
+        "name": "Oncorhynchus tshawytscha",
+        "count": "1",
+        "notes": "juv"
+      },
+      {
+        "no": "02",
+        "name": "Prosopium williamsoni",
+        "count": "3",
+        "notes": "(1 UT)"
+      },
+      {
+        "no": "03",
+        "name": "Ptychocheilus oregonensis",
+        "count": "20",
+        "notes": "(5 UT)"
+      },
+      {
+        "no": "04",
+        "name": "Rhinichthys falcatus",
+        "count": "40",
+        "notes": "(\" \" )"
+      },
+      {
+        "no": "05",
+        "name": "R. osculus",
+        "count": "8",
+        "notes": ""
+      },
+      {
+        "no": "06",
+        "name": "Richardsonius balteatus",
+        "count": "14",
+        "notes": "(UT)"
+      },
+      {
+        "no": "07",
+        "name": "Catostomus columbianus",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "no": "08",
+        "name": "C. macrocheilus",
+        "count": "1",
+        "notes": "(hop. male)"
+      },
+      {
+        "no": "09",
+        "name": "Cottus rhotheus",
+        "count": "2",
+        "notes": "juv. (UT)"
+      }
+    ],
+    "footer": {
+      "Det": "Det WCS 12/81"
+    }
+  },
+  "page_2": {
+    "form_type": "W.C. STARNES COLLECTIONS",
+    "Coll. Act.#": "1402",
+    "Continent": "N. Am.",
+    "Country": "USA.",
+    "Drainage/System/Subsyst.": "Columbia / Willamette",
+    "Ocean-Region/Const.": "",
+    "ST": "Ore.",
+    "Co": "Benton",
+    "Locality": "Willamette R. - E side\nKiger I. off US99W 2 mi S. Corvallis",
+    "Date": "28/Jun 1981",
+    "Time": "12-1600",
+    "Coll'rs": "W & L Starnes, C. Gilbert",
+    "Method": "seine",
+    "H2O Temp": "65°",
+    "Current": "mod.",
+    "Width": "200+",
+    "Depth": "1-4+",
+    "Color": "clear",
+    "Substrate": "gravel",
+    "Veget.": "—",
+    "Environs": "open fields, rip. bush",
+    "Comments": "R. falcatus in shallow warmer water near margins\nMay add. ??? - CRG."
+  },
+  "TRANSCRIPTION NOTES": [
+    "Page 1 is a typed species list card; page 2 is a W.C. Starnes Collections card.",
+    "Species spellings on page 1 are transcribed as read; some may be nonstandard: 'Oncorhynchus tshawytscha' and 'Ptychocheilus oregonensis' were somewhat hard to read.",
+    "Page 1, line 02 has a caret over the species name indicating insertion of 'i'; transcribed as 'Prosopium williamsoni'.",
+    "Page 1, line 04 note uses ditto marks; preserved literally as (\" \" ).",
+    "Page 1, line 08 note '(hop. male)' was difficult to interpret; letters could be different.",
+    "Page 2, 'Drainage/System/Subsyst.' shows both 'Columbia' (above line) and 'Willamette' (on the line); recorded as 'Columbia / Willamette'.",
+    "Page 2, 'Time' interpreted as '12-1600'.",
+    "Page 2, 'Method' read as 'seine' though handwriting partly unclear.",
+    "Page 2, 'Comments' final phrase after 'May add.' is illegible; represented as '???'."
+  ]
+}

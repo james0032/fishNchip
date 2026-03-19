@@ -1,0 +1,108 @@
+{
+  "TRANSCRIPTION NOTES": "All handwriting was legible. This consists of W.C. Starnes Collections cards and a species list. The date format and species list structure were followed as indicated.",
+  "page_1": {
+    "title": "OHIO/KANAWHA/NEW (N Fk)",
+    "Coll#": "1098",
+    "Locality": "New R. (N Fk) - off NC 88 just below Fig (town), Ashe Co., N.C.",
+    "Date": "8 July 1979",
+    "Coll'rs": "W. & L. Starnes",
+    "Species list": [
+      {
+        "number": "01",
+        "name": "Campostoma anomalum",
+        "count": "9"
+      },
+      {
+        "number": "02",
+        "name": "Exoglossum laurae",
+        "count": "7 (juv)"
+      },
+      {
+        "number": "03",
+        "name": "Nocomis platyrhynchus",
+        "count": "3 (juv)"
+      },
+      {
+        "number": "04",
+        "name": "Notropis rubellus",
+        "count": "15"
+      },
+      {
+        "number": "05",
+        "name": "N. photogenis",
+        "count": "2"
+      },
+      {
+        "number": "06",
+        "name": "N. scabriceps",
+        "count": "16"
+      },
+      {
+        "number": "07",
+        "name": "Phenacobius teretulus",
+        "count": "2"
+      },
+      {
+        "number": "08",
+        "name": "Phoxinus oreas",
+        "count": "17"
+      },
+      {
+        "number": "09",
+        "name": "Rhinichthys atratulus",
+        "count": "4"
+      },
+      {
+        "number": "10",
+        "name": "R. cataractae",
+        "count": "5 (cont'd)"
+      }
+    ]
+  },
+  "page_2": {
+    "title": "OHIO/KANAWHA/NEW (N Fk)",
+    "Coll#": "1098 (cont'd)",
+    "Species list": [
+      {
+        "number": "11",
+        "name": "Semotilus atromaculatus",
+        "count": "2"
+      },
+      {
+        "number": "12",
+        "name": "Amlopites rupestris",
+        "count": "3 (juv)"
+      },
+      {
+        "number": "13",
+        "name": "Lepomis gibbosus",
+        "count": "1* (unusual drainage record)"
+      },
+      {
+        "number": "14",
+        "name": "Etheostoma flabellare",
+        "count": "11"
+      }
+    ]
+  },
+  "page_3": {
+    "title": "W.C. STARNES COLLECTIONS",
+    "Coll#": "1098",
+    "Drainage/System": "Ohio/New",
+    "St": "N.C.",
+    "Co": "Ashe",
+    "Locality": "North Fork New R. - off NC 88 below Fig",
+    "Date": "8 July 1979",
+    "Time": "2130-2230",
+    "Coll'rs": "W. C. S.",
+    "Method": "seine",
+    "H2O Temp": "70°",
+    "Current": "fast",
+    "Width": "30'",
+    "Depth": "1-3'",
+    "Substrate": "cobble, sand, clean",
+    "Veget.": "short grasses",
+    "Color": "",
+    "Comments": "Checked by Game Warden"
+  }
+}

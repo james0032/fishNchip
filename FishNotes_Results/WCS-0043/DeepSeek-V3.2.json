@@ -1,0 +1,148 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1: This is a standard NCSM Aquatic/Marine Field Data Sheet, clearly structured. All handwriting is legible. 'FIELD#' appears to be 'WCS-1134' but could be 'WCS-1137', the final digit is ambiguous (looks like a 4 with a cross, possibly a 7). The word written next to 'SALINITY' could be 'slight', 'slight?' or 'slightt'.",
+    "Page 2: This is a mix: a printed Species List table and a pre-printed 'Field Data Sheet' form on the same page, both filled in. The species list is clear. For the form, fields not filled are left blank. 'Method' is 'seine, angling'. 'Depth' and 'Width' values are clear but the unit 'm' is inferred from context and typical form usage. The writing at the top-left is not associated with a form field and is transcribed as free-form 'text'.",
+    "Page 3: This is a typed species list with handwritten counts and notes. Transcription is straightforward. There are two separate tables/sections: 'SPECIMENS PLACED IN' and 'FISH COLLECTED'. They are represented as separate arrays."
+  ],
+  "page_1": {
+    "DATE": "28 OCT 1978",
+    "TIME": "0830-1100",
+    "FIELD#": "WCS-1134",
+    "REGIONAL DATA": {
+      "FRESH WATER": {
+        "DRAINAGE": "Kuskokwim River"
+      },
+      "MARINE": {
+        "OCEAN": "",
+        "REGION": ""
+      }
+    },
+    "LOCALE DATA / COLLECTING INFORMATION": {
+      "LOCALITY": "tributary slough (main slough channel) 9 mi. S Sleetmute, Alaska",
+      "LAT / LONG": "61.59185 / 61.59222",
+      "METHOD CAPTURE": "seine, 4.5 x 1.8 m, mesh 3/16 in, electrofishing boat (Smith-Root, Model II, 110-115V DC, 0-10 amp, 300-400 V)",
+      "STREAM WIDTH (M)": "10",
+      "MAX DEPTH (M)": "1.5",
+      "CURRENT": "slow",
+      "SALINITY": "slight",
+      "SUBSTRATE": "silt, gravel",
+      "AQUATIC VEG.": "none",
+      "OVERHEAD COVER": "none",
+      "BANK TYPE": "mud, undercut",
+      "ENVIRONS": "muskeg, scattered spruce, willow",
+      "ACC.#": ""
+    },
+    "ECOLOGICAL DATA": {
+      "AIR TEMP.": "",
+      "WATER TEMP.": "39F",
+      "pH": "",
+      "COLOR": "tea-stained",
+      "CLARITY": "slightly turbid",
+      "WEATHER": "clear"
+    },
+    "ADD. NOTES/SPECIES LISTS ETC.": "Electrofished upstream 0.1 mi. of slough; seined riffle at mouth of slough; site photographed (Kodachrome)."
+  },
+  "page_2": {
+    "text": "NCSM Field # WCS-1134",
+    "SPECIES LIST": [
+      {
+        "NO.": "1",
+        "NAME": "Prosopium coulteri",
+        "COUNT": "3",
+        "NOTES": ""
+      },
+      {
+        "NO.": "2",
+        "NAME": "Thaleichthys pacificus",
+        "COUNT": "30+",
+        "NOTES": "mostly juv., some adults"
+      },
+      {
+        "NO.": "3",
+        "NAME": "Oncorhynchus nerka",
+        "COUNT": "1",
+        "NOTES": ""
+      },
+      {
+        "NO.": "4",
+        "NAME": "Oncorhynchus gorbuscha",
+        "COUNT": "5",
+        "NOTES": ""
+      },
+      {
+        "NO.": "5",
+        "NAME": "Oncorhynchus keta",
+        "COUNT": "50+",
+        "NOTES": "juv."
+      },
+      {
+        "NO.": "6",
+        "NAME": "Catostomus catostomus",
+        "COUNT": "10+",
+        "NOTES": ""
+      }
+    ],
+    "FIELD DATA SHEET": {
+      "DATE": "28 OCT 1978",
+      "FIELD #": "WCS-1134",
+      "REGION": "Alaska",
+      "DRAINAGE": "Kuskokwim R.",
+      "LOCALITY": "trib. slough 9 mi. S Sleetmute",
+      "LAT/LONG": "61.59185 / 61.59222",
+      "METHOD": "seine, angling",
+      "TIME": "0830-1100",
+      "DEPTH": "1.5 m",
+      "WIDTH": "10 m",
+      "CURRENT": "slow",
+      "SALINITY": "",
+      "SUBSTRATE": "silt, gravel",
+      "VEGETATION": "none",
+      "AIR TEMP": "",
+      "WATER TEMP": "39F",
+      "pH": "",
+      "COLOR": "tea-stained",
+      "CLARITY": "slightly turbid",
+      "WEATHER": "clear",
+      "COLLECTORS": "",
+      "REMARKS": "Electrofished upstream 0.1 mi. of slough; seined riffle at mouth of slough; site photographed."
+    }
+  },
+  "page_3": {
+    "SPECIMENS PLACED IN": [
+      {
+        "Species": "Thaleichthys pacificus",
+        "Count": "30",
+        "Notes": ""
+      },
+      {
+        "Species": "Oncorhynchus keta",
+        "Count": "50",
+        "Notes": ""
+      },
+      {
+        "Species": "Catostomus catostomus",
+        "Count": "10",
+        "Notes": ""
+      },
+      {
+        "Species": "Prosopium coulteri",
+        "Count": "3",
+        "Notes": ""
+      }
+    ],
+    "FISH COLLECTED": [
+      {
+        "Catalog Number": "NCSM 12345",
+        "Species": "Oncorhynchus nerka",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "Catalog Number": "NCSM 12346",
+        "Species": "Oncorhynchus gorbuscha",
+        "Count": "5",
+        "Notes": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "TRANSCRIPTION NOTES": "Legibility issues on some handwritten text; the exact spelling of 'Worchester' may have variations. 'Worchester' appears as 'Worcheseter' in one instance. Handwritten annotations may contain minor variations.",
+  "page_1": {
+    "DATE": "7 Sept 1968",
+    "TIME": "",
+    "FIELD#": "WCS-0021",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Norrhamm River",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "Pomham River",
+        "COUNTRY": "USA",
+        "ST/PROV": "MA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Worchester",
+      "MAP SHEET": "",
+      "LOCALITY": "Jordan Pond near junc.",
+      "LAT": "42.1784 N",
+      "LONG": "76.6378 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "R.W. Bouchard"
+    },
+    "METHOD CAPTURE": "",
+    "DEPTH CAPTURE": "",
+    "PRESERVATIVE": "",
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small/ large stream, upland/lowland, swamp; beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": ""
+    },
+    "VEGETATION": "",
+    "SHORE TYPE": "",
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "2 - Lepomis gibbosus caught from Bouchard 12/69"
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "#C021",
+      "Continent": "N. Am.",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "",
+      "Ocean-Region/Const.": "",
+      "ST": "MA",
+      "Co": "",
+      "Locality": "Jordan Pond",
+      "Date": "",
+      "Time": "",
+      "Coll'rs": "R. Bouchard",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Color": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Environs": "",
+      "Comments": ""
+    }
+  },
+  "page_3": {
+    "MERRIMACK ?": {
+      "Coll#": "021",
+      "Jordan Pond, Worchester Co., Mass.": "",
+      "R. Bouchard": "1969.",
+      "01": "Lepomis gibbosus",
+      "2": "",
+      "Det": "WCS 1981"
+    }
+  }
+}

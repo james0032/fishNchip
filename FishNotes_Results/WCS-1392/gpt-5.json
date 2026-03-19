@@ -1,0 +1,77 @@
+{
+  "page_1": {
+    "type": "Species list card",
+    "header": {
+      "Drainage": "KLAMATH (upper)/SPRAGUE",
+      "Coll#": "1392",
+      "Locality": "Sprague R. at FS Rt 5850 12 mi E Chiloquin, Klamath Co., Ore.",
+      "Date": "20 June 1981",
+      "Collectors": "W & L Starnes"
+    },
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Salmo gairdneri",
+        "count": "8",
+        "notes": ""
+      },
+      {
+        "number": "02",
+        "name": "Gila coerulea",
+        "count": "91",
+        "notes": ""
+      },
+      {
+        "number": "03",
+        "name": "Rhinichthys osculus",
+        "count": "3",
+        "notes": ""
+      },
+      {
+        "number": "04",
+        "name": "Catostomus snyderi",
+        "count": "14",
+        "notes": ""
+      },
+      {
+        "number": "05",
+        "name": "Ictalurus nebulosus",
+        "count": "1",
+        "notes": "(GR=13)"
+      },
+      {
+        "number": "06",
+        "name": "Cottus kaamathensis",
+        "count": "9",
+        "notes": ""
+      }
+    ],
+    "notes": "Det WCS 8/81",
+    "marks": "S"
+  },
+  "page_2": {
+    "form_type": "W. C. STARNES COLLECTIONS",
+    "Coll. Act.#": "1392",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Klamath",
+    "Ocean-Region/Const.": "Sprague",
+    "ST": "Ore",
+    "Co": "Klamath",
+    "Locality": "Sprague R.: FS Rt 5850 12 mi E Chiloquin",
+    "Date": "20 June 1981",
+    "Time": "",
+    "Coll'rs": "W. & L. S.",
+    "Method": "seine",
+    "H2O Temp": "25°",
+    "Current": "mod",
+    "Width": "50'",
+    "Depth": "1-5'",
+    "Color": "muddy",
+    "Substrate": "bldr, rubble, sand silt",
+    "Veget.": "thick submergent",
+    "Environs": "conif. woods, rip. bush",
+    "Comments": ""
+  },
+  "TRANSCRIPTION NOTES": "Page 1 is a typed species list card; page 2 is a W.C. Starnes Collections card. Some handwriting is abbreviated. Uncertainties: species name on line 06 appears to read 'Cottus kaamathensis' (double 'a'); this may be a typographic error for 'klamathensis' but was transcribed exactly as seen. Species 02 reads 'Gila coerulea' (spelling as seen). 'Current' interpreted as the handwritten abbreviation 'mod'. Width and Depth include foot symbols ('). A small standalone 'S' appears at bottom right of page 1 and is recorded as a mark. Drainage/System/Subsyst. and Ocean-Region/Const. fields on page 2 were filled with 'Klamath' and 'Sprague' respectively."
+}

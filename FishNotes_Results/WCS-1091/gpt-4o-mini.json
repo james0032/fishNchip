@@ -1,0 +1,121 @@
+{
+  "TRANSCRIPTION NOTES": "All text was legible. The form type identified is a mixed format consisting of a species list and collection data. Some numbers are written next to species names, and 'y-o-y' is noted for some entries.",
+  "page_1": {
+    "NEUSE/ENO R.": "",
+    "Coll#": "1091",
+    "Locality": "Eno R. - Rt 1401 (Cole Mill Rd) N of Durham, Durham Co., N.C.",
+    "Date": "7 July 1979",
+    "Coll'rs": "W. & L. Starnes",
+    "Species List": [
+      {
+        "Number": "01",
+        "Name": "Nocomis leptocephalus",
+        "Count": "2",
+        "Notes": ""
+      },
+      {
+        "Number": "02",
+        "Name": "N. raneyi",
+        "Count": "8",
+        "Notes": "(3 y-o-y)"
+      },
+      {
+        "Number": "03",
+        "Name": "Notropis albeolus",
+        "Count": "30",
+        "Notes": ""
+      },
+      {
+        "Number": "04",
+        "Name": "N. analostanus",
+        "Count": "29",
+        "Notes": "(27 y-o-y)"
+      },
+      {
+        "Number": "05",
+        "Name": "N. ardens",
+        "Count": "7",
+        "Notes": ""
+      },
+      {
+        "Number": "06",
+        "Name": "N. procne",
+        "Count": "18",
+        "Notes": ""
+      },
+      {
+        "Number": "07",
+        "Name": "Moxostoma cervinum",
+        "Count": "2",
+        "Notes": ""
+      },
+      {
+        "Number": "08",
+        "Name": "Ambloplites cavifrons",
+        "Count": "1",
+        "Notes": "(y-o-y 19 mm SL)"
+      }
+    ]
+  },
+  "page_2": {
+    "NEUSE/ENO R.": "",
+    "Coll#": "1091 (cont'd)",
+    "Species List": [
+      {
+        "Number": "09",
+        "Name": "Lepomis auritus",
+        "Count": "5",
+        "Notes": ""
+      },
+      {
+        "Number": "10",
+        "Name": "Micropterus salmoides",
+        "Count": "1",
+        "Notes": "(y-o-y)"
+      },
+      {
+        "Number": "11",
+        "Name": "Etheostoma flabellare",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "Number": "12",
+        "Name": "E. nigrum",
+        "Count": "2",
+        "Notes": ""
+      },
+      {
+        "Number": "13",
+        "Name": "Percina peltata",
+        "Count": "3",
+        "Notes": ""
+      },
+      {
+        "Number": "14",
+        "Name": "P. roanoka",
+        "Count": "14",
+        "Notes": ""
+      }
+    ],
+    "Herp": "1 Stenotherus odoratus"
+  },
+  "page_3": {
+    "W.C. STARNES COLLECTIONS": "",
+    "Coll#": "1091",
+    "Drainage/System": "Neuse",
+    "St Co": "Durham",
+    "Locality": "Eno R. - Rt 1401 (Cole Mill Rd.) N side of Durham",
+    "Date": "7 July 1979",
+    "Time": "14-1600",
+    "Method": "Alf",
+    "H2O Temp.": "75",
+    "Current": "fast",
+    "Width": "40-50",
+    "Depth": "1-3",
+    "Substrate": "boulder, rubble",
+    "Veget.": "Justine",
+    "Color": "dead wood - Pine",
+    "Comments": "herp: Stenotherus odoratus juvenile"
+  }
+}

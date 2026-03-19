@@ -1,0 +1,64 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: Species list card. The location 'Bànunt Co.' was transcribed as 'Blount Co.' on page 2, assumed correct there. Handwritten notes 'bean Been 8/81' present but not clearly linked to any specific field. The abbreviation 'ret' is assumed to mean 'retained'.",
+    "page_2": "Form type: W.C. Starnes Collections card. Handwriting mostly clear but 'pasture - rip bushes.' was difficult to confirm precisely, transcribed as written. 'hardnet' method interpreted as 'handnet' with some uncertainty. 'W. & L. Starnes' assumed correct as collectors."
+  },
+  "page_1": {
+    "Location": "Little R. at US 411 E Maryville, Blount Co., Tn.",
+    "Date": "18 Apr 1976",
+    "Collectors": "W & L Starnes",
+    "Species List": [
+      {
+        "No": "01",
+        "Species": "Etheostoma blenniodes",
+        "Count": "20+ (observed)*"
+      },
+      {
+        "No": "02",
+        "Species": "E. cinereum",
+        "Count": "25+",
+        "Notes": "(1 ret)"
+      },
+      {
+        "No": "03",
+        "Species": "E. simoterum",
+        "Count": "50+"
+      },
+      {
+        "No": "04",
+        "Species": "Percina aurantiaca",
+        "Count": "10+"
+      },
+      {
+        "No": "05",
+        "Species": "P. macrocephala",
+        "Count": "3+"
+      }
+    ],
+    "Notes": "*snorkeling obsv.",
+    "Handwritten Note": "bean Been 8/81"
+  },
+  "page_2": {
+    "Coll. Act.#": "572",
+    "Continent": "N. Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Tenn./Little",
+    "Ocean-Region/Const.": "Little",
+    "ST.": "Tn.",
+    "Co": "Blount",
+    "Locality": "Little R. US 411 E Maryville",
+    "Date": "18 Apr 1976",
+    "Time": "",
+    "Coll'rs": "W. & L. Starnes",
+    "Method": "handnet",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "boulder",
+    "Veget.": "",
+    "Environs": "pasture - rip bushes.",
+    "Comments": "1 - E. cinereum ret. 5 sp. observed (see sp. list)"
+  }
+}

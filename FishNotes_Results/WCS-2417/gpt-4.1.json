@@ -1,0 +1,61 @@
+{
+  "TRANSCRIPTION NOTES": "Form type: NCSM Aquatic/Marine Field Data Sheet. Handwriting generally clear, though some abbreviations and overwritten text is present. Some fields contain words or abbreviations that are ambiguous or difficult to read (e.g., river subbasins, collector names, current, general habitat, shore type). Words 'ahif/cumb.' and 'Nash. Basing/stream' and 'rip. woods', and names have some uncertainty. Crossed out or scribbled-out words have been omitted per instructions.",
+  "page_1": {
+    "FORM_TYPE": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "29 May 2003",
+    "TIME": "1020-1145",
+    "FIELD#": "WCS-2417",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "0101-187",
+        "BASIN (entering sea)": "MSS.",
+        "RIVER SUBBASINS": "ahif/cumb.",
+        "COUNTRY": "USA",
+        "ST/PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Smith",
+      "MAP SHEET": "",
+      "LOCALITY": "Dixon Creek at Dixon Springs Rd. ca. 1/4 mi. N TN 25 ca. 9 air mi NW Carthage\n36.3082N 86.0489W",
+      "LAT": "36.3082",
+      "LONG": "86.0489",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "TWRA 1189",
+      "COLLECTORS": "W.C. Starnes, G.B. Hogue, M.E. Raley, A.K. Howard, D.R. Hewitt",
+      "METHOD CAPTURE": "for shocker, 12' 5 seine",
+      "DEPTH CAPTURE TO": "1 m",
+      "PRESERVATIVE": "formalin + EtOH"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small Nash. Basin/stream, 12m",
+      "(small/large stream, upland/lowland, swamp, beach, etc.)": "",
+      "ELEV.": "ft 20",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "to 4'",
+      "CURRENT": "fast / slight-moderate",
+      "COLOR": "muddy",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "gravel, bedrock, sand",
+      "VEGETATION": "",
+      "SHORE TYPE": "fields/rip. woods"
+    },
+    "ACC.#": "11363",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "text": ""
+  }
+}

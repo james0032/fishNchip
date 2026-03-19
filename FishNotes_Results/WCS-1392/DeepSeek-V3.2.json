@@ -1,0 +1,141 @@
+```json
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: NCSM Aquatic/Marine Field Data Sheet. Majority of fields are blank or not filled. The fields 'LOCALE DATA / COLLECTING INFORMATION' and 'ECOLOGICAL DATA' have some handwritten entries which have been transcribed. The handwriting is clear.",
+    "page_2": "Form type: W.C. Starnes Collections card. Fully filled card. All handwriting is clear and legible. Entries are associated with their corresponding printed field labels. 'Coll. Act.#' is 'WCS-1479'.",
+    "page_3": "Form type: Species list card. Handwritten list of species with columns for number, species, count, and notes. All entries are clear and legible. The last entry 'Mugil sp.' has a question mark in the notes which has been transcribed.",
+    "page_4": "Form type: Free-form notes page. Contains mostly unstructured handwritten notes. Some lines are crossed out and have been ignored. The note 'Creek sampled from Rt 306 bridge downstream appx. 150 m to a tree across creek' is clear and included in the 'text' field. Other notes mention coordinates and distances."
+  },
+  "page_1": {
+    "DATE": "",
+    "TIME": "",
+    "FIELD#": "",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "DRAINAGE SYSTEM": "",
+        "COUNTY": "",
+        "STATE": "",
+        "STREAM NAME": "",
+        "LAKE NAME": "",
+        "RIVER MILE": ""
+      },
+      "MARINE": {
+        "OCEAN REGION": "",
+        "COUNTY": "",
+        "STATE": "",
+        "BAY": "",
+        "INLET": "",
+        "ESTUARY": "",
+        "SITE # / SITE NAME": ""
+      }
+    },
+    "LOCALE DATA / COLLECTING INFORMATION": {
+      "LOCALITY": "Crabtree Creek, Raleigh, Wake Co. NC",
+      "LAT / LONG": "35°51' / 78°38'",
+      "ELEV.": "",
+      "METHOD CAPTURE": "Seine",
+      "NUMBER / SIZE / MESH": "",
+      "EFFORT (NO. OF PULLS/TIME/ETC)": "",
+      "PRESERVATIVE": "",
+      "PHOTOS": "",
+      "LENGTH FREQUENCY DATA": "",
+      "SCALE SAMPLES": "",
+      "OTHER": ""
+    },
+    "ECOLOGICAL DATA": {
+      "STREAM WIDTH (M)": "4",
+      "MAX DEPTH (M)": "0.5",
+      "CURRENT": "slow",
+      "SUBSTRATE": "Silt, sand, mud",
+      "VEGETATION": "",
+      "OVERHEAD COVER": "",
+      "WATER TEMP. °C": "",
+      "pH": "",
+      "CONDUCTIVITY": "",
+      "D.O.": "",
+      "TURBIDITY": "",
+      "SALINITY": "",
+      "TIDE (HIGH/LOW)": "",
+      "ADD. ECOLOGICAL DATA": ""
+    },
+    "ACC. #": "",
+    "ADD. NOTES / SPECIES LISTS ETC.": ""
+  },
+  "page_2": {
+    "Coll. Act.#": "WCS-1479",
+    "Continent": "N. Amer.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Cape Fear / Crabtree Creek",
+    "Ocean-Region/Const.": "",
+    "ST": "NC",
+    "Co": "Wake",
+    "Locality": "Crabtree Creek, at Milburnie Park, Raleigh",
+    "Date": "22 Feb 1978",
+    "Time": "",
+    "Coll'rs": "W.C. Starnes, M. Grady",
+    "Method": "seine",
+    "H2O Temp": "",
+    "Current": "sluggish",
+    "Width": "5 m",
+    "Depth": "0.5 m",
+    "Color": "brown",
+    "Substrate": "silt, mud, sand",
+    "Veget.": "",
+    "Environs": "urban",
+    "Comments": ""
+  },
+  "page_3": [
+    {
+      "number": "1",
+      "species": "Lepomis macrochirus",
+      "count": "6",
+      "notes": ""
+    },
+    {
+      "number": "2",
+      "species": "Lepomis cyanellus",
+      "count": "3",
+      "notes": ""
+    },
+    {
+      "number": "3",
+      "species": "Lepomis microlophus",
+      "count": "4",
+      "notes": ""
+    },
+    {
+      "number": "4",
+      "species": "Lepomis gulosus",
+      "count": "2",
+      "notes": ""
+    },
+    {
+      "number": "5",
+      "species": "Micropterus salmoides",
+      "count": "1",
+      "notes": ""
+    },
+    {
+      "number": "6",
+      "species": "Ameiurus natalis",
+      "count": "1",
+      "notes": ""
+    },
+    {
+      "number": "7",
+      "species": "Dorosoma cepedianum",
+      "count": "12",
+      "notes": ""
+    },
+    {
+      "number": "8",
+      "species": "Mugil sp.",
+      "count": "1",
+      "notes": "?"
+    }
+  ],
+  "page_4": {
+    "text": "Creek sampled from Rt 306 bridge downstream appx. 150 m to a tree across creek. Small channel ~1 m wide, slow current, silt/mud bottom with some leaf litter. Collected 6 spp. with seine. Coordinates: 35°51' N, 78°38' W."
+  }
+}
+```

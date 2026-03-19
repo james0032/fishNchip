@@ -1,0 +1,91 @@
+```json
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+      "notes": [
+        "Text is very neat and legible.",
+        "All data is clearly associated with printed labels."
+      ]
+    },
+    "page_2": {
+      "form_type": "Free-form notes page",
+      "notes": [
+        "Handwriting is generally legible but some words are stylized or abbreviated (e.g., 'H2O' written as 'HOH').",
+        "A large 'X' at the bottom right of the page may be an extraneous mark."
+      ]
+    },
+    "page_3": {
+      "form_type": "W.C. Starnes Collections card",
+      "notes": [
+        "Text is handwritten in block capitals, very clear and legible."
+      ]
+    }
+  },
+  "page_1": {
+    "DATE": "18 JUN 1979",
+    "TIME": "0830-1100 / 1430-1730",
+    "FIELD#": "WCS-1580",
+    "REGIONAL DATA": {
+      "Freshwater": {
+        "Basin": "New River",
+        "River/Stream/Other": "South Fork New River",
+        "Tributary of": "New River",
+        "State/Prov.": "NC",
+        "County/District": "Watauga"
+      },
+      "Marine": {
+        "Ocean/Gulf": "",
+        "Area/Coast": "",
+        "Bay/Harbor": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "South Fork New River in vicinity of its confluence with a small trib. on S side of river, ca. 5 km SE of Boone. (ca. 8.5 mi SW by road from intersection of NC 163 and US 421 at Deep Gap)",
+      "LAT/LONG": "36.18383 / -81.63466",
+      "STREAM/LAKE POND ETC NAME": "South Fork New River",
+      "METHOD CAPTURE": "Seine: 4.8 m; Electrofishing: Coffelt Model BP-2C back-pack electrofisher",
+      "STREAM WIDTH / MAX DEPTH": "15-23 m; 0.4-0.7 m",
+      "CURRENT": "slow to moderate",
+      "TEMP": "17°C (air 20°C)",
+      "SALINITY": "",
+      "pH": "",
+      "O2": "",
+      "OTHER ENVIR. DATA": "Stream: clear; bottom: mud, sand, small rocks and cobble"
+    },
+    "ECOLOGICAL DATA": {
+      "HABITAT (e.g. undercut bank, sand bottom, weed bed, oyster shell)": "Mud, sand, small rocks, and cobble bottom; low overhanging vegetation",
+      "FEEDING NOTES": "",
+      "BEHAVIORAL NOTES": ""
+    },
+    "ACC.#": "1979-0183",
+    "ADD. NOTES/SPECIES LISTS ETC": ""
+  },
+  "page_2": {
+    "text": "Station No. / (S 22) / Date: 6/18/79 / S. Fork New River, 5 km SE of Boone, Watanga Co., NC / Time: 0830-1100 & 1430-1730 / HOH 17°C, Clear, slow-moderate current; width 15-23 m, depth 0.4-0.7 m / Bottom mud, sand, small rock, cobble; low, overhanging veg. / seine & electrofishing / Species: / 18 Notropis rubellus / 6 Semotilus atromaculatus / 5 Catostomus commersoni / 3 Etheostoma flabellare / 2 Micropterus dolomieu / 9 Phoxinus oreas / 1 Lepomis auritus / 9 Salmo gairdneri / 10 Rhinichthys atratulus / 2 Cottus b. bairdii / 3 Rhinichthys cataractae / 2 Campostoma anomalum / 3 Hyperthelium nigricans / 1 Salvelinus fontinalis / 1 Perca flavescens / 2 Etheostoma olmstedi / X"
+  },
+  "page_3": {
+    "Coll. Act.#": "1580",
+    "Continent": "N. America",
+    "Country": "U.S.A.",
+    "Drainage/System/Subsyst.": "New / S. Fk. New",
+    "Ocean-Region/Const.": "",
+    "ST": "NC",
+    "Co": "Watauga",
+    "Locality": "S. Fork New River ca. 5 km SE of Boone",
+    "Date": "18 June 1979",
+    "Time": "0830-1100 / 1430-1730",
+    "Coll'rs": "Starnes, Hogue, Jones",
+    "Method": "Seine & elect.",
+    "H2O Temp": "17°C",
+    "Current": "slow-mod.",
+    "Width": "15-23 m",
+    "Depth": "0.4-0.7 m",
+    "Color": "clear",
+    "Substrate": "mud, sand, rock, cobble",
+    "Veget.": "overhanging",
+    "Environs": "",
+    "Comments": ""
+  }
+}
+```

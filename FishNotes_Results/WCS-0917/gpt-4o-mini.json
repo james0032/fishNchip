@@ -1,0 +1,82 @@
+{
+  "TRANSCRIPTION NOTES": "The first page is an NCSM Aquatic/Marine Field Data Sheet with various handwritten entries. The second and third pages appear to be W.C. Starnes collections cards containing more specific entries. Some text is difficult to read due to handwriting. Slight uncertainties in reading numbers and letters.",
+  "page_1": {
+    "DATE": "19 Jan 1978",
+    "TIME": "",
+    "FIELD#": "WCS-0917",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Don Samoan",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I, eastern shore, ca. 3.5 mi SW Pago Pago, entrance channel to Palo Leyomat's",
+      "LAT": "14.3330 S",
+      "LONG": "178.7080 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "SUC 0597",
+      "COLLECTORS": "W.C. & L.D. Starnes, P. Batty",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small/large stream, upland/lowland, swamp, beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Drainage/System": "Pacific O.",
+    "W.C. STARNES": "0917",
+    "Coll.#": "",
+    "Co": "Am. Samoan",
+    "St": "",
+    "Locality": "Tutuila I, S. from Palo Leyomat",
+    "Date": "6/18/78",
+    "Time": "",
+    "Coll'rs": "W. C. Starnes, P. Batty",
+    "Method": "angling",
+    "H2O Temp": "28.5°",
+    "Current": "strong tidal",
+    "Width": "",
+    "Depth": "26' (Substrate sandy)",
+    "Veget": "Shore grassy (imported)",
+    "Comments": "",
+    "No. Spns.": "",
+    "Species": ""
+  },
+  "page_3": {
+    "text": "Epinephelus merra? Apogon exostigma"
+  },
+  "page_4": {
+    "text": "0917 x Epinephilus merra? Apogon exostigma"
+  }
+}

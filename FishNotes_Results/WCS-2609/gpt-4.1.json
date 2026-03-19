@@ -1,0 +1,77 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet. Some handwritten text in the LOCALITY, METHOD CAPTURE, and COLLECTORS fields was difficult to read—especially personal names and possibly 'prop. station' in METHOD CAPTURE. Crossed-out text in LOCALITY was ignored per rules. Page 2 appears to be a back/species list, mixed notes—species, counts, and annotations. The species entries 'E. uniporum' could alternatively be 'E. uniporum', and note between L. megalotis and 'few' unclear, potentially 'N(R)'. The word 'Lex.' at top of page 2 is separate, context uncertain.",
+  "page_1": {
+    "FORM_TYPE": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "17 July 2007",
+    "TIME": "1830 - 1945",
+    "FIELD#": "WCS - 2609",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Miss.",
+          "RIVER SUBBASINS": "White / Black / Current"
+        },
+        "COUNTRY": "USA",
+        "ST/PROV.": "MO"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Shannon",
+      "MAP SHEET": "(E of)",
+      "LOCALITY": "Sinking Creek above MO 19, 11.0 air mi NNW of Eminence",
+      "LAT": "37.308 N",
+      "LONG": "91.4120 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "MDC 13574",
+      "COLLECTORS": "WC Starnes, HE Raley",
+      "METHOD CAPTURE": "prop. station / 6 & 12\" seines",
+      "DEPTH CAPTURE": "to 1m",
+      "PRESERVATIVE": "formalin / EtOH"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large upland creek",
+      "(small/ large stream, upland/lowland, swamp, beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "10 m",
+      "MAX DEPTH": "2 m",
+      "CURRENT": "fast",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "gravel, cobble, sand",
+      "VEGETATION": "",
+      "SHORE TYPE": "forest"
+    },
+    "ACC.#": "12153",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "text": "Lex.",
+    "species_list": [
+      {
+        "species": "L. megalotis",
+        "notes": "few N(R)"
+      },
+      {
+        "species": "E. unzomum",
+        "notes": ""
+      },
+      {
+        "species": "E. uniporum ?",
+        "count": "1",
+        "notes": "small side slosh"
+      }
+    ]
+  }
+}

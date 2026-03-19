@@ -1,0 +1,100 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "NCSM Aquatic/Marine Field Data Sheet. Handwriting mostly legible except some overlapping and smudges.",
+    "page_2": "W.C. Starnes Collections card. Clear handwriting with minor abbreviations.",
+    "page_3": "Free-form notes with species names, some illegible parts, noted as question marks.",
+    "page_4": "Species list card with species names, one species flagged as illegible."
+  },
+  "page_1": {
+    "DATE": "18 Jan 1978",
+    "TIME": "1500",
+    "FIELD#": "WCS-0918",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "0700-001",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "Am. Samoa",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "South Shore",
+      "LOCALITY": "Tutuila Island Pago Pago, Freshwater Stream (ditch) entering \nSea at Utuli Beach",
+      "LAT": "14°.2706 S",
+      "LONG": "170°.6750 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Eco 0847",
+      "COLLECTORS": "WCS & LB Starnes",
+      "METHOD CAPTURE": "hand net",
+      "DEPTH CAPTURE": "0.3 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Drainage/System": "Pacific",
+    "W.C. STARNES": "",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "Tutuila Is. S shore Freshwater stream entering \nSea at Utuli Beach",
+    "Date": "6/18/78",
+    "Time": "1500",
+    "Coll'rs": "W.C.S.",
+    "Method": "hand net",
+    "H2O Temp": "85°",
+    "Current": "slow",
+    "Width": "4-5",
+    "Depth": "1",
+    "Substrate": "cobble",
+    "Veget.": "grass + algae",
+    "Shore": "ditch",
+    "Comments": "",
+    "Species Coordinates": {
+      "Latitude": "14.2828",
+      "Longitude": "170.6824"
+    }
+  },
+  "page_3": {
+    "text": "Poecilia glittata ?\nStiphodon elegans (striped)\nStenogobius genivittatus (Vert. bars)"
+  },
+  "page_4": {
+    "species_list": [
+      {
+        "field_number": "0918",
+        "species": "Poecilia (species illegible)"
+      },
+      {
+        "species": "Stiphodon elegans (striped)"
+      },
+      {
+        "species": "Stenogobius genivittatus (Vert. bars)"
+      }
+    ]
+  }
+}

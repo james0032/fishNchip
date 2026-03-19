@@ -1,0 +1,84 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1 is an NCSM Aquatic/Marine Field Data Sheet.",
+    "River Subbasins on page 1 handwritten 'Obey/Tenn.' – reading uncertain but appears to be Obey River, Tennessee.",
+    "Page 2 is a W.C. Starnes Collections card.",
+    "Drainage/System on page 2 is heavily overwritten and ambiguous; transcribed here exactly as 'Tenn./Ex. BuffRiv/!!'.",
+    "STn. Co. field on page 2 grouped with Drainage/System – separated as ST, Co. 'Cocke'."
+  ],
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "29 Dec 1969",
+    "TIME": "",
+    "FIELD#": "WCS-0020",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Miss.",
+        "RIVER SUBBASINS": "Obey/Tenn.",
+        "COUNTRY": "USA",
+        "ST/PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Cocke",
+      "MAP SHEET": "",
+      "LOCALITY": "Cades G. at TN 32 6.5 mi. S Newport",
+      "LAT/LONG": {
+        "LAT": "35.8729 N",
+        "LONG": "83.2224 W"
+      },
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, R.W. Barnhart",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll.#": "0020 V",
+    "Drainage/System": "Tenn./Ex. BuffRiv/!!",
+    "ST, Co.": "Cocke",
+    "Locality": "Cades G. at TN 32",
+    "Date": "29 Dec. 1969",
+    "Time": "",
+    "Coll'rs": "W.C. Starnes, R. Barnhart",
+    "Method": "seine",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "species list attached"
+  }
+}

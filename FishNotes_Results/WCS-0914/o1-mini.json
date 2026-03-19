@@ -1,0 +1,140 @@
+{
+  "TRANSCRIPTION NOTES": "Page 2: Method capture 'seine' inferred but handwriting unclear; Comments field 'tide out mud' uncertain. Page 3: Numerous scribbles partially illegible; generic and species names uncertain. Page 4: Spellings for Lutjanus monostigmus? and Crenimugil crenilabris may be incorrect. Form types—page_1: NCSM Aquatic/Marine Field Data Sheet; page_2: W.C. Starnes Collections card; page_3: Free-form notes; page_4: Species list card.",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "15 Jun 1978",
+    "TIME": "1400",
+    "FIELD#": "WCS-0914",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I., SW shore, Leone Bay at Vailoatai, basaltic tidepools",
+      "LAT": "14.3560°S",
+      "LONG": "170.7740°W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "See 8847",
+      "COLLECTORS": "W.C. & L.B. Starnes, P. Batty",
+      "METHOD CAPTURE": "seine, dipnets",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2726",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Drainage/System": "N. Pacific",
+    "Field#": "0914",
+    "Coll. Act#": "18",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "Tutuila I. - S. shore - Vailoatai - tidepools",
+    "Date": "6/15/78",
+    "Time": "1500",
+    "Coll'rs": "W.C. Starnes, P. Batty",
+    "Method": "seine",
+    "H2O Temp": "85°",
+    "Current": "Tidal",
+    "Width": "5-6",
+    "Depth": "2",
+    "Substrate": "lava flow rock",
+    "Veget.": "",
+    "Shore.": "sl. basaltic rock",
+    "Comments": "wave influx; tide out mud"
+  },
+  "page_3": {
+    "form_type": "Free-form notes",
+    "text": "Glyphidodato leucopomus (blue + yellow)\n- G. glaucus (dusky)\n→ Chelidon aureum (banded ?)\nThalassoma quinquevittata\nH. tricolor\n3 sp. - small blennies??\nAnomalopidae crondularum?\nKuhlia mugil\nLutjanus monostigmus?\nLabridae monostigmus?\nVeniculum ? (unreadable)\nEntomacrodus decussatus (large blenny)\nSalarias fasciatus"
+  },
+  "page_4": {
+    "form_type": "Species list card",
+    "note_header": "0914 x",
+    "species": [
+      {
+        "name": "Crenimugil crenilabris",
+        "notes": ""
+      },
+      {
+        "name": "Kuhlia mugil",
+        "notes": ""
+      },
+      {
+        "name": "Lutjanus monostigmus?",
+        "notes": ""
+      },
+      {
+        "name": "Glyphiodod leucopomis (blue + yellow)",
+        "notes": ""
+      },
+      {
+        "name": "G. glaucus (dusky)",
+        "notes": ""
+      },
+      {
+        "name": "Abudefduf sordidus (juveniles)",
+        "notes": ""
+      },
+      {
+        "name": "Chaetodon lunula",
+        "notes": ""
+      },
+      {
+        "name": "Thalassoma quinquevittata",
+        "notes": ""
+      },
+      {
+        "name": "A. t. (species name illegible)",
+        "notes": ""
+      },
+      {
+        "name": "3 sp. - small blennies??",
+        "notes": ""
+      },
+      {
+        "name": "Xenisthmus clara (tiny striped ? (word illegible))",
+        "notes": ""
+      },
+      {
+        "name": "Entomacrodus decussatus (large blenny)",
+        "notes": ""
+      },
+      {
+        "name": "Salarias fasciatus",
+        "notes": ""
+      }
+    ]
+  }
+}

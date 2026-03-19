@@ -1,0 +1,90 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: Smithsonian Oceanographic Sorting Center Field Data Record form. Header SI-806a Rev.1-24-78. Some handwritten numerical species tallies in GENERAL NOTES were very dense and partially overlapping; transcribed as best as possible. Abbreviations like 'mod-fast' and symbols like '±' retained. Page 2: Free-form species list. Some family names (e.g. Sygnathidae) and question marks in taxa (e.g. Pimelodus?) were hard to read; transcribed literally.",
+  "page_1": {
+    "FORM TYPE": "Smithsonian Oceanographic Sorting Center Field Data Record",
+    "SI NUMBER": "SI-806a",
+    "REV": "1-24-78",
+    "DATE": "16-18 Feb 1985",
+    "FIELD NO.": "WCS-1518",
+    "TIME": "1628",
+    "STA. NO.": "",
+    "COLL. BY": "W. Starnes, M. Stiassny, J. Martinez, R. Bouchard",
+    "LAT": "8°00' N",
+    "LONG": "77°03.1' W",
+    "CHART": "",
+    "LOCALITY": "Panama: Darien Prov. Rio Pucunto just above confl. w/ Rio Tuira (Pacific)",
+    "ECOL. HABITAT": "small upland river; 7-12 m wide @ 90+ m alt.",
+    "VEGETATION": "riparian grasses, etc.",
+    "BOTTOM": "boulder bedrock, sand / small cobble riffles",
+    "TYPE SHORE": "forest",
+    "DIST. SHORE": "",
+    "AREA SAMPLED": "",
+    "WATER TEMP": "@ 18.5",
+    "SALINITY": "",
+    "TURBIDITY": "clear",
+    "CURRENT": "mod-fast",
+    "TIDE": "",
+    "DEPTH WATER": "0.2-37 m",
+    "DEPTH CAPTURE": "",
+    "METHOD CAPTURE": "seine, gillnet, angling",
+    "PRESERVATIVE": "formol",
+    "PHOTOGRAPHS": "",
+    "GENERAL NOTES": "MLJ & 85-4; * collected nite Feb 16 & 17. Day Feb 18; 12 tiny cichlids C. tuerese? ×3; C. calobrensis ×2 (±10 small / ±2 large); Ae. coerulescens punctatus ×2 (±10 juveniles / ±5); Eigenmannia ±27 (3 JAM); Gephyrocharax ×25+; Curimata magdalenae?; Hemibrycon? ×2; Creagrutus ×3 +50+ (±4 JAM; Kirham canal spot?); Creagrutus ×3; Pteragoniates ×6 (3 JAM; lateral spot?); Astyanax sp1 ×3; Rho boides ×17; Astyanax sp2 ×12; Cheirodon ×28; Astyanax? sp3 ×1; 5 small characinae; Brycon ×18; Hoplias ×4"
+  },
+  "page_2": {
+    "FORM TYPE": "Free-form species list",
+    "SPECIES_LIST": [
+      {
+        "name": "Loricariidae",
+        "count": "3",
+        "notes": "3-4 species"
+      },
+      {
+        "name": "Sygnathidae",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "Ctenolucius",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "family": "Gobiidae",
+        "name": "Awaous",
+        "count": "3",
+        "notes": ""
+      },
+      {
+        "name": "Anostomus",
+        "count": "8",
+        "notes": ""
+      },
+      {
+        "name": "Rhamdia",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "name": "Pimelodus?",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "Pimelodella",
+        "count": "13",
+        "notes": ""
+      },
+      {
+        "name": "Sturisoma",
+        "count": "5",
+        "notes": "JAM 1 spec"
+      },
+      {
+        "name": "Other loricariids",
+        "count": "28",
+        "notes": "3 + sp.; JAM 6"
+      }
+    ]
+  }
+}

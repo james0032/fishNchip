@@ -1,0 +1,184 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "28 Jan 2000",
+    "TIME": "0900-1730",
+    "FIELD#": "WCS-2175",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am",
+        "PRINCIPAL DRAINAGE": "Snake C. 0071-018",
+        "BASIN (entering sea)": "Fl. Minor Coastal (?)",
+        "RIVER SUBBASINS": "Biscayne Bay mostly 0071-018",
+        "COUNTRY": "USA",
+        "ST./PROV.": "FL"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Miami-Dade",
+      "MAP SHEET": "vicinity",
+      "LOCALITY": "Snake Creek Canal, 1 km reach, W of US 441 ca 1 mi S Broward Co. line",
+      "LAT": "25.964 N",
+      "LONG": "80.2093 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "w/ USGS",
+      "COLLECTORS": "See 2173 W.C. Starnes, G.M. Hays, T.L. Ellbright; A.D. Fitzpatrick; NE Zelazny?; I.D. Williams (etc.)",
+      "METHOD CAPTURE": "shock boat",
+      "DEPTH CAPTURE": "1-4",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large canal w/ sloughed banks etc.",
+      "ELEV.": "",
+      "STREAM WIDTH": "55 m",
+      "MAX DEPTH": "15+",
+      "CURRENT": "0",
+      "COLOR": "dark stain",
+      "TEMP": "",
+      "SALINITY": "slight",
+      "TIDE": "",
+      "BOTTOM TYPE": "mucky sediment, sand, detritus",
+      "VEGETATION": "abund. submerged",
+      "SHORE TYPE": "grassy canal banks, some cane etc."
+    },
+    "ACC.#": "G 6731",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "rice nets & 1 large C. managuense in bucket w/ prior collection !!",
+    "other_marks": "✓ 1/5/01"
+  },
+  "page_2": {
+    "form_type": "Handwritten species list/notes",
+    "species_list": [
+      {
+        "species": "Ctenopharyngodon",
+        "count": "1",
+        "notes": "N/P"
+      },
+      {
+        "species": "F. chrysotus",
+        "count": "",
+        "notes": "✓"
+      },
+      {
+        "species": "F. seminolis",
+        "count": "",
+        "notes": "✓"
+      },
+      {
+        "species": "Jordanella",
+        "count": "",
+        "notes": "USGS ✓"
+      },
+      {
+        "species": "Lucania",
+        "count": "",
+        "notes": "✓✓"
+      },
+      {
+        "species": "Heterandria",
+        "count": "",
+        "notes": "✓✓"
+      },
+      {
+        "species": "Poecilia",
+        "count": "",
+        "notes": "✓✓"
+      },
+      {
+        "species": "Belonesox",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "species": "Monopterus",
+        "count": "",
+        "notes": "✓; 48 addl. some: USGS"
+      },
+      {
+        "species": "Centropomus undecimalis",
+        "count": "1",
+        "notes": "14/65 N/P"
+      },
+      {
+        "species": "Chaenobryttus",
+        "count": "",
+        "notes": "-> USGS ✓"
+      },
+      {
+        "species": "L. macrochirus",
+        "count": "",
+        "notes": "N/P many"
+      },
+      {
+        "species": "L. microlophus",
+        "count": "",
+        "notes": "N/P many"
+      },
+      {
+        "species": "M. salmoides",
+        "count": "",
+        "notes": "N/P few"
+      },
+      {
+        "species": "L. puncti",
+        "count": "",
+        "notes": "-> USGS ✓"
+      },
+      {
+        "species": "P. nigromaculatus",
+        "count": "1",
+        "notes": "N/P"
+      },
+      {
+        "species": "L. marginatus",
+        "count": "",
+        "notes": "few"
+      },
+      {
+        "species": "E. gulosus",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "Hemichromis letourneuxi",
+        "count": "",
+        "notes": "assorted"
+      },
+      {
+        "species": "Cichl. bimaculatus",
+        "count": "",
+        "notes": "abundant"
+      },
+      {
+        "species": "Tilapia mariae",
+        "count": "",
+        "notes": "n (USGS) ✓"
+      },
+      {
+        "species": "Cichl. managuense",
+        "count": "10-12",
+        "notes": ""
+      },
+      {
+        "species": "Cichl. ocellaris",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "Dormitator",
+        "count": "",
+        "notes": ""
+      }
+    ],
+    "text": ""
+  },
+  "TRANSCRIPTION NOTES": "Form type on page 1 is the NCSM Aquatic/Marine Field Data Sheet; page 2 is a handwritten species list. Several items were difficult to read due to handwriting. Uncertainties: FIELD# interpreted as WCS-2175. BASIN (entering sea) read as “Fl. Minor Coastal (?)”. RIVER SUBBASINS line includes “Biscayne Bay mostly” with the number 0071-018 written near the principal drainage/subbasin lines. MAP SHEET entry appears to read “vicinity”—handwriting ambiguous. LAT/LONG read as 25.964 N and 80.2093 W. COLLECTORS line references “See 2173” and lists multiple people; several surnames/initials are uncertain due to overlapping text; I rendered them as best as possible. METHOD CAPTURE interpreted as “shock boat.” PRESERVATIVE appears blank. ECOLOGICAL DATA: words interpreted as “abund. submerged,” “mucky sediment, sand, detritus,” and “dark stain.” ACC.# read as “G 6731,” though the prefix could be interpreted differently. Additional notes at bottom of page 1 read as “rice nets & 1 large C. managuense in bucket w/ prior collection !!” though the first words are somewhat unclear. Page 2 species: many are abbreviated (e.g., F., L., M., P., E., Cichl.); they were transcribed verbatim. Some entries include notes such as “USGS,” “N/P,” arrows to USGS, and quantities like “many,” “few,” or numeric ranges; they are recorded in the notes field. A marginal list included “Cichl. ocellaris” and “Dormitator”; included as separate species with no counts. Any crossed-out words were omitted."
+}

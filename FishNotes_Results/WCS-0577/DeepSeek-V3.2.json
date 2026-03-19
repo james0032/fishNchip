@@ -1,0 +1,162 @@
+```json
+{
+    "TRANSCRIPTION NOTES": "Page 1 appears to be an NCSM Aquatic/Marine Field Data Sheet, completed in a mixture of print and cursive handwriting. Legibility is generally good, with a few minor uncertainties: The last part of the LOCALITY on page 1 was a bit smudged but reads as 'at dam site'. In the LAT/LONG field, the longitude coordinate is very faint. 'M. C. Davis' is handwritten as the collector. The 'Add. Notes/Species Lists etc.' section on the back is blank. Page 2 is a typed species list card with handwritten numbers and counts. The page header 'WCS-1579' matches the FIELD# on page 1, confirming it's part of the same collection. The number column on page 2 shows smudged corrections; the most clearly intended final numbers are transcribed. All typed species names are clear, as are the handwritten counts and notes.",
+    "page_1": {
+        "DATE": "17 Mar 1976",
+        "TIME": "0830-1100",
+        "FIELD#": "WCS-1579",
+        "REGIONAL DATA": {
+            "Freshwater": {
+                "CONTINENT": "N. America",
+                "COUNTRY": "USA",
+                "STATE": "N. Carolina",
+                "COUNTY": "Cleveland",
+                "DRAINAGE/SYSTEM/SUB SYSTEM": "Broad",
+                "STREAM/POND/LAKE": "Broad River",
+                "RIVER MILE": ""
+            },
+            "Marine": {
+                "OCEAN/REGION": "",
+                "COASTAL COUNTYWATERS": "",
+                "BAY/ESTUARY/SOUND": "",
+                "NATURAL/ARTIFICIAL STRUCTURE": "",
+                "SPECIFIC STRUCTURE": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "1.0 miles SE of Lawndale, N.C., off SR 182, at dam site",
+            "LAT/LONG": "35.40667 / -81.55972",
+            "METHOD CAPTURE": "backpack electrofisher & seines",
+            "STREAM WIDTH": "20 mt",
+            "MAX DEPTH": "0.7 mt",
+            "CURRENT": "fast to moderate",
+            "SALINITY": "",
+            "OTHER": "",
+            "COLLECTORS": "M. C. Davis"
+        },
+        "ECOLOGICAL DATA": {
+            "WATER TEMP": "14 C",
+            "AIR TEMP": "18 C",
+            "CLEAR-TURBID": "clear",
+            "COLOR": "",
+            "CONDUCTIVITY/PH": "",
+            "OXYGEN": "",
+            "SUBSTRATE": "rock",
+            "EMERGENT VEG": "none",
+            "SUB-VEG": "none",
+            "AQUATIC VEG": "none",
+            "ENVIRONS": "",
+            "OTHER": ""
+        },
+        "ACC.#": "",
+        "ADD. NOTES/SPECIES LISTS ETC.": ""
+    },
+    "page_2": {
+        "text": "WCS-1579",
+        "species_list": [
+            {
+                "number": "1",
+                "name": "Etheostoma flabellare",
+                "count": "3",
+                "notes": ""
+            },
+            {
+                "number": "2",
+                "name": "Noturus insignis",
+                "count": "1",
+                "notes": ""
+            },
+            {
+                "number": "3",
+                "name": "Cottus carolinae",
+                "count": "1",
+                "notes": ""
+            },
+            {
+                "number": "4",
+                "name": "Campostoma anomalum",
+                "count": "28",
+                "notes": ""
+            },
+            {
+                "number": "5",
+                "name": "Clinostomus funduloides",
+                "count": "2",
+                "notes": ""
+            },
+            {
+                "number": "6",
+                "name": "Luxilus chrysocephalus",
+                "count": "1",
+                "notes": ""
+            },
+            {
+                "number": "7",
+                "name": "Notropis lutipinnis",
+                "count": "8",
+                "notes": ""
+            },
+            {
+                "number": "8",
+                "name": "Nocomis leptocephalus",
+                "count": "12",
+                "notes": ""
+            },
+            {
+                "number": "9",
+                "name": "Semotilus atromaculatus",
+                "count": "1",
+                "notes": ""
+            },
+            {
+                "number": "10",
+                "name": "Erimyzon oblongus",
+                "count": "2",
+                "notes": ""
+            },
+            {
+                "number": "11",
+                "name": "Hypentelium etowanum",
+                "count": "9",
+                "notes": ""
+            },
+            {
+                "number": "12",
+                "name": "Moxostoma duquesnei",
+                "count": "4",
+                "notes": ""
+            },
+            {
+                "number": "13",
+                "name": "Moxostoma rupiscartes",
+                "count": "1",
+                "notes": ""
+            },
+            {
+                "number": "14",
+                "name": "Lepomis cyanellus",
+                "count": "1",
+                "notes": ""
+            },
+            {
+                "number": "15",
+                "name": "Lepomis macrochirus",
+                "count": "2",
+                "notes": ""
+            },
+            {
+                "number": "16",
+                "name": "Micropterus punctulatus",
+                "count": "7",
+                "notes": ""
+            },
+            {
+                "number": "17",
+                "name": "Percina nigrofasciata",
+                "count": "10",
+                "notes": ""
+            }
+        ]
+    }
+}
+```

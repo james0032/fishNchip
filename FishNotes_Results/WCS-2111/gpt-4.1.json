@@ -1,0 +1,124 @@
+{
+  "TRANSCRIPTION NOTES": "Some handwritten portions were faint or abbreviated, especially regarding species names and notes. Some field values used shorthand or scientific abbreviations (e.g., species codes/names, 'w/' for 'with', numbers following species presumed to be counts but some with '+' or '?'). Some diacritical marks, over-written words, or signs above/below lines (e.g., '^', tildes) interpreted as clarifying context. The form on page 1 is an 'NCSM Aquatic/Marine Field Data Sheet.' The second page is a species list card. Uncertainty in a few species names due to penmanship (e.g., partial abbreviations). All estimates were transcribed as written, including ambiguous marks.",
+  "page_1": {
+    "HEADER": {
+      "Institution": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES",
+      "Form": "AQUATIC/MARINE FIELD DATA SHEET"
+    },
+    "DATE": "24 May 1999",
+    "TIME": "1600-1900",
+    "FIELD#": "WCS 2111",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "0101-162",
+        "BASIN (entering sea)": "Miss.",
+        "RIVER SUBBASINS": "Ohio / Tenn. / Little Tenn. Cullasaga",
+        "COUNTRY": "USA",
+        "ST./PROV.": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Macon",
+      "MAP SHEET": "Fulton",
+      "LOCALITY": "Cullasaja R. by road on S side of R ca. 0.5 mi OFF US64 3.3 air mi E Franklin 35.1650 n   83.3280 w",
+      "LAT": "",
+      "LONG": "",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "same as 2107",
+      "METHOD CAPTURE": "seine   20 ft. seine",
+      "DEPTH CAPTURE": "to 1m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland river",
+      "ELEV.": "1520 ft",
+      "STREAM WIDTH": "12 m",
+      "MAX DEPTH": "1 m",
+      "CURRENT": "fast / mod.",
+      "COLOR": "slight mulch",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "boulder, sand, bedrock, gravel",
+      "VEGETATION": "filamentous algae",
+      "SHORE TYPE": "fields, woods",
+      "ACC.#": "99-10-3",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": "heavy sand deposits just upstream, log jam in river"
+    }
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "species": "Ichthyomyzon greeleyi ?",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "Noturus microps",
+        "count": "several",
+        "notes": ""
+      },
+      {
+        "species": "N. leptacanthus n?",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "species": "Luxilus coccogenis",
+        "count": "50+",
+        "notes": ""
+      },
+      {
+        "species": "Notropis leuciodus",
+        "count": "100+",
+        "notes": "some over Noc. nest"
+      },
+      {
+        "species": "Cyprinella galactura",
+        "count": "15+",
+        "notes": ""
+      },
+      {
+        "species": "Hypentelium nigricans",
+        "count": "5-6",
+        "notes": "w/ n"
+      },
+      {
+        "species": "Etheostoma chlorobranchium",
+        "count": "20+",
+        "notes": ""
+      },
+      {
+        "species": "Etheostoma gutselli",
+        "count": "5-6",
+        "notes": ""
+      },
+      {
+        "species": "E. vulneratum",
+        "count": "1 ?",
+        "notes": ""
+      },
+      {
+        "species": "Percina evides",
+        "count": "50+",
+        "notes": ""
+      },
+      {
+        "species": "Percina flavescens",
+        "count": "1",
+        "notes": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form identified as W.C. Starnes Collections card. Handwriting mostly legible except for some abbreviations and the word before the date. 'Coll. Act.#' reads as '554' with a checkmark. Country reads as 'USA' though written as 'usa'. Drainage/System/Subsyst. reads 'Everglades'. 'Co.' is 'Collins'. Locality: 'Tamiami Canal by US 41 Ca. 2 mi E. Ochopee'. Date: '23 Mar 1976'. 'Coll'rs' as 'WCS, L. Starnes'. 'See 5x8' written under Width and Veget. Comments mention 'spp. list -> 5x8'.",
+    "page_2": "Free-form text with place names and other notes. Words partially illegible or abbreviated. Some repeated terms and several crossed-out words. Some locations/states mentioned like 'Mississippi', 'Mobile', 'St. Johns', 'Swamps', 'Everglades', 'Greece Ohio', among others. Handwritten and mostly legible but context unclear.",
+    "page_3": "W.C. Starnes form dated 3/23/76. System: 'Everglades', Co: 'Collin(s)' (or 'Collins'), St: 'Fla', Locality: 'Tamiami Canal about 2 mi E of Ochopee along US 41'. Coll'rs: 'W.C.S.'. Method: 'seine'. H2O Temp, Current: 'obsc.' Width: '20'. Depth: '1-3 ft'. Substrate: 'woody gravel'. Veget.: 'heavy'. Shore: 'woods'. Species list with No., Species, Cat# columns: 9 Lepisosteus platyrhincus EV/1-1 (2 to UT), 15 Lucania goodei -2, 4 Heterandria formosa -3, 8 Gambusia affinis -4. Det. WCS, 4/77. Annotation 'to 3x5 11/95'. Some handwriting hard to distinguish but mostly legible.",
+  "page_1": {
+    "Coll. Act.#": "554 ✓",
+    "Continent": "N. Am",
+    "Country": "usa",
+    "Drainage/System/Subsyst.": "Everglades",
+    "Ocean-Region/Const.": "Everglades",
+    "ST": "FL",
+    "Co": "Collins",
+    "Locality": "Tamiami Canal by US 41 Ca. 2 mi E. Ochopee",
+    "Date": "23 Mar 1976",
+    "Time": "",
+    "Coll'rs": "WCS, L. Starnes",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "See 5 x 8",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "See 5 x 8",
+    "Environs": "",
+    "Comments": "spp. list -> 5 x 8"
+  },
+  "page_2": {
+    "text": "Mississippi  Mississippi  Mississippi Mobile\n\nJames\n\nSt. Johns  Swamps  Tr-  Town\n\nEverglades\nEsconda\nEverglades\n\nGreece  Ohio\n\nIssaghyin  Pond  Ridge\n\nPitchwater\nPond water\nPouch Pond  Red  Peacock\n\nRock\n\nMississippi\nAppalacheia\nArkansas\n\nAlabama"
+  },
+  "page_3": {
+    "System": "Everglades",
+    "Co": "Collins",
+    "St": "Fla",
+    "W.C. STARNES": "",
+    "Date": "3/23/76",
+    "Time": "1600",
+    "Coll#": "554",
+    "Locality": "Tamiami Canal about 2 mi E of Ochopee along US 41",
+    "Coll'rs": "W.C.S.",
+    "Method": "seine",
+    "H2O Temp": "",
+    "Current": "obsc.",
+    "Width": "20",
+    "Depth": "1-3 ft",
+    "Substrate": "woody gravel",
+    "Veget.": "heavy",
+    "Shore": "woods",
+    "Species list": [
+      {
+        "No": "9",
+        "Species": "Lepisosteus platyrhincus",
+        "Cat#": "EV/1-1 (2 to UT)"
+      },
+      {
+        "No": "15",
+        "Species": "Lucania goodei",
+        "Cat#": "-2"
+      },
+      {
+        "No": "4",
+        "Species": "Heterandria formosa",
+        "Cat#": "-3"
+      },
+      {
+        "No": "8",
+        "Species": "Gambusia affinis",
+        "Cat#": "-4"
+      }
+    ],
+    "Det.": "WCS, 4/77",
+    "Annotation": "to 3 x 5 11/95"
+  }
+}

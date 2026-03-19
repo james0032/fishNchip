@@ -1,0 +1,84 @@
+{
+  "TRANSCRIPTION NOTES": "All fields were legible. Some species notes were difficult to read due to spacing. Identified as 'W.C. Starnes Collections card'.",
+  "page_1": {
+    "COLLECTION": {
+      "Columbia/Willamette/Coast FK": "",
+      "Coll#": "1401"
+    },
+    "LOCALITY": {
+      "Coast Fk. Willamette R. 2 mi E Creswell, Lane Co., Ore.": "",
+      "Date": "27 June 1981",
+      "Coll'rs": "W & L Starnes, C. Gilbert, G. Burgess"
+    },
+    "SPECIES LIST": [
+      {
+        "number": "01",
+        "name": "Acrocheilus aluteceus",
+        "count": "1"
+      },
+      {
+        "number": "02",
+        "name": "Ptychocheilus oregonensis",
+        "count": "17"
+      },
+      {
+        "number": "03",
+        "name": "Rhinichthys cataractae",
+        "count": "10"
+      },
+      {
+        "number": "04",
+        "name": "R. falcatus",
+        "count": "1"
+      },
+      {
+        "number": "05",
+        "name": "R. osculus",
+        "count": "11"
+      },
+      {
+        "number": "06",
+        "name": "Richardonius balteatus",
+        "count": "14"
+      },
+      {
+        "number": "07",
+        "name": "Cottus perplexus",
+        "count": "20"
+      },
+      {
+        "number": "08",
+        "name": "C. rhotheus",
+        "count": "2"
+      }
+    ]
+  },
+  "page_2": {
+    "COLLECTION": {
+      "Continents": "N. Am",
+      "Country": "USA"
+    },
+    "ST": {
+      "Rec.": "",
+      "Co": "Lane",
+      "Locality": "Coast Fk. Willamette R. 2 mi E Creswell",
+      "Date": "27 June 1981",
+      "Coll'rs": "C. Gilbert"
+    },
+    "METHOD": {
+      "25':": "",
+      "H2O Temp": "65°",
+      "Current": "",
+      "Substrate": "cobble, sand"
+    },
+    "ENVIRON": {
+      "riparian": "bush, conif. forest",
+      "Comments": ""
+    },
+    "DEPTH": {
+      "Width": "100'",
+      "Depth": "1-4'",
+      "Color": "murky"
+    }
+  }
+}

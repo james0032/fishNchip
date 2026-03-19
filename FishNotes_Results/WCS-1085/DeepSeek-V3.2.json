@@ -1,0 +1,51 @@
+{
+  "TRANSCRIPTION NOTES": "All pages are the NCSM Aquatic/Marine Field Data Sheet form. Page 1 is largely typed with some handwritten additions. Page 2 is freeform notes and species list. Handwritten text is in cursive. Some values appear next to, rather than directly on, the field lines. In REGIONAL DATA, the LAT-LONG field has two values separated by 'and', transcribed with ' / '. The ECOLOGICAL DATA section is typed, with 'Tide' appearing above 'Current'. All text from page 2 is transcribed as a single string under 'text'. Legibility is good.",
+  "page_1": {
+    "DATE": "29 MAY 2004",
+    "TIME": "",
+    "FIELD#": "WCS-4795",
+    "REGIONAL DATA": {
+      "fresh water": {
+        "DRAINAGE": "Tar-Pamlico",
+        "STREAM": "Pungo River",
+        "CONTINENT": "",
+        "COUNTRY": "USA",
+        "STATE": "NC",
+        "COUNTY": "Beaufort"
+      },
+      "marine": {
+        "DRAINAGE": "",
+        "STREAM": "",
+        "CONTINENT": "",
+        "COUNTRY": "USA",
+        "STATE": "NC",
+        "COUNTY": "Beaufort"
+      },
+      "LOCALITY": "Pamlico River along shore at Goose Creek State Park, at Goose Creek (tributary) mouth. Ca. 300 m south of jet. with Pungo River. Ca. 2.3 mi. S of Bath.",
+      "LAT-LONG": "35°24'42\"N, 076°49'11\"W and 35°24'47\"N, 076°49'13\"W / 35.4117, -76.8197 and 35.4131, -76.8203",
+      "ELEVATION": ""
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "METHOD CAPTURE": "Trawl: 15' otter trawl w/ 5/8\" mesh, 1/2\" mesh cod end",
+      "STREAM WIDTH": "ca. 2.5-3 mi",
+      "MAX DEPTH": "2.0 m",
+      "CURRENT": "Tide / slight",
+      "SALINITY": "Fresh-Brackish (ca. 2-4 ppt est.)",
+      "SURFACE WATER TEMP.": "24.0°C",
+      "AIR TEMP.": "",
+      "CLOUD COVER": "",
+      "WEATHER": "",
+      "BOTTOM TYPE SUBSTRATE": "sand-mud, some oyster shells"
+    },
+    "ECOLOGICAL DATA": {
+      "VEGETATION": "sparse Zostera",
+      "HABITAT": "river margin and bar, turbid water",
+      "COVER": ""
+    },
+    "ACC.#": "NCSM 40046",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_2": {
+    "text": "All fishes taken in 15-min trawl (ca. 200 ft) along shoreline, margin and bar. 2 hauls. 1) along beach area, sand-mud bottom; 2) over bar area w/ more shell and Zostera. Fishes fixed in 10% formalin, rinsed and transferred to 40% isopropyl on June 1 2004. Fish counted: Micropogonias undulatus (6), Anchoa mitchilli (5), Bairdiella chrysoura (2), Trinectes maculatus (3), Menidia beryllina (12), Leiostomus xanthurus (1), Lagodon rhomboides (1), Paralichthys dentatus (1), Brevoortia tyrannus (1)."
+  }
+}

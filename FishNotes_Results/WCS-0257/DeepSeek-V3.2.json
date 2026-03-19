@@ -1,0 +1,215 @@
+{
+  "TRANSCRIPTION NOTES": "Pages 1 and 2 contain structured forms. Page 1 appears to be a 'NCSM Aquatic/Marine Field Data Sheet'. Some field values are written in cursive handwriting and are legible. The 'ADD. NOTES/SPECIES LISTS ETC.' section contains a species list, which has been transcribed as an array. Page 2 appears to be a typed/handwritten continuation of the same survey, primarily containing a species list in tabular format, which has been transcribed as an array. Some ink stamps on Page 2 are transcribed verbatim in the 'text' field.",
+  "page_1": {
+    "DATE": "16 May 2000",
+    "TIME": "1030-1415",
+    "FIELD#": "WCS-3249",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "DRAINAGE": "Rappahannock"
+      },
+      "MARINE": {
+        "OCEAN-REGION": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "Rappahannock R. at Remington Bridge (Rte 729) off of Rte 522, just E of Remington",
+      "COUNTY": "Culpeper",
+      "STATE": "VA",
+      "LAT/LONG": "38.51895N / 78.34113W",
+      "METHOD CAPTURE": "1- seine (30'x6', 1/4\" mesh, 30-40' sets in rocky riffle)\n2- backpack electrofisher; rocky & gravel riffles & pool margins",
+      "H2O TEMP": "17",
+      "pH": "",
+      "STREAM WIDTH": "38 m",
+      "MAX DEPTH": "2 m",
+      "CURRENT": "fast",
+      "SALINITY": "",
+      "COLOR": "",
+      "TRANSPARENCY": "",
+      "SUBSTRATE": "rubble, gravel, sand (rubble= boulders to fist sized rock)",
+      "VEGET": "filamentous algae, mosses on boulders",
+      "ENVIRONS": "",
+      "COLLECTORS": "W.C. Starnes, G.S. Hogue, B. Hicks"
+    },
+    "ECOLOGICAL DATA": {
+      "HABITAT": "fast, rocky riffles, runs & pools",
+      "ASSOCIATED SPECIES": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC.": [
+      {
+        "number": "1",
+        "name": "Noturus insignis",
+        "count": "22",
+        "notes": "juv. & adults to 100 mm"
+      },
+      {
+        "number": "2",
+        "name": "Rhinichthys atratulus",
+        "count": "16",
+        "notes": "adults to 60 mm; very common in riffles"
+      },
+      {
+        "number": "3",
+        "name": "Percina roanoka",
+        "count": "14",
+        "notes": "juv. & adults to 100 mm; very common"
+      },
+      {
+        "number": "4",
+        "name": "Hypentelium nigricans",
+        "count": "11",
+        "notes": "juv. to 80 mm"
+      },
+      {
+        "number": "5",
+        "name": "Etheostoma flabellare",
+        "count": "5",
+        "notes": "juv. & adults to 60 mm"
+      },
+      {
+        "number": "6",
+        "name": "Micropterus dolomieu",
+        "count": "2",
+        "notes": "50 & 90 mm"
+      },
+      {
+        "number": "7",
+        "name": "Campostoma anomalum",
+        "count": "30+",
+        "notes": "juv. to 120 mm; abundant"
+      },
+      {
+        "number": "8",
+        "name": "Etheostoma olmstedi",
+        "count": "5",
+        "notes": "juv. to 60 mm"
+      },
+      {
+        "number": "9",
+        "name": "Notropis photogenis",
+        "count": "5",
+        "notes": "juv. to 100 mm"
+      },
+      {
+        "number": "10",
+        "name": "Semotilus atromaculatus",
+        "count": "3",
+        "notes": "adults to 120 mm"
+      },
+      {
+        "number": "11",
+        "name": "Luxilus chrysocephalus",
+        "count": "2",
+        "notes": "adults 100 mm"
+      },
+      {
+        "number": "12",
+        "name": "Lepomis cyanellus",
+        "count": "1",
+        "notes": "25 mm"
+      }
+    ]
+  },
+  "page_2": {
+    "text": "Starnes, Hogue, & Hicks. Rappahannock River at Remington Bridge off Rte 522, just east of Remington, Culpeper Co., VA. 16 May 2000. WCS-3249. 1030-1415. seine, backpack electroshocker.",
+    "species_list": [
+      {
+        "number": "1",
+        "name": "Noturus insignis",
+        "count": "22",
+        "notes": "juv. & adults to 100 mm"
+      },
+      {
+        "number": "2",
+        "name": "Rhinichthys atratulus",
+        "count": "16",
+        "notes": "adults to 60 mm; very common in riffles"
+      },
+      {
+        "number": "3",
+        "name": "Percina roanoka",
+        "count": "14",
+        "notes": "juv. & adults to 100 mm; very common"
+      },
+      {
+        "number": "4",
+        "name": "Hypentelium nigricans",
+        "count": "11",
+        "notes": "juv. to 80 mm"
+      },
+      {
+        "number": "5",
+        "name": "Etheostoma flabellare",
+        "count": "5",
+        "notes": "juv. & adults to 60 mm"
+      },
+      {
+        "number": "6",
+        "name": "Micropterus dolomieu",
+        "count": "2",
+        "notes": "50 & 90 mm"
+      },
+      {
+        "number": "7",
+        "name": "Campostoma anomalum",
+        "count": "30+",
+        "notes": "juv. to 120 mm; abundant"
+      },
+      {
+        "number": "8",
+        "name": "Etheostoma olmstedi",
+        "count": "5",
+        "notes": "juv. to 60 mm"
+      },
+      {
+        "number": "9",
+        "name": "Notropis photogenis",
+        "count": "5",
+        "notes": "juv. to 100 mm"
+      },
+      {
+        "number": "10",
+        "name": "Semotilus atromaculatus",
+        "count": "3",
+        "notes": "adults to 120 mm"
+      },
+      {
+        "number": "11",
+        "name": "Luxilus chrysocephalus",
+        "count": "2",
+        "notes": "adults 100 mm"
+      },
+      {
+        "number": "12",
+        "name": "Lepomis cyanellus",
+        "count": "1",
+        "notes": "25 mm"
+      },
+      {
+        "number": "13",
+        "name": "Nocomis platyrhynchus",
+        "count": "1",
+        "notes": "70 mm"
+      },
+      {
+        "number": "14",
+        "name": "Etheostoma zonale",
+        "count": "1",
+        "notes": "juv. 40 mm"
+      },
+      {
+        "number": "15",
+        "name": "Phenacobius teretulus",
+        "count": "1",
+        "notes": "50 mm"
+      },
+      {
+        "number": "16",
+        "name": "Noturus gyrinus",
+        "count": "1",
+        "notes": "30 mm"
+      }
+    ]
+  }
+}

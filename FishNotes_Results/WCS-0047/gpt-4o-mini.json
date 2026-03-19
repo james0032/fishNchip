@@ -1,0 +1,74 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Field# might have been partially obscured. Some characters in the locality and habitat descriptions are not clearly readable.",
+    "page_2": "No legibility issues noted. All fields were transcribed."
+  },
+  "page_1": {
+    "DATE": "27 Jan 1970",
+    "TIME": "",
+    "FIELD#": "WCS-0047",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Chesapeake Bay",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "Cacapon"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "COUNTRY": "USA",
+        "ST/PROV": "VA"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "Craig Co. at RT 614, 49 mi. nw New Castle",
+      "LAT": "37.5357 N",
+      "LONG": "80.0433 W",
+      "OTHER COORDS": ""
+    },
+    "ECOLOGICAL DATA": {
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "COLLECTORS": "W.C. Starnes, R.W. Burchard",
+      "METHOD CAPTURE": "Electric",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": "",
+      "GENERAL HABITAT": "(small/large stream, upland/lowland, swamp; beach, etc.)",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": "",
+      "ACC.#": "2176"
+    },
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "There are 3 crossings of Craig Co. by RT 614; not sure what ones collecting occurred at."
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll.#": "0047",
+      "Drainage/System": "James",
+      "Locality": "Craig Co. at RT 614",
+      "Date": "2 Jan 1970",
+      "Time": "",
+      "Coll'rs": "W.C. Starnes, R.W. Burchard",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Colors": "",
+      "Veget.": "",
+      "Comments": "D. cames vanadis",
+      "Notes": "(species list attached)"
+    }
+  }
+}

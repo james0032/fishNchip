@@ -1,0 +1,87 @@
+{
+    "TRANSCRIPTION NOTES": "Page 1: Form appears to be 'NCSM Aquatic/Marine Field Data Sheet'. Date field includes a superscript 'th' abbreviation which is transcribed as written. Time is a single range. Lat/Long values appear to have three decimal places. The printed 'MAX DEPTH' field has been amended by hand to 'Max. Depth (m)'. Handwritten text below the 'SALINITY' field reads 'slight' and is placed there. The printed 'SUBSTRATE' field includes 'MUD' and 'BOW' (possibly shorthand for 'bow' or an abbreviation) on separate lines; both are transcribed as written. 'CURRENT' appears to be 'sluggish'. 'SALINITY' is transcribed as 'slight', though the writing is small. The 'ECOLOGICAL DATA' section includes a handwritten note about water clarity that continues across multiple printed lines; it is transcribed as a single string. The 'METHOD CAPTURE' field has text split across lines: 'seine 25ft' on one line and 'backpack electrofisher' on the line below; both are included. The field number 'WCS-13113' is written clearly. Page 2: Form is a 'Species list card' (likely a Starnes collections card) with printed columns: 'SPECIES NO.', 'SPECIES', 'NUMBER', and 'REMARKS'. The 'SPECIES' column entries include apparent shorthand for the full species name. Entries 2-4 and 6 are followed by a dash, possibly indicating 'ditto' from the previous entry; this is transcribed as a hyphen. The 'REMARKS' column for entry 4 is partially cut off but appears to start with 'D'. Page 3: Free-form notes. The top lines appear to be a heading with an identifier 'G-13113'. The main body is a list of observations about specific fish (e.g., '2 Notropis hudsonius' with condition notes), interspersed with location descriptions ('Above crossing at Rte 1011...'). The bottom section after 'Fish from 1.5 hr electrofishing' appears to be a separate species/count tally. All text is transcribed as a single block.",
+    "page_1": {
+        "DATE": "4th Dec 2002",
+        "TIME": "1300-1500",
+        "FIELD#": "WCS-13113",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "DRAINAGE": "",
+                "SYSTEM": "",
+                "SUBSYSTEM": "",
+                "RIVER/DITCH": "",
+                "LAKE/POND/RESERVOIR": "",
+                "MARSH": "",
+                "CANAL": ""
+            },
+            "MARINE": {
+                "OCEAN/SEA": "",
+                "REGION": "",
+                "CONSTITUENT": "",
+                "HARBOR/BAY/SOUND": "",
+                "GULF/STRAIT": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "Mill Creek at SR1011, 5.3 km NNW of Grifton",
+            "LAT/LONG": "35.385 / -77.417",
+            "COUNTY": "Pitt",
+            "STATE": "NC",
+            "METHOD CAPTURE": "seine 25ft / backpack electrofisher",
+            "STREAM WIDTH (m)": "6",
+            "MAX DEPTH (m)": "1.2",
+            "CURRENT": "sluggish",
+            "SUBSTRATE": "MUD / BOW",
+            "VEGETATION": "",
+            "SALINITY": "slight",
+            "COLOR": "",
+            "TURBIDITY": ""
+        },
+        "ECOLOGICAL DATA": {
+            "NOTES": "water clarity = poor, muddy color from rain previous day"
+        },
+        "ACC.#": "",
+        "ADD. NOTES/SPECIES LISTS ETC.": ""
+    },
+    "page_2": [
+        {
+            "SPECIES NO.": "1",
+            "SPECIES": "A. natalis",
+            "NUMBER": "5",
+            "REMARKS": ""
+        },
+        {
+            "SPECIES NO.": "2",
+            "SPECIES": "-",
+            "NUMBER": "4",
+            "REMARKS": ""
+        },
+        {
+            "SPECIES NO.": "3",
+            "SPECIES": "-",
+            "NUMBER": "4",
+            "REMARKS": ""
+        },
+        {
+            "SPECIES NO.": "4",
+            "SPECIES": "-",
+            "NUMBER": "4",
+            "REMARKS": "D"
+        },
+        {
+            "SPECIES NO.": "5",
+            "SPECIES": "A. melas",
+            "NUMBER": "2",
+            "REMARKS": ""
+        },
+        {
+            "SPECIES NO.": "6",
+            "SPECIES": "-",
+            "NUMBER": "2",
+            "REMARKS": ""
+        }
+    ],
+    "page_3": {
+        "text": "G-13113\n4 December 2002\n1300-1500\nMill Creek, SR 1011, 5.3 km NNW of Grifton, Pitt Co., NC\n35.385, -77.417\n2 Notropis hudsonius - good condition, but tail fin split?\n3 Notropis procne - good condition\n4 Notropis chalybaeus - good condition\n3 Notropis texanus - 2 good condition, 1 tail damaged\nAbove crossing at Rte 1011. Water very muddy (brown), slow to moderate flow, about 6 m wide, max depth 1.2 m. Substrate mud and bow(?). Salinity slight. Seine (25 ft) collected 5 Ameiurus natalis, 4 Enneacanthus, 4 E. fusiformis, 4 E. okatie, 2 A. melas, 2 Lepomis. Backpack electrofishing upstream from crossing yielded 2 Notropis hudsonius, 3 N. procne, 4 N. chalybaeus, 3 N. texanus, 1 A. natalis, 2 A. melas. Some individuals released after identifications.\nFish from 1.5 hr electrofishing: Notropis hudsonius (2), N. procne (3), N. chalybaeus (4), N. texanus (3), A. natalis (1), A. melas (2)"
+    }
+}

@@ -1,0 +1,107 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: NCSM Aquatic/Marine Field Data Sheet. Some handwritten locality coordinates and notes had overlapping crossing-out, interpreted as best as possible.",
+    "page_2": "Form type: W.C. Starnes Collections card. Handwriting was moderately legible. The locality line has some strikethrough text.",
+    "page_3": "Page is mostly blank and flipped upside down, content is faint and reversed; transcribed as empty string except for presented faint text.",
+    "page_4": "Species list card. Handwriting legible with some minor spelling notes indicated."
+  },
+  "page_1": {
+    "DATE": "8 Jan 1978",
+    "TIME": "1100-1200",
+    "FIELD#": "WCS-0899",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I., S. shore (Palu Lagoon) 3.5 mi mi SW Pago Pago near airport Ht. 33335 S 170. 7050 W",
+      "LAT": "",
+      "LONG": "",
+      "OTHER COORDS": "",
+      "S1": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "see 0897",
+      "COLLECTORS": "WC & LB Starnes",
+      "METHOD CAPTURE": "Seine / Hand net",
+      "DEPTH CAPTURE": "to 1m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": "",
+      "ACC.#": "2176"
+    },
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Drainage/System": "Pacific O",
+    "W.C. STARNES": "",
+    "Coll.#": "0899",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "Tutuila I. / Palu Lagoon; west side",
+    "Date": "2/8/78",
+    "Time": "11 - 12:00",
+    "Coll'rs": "WC & LB S",
+    "Method": "seine; hand net",
+    "H2O Temp": "85°",
+    "Current": "m",
+    "Width": "",
+    "Depth": "1-3",
+    "Substrate": "sand, mud, volcanic rock rubble",
+    "Veget.": "filamentous algae",
+    "Shore": "rocky bank",
+    "Comments": "seining difficult",
+    "Species list": [
+      {
+        "No.": "",
+        "Spns.": "",
+        "Species": ""
+      }
+    ],
+    "Additional notes": "Mud skipper caught by handnet. 1 3 Spns Now USNM 283226 Periophthalmus kalolo"
+  },
+  "page_3": {
+    "text": ""
+  },
+  "page_4": {
+    "species": [
+      {
+        "specimen_id": "0899x",
+        "name": "Mugil troschelli"
+      },
+      {
+        "name": "M. seheli",
+        "notes": "(liver scaled)"
+      },
+      {
+        "name": "Hepsetia pinguis",
+        "notes": "(misspelled)"
+      },
+      {
+        "name": "Chaeroichthys sculptus"
+      }
+    ]
+  }
+}

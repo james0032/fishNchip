@@ -1,0 +1,68 @@
+```json
+{
+    "TRANSCRIPTION NOTES": [
+        "Page 1 appears to be the front side of an NCSM Aquatic/Marine Field Data Sheet. Handwriting is generally legible but some characters are ambiguous.",
+        "LOCALE DATA/LOCALITY text wraps onto two lines. The first line appears to read '3.4 mi E (by hwy 24) of...' the second line is difficult; after 'Jct. of hwy 101 & NC 24' there are more words that are smudged. The transcription attempts the best reading.",
+        "METHOD CAPTURE: Word above the line is unclear, could be 'seine'? Word after 'seine' on the line is unclear. '&' indicates another method on the next line, which looks like 'electrofishing'. The final word 'boat' is on a third line.",
+        "STREAM WIDTH and MAX DEPTH values are written above the lines. Units are indicated ('m' and 'mt') and are transcribed as part of the value.",
+        "CURRENT: Written value is 'moderate'.",
+        "SALINITY: Likely says 'slight', but handwriting is stylized.",
+        "VEGETATION: Likely says 'sparse'.",
+        "SUBSTRATE: Difficult to read. Possibly 'silt'? Transcription is uncertain.",
+        "ECO. DATA / NOTES: The notes at the bottom are partially legible. Transcription attempts to capture the readable parts, but the second line is very unclear after 'fish', and the last few words are guesses.",
+        "Page 2 is the back of the same form, with the 'ADD. NOTES / SPECIES LISTS ETC.' section. It contains a species list table and freeform notes.",
+        "Species list: Column headers are 'Number', 'Name', and 'Count'. The 'Name' column contains scientific names. Handwriting is clear. The final entry in the 'Number' column appears to be '2.', but the '2' is written over another digit (possibly '3'). The 'Name' for that entry is 'Gambusia affinis'.",
+        "Freeform notes at bottom of page 2: Three lines of text. 'Electro..' is likely 'Electrofishing'. The second line is a continuation, '...shocking on river right ... 50 m upstream...'. The third line '... & a couple of 100 m downstream.' is partially cut off. Words are transcribed as seen, with ellipses indicating unclear breaks."
+    ],
+    "page_1": {
+        "DATE": "8 May 1997",
+        "TIME": "1030-1400",
+        "FIELD#": "WCS-11113",
+        "REGIONAL DATA": {
+            "Freshwater": {
+                "Drainage": "White Oak R.",
+                "River/Slough": "",
+                "System": ""
+            },
+            "Marine": {
+                "Ocean": "",
+                "Region": "",
+                "Constituent": ""
+            }
+        },
+        "LOCALE DATA": {
+            "LOCALITY": "3.4 mi E (by hwy 24) of Jct. of hwy 101 & NC 24, Carteret Co., NC / White Oak R. at Old Folkstone Boat Launch",
+            "LAT/LONG": "34.71398° N / 34.71217° N",
+            "Longitude": "77.08873° W / 77.08633° W"
+        },
+        "COLLECTING INFORMATION": {
+            "METHOD CAPTURE": "seine ? & / electrofishing / boat",
+            "STREAM WIDTH": "~30 m",
+            "MAX DEPTH": "3.0 mt",
+            "CURRENT": "moderate",
+            "SALINITY": "slight",
+            "VEGETATION": "sparse",
+            "SUBSTRATE": "silt?",
+            "COLOR": ""
+        },
+        "ECO. DATA / NOTES": "Collected several spp. from shallow slough on river right (E side). / ? fish ? ? ? 6-12' depth."
+    },
+    "page_2": {
+        "ADD. NOTES / SPECIES LISTS ETC.": {
+            "species_list": [
+                {
+                    "Number": "1.",
+                    "Name": "Lepomis macrochirus",
+                    "Count": "18"
+                },
+                {
+                    "Number": "2.",
+                    "Name": "Gambusia affinis",
+                    "Count": "24"
+                }
+            ],
+            "text": "Electro..shocking on river right ... 50 m upstream ... & a couple of 100 m downstream."
+        }
+    }
+}
+```

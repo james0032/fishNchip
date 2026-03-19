@@ -1,0 +1,69 @@
+{
+  "TRANSCRIPTION NOTES": "Uncertainty with some handwritten names due to script legibility, e.g., species names and collectors. Form type on page 1 is 'Smithsonian Oceanographic Sorting Center FIELD DATA RECORD SI-806a Rev. 1-24-78'. On page 2, there is no structured form, only a hand-written species list. Some species names are abbreviated or unclear (e.g., 'Ae. coer.- ...'). Some counts have question marks or plus values indicating uncertainty or juveniles. Several notes reference initials 'JAM' or 'MLJ', species abbreviations, and grouped totals.",
+  "page_1": {
+    "FIELD DATA RECORD": {
+      "DATE": "16 18 Feb 1985",
+      "FIELD NO": "WCS #15-18",
+      "STA. NO.": "",
+      "TIME": "X 1/2",
+      "COLL. BY": "W. Starnes, M. Stiassny, J. Martinez, P. Burchard",
+      "LAT.": "8°00' N",
+      "LONG.": "77° 32.1' W",
+      "CHART": "",
+      "LOCALITY": "Panama: Darien Prov. Rio Pucuro, just above conflu. w/ Rio Tuira (Pacific)",
+      "ECOL. HABITAT": "small upland river, 7-12 m wide, @ 96m alt.",
+      "VEGETATION": "riparian, grass, etc.",
+      "BOTTOM": "boulder, bedrock, sand, small cobble, riffles, forest",
+      "TYPE SHORE": "",
+      "DIST. SHORE": "",
+      "AREA SAMPLED": "@ 18.5",
+      "WATER TEMP.": "",
+      "SALINITY": "",
+      "TURBIDITY": "Clear",
+      "CURRENT": "mod., fast",
+      "TIDE": "",
+      "DEPTH WATER": "42.2 m",
+      "DEPTH CAPTURE": "",
+      "METHOD CAPTURE": "seines, gill net, angling",
+      "PRESERVATIVE": "formal",
+      "PHOTOGRAPHS": "habitat",
+      "GENERAL NOTES": "12 tiny cichlids\nMLJ # 88-4\n* collected nite Feb. 16 & 17, Day Feb. 18",
+      "species_list": [
+        {"name": "C. fuyurae ?", "count": "3"},
+        {"name": "Calomera", "count": "x2 (+10 small) +2"},
+        {"name": "Ae. coer. (lab. punctatus)", "count": "x2 (+10 juveniles) +5"},
+        {"name": "Eigeremia", "count": "+27 (3 JAM)"},
+        {"name": "Gephycharax", "count": "x25+"},
+        {"name": "Curenata magdalenarae", "count": "x3"},
+        {"name": "Hemitycar.", "count": "x2"},
+        {"name": "Creagrutus", "count": "x3 + 50 (4 JAM killed canal spot)"},
+        {"name": "Creagrutus", "count": ""},
+        {"name": "Thorgonicter", "count": "x (B JAM spot)"},
+        {"name": "Brycon", "count": "x18"},
+        {"name": "Rhabisides", "count": "x17"},
+        {"name": "Cleidor", "count": "x24"},
+        {"name": "Hoplias", "count": "x4"},
+        {"name": "Argynax sp1", "count": "x3"},
+        {"name": "Argynax sp2", "count": "x12"},
+        {"name": "Argynax sp3", "count": "x1"},
+        {"name": "5 small characins", "count": ""},
+        {"name": "x48", "count": "(5 JAM)"}
+      ]
+    }
+  },
+  "page_2": {
+    "species_list": [
+      {"name": "Loricariidae", "count": "x3", "notes": "3-4 species"},
+      {"name": "Sygrathidae", "count": "x1"},
+      {"name": "Cereleucinis", "count": "x1"},
+      {"name": "Gabidae", "count": ""},
+      {"name": "Ananas", "count": "x3"},
+      {"name": "Anaritus", "count": "x8"},
+      {"name": "Rhamdia", "count": "x2"},
+      {"name": "Pimelodus?", "count": "x1"},
+      {"name": "Pimelodella", "count": "13"},
+      {"name": "Sturisoma", "count": "5 (JAM/sque)"},
+      {"name": "Other loricariids", "count": "28 (3 + sp.) (JAM 6)"}
+    ]
+  }
+}

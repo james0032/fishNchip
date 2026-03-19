@@ -1,0 +1,90 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet. Page 2 consists of loosely organized species notes and counts; some scientific names are abbreviated and some handwriting is difficult to decipher. Some collector names had unclear initials. There was minor ambiguity in interpretation of 'mod/slug, mod. turbid' (current), and '100 m above dam, 260 m, below dam' placement on page 2. Several species names and abbreviations were difficult to read, particularly 'Erimyzon', 'Notropis petersoni', and '2 additional Mox sp. observed'. A checked date '1/24/07' is noted on page 2. Some counts/use of tick marks or symbols on page 2 were ambiguous.",
+  "page_1": {
+    "FORM_TYPE": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "4 May 2006",
+    "TIME": "1100-1330",
+    "FIELD#": "WCS-2554",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Ami.",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "Pee Dee",
+        "RIVER SUBBASINS": "Little",
+        "COUNTRY": "USA",
+        "ST./PROV.": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Montgomery",
+      "MAP SHEET": "",
+      "LOCALITY": "Little R. 1.1 mi reach from 100 m below NC24/27 downstream to Smitherman Dam just above Candor Rd - 2.8 air mi E Troy",
+      "LAT": "35.3561 / 35.3739",
+      "LONG": "79.6531 / 79.8531",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NC 1062",
+      "COLLECTORS": "W.C. Starnes, M. E. Raley, B.H. Tracy, R.E. Jenkins",
+      "METHOD CAPTURE": "boat shock (pole time)",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small piedmont river",
+      "(small/large stream, upland/lowland, swamp, beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "mod/slug, mod. turbid",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "boulder, silt, sand, rubble, gravel",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "11979",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "10,023 secs pole time"
+  },
+  "page_2": {
+    "species_list": [
+      {"species": "Cypr. Anostomus?", "abundance": "", "notes": ""},
+      {"species": "N. ameonus", "abundance": "", "notes": ""},
+      {"species": "Notemigonus", "abundance": "common", "notes": ""},
+      {"species": "N. hubbsi", "abundance": "common", "notes": ""},
+      {"species": "N. scepticus", "abundance": "", "notes": ""},
+      {"species": "Catostomus", "abundance": "1", "notes": "N. petersoni - 1 N/R"},
+      {"species": "Erimyzon", "abundance": "common", "notes": ""},
+      {"species": "Minytrema", "abundance": "common", "notes": ""},
+      {"species": "Mox. collapsus", "abundance": "abundant - all sizes", "notes": "2 additional Mox sp. observed"},
+      
+      // mid-section: coordinates and specimen numbers
+      {"species": "Mox. carolinae", "abundance": "4 515 / 4 523 / 207", "notes": "TL 4549305B69 NSR / TL Recap 45473B48B NSR / TL ret'd NSR"},
+      
+      // Notes about additional "Mox sp. observed" and possible holotype.
+      
+      {"species": "E. sp.", "abundance": "abundant", "notes": ""},
+      {"species": "A. brunrum", "abundance": "few", "notes": ""},
+      {"species": "B. platycephala", "abundance": "common", "notes": ""},
+      {"species": "E. niger", "abundance": "1", "notes": ""},
+      {"species": "L. auritus", "abundance": "common", "notes": ""},
+      {"species": "L. macrochirus", "abundance": "few", "notes": ""},
+      {"species": "C. gulosus", "abundance": "few", "notes": ""},
+      {"species": "L. cyanellus", "abundance": "common", "notes": ""},
+      {"species": "L. MB", "abundance": "few", "notes": ""},
+      {"species": "E. olmstedi", "abundance": "few", "notes": ""},
+      {"species": "E. cf flab", "abundance": "few", "notes": ""},
+      {"species": "P. crassa", "abundance": "few", "notes": ""}
+    ],
+    "notes": "100 m above dam 35.3542 79.8521\n260 m reach 24, 35.3584 79.8544\nbelow Smitherman dam\nPossible holotype?\n1/24/07"
+  }
+}

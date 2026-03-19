@@ -1,0 +1,113 @@
+{
+  "page_1": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll. Act.#": "0395",
+    "Continent": "N. Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "NEUSE",
+    "ST": "N.C.",
+    "Co": "PITT",
+    "Locality": "CLAYROOT SWAMP AT CO RD 1925",
+    "Date": "6/29/75",
+    "Time": "",
+    "Coll'rs": "WCS/LOB",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "SLUG",
+    "Width": "30+",
+    "Depth": "6+",
+    "Color": "",
+    "Substrate": "MUD/DETRITUS",
+    "Veget.": "",
+    "Environs": "OLD CHANNEL/WOODS",
+    "Comments": "S-TEAM HIGH\nDOROSOMA CEPEDIANUM 2\nANGUILLA 5+\nF. GYRINUS 2\nAPHREDODERUS 2\nGAMBUSIA MANY MANY\nERIMYZON 2+ YOY\nELASSOMA 4\nE. SERRIFLUM 3\nL. MACROCHIRUS 5+"
+  },
+  "page_2": {
+    "form_type": "Species list card",
+    "header": {
+      "System": "Neuse",
+      "Date": "6/29/75",
+      "Collection #": "W410",
+      "Locality": "Clayroot Swamp at Co Rd 1925",
+      "Co.": "Pitt",
+      "St.": "N.C.",
+      "Depth": "6+",
+      "Width": "30+",
+      "Current": "slug",
+      "Shore": "Chan/Old Ch.",
+      "Temp": "",
+      "Substrate": "mud/detritus",
+      "Collectors": "WCS, LOB"
+    },
+    "notes": "stream high.",
+    "Collection Data": [
+      {
+        "No.": "",
+        "Species": "Dorosoma cepedianum",
+        "No. coll'd.": "2",
+        "Cat. #": ""
+      },
+      {
+        "No.": "",
+        "Species": "Anguilla",
+        "No. coll'd.": "5+",
+        "Cat. #": ""
+      },
+      {
+        "No.": "",
+        "Species": "F. M. gyrinus",
+        "No. coll'd.": "2",
+        "Cat. #": ""
+      },
+      {
+        "No.": "",
+        "Species": "Aphredoderus",
+        "No. coll'd.": "2",
+        "Cat. #": ""
+      },
+      {
+        "No.": "",
+        "Species": "Gambusia",
+        "No. coll'd.": "many many",
+        "Cat. #": ""
+      },
+      {
+        "No.": "",
+        "Species": "Erimyzon",
+        "No. coll'd.": "2+ yoy",
+        "Cat. #": ""
+      },
+      {
+        "No.": "",
+        "Species": "Elassoma",
+        "No. coll'd.": "4",
+        "Cat. #": ""
+      },
+      {
+        "No.": "",
+        "Species": "E. serrifrum",
+        "No. coll'd.": "3",
+        "Cat. #": ""
+      },
+      {
+        "No.": "",
+        "Species": "L. macrochirus",
+        "No. coll'd.": "5+",
+        "Cat. #": ""
+      }
+    ],
+    "text": "23\n2/6/83"
+  },
+  "TRANSCRIPTION NOTES": [
+    "Form types: page_1 is a W.C. Starnes Collections summary card; page_2 is a species list/tally card with header fields and a 'Collection Data' table.",
+    "Many handwritten elements were faint/abbreviated. I preserved abbreviations as written (e.g., 'SLUG' for current, 'YOY').",
+    "Page 1 'Comments' contains a species tally written inline; preserved line breaks. The very first comment reads 'S-TEAM HIGH'; likely 'stream high', but transcribed literally.",
+    "Species names were transcribed as written, including abbreviations like 'F. GYRINUS', 'L. MACROCHIRUS', 'E. SERRIFLUM/serrifrum'. The exact spelling of several names was difficult to read (e.g., Dorosoma cepedianum, E. serrifrum/serriflum).",
+    "Page 2 'Collection #' looked like 'W410' but was faint/ambiguous; original card also shows '395' near the top-right corner that corresponds to Coll. Act.# on page 1.",
+    "Page 2 'Shore' entry appears to read 'Chan/Old Ch.' (channel/old channel) but handwriting was cramped.",
+    "Page 2 'Substrate' was smudged; interpreted as 'mud/detritus' based on legibility and agreement with page 1.",
+    "Some counts used symbols like 'Ø2'; interpreted as '2'.",
+    "Bottom of page 2 had '23' (likely total) and '2/6/83' (possibly later notation); both captured under 'text'."
+  ]
+}

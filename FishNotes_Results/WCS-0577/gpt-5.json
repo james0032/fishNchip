@@ -1,0 +1,64 @@
+{
+  "page_1": {
+    "header": {
+      "System": "Miss. R.",
+      "Co.": "Plaquemines",
+      "St.": "La",
+      "Date": "4/23/74",
+      "Time": "1900",
+      "Coll#": "577"
+    },
+    "Locality": "Mississippi R. at Riverside Resch Lab",
+    "Coll'rs": "W.C.S., J. Loos",
+    "Method": "seine",
+    "H2O Temp": "",
+    "Current": "mod.",
+    "Width": "600'",
+    "Depth": "1-3'",
+    "Substrate": "sand/sod",
+    "Veget": "",
+    "Shore": "levee",
+    "Species list": [
+      {
+        "No.": "1",
+        "Species": "larval anchovie",
+        "Cat#": "N/R"
+      },
+      {
+        "No.": "",
+        "Species": "I. furcatus - 1",
+        "Cat#": ""
+      },
+      {
+        "No.": "4",
+        "Species": "Gambusia",
+        "Cat#": "N/R"
+      }
+    ]
+  },
+  "page_2": {
+    "form": "W. C. STARNES COLLECTIONS",
+    "Coll. Act.#": "577",
+    "Continent": "N. Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Miss. R.",
+    "Ocean-Region/Const.": "",
+    "ST": "LA",
+    "Co": "Plaquemines",
+    "Locality": "Mississippi R. by Riverside / Res. lab, Belle Chasse",
+    "Date": "23 Apr 1974",
+    "Time": "",
+    "Coll'rs": "Wes L. Starnes, J. Loos",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "See 558",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "I. furcatus - 1"
+  },
+  "TRANSCRIPTION NOTES": "Page 1 is a species list card with header fields. Some handwriting is faint. The substrate on page 1 appears to read 'sand/sod' but could possibly be 'sand/silt'; kept as written with uncertainty. Width looks like 600' and depth like 1-3'. Current written as 'mod.' Coll'rs on page 1 written as initials 'W.C.S.' and 'J. Loos'. Species entry uses 'anchovie' spelling as written. Page 2 is a 'W. C. STARNES COLLECTIONS' card. The date '23 Apr 1974' is written near the locality; recorded under Date. Substrate note appears to read 'See 558' (reference unclear); transcription uncertain. Coll. Act.# matches 577 on both pages."
+}

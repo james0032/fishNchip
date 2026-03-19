@@ -1,0 +1,86 @@
+{
+  "TRANSCRIPTION NOTES": "Several handwritten fields were difficult to read due to cursive and overwritten entries; best interpretations are indicated. On Page 1: 'BASIN' read as 'Mij S.', 'RIVER-SUBBASINS' as 'Duo/Tenm', uncertain. 'LOCALITY' interpreted based on proximity of the text to field lines. '25-30' for STREAM WIDTH is an approximation of the handwriting but could read as '20-30'. Some 'and/above' text near 'mouth' in LOCALITY may be ambiguous; best guess provided. On Page 2: Curly script in 'Coll'rs', 'Comments' field, and locality supplement is ambiguous but represented as written. Both pages are (respectively): NCSM Aquatic/Marine Field Data Sheet (Page 1), W.C. Starnes Collections card (Page 2).",
+  "page_1": {
+    "HEADER": {
+      "Institution": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES",
+      "Form Type": "AQUATIC/MARINE FIELD DATA SHEET",
+      "Date Received/Processed": "10/13/00"
+    },
+    "DATE": "3 Apr 1969",
+    "TIME": "",
+    "FIELD#": "UCS.0005",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am",
+        "PRINCIPAL DRAINAGE": "Mij S.",
+        "BASIN (entering sea)": "",
+        "RIVER-SUBBASINS": "Duo/Tenm\nLittle Tenn",
+        "COUNTRY": "USA",
+        "ST/PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Monroe",
+      "MAP SHEET": "",
+      "LOCALITY": "CitiCo Cr. 1 mi. above mouth, Cont'd\nw/ Little Tennessee R., Ca 16 mi. E. Madisonville\n35.5873° N   84.0646° W",
+      "LAT": "35.5873° N",
+      "LONG": "84.0646° W / ",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, D.B. Stiner, R. Stiles",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "non-large upland creek",
+      "(small/ large stream, upland/lowland, swamp, beach, etc.)": "20-30",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "gravel etc.",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "* This area now impounded L. Appalachia = 2 (from spawning cloths)",
+    "Other notes": "Info original 9/1/00"
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "0005",
+      "Drainage/System": "Tenn/L. Tenn.",
+      "ST": "TN",
+      "Co.": "Monroe",
+      "Locality": "CitiCo Cr. 1 mi. above mouth",
+      "Date": "3 Apr 1969",
+      "Time": "",
+      "Coll'rs": "W.C. Starnes, D.B. Stiner, R. Stiles.",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Color": "",
+      "Shore": "",
+      "Comments": "Impoundg spawning L. Appalachia",
+      "species list attached": "2"
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "page_1": {
+    "COLUMBIA/WILLAMETTE/COAST FK": {
+      "Coll#": "1401",
+      "Location": "Coast Fk. Willamette R. 2 mi E Creswell, Lane Co., Ore.",
+      "Date": "27 June 1981",
+      "Collectors": "W & L Starnes, C. Gilbert, G. Burgess",
+      "Species List": [
+        {
+          "Number": "01",
+          "Species": "Acrocheilus alutaceus",
+          "Count": "1"
+        },
+        {
+          "Number": "02",
+          "Species": "Ptychocheilus oregonensis",
+          "Count": "17"
+        },
+        {
+          "Number": "03",
+          "Species": "Rhinichthys cataractae",
+          "Count": "10"
+        },
+        {
+          "Number": "04",
+          "Species": "R. falcatus",
+          "Count": "1"
+        },
+        {
+          "Number": "05",
+          "Species": "R. osculus",
+          "Count": "11"
+        },
+        {
+          "Number": "06",
+          "Species": "Richardonius balteatus",
+          "Count": "14"
+        },
+        {
+          "Number": "07",
+          "Species": "Cottus perplexus",
+          "Count": "20"
+        },
+        {
+          "Number": "08",
+          "Species": "C. rhotheus",
+          "Count": "2"
+        }
+      ],
+      "Det": "WCS 8/81"
+    }
+  },
+  "page_2": {
+    "W. C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "1401",
+      "Drainage/System/Subsyst.": "Columbia / Willamette / Coast FK.",
+      "Continent": "N. Am.",
+      "Country": "USA",
+      "ST": "Ore.",
+      "Co": "Lane",
+      "Locality": "Coast FK. Willamette R. 2 mi E Creswell",
+      "Date": "27 June 1981",
+      "Time": "",
+      "Coll'rs": "W. & L. S., C. Gilbert, G. Burgess",
+      "Method": "25 seine",
+      "H2O Temp": "~65°",
+      "Current": "fast",
+      "Width": "60 ft",
+      "Depth": "1 - 4 ft",
+      "Color": "murky",
+      "Substrate": "cobble, sand",
+      "Veget.": "algae, weeds",
+      "Environs": "ripari-bush, conif. forest",
+      "Comments": "addl. specs. to CRG."
+    }
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "Species List": "The count for Ptychocheilus oregonensis was overwritten from an initial '1' to '17'. The scientific name 'Richardonius' may be a misspelling or uncommon spelling of 'Richardsonius'."
+    },
+    "page_2": {
+      "Form Type": "W. C. Starnes Collections card",
+      "Legibility Issues": "Some abbreviations and numbering formatting such as 'ST' for state and 'Co' for county are as on the form; '25 seine' interpreted as method and effort; the word 'ripari-bush' likely refers to riparian bush vegetation; 'conif. forest' is abbreviation for coniferous forest."
+    }
+  }
+}

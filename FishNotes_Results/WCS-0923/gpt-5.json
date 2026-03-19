@@ -1,0 +1,341 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "Ca. 1974-1977",
+    "TIME": "",
+    "FIELD#": "WCS-0923",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila Is area, various localities",
+      "LAT": "14.2350 S",
+      "LONG": "170.6666 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "R.C. Waas et al",
+      "METHOD CAPTURE": "var.",
+      "DEPTH CAPTURE": "var.",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "on back →",
+    "text": "Misc. fishes agl for R.C. Waas 7/20/78"
+  },
+  "page_2": {
+    "form_type": "Species list card (typed/annotated)",
+    "text": "Left margin reads W.C. STARNES. Handwritten annotations include: Coll# WCS-0923; Locality: Tutuila Is - various localities; Coll'rs: R. Waas +. A handwritten note near comments appears to read “for R.C. Waas 7/20/78” (uncertain).",
+    "species_list": [
+      {
+        "No. spns.": "1",
+        "Species": "Labroides sp. (ex ? rubrolabiatus)",
+        "Notes": ""
+      },
+      {
+        "No. spns.": "1",
+        "Species": "Macropharyngodon meleagris",
+        "Notes": ""
+      },
+      {
+        "No. spns.": "1",
+        "Species": "Labropsis n. sp. \"B\"",
+        "Notes": ""
+      },
+      {
+        "No. spns.": "1",
+        "Species": "Zanclus canescens",
+        "Notes": ""
+      },
+      {
+        "No. spns.": "1",
+        "Species": "Ostracion meleagris",
+        "Notes": ""
+      },
+      {
+        "No. spns.": "1",
+        "Species": "Cephalopholis n. sp.",
+        "Notes": ""
+      },
+      {
+        "No. spns.": "1",
+        "Species": "Gymnothorax monostigmus",
+        "Notes": ""
+      },
+      {
+        "No. spns.": "2",
+        "Species": "Rhabula fuscomaculata",
+        "Notes": ""
+      },
+      {
+        "No. spns.": "1",
+        "Species": "Brotula townsendi",
+        "Notes": ""
+      },
+      {
+        "No. spns.": "2",
+        "Species": "Parupeneus trifasciatus",
+        "Notes": ""
+      },
+      {
+        "No. spns.": "2",
+        "Species": "Chromis coeruleus",
+        "Notes": ""
+      },
+      {
+        "No. spns.": "1",
+        "Species": "Chromis amboinensis",
+        "Notes": ""
+      },
+      {
+        "No. spns.": "1",
+        "Species": "Chromis weberi",
+        "Notes": ""
+      },
+      {
+        "No. spns.": "2",
+        "Species": "Wetmorella ocellata",
+        "Notes": ""
+      },
+      {
+        "No. spns.": "2",
+        "Species": "Stethojulis balteata",
+        "Notes": ""
+      },
+      {
+        "No. spns.": "1",
+        "Species": "Thalassoma lutescens",
+        "Notes": ""
+      }
+    ]
+  },
+  "page_3": {
+    "form_type": "Handwritten species list (notes) - Bag II",
+    "species_list": [
+      {
+        "Species": "Pempheris mangula",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "Species": "Parupeneus trifasciatus",
+        "Count": "2",
+        "Notes": ""
+      },
+      {
+        "Species": "Rabula fuscomacola",
+        "Count": "1",
+        "Notes": "spotted"
+      },
+      {
+        "Species": "Aparapercis cephalopunctatus",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "Species": "Gymnothorax monostigmus",
+        "Count": "1",
+        "Notes": "tail outlined white; lower jaw - white spots"
+      },
+      {
+        "Species": "Chromis caeruleus",
+        "Count": "2",
+        "Notes": ""
+      },
+      {
+        "Species": "Cephalopholis (new sp?)",
+        "Count": "",
+        "Notes": "ask Randall"
+      },
+      {
+        "Species": "Chromis [illegible] (bicolor)",
+        "Count": "2",
+        "Notes": ""
+      },
+      {
+        "Species": "Chromis amboinensis",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "Species": "Chromis weberi",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "Species": "Wetmorella ocellata",
+        "Count": "2",
+        "Notes": ""
+      },
+      {
+        "Species": "Stethojulis balteata",
+        "Count": "2",
+        "Notes": ""
+      },
+      {
+        "Species": "Thalassoma lutescens",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "Species": "Labroides sp. cf rubrolabiatus",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "Species": "Macropharyngodon meleagris",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "Species": "Labropsis n. sp. \"B\"",
+        "Count": "",
+        "Notes": "over"
+      }
+    ],
+    "text": "Top-right notation: WTP/SM-27."
+  },
+  "page_4": {
+    "form_type": "Handwritten species list (notes)",
+    "species_list": [
+      {
+        "Species": "Ammophasis caeruleopunctatus",
+        "Count": "1",
+        "Notes": "(blue - small) (Rodni?)"
+      },
+      {
+        "Species": "Cheilinus oxycephalus",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "Species": "Cirrhilabrus n. sp. \"C\"",
+        "Count": "1",
+        "Notes": "black D & A stripes"
+      },
+      {
+        "Species": "Halichoeres marginatus",
+        "Count": "8",
+        "Notes": "dark w/ black fin (note uncertain)"
+      },
+      {
+        "Species": "Centius pardalis",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "Species": "Pteragogus melanocephalus",
+        "Count": "1",
+        "Notes": "(smaller)"
+      },
+      {
+        "Species": "Liza trachelia",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "Species": "Gymnothorax margaritophorus",
+        "Count": "",
+        "Notes": "white spots"
+      },
+      {
+        "Species": "Uropterygius xanthopterus",
+        "Count": "1",
+        "Notes": "small"
+      },
+      {
+        "Species": "Belonoperca chabanaudi",
+        "Count": "1",
+        "Notes": "spiny dorsal; solid all black"
+      },
+      {
+        "Species": "Anthias pascalus",
+        "Count": "1",
+        "Notes": "forked tail"
+      },
+      {
+        "Species": "Grammistes sexlineatus",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "Species": "Cephalopholis leopardus",
+        "Count": "1",
+        "Notes": "lighter / darker"
+      },
+      {
+        "Species": "Cephalopholis argus",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "Species": "Grammistops ocellatus",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "Species": "Kyphosoma [illegible] lineatus",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "Species": "Canthigaster xanthopterus",
+        "Count": "1",
+        "Notes": ""
+      }
+    ]
+  },
+  "page_5": {
+    "form_type": "Handwritten species list (notes) - Bag 2",
+    "species_list": [
+      {
+        "Species": "Zanclus canescens",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "Species": "Brotula townsendi",
+        "Count": "2",
+        "Notes": ""
+      },
+      {
+        "Species": "Ostracion meleagris",
+        "Count": "1",
+        "Notes": ""
+      }
+    ],
+    "text": "Signatures at bottom (illegible, one reads Baldwin)."
+  },
+  "TRANSCRIPTION NOTES": "Overall legibility was mixed; many names were handwritten in cursive and several were ambiguous. Page 1 is the NCSM Aquatic/Marine Field Data Sheet. The DATE field appears to read 'Ca. 1974-1977'; this was transcribed as written. OCEAN reads 'Pacific'; COUNTRY (if coastal collection) reads 'Am. Samoa'. LOCALITY clearly reads 'Tutuila Is area, various localities'. LAT/LONG appear to read '14.2350 S' and '170.6666 W'; there were faint overwrites above these values. A note in the ecological section reads 'Misc. fishes agl for R.C. Waas 7/20/78'. Page 2 is a typed species list card with 'W.C. STARNES' in the margin; some header fields were partly cut off. The card shows Coll# WCS-0923 and locality 'Tutuila Is - various localities'; a handwritten note near comments suggests 'for R.C. Waas 7/20/78' but the exact wording is uncertain. Species and counts were transcribed as typed; several taxon spellings and qualifiers (e.g., 'n. sp.', 'cf') were preserved. Pages 3–5 are free-form handwritten species lists labeled 'Bag II' and 'Bag 2'; species names were transcribed exactly as best could be read. Uncertain or unreadable portions are marked '[illegible]' or noted as uncertain. Specific uncertainties include: some species spellings on pages 3–4 (e.g., Aparapercis/\"Aparapercis\", Rabula vs. Rhabula; 'Centius pardalis'; 'Kyphosoma [illegible] lineatus'); the exact notes for Halichoeres and some Chromis entries; and the exact date references associated with the card."
+}

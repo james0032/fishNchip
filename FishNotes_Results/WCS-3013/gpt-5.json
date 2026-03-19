@@ -1,0 +1,68 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "Sept. 2013",
+    "TIME": "1215-1350",
+    "FIELD#": "WCS-3013",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Chesapeake Bay",
+          "RIVER SUBBASINS": "Potomac"
+        },
+        "COUNTRY": "USA",
+        "ST./PROV.": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Prince William",
+      "MAP SHEET": "W + E",
+      "LOCALITY": "Powells Cr, lower tidal reach ab of CSX RR bridge; on mm ENE Dumfries",
+      "LAT": "",
+      "LONG": "",
+      "OTHER COORDS": "38.58925 - 38.58145 N; 77=2485 -> 77.2647; photos - 34-45; waypoints - 28 + 29",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "VDGIF",
+      "COLLECTORS": "See 3010",
+      "METHOD CAPTURE": "EF boat",
+      "DEPTH CAPTURE": "to 2 m",
+      "PRESERVATIVE": "eth."
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large tidal Creek embayment",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "2 m",
+      "CURRENT": "sluggish",
+      "COLOR": "turbid",
+      "TEMP": "",
+      "SALINITY": "low",
+      "TIDE": "med.- high",
+      "BOTTOM TYPE": "silt - sand etc",
+      "VEGETATION": "SAV",
+      "SHORE TYPE": "wooded"
+    },
+    "ACC.#": "12926",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "on back ->"
+  },
+  "page_2": {
+    "text": "Same as 3010\nexcept:\nNo Hybogs., E. simus, M. sax.\n\nPlus\nChanna - 3 (1 caught\nE. olmstedi - 3 ret'd others.\nFund. diaphanus - abundant."
+  },
+  "TRANSCRIPTION NOTES": [
+    "Form type: NCSM Aquatic/Marine Field Data Sheet (front) with free-form notes on back.",
+    "TIME interpreted as '1215-1350' from handwriting that looked like '/215 - 1350'.",
+    "LOCALITY line difficult to read; transcribed as 'Powells Cr, lower tidal reach ab of CSX RR bridge; on mm ENE Dumfries' with uncertainty about 'mm' and 'ab' (likely 'above').",
+    "Coordinates were written across the LAT/LONG area with arrows; digits were not fully clear. Left LAT and LONG blank and placed the entire string in OTHER COORDS: '38.58925 - 38.58145 N; 77=2485 -> 77.2647; photos - 34-45; waypoints - 28 + 29'.",
+    "ECOLOGICAL DATA: 'sluggish' expanded from abbreviation; 'turbid' reading uncertain but most likely. SALINITY/TIDE markings were ambiguous; recorded as 'low' and 'med.- high' respectively. VEGETATION had preceding illegible words; only 'SAV' was clear.",
+    "Back page species/notes are handwritten and somewhat unclear. 'No Hybogs., E. simus, M. sax.' (spellings uncertain). 'Channa - 3 (1 caught', 'E. olmstedi - 3 ret'd others.', and 'Fund. diaphanus - abundant.' recorded as written."
+  ]
+}

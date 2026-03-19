@@ -1,0 +1,124 @@
+{
+  "TRANSCRIPTION NOTES": "All three pages were largely legible. On page 2, the handwriting was clear, though some abbreviations (e.g. 'N/R' for not recorded, 'SBINE' for seine, etc.) may be interpreted differently in other contexts and 'WOOD' is given as 'Environs'. On page 3, minor uncertainty in reading the species name 'Etheostoma kennicotti' as 'kunnicotti' due to cursive, but context from all three pages and species locality guide standardizes on 'kennicotti'. Otherwise, all relevant data were captured accurately. Page 1 is a typed species list card, page 2 is a W.C. Starnes Collections field form, and page 3 is a handwritten species tally card.",
+  "page_1": {
+    "TITLE": "CUMBERLAND (upper)",
+    "Call#": "644",
+    "Location and Date": "Archers Cr. at Cumb. Falls Rd. 3.9 mi W Rt 204, Whitley Co., Ky.  6 Sept 1976.  W & L Starnes.",
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Phoxinus cumberlandensis",
+        "count": "6",
+        "notes": "(types-Tulane)"
+      },
+      {
+        "number": "02",
+        "name": "P. erythrogaster",
+        "count": "8",
+        "notes": ""
+      },
+      {
+        "number": "03",
+        "name": "Semotilus atromaculatus",
+        "count": "1",
+        "notes": "d/c"
+      },
+      {
+        "number": "04",
+        "name": "Etheostoma kennicotti",
+        "count": "1",
+        "notes": "\""
+      }
+    ],
+    "Det": "WCS 1976"
+  },
+  "page_2": {
+    "W. C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "644",
+      "Continent": "N. AM",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "CUMB",
+      "Ocean-Region/Const.": "",
+      "ST": "KY",
+      "Co": "WHITLEY",
+      "Locality": "ARCHERS CR AT CUMBERLAND FALLS RD 3.5 MI W KY 204 JCT",
+      "Date": "9/6/76",
+      "Time": "1900",
+      "Coll'rs": "WELS",
+      "Method": "SBINE",
+      "H2O Temp": "64",
+      "Current": "SLUG",
+      "Width": "10-12'",
+      "Depth": "<1'",
+      "Color": "",
+      "Substrate": "BEDROCK, SILT",
+      "Veget.": "",
+      "Environs": "WOOD",
+      "Comments": "6 PHOXINUS CUMBERLANDENSIS - (32.0-39.5mm SL) PARATYPES TULANE / 8 P. ERYTHROGASTER - (1) CLEARED & STAINED TULANE / 1 SEMOTILUS ATROMACULATUS N/R / 1 ETHEOSTOMA KENNICOTTI N/R"
+    },
+    "Species List": [
+      {
+        "species": "PHOXINUS CUMBERLANDENSIS",
+        "count": "6",
+        "notes": "(32.0-39.5mm SL) PARATYPES TULANE"
+      },
+      {
+        "species": "P. ERYTHROGASTER",
+        "count": "8",
+        "notes": "(1) CLEARED & STAINED TULANE"
+      },
+      {
+        "species": "SEMOTILUS ATROMACULATUS",
+        "count": "1",
+        "notes": "N/R"
+      },
+      {
+        "species": "ETHEOSTOMA KENNICOTTI",
+        "count": "1",
+        "notes": "N/R"
+      }
+    ]
+  },
+  "page_3": {
+    "System": "Cumb.",
+    "Co": "Whitly",
+    "St": "KY",
+    "W.C. STARNES": "",
+    "Date": "9/6/76",
+    "Time": "1900",
+    "Coll#": "644",
+    "Locality": "Archers Cr. at Cumberland Falls Rd. 3.9 mi. W. KY 204 JCT.",
+    "Coll'rs": "W. & L. S.",
+    "Method": "Seine",
+    "H2O Temp": "64°",
+    "Current": "slugg",
+    "Width": "10-12'",
+    "Depth": "<1'",
+    "Substrate": "bedrock, silt",
+    "Veget.": "",
+    "Shore": "wood",
+    "species_list": [
+      {
+        "No.": "6",
+        "Species": "Phoxinus cumberlandensis n. sp.",
+        "Cat#": "Paratype Tulane (32.0-39.5 mm. SL)"
+      },
+      {
+        "No.": "8",
+        "Species": "P. erythrogaster",
+        "Cat#": "Tulane (1 cleared & stained)"
+      },
+      {
+        "No.": "1",
+        "Species": "Semotilus atromaculatus",
+        "Cat#": "n/r"
+      },
+      {
+        "No.": "1",
+        "Species": "Etheostoma kennicotti",
+        "Cat#": "n/r"
+      }
+    ],
+    "footer": "to 3x5 1/19/83"
+  }
+}

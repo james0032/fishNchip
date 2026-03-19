@@ -1,0 +1,94 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1 form type: NCSM Aquatic/Marine Field Data Sheet",
+    "Page 2 & 3 form type: W.C. Starnes Collections card and species list",
+    "FIELD# on page 1 was hard to read, assumed 'WCS-096'",
+    "METHOD CAPTURE on page 1 ambiguous, recorded as 'seine / spear'",
+    "Page 2 'Current' appears as 'effg?' unclear; Width blank",
+    "Left‐margin notes on page 2 are somewhat ambiguous",
+    "Species list on page 3 highly illegible, provided raw transcription"
+  ],
+  "page_1": {
+    "DATE": "10 Jan 1978",
+    "TIME": "1200-1400",
+    "FIELD#": "WCS-096",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "Taema Bank",
+      "LOCALITY": "Tutuila Is, start of offshore reef about 5 km S Pago Pago",
+      "LAT": "14.3333 S",
+      "LONG": "170.666 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Sea 0877",
+      "COLLECTORS": "WC & LB Starnes, RC Wass",
+      "METHOD CAPTURE": "seine / spear",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_2": {
+    "margin_notes": [
+      "Smaller pondfish? S. spadicea L. clathrus juveniles",
+      "~2.8 mi S center of Pago Pago harbor",
+      "14.3340",
+      "170.660"
+    ],
+    "form": {
+      "System": "Am. Samoa",
+      "Co.": "",
+      "ST.": "",
+      "Locality": "Tutuila Bank 3 mi S Pago Pago harbor",
+      "Date": "",
+      "Time": "",
+      "Coll'rs": "W.C. Starnes, A. Lucas",
+      "Method": "dives",
+      "H2O Temp": "80°",
+      "Current": "effg?",
+      "Width": "",
+      "Depth": "20-50",
+      "Color": "",
+      "Substrate": "Columnar",
+      "Veget.": "",
+      "Shore": ""
+    },
+    "species_list": []
+  },
+  "page_3": {
+    "text": "Drainage/Subsys  Co  ST  W.C.Starnes\nlo 4977\ncrimson w/ stripe\nLobirot? (Comantr?)\nUgF"
+  }
+}

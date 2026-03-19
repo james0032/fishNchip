@@ -1,0 +1,75 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+      "uncertainties": [
+        "Some handwritten words were hard to read, for example the exact spelling of 'Patricia' and 'blunt'.",
+        "The elevation value at '60-100' has a caret pointing to 'foot' but it is written somewhat unclear.",
+        "The locality line was somewhat cramped and the exact writing around '5 mi E of Maryville' might have marginal errors.",
+        "Color field reads 'turbid' followed by some overwriting that was ignored.",
+        "Bottom type is listed as 'gravel / pebbly sand silt' written in a cramped manner."
+      ],
+      "notes": "Second page is blank."
+    },
+    "page_2": {
+      "form_type": "Blank page"
+    }
+  },
+  "page_1": {
+    "DATE": "6 June 2000",
+    "TIME": "12-1300",
+    "FIELD#": "WCS 2199",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "0101-163",
+        "BASIN (entering sea)": "Miss.",
+        "RIVER SUBBASINS": "ohio / Tenny / Little R",
+        "COUNTRY": "USA",
+        "ST./PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Blount",
+      "MAP SHEET": "",
+      "LOCALITY": "Little R. at US 411, 5 mi E of Maryville",
+      "LAT": "35.7856",
+      "LONG": "83.8829",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "See 2189",
+      "COLLECTORS": "See 2189",
+      "METHOD CAPTURE": "12' seine  /  6p shocker",
+      "DEPTH CAPTURE": "to 3'",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "small upland river",
+      "(small / large stream, upland / lowland, swamp, beach, etc.)": "",
+      "ELEV.": "60-100 foot",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "5'+",
+      "CURRENT": "stry",
+      "COLOR": "turbid",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "gravel / pebbly sand silt",
+      "VEGETATION": "Patricia",
+      "SHORE TYPE": "field / rip. trees"
+    },
+    "ACC.#": "6431",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "(Kiaput from Cocked Cr.)"
+  },
+  "page_2": {
+    "text": ""
+  }
+}

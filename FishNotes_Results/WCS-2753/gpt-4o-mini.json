@@ -1,0 +1,107 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "The form type is identified as 'NCSM Aquatic/Marine Field Data Sheet'. Some fields are unclear due to handwriting, particularly in the habitat section.",
+    "page_2": "The second page is a handwritten species checklist with some unclear species names and counts."
+  },
+  "page_1": {
+    "DATE": "29 Aug 2009",
+    "TIME": "1230 / 206-???",
+    "FIELD#": "WCS-2753",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Miss.",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "Black/Tar",
+        "COUNTRY": "US",
+        "ST/PROV": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Madison",
+      "MAP SHEET": "(SRT303)",
+      "LOCALITY": "Shutin A. at Lower Shot-in G. Rd (2nd crossing)",
+      "N": "Off US 25-70 0.5 mi NW Hot Springs S",
+      "GPS": {
+        "LAT": "35.9138",
+        "LONG": "82-8655",
+        "OTHER COORDS": ""
+      },
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NC 1062",
+      "COLLECTORS": "See 2751",
+      "METHOD CAPTURE": "Seine",
+      "DEPTH CAPTURE": "0.5 m",
+      "PRESERVATIVE": "",
+      "ECOLOGICAL DATA": {
+        "GENERAL HABITAT": "Small upland semi-mature creek (small/large stream, upland/lowland, swamp, beach, etc.)",
+        "ELEV": "2-4 m",
+        "STREAM WIDTH": "",
+        "MAX DEPTH": "To 1 m",
+        "CURRENT": "",
+        "COLOR": "",
+        "TEMP": "",
+        "SALINITY": "",
+        "TIDE": "",
+        "BOTTOM TYPE": "Gravel, pebbly, sand, silt",
+        "VEGETATION": "",
+        "SHORE TYPE": "Grows forested, rip-veg."
+      },
+      "ACC.#": "1234"
+    }
+  },
+  "page_2": {
+    "text": "",
+    "species_list": [
+      {
+        "name": "Cyp. gibbosus",
+        "count": "com."
+      },
+      {
+        "name": "Campostoma",
+        "count": "com."
+      },
+      {
+        "name": "Noc. microrhynchos",
+        "count": "11 (1 large?)"
+      },
+      {
+        "name": "Noturus furcatus",
+        "count": "few"
+      },
+      {
+        "name": "H. nigricans",
+        "count": "2-3"
+      },
+      {
+        "name": "Mox. dygmusi?",
+        "count": "1 ref'd"
+      },
+      {
+        "name": "M. dolomiei",
+        "count": "com."
+      },
+      {
+        "name": "E. cf. flab.",
+        "count": "1"
+      },
+      {
+        "name": "E. blennioides",
+        "count": "few"
+      },
+      {
+        "name": "Catfs. caroliniensis",
+        "count": "few",
+        "notes": "Few abundant, concentrated on habitat, possibly near top of range in inch."
+      }
+    ]
+  }
+}

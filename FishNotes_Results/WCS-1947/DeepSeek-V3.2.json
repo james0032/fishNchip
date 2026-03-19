@@ -1,0 +1,47 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a 'NCSM Aquatic/Marine Field Data Sheet' (version with pre-printed sections). The handwriting is generally clear, though the author's '7's and '1's are similar. Some fields were left blank. The 'Field #' value 'WCS-1209' is clear but the 'S' may be a '5'? It is read as 'WCS-1209' due to common form conventions. The 'Date' field includes a time? The word after '27 Jun 2010' is unclear. 'Water Temp' appears to have two readings ('26.5' and '25.2') separated by '/'. 'pH' is unclear (could be '8.2', '8?', or '8.4'). The 'Salinity' reading of '0' is clear but 'slight' is also written; the printed label 'Qual. only (e.g. slight)' is followed by the written '0' and 'slight'. 'Method Capture' includes text above and below the line, all transcribed. The locality description is extensive and spans both printed lines.",
+  "page_1": {
+    "DATE": "27 Jun 2010 1230",
+    "TIME": "1220-1410",
+    "FIELD #": "WCS-1209",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "Drainage/System": "New R",
+        "Subdrainage/Subsyst": "N Fk New R",
+        "County": "Watauga Co, NC"
+      },
+      "MARINE": {
+        "Ocean/Region": "",
+        "Constituent/Major Isl. Grp.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "N Fk New R at Shulls Mill Rd (SR-1334), 0.4 mi W jct SR-105. Site extends from road bridge upstream approximately 125 m.",
+      "Latitude N": "36.17600",
+      "Longitude W": "81.68951",
+      "METHOD CAPTURE": "5.5 mm mesh, 30 ft bag seine; Backpack electrofisher",
+      "STREAM WIDTH": "~10-12 m",
+      "MAX DEPTH": "0.4 m",
+      "CURRENT": "moderate",
+      "WATER TEMP": "26.5 / 25.2",
+      "pH": "8.4",
+      "SALINITY": "0 slight",
+      "TURBIDITY": "clear",
+      "COLOR": "",
+      "SUBSTRATE": "sand / gravel / some cobble",
+      "VEGETATION": "",
+      "OTHER": ""
+    },
+    "ECOLOGICAL DATA": {
+      "HABITAT": "Stream",
+      "SPECIMENS FROM": "",
+      "MICROHABITAT": "",
+      "DEPTH": "",
+      "ASSOC. SPECIES": "",
+      "ASSOC. INVERTEBRATES": "",
+      "ADDITIONAL": ""
+    },
+    "ACC. #": "",
+    "ADD. NOTES/SPECIES LISTS ETC. ON BACK": "on back"
+  }
+}

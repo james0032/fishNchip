@@ -1,0 +1,154 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: Handwriting in the 'Locality', 'Country', and 'Collectors' fields was somewhat difficult to decipher, especially locality detail and collector signatures; some uncertainty with the spelling of 'Tutuila'. The date field says 'ca. 1977-1977', and '7/20/78' is written in the ecological data notes, possibly indicating a processing date. 'Method Capture', 'Depth Capture', and 'Preservative' fields appear to have 'Van.' written, possibly shorthand for 'Various.' Page 2: Some handwritten species names partially overlap typed text; uncertain readings include species starting with 'Labrodes' and 'XXXX'. Page 3 & 4: Handwriting is variable in legibility; some species names (especially in free-form notes) are hard to distinguish, e.g. 'Arrampeles' or 'Atrarporcus'. Page 5: Species names and collector's notes handwritten, some ambiguity with spelling and capitalization. All pages contained species lists, sometimes with counts or notes. Forms identified: NCSM Aquatic/Marine Field Data Sheet (p1), W.C. Starnes Collection Card (p2), species tally and free-form notes (p3-5).",
+  "page_1": {
+    "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET": {
+      "DATE": "ca. 1977-1977",
+      "TIME": "",
+      "FIELD#": "WCS-0923",
+      "REGIONAL DATA": {
+        "FOR FRESHWATER ONLY": {
+          "CONTINENT": "",
+          "PRINCIPAL DRAINAGE BASIN (entering sea)": "",
+          "RIVER SUBBASINS": "",
+          "COUNTRY": "",
+          "ST/PROV.": ""
+        },
+        "FOR MARINE ONLY": {
+          "OCEAN": "Pacific",
+          "OCEAN SUBBASIN": "",
+          "COUNTRY (if coastal collection)": "Am. Samoa",
+          "ST/PROV.": ""
+        }
+      },
+      "LOCALE DATA/COLLECTING INFORMATION": {
+        "COUNTIES": "",
+        "MAP SHEET": "",
+        "LOCALITY": "Tutuila Is. area, various localities",
+        "LAT": "14.2350 S",
+        "LONG": "170.6666 W",
+        "OTHER COORDS": "",
+        "VESSEL": "",
+        "CRUISE": "",
+        "STA#": "",
+        "PERMIT": "",
+        "COLLECTORS": "R.C. Wass et al.",
+        "METHOD CAPTURE": "Van.",
+        "DEPTH CAPTURE": "Van.",
+        "PRESERVATIVE": "",
+        "ADDITIONAL NOTES": "Misc. fishes, agid from RC Wass 7/20/78"
+      },
+      "ECOLOGICAL DATA": {
+        "GENERAL HABITAT": "",
+        "ELEV.": "",
+        "STREAM WIDTH": "",
+        "MAX DEPTH": "",
+        "CURRENT": "",
+        "COLOR": "",
+        "TEMP": "",
+        "SALINITY": "",
+        "TIDE": "",
+        "BOTTOM TYPE": "",
+        "VEGETATION": "",
+        "SHORE TYPE": ""
+      },
+      "ACC.#": "2176",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  },
+  "page_2": {
+    "W.C. Starnes Collection Card": {
+      "Trainer/Syst.": "Starnes",
+      "Coll. Act.#": "0923",
+      "Continent": "",
+      "Country": "Samoa",
+      "Drainage/System/Subsyst.": "",
+      "Ocean-Region/Const.": "",
+      "ST": "",
+      "Co": "",
+      "Locality": "Tutuila Island - various localities",
+      "Date": "ca. 1977",
+      "Time": "",
+      "Coll'rs": "R. Wass",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Color": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Environs": "",
+      "Comments": "Sight: R.C. Wass 7/20/78"
+    },
+    "species_list": [
+      { "No. spns": "1", "Species": "Labrodes sp. (ex rubrolabiatus)" },
+      { "No. spns": "1", "Species": "Macropharygodon meleagris" },
+      { "No. spns": "1", "Species": "Labopsis n. sp. B" },
+      { "No. spns": "1", "Species": "Zanclus Canescens" },
+      { "No. spns": "XXXX", "Species": "" },
+      { "No. spns": "1", "Species": "Ostracion meleagris" },
+      { "No. spns": "1", "Species": "Cephalopholis n. sp." },
+      { "No. spns": "1", "Species": "Gymnothorax monostigmus" },
+      { "No. spns": "1", "Species": "Rabula fuscomaculata" },
+      { "No. spns": "1", "Species": "Brotula townsendi" },
+      { "No. spns": "2", "Species": "Parupeneus trifasciatus" },
+      { "No. spns": "2", "Species": "Chromis caeruleus" },
+      { "No. spns": "1", "Species": "C. ionelasiensis" },
+      { "No. spns": "1", "Species": "C. ambonensis" },
+      { "No. spns": "1", "Species": "C. weberi" },
+      { "No. spns": "2", "Species": "Stethojulis balteata" },
+      { "No. spns": "1", "Species": "Thalassoma lutescens" }
+    ]
+  },
+  "page_3": {
+    "species_list": [
+      { "No": "", "Species": "Bag II" },
+      { "No": "", "Species": "Pempheris mangola (1)" },
+      { "No": "", "Species": "Parupeneus trifasciatus (2)" },
+      { "No": "", "Species": "Rabula fuscomaculata (1) spotted" },
+      { "No": "", "Species": "Atra porcus cephalo punctatus (1)" },
+      { "No": "", "Species": "Gymnothorax monostigmus (1) tail outlined white, lower jaw - white spots" },
+      { "No": "", "Species": "Chromis caeruleus (2)" },
+      { "No": "", "Species": "Cephalopholis (nov. sp?) ask Randall" },
+      { "No": "", "Species": "Chromis ionelasi (barley) (2)" },
+      { "No": "", "Species": "C. ambonensis (1)" },
+      { "No": "", "Species": "C. weberi (1)" },
+      { "No": "", "Species": "Wetmorella ocellata (2)" },
+      { "No": "", "Species": "Stethojulis balteata (2)" },
+      { "No": "", "Species": "Thalassoma lutescens (1)" },
+      { "No": "", "Species": "Labrodes sp. cf rubrolabiatus (1)" },
+      { "No": "", "Species": "Macropharygodon meleagris (1)" },
+      { "No": "", "Species": "Labopsis n. sp. B" }
+    ]
+  },
+  "page_4": {
+    "species_list": [
+      { "No": "", "Species": "Amapoles cauloeopuntatus (1) blue small" },
+      { "No": "", "Species": "Cheilinus oxycephalus (1) Rodin" },
+      { "No": "", "Species": "Cirrhilabrus n. sp. 'C' (1) (black D & A stripes)" },
+      { "No": "", "Species": "Halichoeres margaritatus (dark w/black line)" },
+      { "No": "", "Species": "Cantiinus pordalis (1)" },
+      { "No": "", "Species": "Pterogor melanocephalus (1) (smaller)" },
+      { "No": "", "Species": "Liza tondella (1)" },
+      { "No": "", "Species": "Gymnothorax margaritophorus (white spots)" },
+      { "No": "", "Species": "Ungteirigon xanthopterus (1) small" },
+      { "No": "", "Species": "Belonoperca chabanaundi (1) spiny dorsal solid all black" },
+      { "No": "", "Species": "Anthias pascalus (1) forked tail" },
+      { "No": "", "Species": "Grammistes sexlineatus (1)" },
+      { "No": "", "Species": "Cephalopholis lepadus (1) lighter" },
+      { "No": "", "Species": "Cephalopholis argus (1) darker" },
+      { "No": "", "Species": "Grammistes ocellatus (1)" },
+      { "No": "", "Species": "Kypripoma eruomi? (1) lmeta" },
+      { "No": "", "Species": "Canthigaster xanthopterus (1)" }
+    ]
+  },
+  "page_5": {
+    "species_list": [
+      { "No": "", "Species": "Bag 2" },
+      { "No": "", "Species": "Zorcles lorover (1)" },
+      { "No": "", "Species": "Brotula townsendi (2)" },
+      { "No": "", "Species": "Ostracion meleagris (1)" }
+    ],
+    "text": "Charles Baldwin"
+  }
+}

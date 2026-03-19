@@ -1,0 +1,79 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: Species list card (COLUMBIA/COWLITZ). All handwritten and typed fields were legible. No ambiguous characters. Page 2: W. C. Starnes Collections card. Current abbreviated as 'slg.'. Veget. and Comments abbreviations preserved. Country read as 'USA'. Degree symbol in H2O Temp transcribed as written.",
+  "page_1": {
+    "Drainage/System": "COLUMBIA/COWLITZ",
+    "Coll#": "1403",
+    "Locality": "Lacamas Creek at Rt 506 @ 2 mi W I-5, Lewis Co., Wa.",
+    "Date": "30 June 1981",
+    "Collectors": "W & L. Starnes",
+    "Species List": [
+      {
+        "No.": "01",
+        "Species": "Lampetra richardsoni",
+        "Count": "1",
+        "Notes": "ammocoete"
+      },
+      {
+        "No.": "02",
+        "Species": "Oncorhynchus tshawytscha",
+        "Count": "3",
+        "Notes": ""
+      },
+      {
+        "No.": "03",
+        "Species": "Ptychocheilus oregonensis",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "No.": "04",
+        "Species": "Rhinichthys osculus",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "No.": "05",
+        "Species": "Catostomus macrocheilus",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "No.": "06",
+        "Species": "Gasterosteus aculeatus",
+        "Count": "4",
+        "Notes": ""
+      },
+      {
+        "No.": "07",
+        "Species": "Cottus perplexus",
+        "Count": "7",
+        "Notes": ""
+      }
+    ],
+    "Det": "WCS 8/81"
+  },
+  "page_2": {
+    "Form": "W. C. STARNES COLLECTIONS",
+    "Coll. Act.#": "1403",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Columbia/Cowlitz",
+    "Ocean-Region/Const.": "",
+    "ST": "Wash.",
+    "Co": "Lewis",
+    "Locality": "Lacamas Cr.- Rt 506 @ 2 mi W I-5",
+    "Date": "30 June 1981",
+    "Time": "1030-1100",
+    "Coll'rs": "W. & L. S.",
+    "Method": "12' seine",
+    "H2O Temp": "~65°",
+    "Current": "slg.",
+    "Width": "10-15'",
+    "Depth": "1-3'",
+    "Color": "clear",
+    "Substrate": "gravel-sand, boulder",
+    "Veget.": "Elodea + other",
+    "Environs": "pasture-riparian bushes, alder tree",
+    "Comments": "many trout n/r"
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "TRANSCRIPTION NOTES": "page_1: Identified as a species list card. The notation “4 \"\"” for entry 03 is interpreted as repeating the “d/c” note. page_2: Continuation of species list card; form type confirmed. page_3: Handwritten draft of a Starnes field sheet; some overwritten or crossed-out labels (e.g. Shore/shore bank), date second digit of year illegible (reads 10/3/??), Coll# reads “24/681”. The printed label “Environs” is not visible but inferred from later card. Contains miscellaneous handwritten note “to 315 1.5/83” not tied to a printed label. page_4: W.C. Starnes Collections card, all fields legible; abbreviation “slug.” interpreted as “sluggish”.",
+  "page_1": {
+    "form_type": "Species list card",
+    "Header": {
+      "Drainage/System/Const.": "OHIO/GREEN/BARREN",
+      "Coll#": "672",
+      "Locality": "Trammel Fork at Ky 240 1 mi W Allen Springs, Allen Co., Ky.",
+      "Date": "3 Oct 1976",
+      "Collectors": "W. & L. Starnes"
+    },
+    "Species List": [
+      {
+        "No": "01",
+        "Species": "Esox americanus",
+        "Count": "1"
+      },
+      {
+        "No": "02",
+        "Species": "Campostoma anomalum",
+        "Count": "4",
+        "Notes": "d/c"
+      },
+      {
+        "No": "03",
+        "Species": "Notropis ardens",
+        "Count": "4",
+        "Notes": "d/c"
+      },
+      {
+        "No": "05",
+        "Species": "N. cornutus",
+        "Count": "33"
+      },
+      {
+        "No": "06",
+        "Species": "N. leuciodus",
+        "Count": "4"
+      },
+      {
+        "No": "07",
+        "Species": "N. photogenis",
+        "Count": "19"
+      },
+      {
+        "No": "08",
+        "Species": "Semotilus atromaculatus",
+        "Count": "1",
+        "Notes": "d/c"
+      },
+      {
+        "No": "09",
+        "Species": "Hypentelium nigricans",
+        "Count": "6"
+      },
+      {
+        "No": "10",
+        "Species": "Fundulus catenatus",
+        "Count": "1",
+        "Notes": "juv d/c"
+      }
+    ]
+  },
+  "page_2": {
+    "form_type": "Species list card continuation",
+    "Coll#": "671 (cont'd)",
+    "Species List": [
+      {
+        "No": "11",
+        "Species": "Cottus carolinae",
+        "Count": "10"
+      },
+      {
+        "No": "12",
+        "Species": "Ambloplites rupestris",
+        "Count": "1",
+        "Notes": "juv d/c"
+      },
+      {
+        "No": "13",
+        "Species": "Lepomis megalotis",
+        "Count": "5"
+      },
+      {
+        "No": "14",
+        "Species": "Etheostoma bellum",
+        "Count": "21"
+      },
+      {
+        "No": "15",
+        "Species": "E. blennioides",
+        "Count": "3"
+      },
+      {
+        "No": "16",
+        "Species": "E. caeruleum",
+        "Count": "30"
+      },
+      {
+        "No": "17",
+        "Species": "E. (Ulocentra) sp.",
+        "Count": "8"
+      },
+      {
+        "No": "18",
+        "Species": "E. zonale",
+        "Count": "10"
+      },
+      {
+        "No": "19",
+        "Species": "Percina (Odontophilus) sp.",
+        "Count": "5"
+      },
+      {
+        "No": "20",
+        "Species": "P. macrocephala",
+        "Count": "1"
+      }
+    ],
+    "Det": "WCS 6/81"
+  },
+  "page_3": {
+    "form_type": "Handwritten field notes card (draft)",
+    "System": "Ohio/Green/Barren",
+    "Co": "Allen",
+    "ST": "Ky",
+    "W.C. STARNES": "",
+    "Date": "10/3/??",
+    "Time": "1300",
+    "Coll#": "24/681",
+    "Locality": "Trammel Fk. at Ky 240. 1 mi W. of Allen Springs",
+    "Coll'rs": "W. & L.S.",
+    "Method": "seine",
+    "H2O Temp": "60s",
+    "Current": "slg. fast",
+    "Width": "20-50",
+    "Depth": "1-3",
+    "Substrate": "rubble, gravel",
+    "Veget.": "Justicia",
+    "Shore": "",
+    "Comments": "P. (odontophilus) sp. from along banks w/ root cover and from Justicia beds, slg. current. P. macrocephala - mid channel 25 silty gravel bottom - mod current.",
+    "Misc Handwritten": "to 315 1.5/83"
+  },
+  "page_4": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll. Act.#": "671",
+    "Continent": "N. Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "Ohio/Green/Barren",
+    "ST": "KY",
+    "Co": "Allen",
+    "Locality": "Trammel Fk at Ky 240, 1 mi W of Allen Springs",
+    "Date": "10/3/76",
+    "Time": "1300",
+    "Coll'rs": "W & L S",
+    "Method": "seine",
+    "H2O Temp": "60s",
+    "Current": "slg. fast",
+    "Width": "20-50",
+    "Depth": "1-3",
+    "Color": "",
+    "Substrate": "rubble, gravel, silt, detritus",
+    "Veget.": "Justicia",
+    "Environs": "Brush",
+    "Comments": "P. (odontophilus) sp. from along banks w/ root cover and from Justicia beds, slug. current. P. macrocephala - mid-channel 25, silty gravel bottom, mod. current.",
+    "Footer": "Collection Lists Filed Separately by Drainage/System, Ocean-Region/Const., or Continent/Country/ST. (Territorials)."
+  }
+}

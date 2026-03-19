@@ -1,0 +1,199 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+      "legibility_issues": "",
+      "fields_uncertain": "",
+      "handwritten_text_not_associated": ""
+    },
+    "page_2": {
+      "form_type": "Species List",
+      "legibility_issues": "",
+      "fields_uncertain": "",
+      "handwritten_text_not_associated": ""
+    }
+  },
+  "page_1": {
+    "DATE": "26 Apr 2009",
+    "TIME": "0945-1600",
+    "FIELD#": "WCS-2701",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "Apalachicola",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "USA",
+        "ST. PROV.": "FL"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Gadsden - Jackson",
+      "MAP SHEET": "",
+      "LOCALITY": "Apalachicola R. from just below Woodruff Dam to Mosquito Canal on S side of Chattahoochee",
+      "LAT": "30.726",
+      "LONG": "84.68626",
+      "OTHER COORDS": "30.6928 / 84.666",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "J.J. Staley FL.",
+      "COLLECTORS": "C.C. Starnes, G.M. Haynes, Josh Tannachill (GA ONE)",
+      "METHOD CAPTURE": "Angling",
+      "DEPTH CAPTURE": "to 2m",
+      "PRESERVATIVE": "",
+      "ECOLOGICAL DATA": {
+        "GENERAL HABITAT": "Very large cypress plain river (small/large stream, upland/lowland, swamp, beach, etc.)",
+        "ELEV.": "",
+        "STREAM WIDTH": "30 ft",
+        "MAX DEPTH": "30 ft",
+        "CURRENT": "strong",
+        "COLOR": "turbid",
+        "TEMP": "18 °C",
+        "SALINITY": "",
+        "TIDE": "",
+        "BOTTOM TYPE": "sand, limestone, silt, detritus",
+        "VEGETATION": "riparian woods"
+      },
+      "ACC.#": "12344",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  },
+  "page_2": {
+    "species": [
+      {
+        "number": "1",
+        "name": "Lepomis osseus",
+        "count": "2",
+        "notes": "adult"
+      },
+      {
+        "number": "2",
+        "name": "L. peltophysis",
+        "count": "",
+        "notes": "several"
+      },
+      {
+        "number": "3",
+        "name": "A. alabamae",
+        "count": "10",
+        "notes": ""
+      },
+      {
+        "number": "4",
+        "name": "A. chrysocephalus",
+        "count": "12",
+        "notes": "(several by angling)"
+      },
+      {
+        "number": "5",
+        "name": "D. capricornis",
+        "count": "",
+        "notes": "adult"
+      },
+      {
+        "number": "6",
+        "name": "D. peltata",
+        "count": "common",
+        "notes": "(few noted)"
+      },
+      {
+        "number": "7",
+        "name": "C. idella",
+        "count": "15",
+        "notes": "very large"
+      },
+      {
+        "number": "8",
+        "name": "C. cyprinid",
+        "count": "6-8",
+        "notes": "several"
+      },
+      {
+        "number": "9",
+        "name": "C. venusta",
+        "count": "2-3",
+        "notes": ""
+      },
+      {
+        "number": "10",
+        "name": "Egrihyn cff cyprinus?",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "number": "11",
+        "name": "C. cfinicit",
+        "count": "two",
+        "notes": "(2 noted)"
+      },
+      {
+        "number": "12",
+        "name": "M. oxobsp.",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "13",
+        "name": "Polybathes",
+        "count": "2",
+        "notes": "obs."
+      },
+      {
+        "number": "14",
+        "name": "M. cyprinid",
+        "count": "1st obs.",
+        "notes": "(2 noted)"
+      },
+      {
+        "number": "15",
+        "name": "Strongylura marina",
+        "count": "",
+        "notes": "30 ft"
+      },
+      {
+        "number": "16",
+        "name": "Morone hybrid?",
+        "count": "2",
+        "notes": "(small noted)"
+      },
+      {
+        "number": "17",
+        "name": "Morone chrysops",
+        "count": "few",
+        "notes": "2 tipped"
+      },
+      {
+        "number": "18",
+        "name": "M. saxatilis",
+        "count": "4-5",
+        "notes": "(small noted)"
+      },
+      {
+        "number": "19",
+        "name": "L. macrochirus",
+        "count": "",
+        "notes": "few"
+      },
+      {
+        "number": "20",
+        "name": "L. microlophe",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "number": "21",
+        "name": "M. salmoides",
+        "count": "40",
+        "notes": ""
+      }
+    ],
+    "text": ""
+  }
+}

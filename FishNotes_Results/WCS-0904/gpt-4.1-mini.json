@@ -1,0 +1,106 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "NCSM Aquatic/Marine Field Data Sheet. Some handwritten entries are difficult to read with minor ambiguity, e.g. locality and some coordinates. Method capture handwritten words are partially unclear but interpreted as 'hand net/spoon'.",
+    "page_2": "W.C. Starnes Collections card. Some handwritten fields overlapping or cramped; 'veget' field content difficult to read, 'coral rock and roller stone' is interpreted.",
+    "page_3": "Species list card with some species names partially illegible but mostly clear. No counts or notes present.",
+    "page_4": "Typed species list, legible."
+  },
+  "page_1": {
+    "DATE": "9 Jul 1978",
+    "TIME": "1300-1600",
+    "FIELD#": "WCS-0964",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I., S shore, W of Pago Pago, A Fago alve, rocky reef area",
+      "LAT": "14° 26.33' S",
+      "LONG": "170° 6.00' W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "sec 0847",
+      "COLLECTORS": "W.C. & L.B. Starnes",
+      "METHOD CAPTURE": "hand net / spoon",
+      "DEPTH CAPTURE": "2 m +",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Drainage/System": "Pacific O.",
+    "Collector": "W.C. Starnes",
+    "Collection#": "0964",
+    "Country": "Am. Samoa",
+    "State": "",
+    "Locality": "Tutuila I., Fagalua bay rocky reef area",
+    "Date": "6/9/78",
+    "Time": "1300-1600",
+    "Collectors": "W. C. S.",
+    "Method": "hand net, spoon",
+    "H2O Temp": "85°",
+    "Current": "tidal",
+    "Width": "",
+    "Depth": "1-30",
+    "Substrate": "coral rock and roller stone",
+    "Vegetation": "",
+    "Shore": "urb. rock",
+    "Comments": "bro. tide 1600"
+  },
+  "page_3": {
+    "text": "Corythoichthys intestinalis\nAmblygobius phalaena\nApogon kallopterus\nScorpaenodes guamensis\nEupomacentrus nigricans\nPraealticus natalis (blenny)"
+  },
+  "page_4": {
+    "species_list": [
+      {
+        "No.": "0904x",
+        "Species": "Corythoichthys intestinalis"
+      },
+      {
+        "Species": "Amblygobius phalaena"
+      },
+      {
+        "Species": "Apogon kallopterus"
+      },
+      {
+        "Species": "Scorpaenodes guamensis"
+      },
+      {
+        "Species": "Eupomacentrus nigricans"
+      },
+      {
+        "Species": "Praealticus natalis (blenny)"
+      }
+    ]
+  }
+}

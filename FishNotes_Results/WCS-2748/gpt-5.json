@@ -1,0 +1,131 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "28 Aug 2009",
+    "TIME": "1730-1830",
+    "FIELD#": "WCS-2748",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Miss. R.",
+        "RIVER SUBBASINS": "Ohio/Tenn / Fr. Broad",
+        "COUNTRY": "USA",
+        "ST/PROV.": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Madison",
+      "MAP SHEET": "",
+      "LOCALITY": "Shut-in Cr., lower 125 m from just above RR crossing to mouth by Lower Shut-in Rd.; 3.0 air mi NW Hot Springs (SR 1303)",
+      "LAT": "35.9188 N",
+      "LONG": "82.8780 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NC 1062",
+      "COLLECTORS": "W.C. Starnes B.H. Tracy",
+      "METHOD CAPTURE": "bp shk; 1341 secs (incl. river)",
+      "DEPTH CAPTURE": "to 0.5 m",
+      "PRESERVATIVE": "eth"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "small upland c.",
+      "ELEV.": "",
+      "STREAM WIDTH": "3-4 m",
+      "MAX DEPTH": "0.3 m",
+      "CURRENT": "fast/mod",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "cobble/gravel; sandy silt",
+      "VEGETATION": "riparian",
+      "SHORE TYPE": "wooded"
+    },
+    "ACC.#": "12344",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "see page_2",
+    "text": "Top margin notes: '11/17/09'. Near title: '2 parts w 2749 in mill.'. Margin note next to coordinates: 'Google'."
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "name": "Campostoma",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "name": "Cyp. galactura",
+        "count": "21",
+        "notes": ""
+      },
+      {
+        "name": "Not. telescopus",
+        "count": "11",
+        "notes": ""
+      },
+      {
+        "name": "Nocomis micropogon",
+        "count": "11",
+        "notes": ""
+      },
+      {
+        "name": "Lux. coccogenis",
+        "count": "11",
+        "notes": ""
+      },
+      {
+        "name": "Not. photogenis ?",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "name": "Not. leuciodus ?",
+        "count": "1-2",
+        "notes": ""
+      },
+      {
+        "name": "Hyp. nigricans",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "Mox. duq. ?",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "Ctt. carolinae",
+        "count": "common",
+        "notes": "verifies NC occur?"
+      },
+      {
+        "name": "E. ruf.",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "name": "E. chlorobranch",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "E. tennesseensis",
+        "count": "2",
+        "notes": "first document NC rec.!"
+      },
+      {
+        "name": "E. blennioides",
+        "count": "few",
+        "notes": ""
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": "Form type: NCSM Aquatic/Marine Field Data Sheet (page 1) with a handwritten species list on the back (page 2). Several handwritten items were faint or abbreviated. RIVER SUBBASINS appears to read 'Ohio/Tenn' followed by 'Fr. Broad' on a second line; both were included, separated by ' / '. LOCALITY included parenthetical 'SR 1303'; handwriting around 'Shut-in Cr.' could be 'Ck' or 'Cr.'; retained as 'Cr.'. Coordinates were written with annotations; long. and some digits were hard to read (looked like 82.8780 W; could possibly be 82.8708 W). A marginal word 'Google' was written beside the coordinates; recorded in page_1 text. METHOD CAPTURE looked like 'bp shk' (backpack shocking); appended '1341 secs (incl. river)' which was written just below. PRESERVATIVE looked like 'eth'; another word may have been started then not finished; only 'eth' kept. BOTTOM TYPE contained 'cobble/gravel; sandy silt'; handwriting crowded into two lines. Species abbreviations were transcribed as written (e.g., 'Cyp. galactura', 'Not.', 'Lux.', 'E. ruf.', etc.). Some species lines include question marks indicating uncertainty by the original author; preserved as part of the names. For 'Ctt. carolinae' the 'Ctt.' was unclear (likely Cottus), and the note '(verifies NC occur?)' was written to the right; retained in notes. Counts such as 'common' and 'few' were transcribed as text instead of numbers. Top margin notes '11/17/09' and '2 parts w 2749 in mill.' were not attached to any specific field and were included under page_1 text."
+}

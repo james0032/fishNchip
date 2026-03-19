@@ -1,0 +1,84 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a structured 'NCSM Aquatic/Marine Field Data Sheet'. Most handwriting is clear. Some uncertainty for the last decimal place of the second longitude value ('-78.6940_' looks like '0' but could be '0'). The 'SPECIES LIST/NOTES' on page 1 includes a table transcribed as an array. The 'COMMON NAME' column has a partially obscured checkmark next to 'mummichog' that appears to be part of the notation. The entry for 'Fundulus heteroclitus' has the common name written as 'mummi chog' with '1' under 'COUNT', which is transcribed as written. The number '1' next to 'Fundulus heteroclitus' is under 'COUNT'. 'Page 2' is a 'W.C. Starnes Collections Card' (a summary card). Handwriting is generally legible. The 'Coll. Act.#' appears to be 'WCS-14971'. Some fields (e.g., 'Coll'rs', 'Comments') are blank. The 'H2O Temp' value '23.5 C' is written on the line; the degree symbol is implied and not written. The 'Environs' value 'backwater area, mud bottom' is transcribed as written, spanning the 'Environs' and possibly 'Veget.' areas, but is associated with 'Environs' based on placement. 'Veget.' field is blank.",
+  "page_1": {
+    "NCSM Aquatic/Marine Field Data Sheet": {
+      "DATE": "27 APR 2004",
+      "TIME": "0900-1130",
+      "FIELD#": "WCS-14971",
+      "REGIONAL DATA": {
+        "Freshwater": {
+          "COUNTY": "Craven",
+          "STATE": "NC",
+          "DRAINAGE": "Trent R / Neuse R"
+        },
+        "Marine": {
+          "OCEAN": "Atlantic",
+          "STATE": "NC",
+          "BAY ESTUARY": "upper Neuse R estuary"
+        }
+      },
+      "LOCALE DATA/COLLECTING INFORMATION": {
+        "LOCALITY": "Mudflat at jct of Upper Broad Cr and Neuse R,\r\n1.2 mi S of Minnesott Beach, 0.5 mi up Broad Cr",
+        "LAT/LONG": "34.98496 N / -76.73144 W; 34.98523 N / -78.6940_ W",
+        "STATION": "",
+        "METHOD CAPTURE": "2 seine hauls: 1- 4.6m bag seine, 2- 1.2m x 1.8m seine",
+        "COLLECTORS": "W.C. Starnes, S. Minkkinen, L. Dorsey",
+        "COLLECTION ID BY": "W.C. Starnes"
+      },
+      "ECOLOGICAL DATA": {
+        "HABITAT": "mudflat",
+        "SALINITY": "slight",
+        "TEMP": "23.5 C",
+        "CURRENT": "sluggish",
+        "STREAM WIDTH / MAX DEPTH": "3m / 0.5m",
+        "VISIBILITY": "0.1m",
+        "BOTTOM": "mud",
+        "EMARG VEG": "none",
+        "SUB VEG": "none",
+        "COVER": "none"
+      },
+      "ACC.#": "",
+      "ADD. NOTES/SPECIES LISTS ETC.": {
+        "SPECIES LIST/NOTES": [
+          {
+            "SPECIES": "Fundulus heteroclitus",
+            "COMMON NAME": "mummi chog",
+            "COUNT": "1",
+            "NOTES": ""
+          },
+          {
+            "SPECIES": "Menidia beryllina",
+            "COMMON NAME": "inland silverside",
+            "COUNT": "4",
+            "NOTES": ""
+          }
+        ]
+      }
+    }
+  },
+  "page_2": {
+    "W.C. Starnes Collections Card": {
+      "Coll. Act.#": "WCS-14971",
+      "Continent": "N. America",
+      "Country": "U.S.A.",
+      "Drainage/System/Subsyst.": "Trent R / Neuse R",
+      "Ocean-Region/Const.": "",
+      "ST": "NC",
+      "Co": "Craven",
+      "Locality": "Mudflat at jct of Upper Broad Cr and Neuse R, 1.2 mi S of Minnesott Beach, 0.5 mi up Broad Cr",
+      "Date": "27 APR 2004",
+      "Time": "0900-1130",
+      "Coll'rs": "",
+      "Method": "2 seine hauls: 1- 4.6m bag seine, 2- 1.2m x 1.8m seine",
+      "H2O Temp": "23.5 C",
+      "Current": "sluggish",
+      "Width": "3m",
+      "Depth": "0.5m",
+      "Color": "",
+      "Substrate": "mud",
+      "Veget.": "",
+      "Environs": "backwater area, mud bottom",
+      "Comments": ""
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: Form identified as a standard NCSM Aquatic/Marine Field Data Sheet. 'TIME' field appears to have a single time interval. 'DATE' field is clear. 'FIELD#' includes the prefix 'WCS-'. 'LAT/LONG' has one set of coordinates, likely start/end points combined? Coordinates appear as a single line but format suggests it might be a single point (Lat/Long). The values are '36.20530 / -75.74502'. 'METHOD CAPTURE' has writing both above and below the line, with 'beach seine (15.2 m)' above and what appears to be '25 mm' below; the '25 mm' is transcribed but its association is ambiguous. 'WATER TEMP', 'AIR TEMP', 'STREAM WIDTH', and 'MAX DEPTH' are written clearly. 'CURRENT' is listed as 'moderate'. 'SALINITY' is 'slight'. 'COMMENTS' is a single line: 'Cape Hatteras National Seashore Pea Island COE'. Text in the bottom section (near ACC.#) is difficult to read and does not appear to be a clear field; it's noted as unassociated text. Page 2: The form is labeled 'W.C. Starnes Collections Card'. All fields are typed or printed, no handwritten entries, so all values are transcribed as the printed labels indicate. 'Coll. Act.#', 'Continent', etc. are left as empty strings.",
+  "page_1": {
+    "DATE": "18 May 2005",
+    "TIME": "1130-1315",
+    "FIELD#": "WCS-6145",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "DRAINAGE": ""
+      },
+      "MARINE": {
+        "OCEAN-REGION/CONSTITUENT": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "Pamlico Sound, E side, just S of New Inlet,",
+      "LAT/LONG": "36.20530 / -75.74502",
+      "METHOD CAPTURE": "beach seine (15.2 m) 25 mm",
+      "WATER TEMP": "26.5 C",
+      "AIR TEMP": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "1.0 m",
+      "CURRENT": "moderate",
+      "SALINITY": "slight",
+      "COMMENTS": "Cape Hatteras National Seashore Pea Island COE"
+    },
+    "ECOLOGICAL DATA": {
+      "BOTTOM SUBSTRATE": "",
+      "COVER": "",
+      "AQUATIC VEGETATION": "",
+      "RIPARIAN VEGETATION": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC.": "",
+    "unassociated_text": "Aquatic/Marine Field Data Sheet N.C. State Museum of Natural Sciences"
+  },
+  "page_2": {
+    "Coll. Act.#": "",
+    "Continent": "",
+    "Country": "",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "",
+    "ST": "",
+    "Co": "",
+    "Locality": "",
+    "Date": "",
+    "Time": "",
+    "Coll'rs": "",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "",
+    "printed_form_label": "W.C. Starnes Collections Card"
+  }
+}

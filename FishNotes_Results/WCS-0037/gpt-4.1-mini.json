@@ -1,0 +1,81 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: NCSM Aquatic/Marine Field Data Sheet. Some handwritten text was difficult to read precisely, especially locality annotations and some abbreviations. Certain field values contained multiple slashes and overlapping crossed-out text which was carefully excluded per instructions.",
+    "page_2": "Form type: W.C. Starnes Collections summary card. Some parts of the card were very faint and typed with low contrast, but all fields were readable enough to transcribe."
+  },
+  "page_1": {
+    "DATE": "9 Jul 1969",
+    "TIME": "",
+    "FIELD#": "WCS-0037",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Miss.",
+        "RIVER SUBBASINS": "Ohio/Temp/Sequatchie",
+        "COUNTRY": "USA",
+        "ST./PROV.": "TN",
+        "UNLABELED DATE FIELD": "0161-99"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Rledsoc",
+      "MAP SHEET": "",
+      "LOCALITY": "Sequatchie R. (contain ... (approx. scale 0.8 mi) Cumberland 4' sim. ca 13 air mi NNE Pikeville)",
+      "LAT": "35.7312 N",
+      "LONG": "85.03600 E",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W S Bouchard",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176 aged 12/69",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "0037",
+      "Drainage/System": "",
+      "St.": "",
+      "Co.": "",
+      "Locality": "Sequatchie R.",
+      "Date": "7/9/69",
+      "Time": "",
+      "Coll'rs": "",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Color": "",
+      "Shore": "",
+      "Comments": "Agd 12/69 (species list attached)"
+    }
+  }
+}

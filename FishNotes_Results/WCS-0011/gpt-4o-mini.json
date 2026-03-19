@@ -1,0 +1,73 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Some text in the form appears mildly smudged but is generally legible. The locality coordinates are well-structured, and no sections were missing; however, some fields are left blank.",
+    "page_2": "The second page contains mostly shorthand notes with partial words and higher-level summaries. Overall legibility is fair."
+  },
+  "page_1": {
+    "DATE": "16 Apr 1969",
+    "TIME": "",
+    "FIELD#": "WCS-0011",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Miss. R.",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "Cossatot",
+        "COUNTRY": "USA",
+        "ST/PROV": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALE": "Little Laurel Ck. at TN 59",
+      "LAT": "35.3222 N",
+      "LONG": "89.4504",
+      "Vessel": "",
+      "CRUISE": "",
+      "STA#": "",
+      "COLLECTORS": "W.C. Starnes, D.A. Stiles, R. Stiles",
+      "METHOD CAPTURE": "Seine",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small/large stream, upland/lowland, swamp, beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2179",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "0011",
+      "Drainage/System": "Mississippi R./St. P. Co. Fayette",
+      "Locality": "Little Laurel Ck. at TN 59",
+      "Date": "16 Apr 1969",
+      "Time": "",
+      "Coll'rs": "W.C. Starnes, R. Comiskey, R. Stiles",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Color": "",
+      "Shore": "",
+      "Comments": "A. miltus, C. umbilic, E. parynon - small size fish. (species list attached)"
+    }
+  }
+}

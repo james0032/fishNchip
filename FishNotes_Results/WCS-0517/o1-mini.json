@@ -1,0 +1,42 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1: Identified as a typed species list card. All printed text legible; check mark scribble to right of species entry ignored.",
+    "Page 2: Identified as W.C. Starnes Collections card. Handwritten note 'Apl 12/75 - walllage-' uncertain reading of 'walllage-'; printed '(species list attached)' included in Comments. Fields with no entries left as empty strings."
+  ],
+  "page_1": {
+    "Form": "Species List Card",
+    "Drainage": "TENNESSEE/CLINCH",
+    "Coll#": "517",
+    "Locality": "Clinch R.-(Norris Reservoir) at Cove Cr. embayment, Campbell Co., Tn.",
+    "Date": "9 Dec 1975",
+    "Collector(s)": "TVA",
+    "Species List": [
+      {
+        "Number": "01",
+        "Species": "Stizostedion vitreum",
+        "Count": "1"
+      }
+    ]
+  },
+  "page_2": {
+    "Form": "W.C. STARNES COLLECTIONS",
+    "Coll.#": "517",
+    "Drainage/System": "Tenn. / Clinch",
+    "ST": "Tn.",
+    "Co": "Campbell",
+    "Locality": "Clinch R. (Norris Res.) - Cove C. embayment",
+    "Date": "9 Dec 1975",
+    "Time": "",
+    "Coll'rs": "TVA",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Shore": "",
+    "Comments": "Apl 12/75 - walllage- (species list attached)"
+  }
+}

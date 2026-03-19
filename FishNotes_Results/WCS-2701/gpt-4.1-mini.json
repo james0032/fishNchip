@@ -1,0 +1,158 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "general": "Page 1 contains a pre-printed aquatic/marine field data sheet partially filled out by hand with some text written above, below, and beside fields. Handwriting is moderately legible with some abbreviations and scientific names that required attention.",
+    "page_1": "Date modified twice, oldest crossed out; Date finally taken as Apr 16 2005. Time listed as two intervals; separation unclear, transcribed with slash. Handwriting mostly legible though some names abbreviated or scientific names partially unclear. Some fields contain notes written above or below lines handled as continuation. Method Capture field heavily annotated with overlapping text; transcribed fully but some words uncertain. Some handwritten words difficult to distinguish (e.g. collectors' names).",
+    "page_2": "Handwritten species list contains many abbreviations with scientific names and counts; some words smudged or overwritten. Numeric counts are estimates made with symbols like ±. Some phrases difficult to transcribe exactly (e.g., 'obsers' assumed as 'observers'). Species names mostly taken from commonly known freshwater fish genera or scientific notation approximated as best readable.",
+    "form types": {
+      "page_1": "NCSM Aquatic/Marine Field Data Sheet",
+      "page_2": "Free-form handwritten species list and notes"
+    }
+  },
+  "page_1": {
+    "DATE": "16-17 Apr 2005 / 5/21/09",
+    "TIME": "0645-1600 / 0730-1430",
+    "FIELD#": "WCS-2701",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "Appalachicola",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "USA",
+        "ST./PROV.": "FL"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Gadsden-Jackson",
+      "MAP SHEET": "~12 mi reach",
+      "LOCALITY": "Appalachicola R. from just below Woodruff Dam to Mosquito Creek on W side of Chattahoochee",
+      "LAT/LONG": "30.7076 / 84.9626 - 30.6928 / 84.8666",
+      "OTHER COORDS": "J. Isely's FL pt.",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "J. J. Isely",
+      "COLLECTORS": "W.C. Starnes, G.M. Hayes, Josh Tannahill (GA ONE), Travis Ingram, boat shock",
+      "METHOD CAPTURE": "boat shock / trolling to 2 m / net frame dragging",
+      "PRESERVATIVE": "ethanol"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Very large coastal plain river",
+      "ELEV.": "",
+      "STREAM WIDTH": "1000 m",
+      "MAX DEPTH": "30 ft",
+      "CURRENT": "strong",
+      "COLOR": "turbid",
+      "TEMP": "18°C",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "sand, limestone, silt, detritus",
+      "VEGETATION": "",
+      "SHORE TYPE": "Riparian woods"
+    },
+    "ACC.#": "12344",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "upper & up 15 ft ft"
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "species": "L. agassizii",
+        "notes": "observers - adult 2 rated"
+      },
+      {
+        "species": "L. platyrhychus?",
+        "notes": "adult - several \""
+      },
+      {
+        "species": "Hose alabama",
+        "count": "10 ±",
+        "notes": "2 noted"
+      },
+      {
+        "species": "A. chrysochelius",
+        "count": "12 ±",
+        "notes": "from netted (several by angling)"
+      },
+      {
+        "species": "D. capelan",
+        "notes": "adult m3 rated"
+      },
+      {
+        "species": "D. pictus",
+        "notes": "common (from nets etc)"
+      },
+      {
+        "species": "Cf. idetta",
+        "count": "15 ±",
+        "notes": "w/ pc (fing young)"
+      },
+      {
+        "species": "Cyp. carpio",
+        "count": "6-8"
+      },
+      {
+        "species": "Cyp. verneta",
+        "count": "2-3 rated"
+      },
+      {
+        "species": "Cypmani of cyprnus / cf vilticus?",
+        "count": "2 rated",
+        "notes": "(few netted)"
+      },
+      {
+        "species": "Moxostom sp.",
+        "count": "1",
+        "notes": "reletes"
+      },
+      {
+        "species": "Pylodatus",
+        "count": "2 obse."
+      },
+      {
+        "species": "Mygi / cypla",
+        "count": "15 ± obs.",
+        "notes": "samed (2 rolls)"
+      },
+      {
+        "species": "Stronglura marina",
+        "count": "-30 ±",
+        "notes": "(few rated)"
+      },
+      {
+        "species": "Morone hybrid?",
+        "count": "2",
+        "notes": "(1 small rated)"
+      },
+      {
+        "species": "Morone chrysops",
+        "count": "few 7-8",
+        "notes": "4 feet (2 clipped)"
+      },
+      {
+        "species": "M. saxatilis",
+        "count": "2",
+        "notes": "small rated"
+      },
+      {
+        "species": "L. macrocach.",
+        "count": "4-5",
+        "notes": "1/ rated"
+      },
+      {
+        "species": "L. microtyn",
+        "notes": "few (rarely)"
+      },
+      {
+        "species": "M. saxatulus",
+        "count": "40 ±",
+        "notes": "n/12 (1 rated)"
+      }
+    ]
+  }
+}

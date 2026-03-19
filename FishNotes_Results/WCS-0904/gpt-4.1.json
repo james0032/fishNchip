@@ -1,0 +1,129 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 was a NCSM Aquatic/Marine Field Data Sheet; mostly clear except for some handwritten locality notes which were hard to parse (e.g. 'Fag alle... rocky reef area'), collector names and permit numbers were somewhat hard to read. Page 2 was a W.C. Starnes collection card with legible handwriting, but locality and substrate had some ambiguous marks and crossed-out lines. Page 3 was a handwritten species list; some scientific names were crossed out and replaced, but most were legible. Page 4 contains a clearly handwritten species list card. Species names were copied exactly even if unusual forms were used. Some values above lines and carets in Page 1 were interpreted to be part of the same field. No notes or data fields were left completely unreadable; any crossed-out text was ignored.",
+  "page_1": {
+    "DATE": "9 Jul 1978",
+    "TIME": "1300-1600",
+    "FIELD#": "WCS-0904",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I., S shore, W of Pago Pago\nFag alle, rocky reef area",
+      "LAT": "14.26338",
+      "LONG": "170.6800w",
+      "OTHER COORDS": "",
+      "VESSEL": "59",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "sec 0847",
+      "COLLECTORS": "W.C. & L.B. Starnes",
+      "METHOD CAPTURE": "hand/spn",
+      "DEPTH CAPTURE": "2m +",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Drainage/System": "Pacific O.",
+    "W.C. STARNES": "",
+    "Coll.#": "0904",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "Tutuila I.\nFag alle, bay, rocky reef area",
+    "Date": "6/9/78",
+    "Time": "13-1600",
+    "Coll'rs": "W.C.S.",
+    "Method": "hand/spn",
+    "H2O Temp": "~85°",
+    "Current": "tidal",
+    "Width": "",
+    "Depth": "1-3m",
+    "Substrate": "coral rock, coral rubble, sand",
+    "Veget.": "",
+    "Shore": "rocky beach",
+    "Comments": "low tide/1600",
+    "No. Spns.": "",
+    "Species": "",
+    "text": ""
+  },
+  "page_3": {
+    "species_list": [
+      {
+        "name": "Corythichthys intestinalis"
+      },
+      {
+        "name": "Amblygobius phalaena"
+      },
+      {
+        "name": "Apogon kallopterus"
+      },
+      {
+        "name": "Serpaenodes guamensis"
+      },
+      {
+        "name": "Eupomacentrus nigricans"
+      },
+      {
+        "name": "Praealticus natalis (blenny)"
+      }
+    ]
+  },
+  "page_4": {
+    "species_list": [
+      {
+        "number": "",
+        "name": "Corythichthys intestinalis"
+      },
+      {
+        "number": "",
+        "name": "Amblygobius phalaena"
+      },
+      {
+        "number": "",
+        "name": "Apogon kallopterus"
+      },
+      {
+        "number": "",
+        "name": "Serpaenodes guamensis"
+      },
+      {
+        "number": "",
+        "name": "Eupomacentrus nigricans"
+      },
+      {
+        "number": "",
+        "name": "Praealticus natalis (blenny)"
+      }
+    ]
+  }
+}

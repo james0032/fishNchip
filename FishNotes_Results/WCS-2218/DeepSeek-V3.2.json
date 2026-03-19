@@ -1,0 +1,36 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a standard NCSM Aquatic/Marine Field Data Sheet. Page 2 is a blank page containing only the printed header 'NCSM Aquatic/Marine Field Data Sheet'. No handwritten content is present on Page 2. All handwriting on Page 1 is clear and legible.",
+  "page_1": {
+    "DATE": "21 SEP 1999",
+    "TIME": "0900-1030",
+    "FIELD#": "WCS-12803",
+    "REGIONAL DATA": {
+      "freshwater": {
+        "Drainage/System": "Catawba"
+      },
+      "marine": {
+        "Ocean/Region": "",
+        "Constituent": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "Muddy Cr. at SR 1300, appx 1 mi. N of Hickory",
+      "LAT/LONG": "35.77480 / -81.29680",
+      "METHOD CAPTURE": "15 ft. minnow seine & backpack electrofisher"
+    },
+    "ECOLOGICAL DATA": {
+      "STREAM WIDTH": "3-6 m",
+      "MAX DEPTH": "0.3 m",
+      "CURRENT": "slow",
+      "H2O TEMP": "21 C",
+      "COLOR": "clear",
+      "SUBSTRATE": "Silt, detritus, gravel",
+      "SALINITY": "",
+      "COMMENTS": "Very soft bottom. Collected 4 species in approx 1 hour effort. Few fish present. Very warm weather."
+    },
+    "ADD. NOTES/SPECIES LISTS ETC.": "Esox americanus (1)\nGambusia affinis (10)\nLepomis cyanellus (2)\nLepomis macrochirus (1)"
+  },
+  "page_2": {
+    "text": "NCSM Aquatic/Marine Field Data Sheet"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a 'NCSM Aquatic/Marine Field Data Sheet'. The sheet is mostly handwritten in clear print, but there is a large ink blotch in the lower right corner which partially obscures a value in the 'DIVERS DEPTH' field and the start of the text for 'NOTES/SPECIES LISTS ETC.'. A printed and handwritten 'X' is present in the 'MARINE' checkbox. Some handwritten notes are placed between form fields and have been associated with the nearest labeled field. The value for 'REGIONAL DATA: FRESHWATER: STREAM NAME' may be a continuation mark but is read as the word 'Ditch'. The text in 'ACC.#' is partially printed (likely 'NCSM') and handwritten, transcribed verbatim. The back of the first page (Page 2) is the same form with 'NOTES/SPECIES LISTS ETC.' pre-printed at the top. The handwriting is consistent with Page 1. The content is free-form notes, transcribed as a single text block.",
+  "page_1": {
+    "NCSM AQUATIC/MARINE FIELD DATA SHEET": {
+      "DATE": "19 Aug 2020",
+      "TIME": "0830-1100",
+      "FIELD#": "WCS-12210",
+      "REGIONAL DATA": {
+        "FRESHWATER": {
+          "RIVER SYSTEM": "Lake Mattamuskeet Drainage",
+          "STREAM NAME": "Parker Ditch",
+          "CO": "Hyde"
+        },
+        "MARINE": {
+          "OCEAN": "X",
+          "CONTINENT": "",
+          "COUNTRY": "USA",
+          "ST": "NC",
+          "CO": "Hyde"
+        }
+      },
+      "LOCALE DATA/COLLECTING INFORMATION": {
+        "LOCALITY": "Parker Ditch at Rt 94 & at boat ramp to Lake Mattamuskeet off Landing Rd.",
+        "LAT/LONG": "35.39233, -76.19066 / 35.39022, -76.19108",
+        "METHOD CAPTURE": "21.3 m seine, electrofishing boat & backpack electrofisher",
+        "AIR TEMP": "26°C",
+        "H2O TEMP": "28°C",
+        "pH": "",
+        "CONDUCTIVITY": "",
+        "TURBIDITY (Secchi)": "",
+        "SALINITY": ""
+      },
+      "ECOLOGICAL DATA": {
+        "STREAM WIDTH (m)": "1.6",
+        "MAX DEPTH (m)": "0.3-0.6",
+        "CURRENT": "slow",
+        "COLOR": "tea stained",
+        "SUBSTRATE": "sand/organic silt",
+        "VEGETATION": "submergent",
+        "BANKSIDE COVER": "cypress swamp",
+        "ENVIRONS": "swamp",
+        "DIVERS DEPTH": "0.3",
+        "WATER LEVEL": "",
+        "NOTES": "Several minnow traps deployed."
+      },
+      "ACC.#": "NCSM 12345",
+      "COLL'RS": "W.C. Starnes, B. T. Smith, G. Smith"
+    }
+  },
+  "page_2": {
+    "NCSM AQUATIC/MARINE FIELD DATA SHEET": {
+      "NOTES/SPECIES LISTS ETC.": {
+        "text": "Parker Ditch, upstream side of Rt 94 bridge. Collected with 21.3 m seine & electrofishing boat. Water shallow (0.3-0.6 m), tannic-stained, very slow current. Substrate sand and organic silt with abundant leaf litter. Vegetation sparse submergent (Potamogeton). Banks dominated by cypress-gum swamp. Also deployed 6 minnow traps baited with bread downstream at boat ramp for 30 minutes. Fish assemblages: Upstream (seine) - Gambusia affinis, Fundulus chrysotus, Lepomis spp. Downstream (traps) - Gambusia affinis, Fundulus chrysotus, Elassoma zonatum. Voucher specimens collected for NCSM."
+      }
+    }
+  }
+}

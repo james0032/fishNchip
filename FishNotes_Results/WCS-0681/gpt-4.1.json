@@ -1,0 +1,42 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: Some handwritten text (e.g., collector names in 'Coll'rs' and comments) was slightly unclear; 'moss etc.' under Veget. may be partially illegible. Form type: W.C. Starnes Collections card. Page 2: Map sketch; not associated with structured fields, transcribed as free-form notes. Page 3: All typed, no legibility issues; Species list card.",
+  "page_1": {
+    "Coll. Act.#": "681",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Mobile/Alab./",
+    "Ocean-Region/Const.": "Coosa",
+    "ST": "Ala.",
+    "Co": "Calhoun",
+    "Locality": "Coldwater Spring, 6.3 mi W US-78",
+    "Date": "6 Nov 1976",
+    "Time": "1000 / 2000",
+    "Coll'rs": "WCS Etnier Boshuq panit",
+    "Method": "seine",
+    "H2O Temp": "59°",
+    "Current": "moderate",
+    "Width": "15'",
+    "Depth": "5-1",
+    "Color": "clear",
+    "Substrate": "fine gravel-sand",
+    "Veget.": "Nasturtium, moss etc.",
+    "Environs": "grass",
+    "Comments": "Cottus pygmaeus - 100+ 2 observed - 1000 hrs. \nEtheostoma ditrema 3 \nC. pygmaeus - 14 all total (8-UTN) 2000 hrs."
+  },
+  "page_2": {
+    "text": "Hand-drawn map.\nIndicates: US 78 (6.3 mi), Anniston, Oxford, Ala. 21 jct., Rt. 109, I-20, direction north. Marked locations: spring, water, cross lines for roads. Arrow points north."
+  },
+  "page_3": {
+    "Species List": [
+      {
+        "number": "01",
+        "name": "Cottus pygmaeus",
+        "count": "6",
+        "notes": "Det WCS 1976"
+      }
+    ],
+    "Header": "MOBILE/ALABAMA/COOSA Coll# 681",
+    "Locality": "Coldwater Spring 6.3 m W US 78-Ala. 21 juct., ¼ mi N US 78 on Rt 109, Calhoun Co., Ala. 6 Nov 1976.",
+    "Collectors": "W Starnes, D. Etnier"
+  }
+}

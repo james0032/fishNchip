@@ -1,0 +1,75 @@
+{
+  "TRANSCRIPTION NOTES": "Both pages were legible; minor uncertainty about handwritten text: 'mod.' in page 1 (could be 'moderate'). The abbreviation 'Det WCS 8/81' is transcribed verbatim. Page 1 is a species list card with typed information and species tallies, and Page 2 is a W.C. Starnes Collections summary card with handwritten info. All field labels matched standard forms as described.",
+  "page_1": {
+    "Collection": {
+      "Drainage": "KLAMATH (lower)",
+      "Coll#": "1394",
+      "Site": "Spencer Cr. @ 4 mi above Klamath R. @ 15 air mi W Klamath Falls, Klamath Co., Ore.",
+      "Date": "21 June 1981",
+      "Collectors": "W & L Starnes"
+    },
+    "Species List": [
+      {
+        "number": "01",
+        "name": "Lampetra lethophaga?",
+        "count": "1",
+        "notes": "185 mm TL, teeth mod. well-dev., gut non-func.(?), but buccal 14% of TL (??) (found dead)"
+      },
+      {
+        "number": "02",
+        "name": "Salmo gairdneri",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "03",
+        "name": "Rhinichthys osculus",
+        "count": "33",
+        "notes": ""
+      },
+      {
+        "number": "04",
+        "name": "Catostomus rimiculus",
+        "count": "1",
+        "notes": "Det WCS 8/81"
+      },
+      {
+        "number": "05",
+        "name": "Gasterosteus aculeatus",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "06",
+        "name": "Cottus klamathensis?",
+        "count": "1",
+        "notes": ""
+      }
+    ]
+  },
+  "page_2": {
+    "W.C. Starnes Collections": {
+      "Coll. Act.#": "1394",
+      "Continent": "N. Am.",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "Klamath",
+      "Ocean-Region/Const.": "Klamath",
+      "ST": "Ore.",
+      "Co": "Klamath",
+      "Locality": "Spencer Cr. @ 4 mi above conf. w/Klamath R. @ 15 air mi W Klamath Falls",
+      "Date": "21 June 1981",
+      "Time": "",
+      "Coll'rs": "W & L S.",
+      "Method": "seine",
+      "H2O Temp": "60°",
+      "Current": "mod.",
+      "Width": "12-15'",
+      "Depth": "1-4'",
+      "Color": "clear",
+      "Substrate": "silt, sand, debris",
+      "Veget.": "thick marginal, mats",
+      "Environs": "rip. bush, meadow, conf. forest.",
+      "Comments": ""
+    }
+  }
+}

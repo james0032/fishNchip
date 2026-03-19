@@ -1,0 +1,107 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Legible handwriting overall but some crossed-out and overwritten words which were carefully ignored; the form type is NCSM Aquatic/Marine Field Data Sheet. Some text near MAP SHEET and LOCALITY was overwritten and partially illegible, transcribed best guess excluding crossed out portions. Multiple corrections and overwriting in LAT/LONG coordinates.",
+    "page_2": "Handwritten species list and vial/trog sample notes; some species names difficult to confirm, spelled as best as possible. Possibly scientific names abbreviated or common names. Some crossed-out and overwritten numbers ignored."
+  },
+  "page_1": {
+    "DATE": "17 July 2009",
+    "TIME": "1530-1550",
+    "FIELD#": "WCS-2727",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "Tallaboa",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "Puerto Rico",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Municipio Peñuelas",
+      "MAP SHEET": "0,2 am",
+      "LOCALITY": "Rio Tallaboa PR 132 N of Tallaboa Alta, 6.7 mi NW Ponce",
+      "LAT": "18.0536 N",
+      "LONG": "66.7085 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Sumer a 2720",
+      "METHOD CAPTURE": "2 bp / 8 hooks",
+      "DEPTH CAPTURE": "to 1 m",
+      "PRESERVATIVE": "Seed ethyl"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland creek",
+      "ELEV.": "",
+      "STREAM WIDTH": "10-15 ft",
+      "MAX DEPTH": "1 m",
+      "CURRENT": "fast / sluggish",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "large cobble, boulders, gravel",
+      "VEGETATION": "",
+      "SHORE TYPE": "gloss incised channel"
+    },
+    "ACC.#": "12347",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "NCSU - 29A"
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "name": "Aguatilla",
+        "count": "3-4",
+        "notes": "N/R"
+      },
+      {
+        "name": "Agarstoma",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "name": "Awacues",
+        "count": "11",
+        "notes": ""
+      },
+      {
+        "name": "Gobsenius",
+        "count": "11",
+        "notes": ""
+      },
+      {
+        "name": "Sicydium",
+        "count": "11",
+        "notes": ""
+      },
+      {
+        "name": "Poin. Croco",
+        "count": "few",
+        "notes": ""
+      }
+    ],
+    "vial_trog_#s": [
+      {
+        "number": "C72-74",
+        "species": "P. Croco"
+      },
+      {
+        "number": "C75",
+        "species": "Sicydium sp."
+      },
+      {
+        "number": "D-01-13",
+        "species": "Sicydium sp."
+      }
+    ]
+  }
+}

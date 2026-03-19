@@ -1,0 +1,104 @@
+```json
+{
+    "TRANSCRIPTION NOTES": "Page 1 appears to be a structured 'NCSM Aquatic/Marine Field Data Sheet' form, mostly typed with some handwritten additions. The handwriting is generally clear. The entry for 'DATE' uses a mix of typed and handwritten numerals. The 'LOCALITY' entry has a small, handwritten addition to the typed text. The field 'RIV. KM' has a value '7' which is handwritten above a typed line. On Page 2, the upper section is a structured 'W.C. Starnes Collections card' form, mostly typed and very clear. The lower section is a handwritten species list. The handwriting on the species list is generally clear, though some species names (e.g., 'Hybognathus placitus') have slightly ambiguous characters. The 'Morpho.' and 'Notes' columns were left blank on this card.",
+    "page_1": {
+        "DATE": "15 Apr 1986",
+        "TIME": "",
+        "FIELD #": "WCS-1256",
+        "REGIONAL DATA": {
+            "MARINE": {
+                "Ocean": "ATLANTIC",
+                "State": "NC",
+                "County": "CARTERET"
+            },
+            "FRESH": {
+                "State": "",
+                "County": "",
+                "Drainage": "",
+                "Sub-Drainage": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "Snipe Pt., Newport R., just above mouth / Newport",
+            "LAT/LONG": "34.71190N 76.70120W",
+            "METHOD OF CAPTURE": "Seine, 8'",
+            "RIV. KM": "7",
+            "STREAM WIDTH / MAX DEPTH": "150m / 1.5m",
+            "CURRENT": "Sluggish",
+            "BOTTOM": "Sft. muck, some shell",
+            "CLARITY": "Clear",
+            "TEMPERATURE (C)": "19",
+            "SALINITY": "Slight"
+        },
+        "ECOLOGICAL DATA": {
+            "ENVIRONMENT": "Upper estuary",
+            "COMMENTS": "Marsh-lined",
+            "VEGETATION": "Marsh grass, some algae"
+        },
+        "ACC. #": "",
+        "ADD. NOTES / SPECIES LISTS ETC.": "On back"
+    },
+    "page_2": {
+        "W.C. Starnes Collections Card": {
+            "Coll. Act.#": "WCS-1256",
+            "Continent": "No. Amer.",
+            "Country": "U.S.A.",
+            "Drainage/System/Subsyst.": "Newport R., just above mouth",
+            "Ocean-Region/Const.": "",
+            "ST": "NC",
+            "Co": "Carteret",
+            "Locality": "Snipe Pt.",
+            "Date": "15 Apr 1986",
+            "Time": "",
+            "Coll'rs": "W.C. Starnes, K.J. Sulak",
+            "Method": "Seine, 8'",
+            "H2O Temp": "19",
+            "Current": "Sluggish",
+            "Width": "150m",
+            "Depth": "1.5m",
+            "Color": "Clear",
+            "Substrate": "Sft. muck, some shell",
+            "Veget.": "Marsh grass",
+            "Environs": "Upper estuary",
+            "Comments": ""
+        },
+        "Species List": [
+            {
+                "Number": "1",
+                "Name": "Fundulus heteroclitus",
+                "Count": "36",
+                "Morpho.": "",
+                "Notes": ""
+            },
+            {
+                "Number": "2",
+                "Name": "Cyprinodon variegatus",
+                "Count": "2",
+                "Morpho.": "",
+                "Notes": ""
+            },
+            {
+                "Number": "3",
+                "Name": "Menidia sp.",
+                "Count": "4",
+                "Morpho.": "",
+                "Notes": ""
+            },
+            {
+                "Number": "4",
+                "Name": "Palaemonetes pugio",
+                "Count": "6",
+                "Morpho.": "",
+                "Notes": ""
+            },
+            {
+                "Number": "5",
+                "Name": "Penaeus aztecus",
+                "Count": "1",
+                "Morpho.": "",
+                "Notes": ""
+            }
+        ]
+    }
+}
+```

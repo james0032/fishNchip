@@ -1,0 +1,129 @@
+{
+  "page_1": {
+    "header": {
+      "Drainage": "PEEDEE/LUMBER R.",
+      "Coll#": "1082",
+      "Locality": "Lumber R. -by Wagram-Maxton Hy @ 5 mi SSE Wagram, Scotland Co., N.C.",
+      "Date": "5 July 1979",
+      "Collectors": "W. & L. Starnes"
+    },
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Esox americanus",
+        "count": "3",
+        "notes": ""
+      },
+      {
+        "number": "02",
+        "name": "E. niger",
+        "count": "1",
+        "notes": "(juv)"
+      },
+      {
+        "number": "03",
+        "name": "Hybopsis sp.",
+        "count": "12",
+        "notes": "(25-77 mm SL incl tub. male)"
+      },
+      {
+        "number": "04",
+        "name": "Minytrema melanops",
+        "count": "29",
+        "notes": "(y-o-y)"
+      },
+      {
+        "number": "05",
+        "name": "Noturus gyrinus",
+        "count": "3",
+        "notes": ""
+      },
+      {
+        "number": "06",
+        "name": "N. insignis",
+        "count": "13",
+        "notes": ""
+      }
+    ],
+    "trailer": "(cont'd)"
+  },
+  "page_2": {
+    "header": {
+      "Drainage": "PEEDEE/LUMBER R.",
+      "Coll#": "1082 (cont'd)"
+    },
+    "species_list": [
+      {
+        "number": "07",
+        "name": "Aphredoderus sayanus",
+        "count": "8",
+        "notes": ""
+      },
+      {
+        "number": "08",
+        "name": "Chologaster cornuta",
+        "count": "17",
+        "notes": ""
+      },
+      {
+        "number": "09",
+        "name": "Elassoma zonatum",
+        "count": "4",
+        "notes": ""
+      },
+      {
+        "number": "10",
+        "name": "Etheostoma olmstedi",
+        "count": "8",
+        "notes": "(7 y-o-y)"
+      },
+      {
+        "number": "11",
+        "name": "E. serriferum",
+        "count": "11",
+        "notes": ""
+      },
+      {
+        "number": "12",
+        "name": "Percina crassa",
+        "count": "1",
+        "notes": "(juv)"
+      }
+    ],
+    "footer": "Det WCS 12/79"
+  },
+  "page_3": {
+    "form_type": "W.C. STARNES COLLECTIONS",
+    "Coll#": "1082",
+    "Drainage/System": "Peede/lumba",
+    "ST": "NC",
+    "Co": "Hoke-Scotland",
+    "Locality": "Lumber R. 5 mi SSE Wagram",
+    "by": "Wagram-Maxton Hy",
+    "Date": "5 July 1979",
+    "Time": "",
+    "Coll'rs": "W. & L. S.",
+    "Method": "25', 1/2\" seine",
+    "H2O Temp": "",
+    "Current": "mod.",
+    "Width": "40",
+    "Depth": "1-6'",
+    "Substrate": "sand - gravel",
+    "Veget.": "sphanius",
+    "Color": "acid-stain",
+    "Shore": "leaf bottom",
+    "Environs": "pine",
+    "Comments": "Hybopsis from sand shoal w/ fine gravel",
+    "text": "(species list attached)"
+  },
+  "TRANSCRIPTION NOTES": [
+    "Form types: pages 1–2 are typed species list cards; page 3 is a W.C. Starnes Collections card.",
+    "Several handwritten elements on page 3 were difficult to read. 'Drainage/System' looks like 'Peede/lumba' (intended Pee Dee/Lumber). Counties read as 'Hoke-Scotland'.",
+    "Method on page 3 is hard to decipher; it appears to read '25', 1/2\" seine' but mesh size may be misread.",
+    "Vegetation on page 3 is unclear; it looks like 'sphanius' (possibly 'sphagnum'); transcribed literally as seen.",
+    "Color 'acid-stain' and 'Shore leaf bottom' were interpreted from handwriting that was faint.",
+    "Species name on page 2 item 10 had an inserted character; transcribed as 'Etheostoma olmstedi'.",
+    "Minytrema melanops spelling on page 1 was taken as typed; if the 'i/y' looked ambiguous, it was rendered as 'Minytrema'.",
+    "No time or water temperature was provided on page 3."
+  ]
+}

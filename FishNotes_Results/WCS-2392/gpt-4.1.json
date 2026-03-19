@@ -1,0 +1,60 @@
+{
+  "TRANSCRIPTION NOTES": "Some handwritten text was difficult to decipher, especially the collector's and locality names, as well as the method of capture. Strike-throughs were ignored per guidelines. All other fields were transcribed as presented. Form identified as NCSM Aquatic/Marine Field Data Sheet. Second page is blank.",
+  "page_1": {
+    "DATE": "'1 Apr 2003'",
+    "TIME": "1245-1845",
+    "FIELD#": "WCS-2392",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Savannah",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "Stevens C.",
+        "COUNTRY": "USA",
+        "ST/PROV.": "SC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Edgefield",
+      "MAP.SHEET": "above",
+      "LOCALITY": "Beaverdam C. at S58, 5.2 mi WNW Edgefield",
+      "LAT": "33.8137",
+      "LONG": "82.0558",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "SC-03-19",
+      "COLLECTORS": "S&Z 2391",
+      "METHOD CAPTURE": "6p shocker, 12' seine",
+      "DEPTH CAPTURE": "to 3'",
+      "PRESERVATIVE": "EtOH."
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "See 2002 notes",
+      "(small/large stream, upland/lowland, swamp, beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "11363",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "text": ""
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "page_1": {
+    "form_type": "W.C. STARNES COLLECTIONS",
+    "Coll#": "225",
+    "Drainage/System": "Catawba",
+    "St": "NC",
+    "Co": "Mecklenburg",
+    "Locality": "Long C. - NC 16",
+    "Date": "10/10/73",
+    "Time": "",
+    "Coll'rs": "Menhinick",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "Aprl - 1973",
+    "text": "(species list attached)"
+  },
+  "TRANSCRIPTION NOTES": [
+    "Form type identified as a W.C. Starnes Collections card.",
+    "Handwriting was faint/ambiguous in a few places.",
+    "Coll'rs appears to read 'Menhinick' (likely referring to E.A. Menhinick); letters were cramped and could be read as Menhenick/Merrick.",
+    "Locality reads 'Long C. - NC 16'; 'C.' assumed to be an abbreviation as written (likely Creek), but transcribed exactly.",
+    "Comments line reads 'Aprl - 1973'; the second letter sequence was unclear and could be 'April - 1973'.",
+    "All other fields on the card were blank and are represented as empty strings."
+  ]
+}

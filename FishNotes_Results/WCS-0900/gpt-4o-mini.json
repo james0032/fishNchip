@@ -1,0 +1,76 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: The date format was followed correctly. Some handwriting was difficult to read, particularly in the locality and method capture sections. Page 2: Minimal legibility issues; some abbreviations were expanded where context allowed. Identified form types: Page 1 - Aquatic/Marine Field Data Sheet; Page 2 - W.C. Starnes Collections card.",
+  "page_1": {
+    "DATE": "8 Jan 1982",
+    "TIME": "1230-1630",
+    "FIELD#": "WCS-___",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I, 5 shore of Pago Pago",
+      "LAT": "14.2080 / 14.2080",
+      "LONG": "-170.____",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "PERMIT see 0879",
+      "COLLECTORS": "WC & LB Starnes",
+      "METHOD CAPTURE": "angling",
+      "DEPTH CAPTURE": "5 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small/large stream, upland/lowland, swamp; beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": "",
+      "ACC.#": "2176",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  },
+  "page_2": {
+    "Drainage/System": "R. of Tutuila",
+    "Co": "Am. Samoa",
+    "St": "",
+    "Locality": "5 miles N of Aleaga",
+    "Date": "6/6/78",
+    "Time": "9:00",
+    "Coll'rs": "W.C. Starnes",
+    "Method": "angling",
+    "H2O Temp": "85",
+    "Current": "slow",
+    "Width": "",
+    "Depth": "1.5",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "small",
+    "Environs": "",
+    "Comments": "",
+    "No. Spns": "14",
+    "Species": "3 species"
+  }
+}

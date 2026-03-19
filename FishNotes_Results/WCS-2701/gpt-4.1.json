@@ -1,0 +1,151 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet. Most fields are clear, but some collector names and parts of the 'LOCALITY' and 'COUNTIES' fields are not entirely legible due to handwriting. For the collector names, best guesses were used but some letters were ambiguous. In 'METHOD CAPTURE', the handwritten notes were hard to separate cleanly. On Page 2, some species names and notes are difficult to read; ‘rtd’ is assumed to mean 'retained'. Wherever species were followed by ‘?’, this was preserved. Some text above the tally lines is ambiguous or partially overwritten. Numeric values with '+' or '~' are transcribed as written. Multiple values in one cell (e.g., 2 nets, few nets) were separated with semicolons where appropriate.",
+  "page_1": {
+    "Form Type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "16-17 / 26 Apr 2009",
+    "TIME": "0945-1600 / 0930-1430",
+    "FIELD#": "WCS-2701",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Apalachicola",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "USA",
+        "ST./PROV.": "FL"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Gadsden - Jackson",
+      "MAP SHEET": "w/2 mile reach",
+      "LOCALITY": "Apalachicola R. from just below Woodruff Dam to Mosquito Creek, on W side of Chattahoochee",
+      "LAT": "30.7026 / 30.6928",
+      "LONG": "84.9426 / 84.8666",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "J. Isely's FLA / J. Isely",
+      "COLLECTORS": "W.C. Starnes, G.M. Hayer, Josh Tannahill (GA DNR), Travis Ingram, Frank Schwartz",
+      "METHOD CAPTURE": "Both Sides Boat Smith Root, dipnetting",
+      "DEPTH CAPTURE": "to 2m",
+      "PRESERVATIVE": "ethanol"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Very large Coastal plain river",
+      "ELEV.": "~100m",
+      "STREAM WIDTH": "30+ ft",
+      "MAX DEPTH": "strong",
+      "CURRENT": "turbid",
+      "COLOR": "",
+      "TEMP": "18°C",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "sand, limestone, silt, detritus",
+      "VEGETATION": "",
+      "SHORE TYPE": "riparian woods"
+    },
+    "ACC.#": "12347",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "up to 15+ ft; see next page →"
+  },
+  "page_2": {
+    "Species List": [
+      {
+        "name": "Lepomis ocsens",
+        "notes": "abundant 2 rtd"
+      },
+      {
+        "name": "L. platyrhulus?",
+        "notes": "abundant - several \""
+      },
+      {
+        "name": "Alosa alabamae",
+        "count": "10+",
+        "notes": "2 nets"
+      },
+      {
+        "name": "A. chrysochloris",
+        "count": "12+",
+        "notes": "few nets"
+      },
+      {
+        "name": "D. cepedianum",
+        "notes": "several by angling on 3 nets"
+      },
+      {
+        "name": "D. petenense",
+        "notes": "adult"
+      },
+      {
+        "name": "Cyprinella venusta",
+        "count": "2-3",
+        "notes": "nets"
+      },
+      {
+        "name": "Cyprinus carpio",
+        "count": "6-8"
+      },
+      {
+        "name": "Notropis cf. volucer?",
+        "notes": "few nets"
+      },
+      {
+        "name": "Hybognathus nuchalis",
+        "notes": "tour (2 nets)"
+      },
+      {
+        "name": "Moxostoma sp.",
+        "count": "1",
+        "notes": "release"
+      },
+      {
+        "name": "Polyodon spathula",
+        "count": "2",
+        "notes": "observed"
+      },
+      {
+        "name": "Myxocyprinus cyprinoides",
+        "count": "1st obs.",
+        "notes": "small (2 nets)"
+      },
+      {
+        "name": "Strongylura marina",
+        "count": "30+",
+        "notes": "few nets"
+      },
+      {
+        "name": "Morone hybrid?",
+        "count": "2",
+        "notes": "(small nets) (by angling)"
+      },
+      {
+        "name": "Morone chrysops",
+        "notes": "few 4 nets"
+      },
+      {
+        "name": "M. saxatilis",
+        "count": "7-8",
+        "notes": "(2 clipped)"
+      },
+      {
+        "name": "L. macrochirus",
+        "count": "4-5",
+        "notes": "1 nets"
+      },
+      {
+        "name": "L. microlophus",
+        "notes": "few 1 nets"
+      },
+      {
+        "name": "M. salmoides",
+        "count": "40+",
+        "notes": "1 net"
+      }
+    ]
+  }
+}

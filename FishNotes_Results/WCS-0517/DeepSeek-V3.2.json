@@ -1,0 +1,113 @@
+```json
+{
+    "TRANSCRIPTION NOTES": {
+        "page_1": {
+            "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+            "notes": [
+                "The printed text 'NCSM-AQUATIC / MARINE FIELD DATA SHEET' appears at top. Handwriting is generally clear. All transcribed fields appear to be associated with their printed labels.",
+                "Some fields like 'SALINITY', 'O2', 'pH', 'TURBIDITY' appear to be blank.",
+                "The 'LOCALITY' field spans two printed lines and has been combined.",
+                "The 'DATE' field uses the format DD MMM YYYY.",
+                "The 'TIME' field records a single interval in 24-hour format.",
+                "The 'LAT' and 'LONG' fields each have two values separated by a slash as instructed.",
+                "The 'METHOD CAPTURE' field text runs onto a second line below the printed line."
+            ]
+        },
+        "page_2": {
+            "form_type": "NCSM Aquatic/Marine Field Data Sheet Back - Notes and Species List",
+            "notes": [
+                "Form title: 'ADDITIONAL NOTES / SPECIES LISTS / COLLECTING SPECIFIC INFORMATION'.",
+                "The top section contains a structured 'SPECIES LIST' table with columns 'NUMBER', 'NAME', 'COUNT', 'NOTES'.",
+                "Handwriting in the table is clear. The final 'NOTES' column for 'Ophidion sp.' contains a drawing/arrow that cannot be transcribed and is represented as an empty string.",
+                "Below the table is a 'NOTES' section with free-form text, transcribed as a single string under the key 'text'."
+            ]
+        }
+    },
+    "page_1": {
+        "DATE": "09 JUL 2014",
+        "TIME": "1100-1230",
+        "FIELD#": "WCS-12766",
+        "REGIONAL DATA": {
+            "freshwater": {
+                "CONTINENT": "North America",
+                "COUNTRY": "USA",
+                "STATE": "NC",
+                "COUNTY": "Dare",
+                "DRAINAGE": "Nelson Bay"
+            },
+            "marine": {
+                "CONTINENT": "",
+                "COUNTRY": "",
+                "STATE": "",
+                "COUNTY": "",
+                "OCEAN REGION": ""
+            }
+        },
+        "LOCALE DATA COLLECTING INFORMATION": {
+            "LOCALITY": "Manns Harbor just E of US 64 bridge on S side of harbor channel",
+            "LAT": "35.87990 / 35.88005",
+            "LONG": "-75.75874 / -75.75892",
+            "METHOD CAPTURE": "18' seine (1/8\" mesh)",
+            "STREAM WIDTH": "",
+            "MAX DEPTH": "1 m",
+            "CURRENT": "",
+            "SALINITY": "",
+            "O2": "",
+            "pH": "",
+            "TURBIDITY": ""
+        },
+        "ECOLOGICAL DATA": {
+            "COVER": "rock jetties",
+            "AQUATIC VEGETATION": "",
+            "EMERGENT VEGETATION": "",
+            "SUBSTRATE": "sand, silt",
+            "ENVIRONS": "tidal creek, salt marsh",
+            "WATER COLOR": "stained",
+            "SITE COND": ""
+        },
+        "ACC#": "",
+        "COLLECTORS": "Starnes, Haponski"
+    },
+    "page_2": {
+        "SPECIES LIST": [
+            {
+                "NUMBER": "1",
+                "NAME": "Menidia menidia",
+                "COUNT": "2",
+                "NOTES": ""
+            },
+            {
+                "NUMBER": "2",
+                "NAME": "Fundulus heteroclitus",
+                "COUNT": "15",
+                "NOTES": ""
+            },
+            {
+                "NUMBER": "3",
+                "NAME": "Fundulus majalis",
+                "COUNT": "35",
+                "NOTES": ""
+            },
+            {
+                "NUMBER": "4",
+                "NAME": "Cyprinodon variegatus",
+                "COUNT": "2",
+                "NOTES": ""
+            },
+            {
+                "NUMBER": "5",
+                "NAME": "Gobiosoma bosc",
+                "COUNT": "3",
+                "NOTES": ""
+            },
+            {
+                "NUMBER": "6",
+                "NAME": "Ophidion sp.",
+                "COUNT": "1",
+                "NOTES": ""
+            }
+        ],
+        "text": "Water temp 29.4C; salinity 18ppt; depth to 1m; collected in seine haul parallel to shore."
+    }
+}
+```

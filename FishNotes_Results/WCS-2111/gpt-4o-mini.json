@@ -1,0 +1,62 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Identified as NCSM Aquatic/Marine Field Data Sheet. Some fields are unclear, particularly in the REGIONAL DATA section. Some handwritten characters are difficult to decipher.",
+    "page_2": "Handwritten species list with ambiguous counts and names. Ensure to verify species names as they are derived from common abbreviations."
+  },
+  "page_1": {
+    "DATE": "27 May 1900",
+    "TIME": "1130-1230",
+    "FIELD#": "WCS 2111",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Miss.",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "Ohio/Tenn. / Little Tn. / ",
+        "COUNTRY": "USA",
+        "ST/PROV": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBasin": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Macon",
+      "MAP SHEET": "Fulton",
+      "LOCALITY": "Cullasaja R. by road on 5 side of ca. 0.5 mi off US64 3.3 mi E Franklin",
+      "LAT": "35.1650",
+      "LONG": "83.3287",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Same as 2107",
+      "METHOD CAPTURE": "seine",
+      "DEPTH CAPTURE": "10 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland river (small/large stream, upland/lowland, swamp, beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "1 m",
+      "MAX DEPTH": "",
+      "CURRENT": "fast",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "slight",
+      "TIDE": "",
+      "BOTTOM TYPE": "gravel, sand, bedrock",
+      "VEGETATION": "filamentous algae",
+      "SHORE TYPE": "field, woods",
+      "ACC.#": "99-10-3",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": "long sand deltas east upstream"
+    }
+  },
+  "page_2": {
+    "text": "Ichthyomyzon greeleyi ?\nNoc. micromyzon = several\nN. lutipinnis ? - 1\nLux. coccogen = 50+\nNot. leucium = 100+\nepp. galatvura = 15+\nHyp. nigricans = 5-6\nE. chlorbranchium 20+\nE. gutselli = 5-6\nE. volunventris = 1 ?\nP. linden = 50+\nP. flavascens = 1"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "page_1": {
+    "form_type": "W. C. STARNES COLLECTIONS card",
+    "Coll. Act.#": "Q389",
+    "Continent": "N. Am",
+    "Country": "U.S.A.",
+    "Drainage/System/Subyst.": "",
+    "Ocean-Region/Const.": "NEUSE",
+    "ST": "N.C.",
+    "Co": "PITT",
+    "Locality": "SWIFT CR AT CO RD 1923",
+    "Date": "6/28/75",
+    "Time": "",
+    "Coll'rs": "WCS, LDB, J.F McCormick",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "MOD",
+    "Width": "40-60",
+    "Depth": "0.5-3",
+    "Color": "",
+    "Substrate": "SAND",
+    "Veget.": "",
+    "Environs": "WOODED",
+    "Comments": "Lepomis auritus - abundant - not retained\nNotropis altipinnis 7 - 1\nN. angustostomus 20 - 2\nN. amoenus 1\nHybognathus nuchalis 4 - 3\nErimyzon sucetta 4\nIctalurus catus 1\nEtheostoma olmstedi 1"
+  },
+  "page_2": {
+    "form_type": "Species list card",
+    "System": "Neuse",
+    "Date": "6/28/75",
+    "Collection #": "389",
+    "Locality": "Swift Creek at Co. Rd 1923",
+    "Co.": "Pitt",
+    "St.": "N.C.",
+    "Depth": ".5-3'",
+    "Width": "40-60'",
+    "Current": "mod.",
+    "Shore": "wooded.",
+    "Temp": "",
+    "Substrate": "sand",
+    "Collectors": "WCS, LDB, J.F. McCormick",
+    "Collection Data": [
+      {
+        "No.": "1",
+        "Species": "Notropis altipinnis",
+        "No. coll'd.": "7",
+        "Cat. #": "1",
+        "Notes": ""
+      },
+      {
+        "No.": "2",
+        "Species": "N. angustostomus",
+        "No. coll'd.": "20",
+        "Cat. #": "2",
+        "Notes": ""
+      },
+      {
+        "No.": "3",
+        "Species": "N. amoena",
+        "No. coll'd.": "1",
+        "Cat. #": "3",
+        "Notes": ""
+      },
+      {
+        "No.": "4",
+        "Species": "Hybognathus nuchalis",
+        "No. coll'd.": "4",
+        "Cat. #": "",
+        "Notes": ""
+      },
+      {
+        "No.": "5",
+        "Species": "Erimyzon sucetta oblonga",
+        "No. coll'd.": "4",
+        "Cat. #": "",
+        "Notes": ""
+      },
+      {
+        "No.": "6",
+        "Species": "Ictalurus catus",
+        "No. coll'd.": "1",
+        "Cat. #": "4",
+        "Notes": ""
+      },
+      {
+        "No.": "8",
+        "Species": "Lepomis auritus*",
+        "No. coll'd.": "2",
+        "Cat. #": "",
+        "Notes": ""
+      },
+      {
+        "No.": "9",
+        "Species": "Etheostoma olmstedi",
+        "No. coll'd.": "1",
+        "Cat. #": "",
+        "Notes": ""
+      }
+    ],
+    "Notes": "* Lepomis auritus extremely abundant, not retained in bridge pool.",
+    "text": "Misc. pencil marks: 31/450; 30 15; 2/6/83; several circled zeros."
+  },
+  "TRANSCRIPTION NOTES": "Form types: page_1 is a W.C. Starnes Collections summary card; page_2 is a species list card. Some handwriting was difficult to read. Coll. Act.# on page_1 looks like 'Q389' (the first character could be a stylized 0); a check mark is present next to it. The drainage/region entry 'NEUSE' appears under the Ocean-Region/Const. line. On page_2, the 'Collection #' value is written as 389 near the top; there also appears to be an older value ('N446') that may be crossed out—only the visible '389' was transcribed. Species name for entry no. 2 is uncertain; both pages suggest something like 'Notropis angustostomus' (spelling as written). Page_1 'Comments' were transcribed line by line with line breaks. Page_2 species numbering jumps from 6 to 8; no item 7 is present. Subspecies note 'oblonga' is written with Erimyzon sucetta. Several stray numbers and marks at the bottom of page_2 were captured under 'text'."
+}

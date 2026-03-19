@@ -1,0 +1,136 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1: form type identified as NCSM Aquatic/Marine Field Data Sheet.",
+    "The handwritten note “(2 parts in 2749 in milli)” next to FIELD# could not be assigned to a printed field.",
+    "The scribble “1344 SECS (incl. river)” above ECOLOGICAL DATA did not match any printed label and is unassigned.",
+    "METHOD CAPTURE transcribed as “6-p seine” but net length abbreviation is uncertain.",
+    "SHORE TYPE and VEGETATION fields were inferred from the handwritten placement of “riparian” and “woodland.”",
+    "Page 2: some species names and counts are uncertain (marked with “?” in the original)."
+  ],
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "28 Aug 2009",
+    "TIME": "1730-1830",
+    "FIELD#": "WCS-2748",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "Miss R.",
+        "RIVER SUBBASINS": "Ohio / Tenn. / St. Broad",
+        "COUNTRY": "USA",
+        "ST./PROV.": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Madison",
+      "MAP SHEET": "",
+      "LOCALITY": "Shot-in Cr., lower 125 m from just above RR crossing to mouth, by Lower Station Rd.; 3.0 air mi NW Hot Springs (SR 1303)",
+      "LAT": "35.9186° N",
+      "LONG": "82.8508° W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NC 1062",
+      "COLLECTORS": "Sam W.C. Starnes, B.H. Tracey",
+      "METHOD CAPTURE": "6-p seine",
+      "DEPTH CAPTURE": "to 0.5 m",
+      "PRESERVATIVE": "ethyl formal"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "small upland cr.",
+      "ELEV.": "",
+      "STREAM WIDTH": "3-4 m",
+      "MAX DEPTH": "0.3 m",
+      "CURRENT": "fast/mod",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "cobble/rubble, sand, silt",
+      "VEGETATION": "riparian",
+      "SHORE TYPE": "woodland"
+    },
+    "ACC.#": "12344",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": [
+    {
+      "species": "Campostoma",
+      "count": "common",
+      "notes": ""
+    },
+    {
+      "species": "Cypr. galactura",
+      "count": "21",
+      "notes": ""
+    },
+    {
+      "species": "Hybops omilops?",
+      "count": "11",
+      "notes": ""
+    },
+    {
+      "species": "Noc. macropogon",
+      "count": "11",
+      "notes": ""
+    },
+    {
+      "species": "Not lux. caccager",
+      "count": "11",
+      "notes": ""
+    },
+    {
+      "species": "Not. strigatum?",
+      "count": "few",
+      "notes": ""
+    },
+    {
+      "species": "Not. leucidal?",
+      "count": "1-2",
+      "notes": ""
+    },
+    {
+      "species": "Hyp. nigricauda",
+      "count": "1",
+      "notes": ""
+    },
+    {
+      "species": "Mox. diag?",
+      "count": "1",
+      "notes": ""
+    },
+    {
+      "species": "Ct. carolinai",
+      "count": "common",
+      "notes": "Verifies NC occurrens?"
+    },
+    {
+      "species": "E. ruf.",
+      "count": "common",
+      "notes": ""
+    },
+    {
+      "species": "E. chlorobranchus",
+      "count": "1",
+      "notes": ""
+    },
+    {
+      "species": "E. tennesseensis",
+      "count": "2",
+      "notes": "first document, NC rec. !!"
+    },
+    {
+      "species": "E. blematus",
+      "count": "few",
+      "notes": ""
+    }
+  ]
+}

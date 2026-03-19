@@ -1,0 +1,86 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1 form identified as NCSM Aquatic/Marine Field Data Sheet.",
+    "Locality on page 1 first line 'Edisto Beach at airstrip' is uncertain—handwriting ambiguous.",
+    "Collector name 'W.T. ? Glass' on pages 1 and 2 is unclear in handwriting.",
+    "GENERAL HABITAT text on page 1 'Sand hummocked coast beach cresting' is uncertain—handwriting ambiguous.",
+    "Drainage/System value 'W.N.M.' on page 2 is unclear—handwriting ambiguous.",
+    "Page 2 form identified as W.C. Starnes Collections card."
+  ],
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "July 1977",
+    "TIME": "",
+    "FIELD#": "WCS-0186",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Atlantic",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "USA",
+        "ST/PROV": "SC"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Colleton",
+      "MAP SHEET": "",
+      "LOCALITY": "Edisto Beach at airstrip / Edisto Beach State Park",
+      "LAT": "32.4950 N",
+      "LONG": "80.3060 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, W.T. ? Glass",
+      "METHOD CAPTURE": "Angling, seining",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Sand hummocked coast beach cresting",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "2-3 ft",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "sand",
+      "VEGETATION": "",
+      "SHORE TYPE": "beach"
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll. #": "0186",
+    "Drainage/System": "W.N.M.",
+    "ST.": "SC",
+    "Co": "Colleton",
+    "Locality": "Edisto Beach",
+    "Date": "July 1973",
+    "Time": "",
+    "Coll'rs": "WCS, W.T. ? Glass",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Color": "",
+    "Shore": "",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "8 seines, 5 gunnels; siphon (water + bucket); (species list attached)"
+  }
+}

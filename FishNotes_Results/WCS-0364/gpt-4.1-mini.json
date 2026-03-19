@@ -1,0 +1,127 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form identified as W.C. Starnes Collections card with handwritten filled fields. Some handwritten text is lightly smudged but generally legible. 'MUHLENBERG' county partially overwritten, careful reading required. Some species names are hard to interpret due to cursive handwriting but are cross-checked with page 3.",
+    "page_2": "Form identified as W.C. Starnes Collections card. Most of fields blank except for St., Co., Locality and Date. 'Mallard Cr' locality handwriting light and partially faded but readable.",
+    "page_3": "Form identified as W.C. Starnes Collections detailed collection data. Handwritten species names mostly legible. Some abbreviations (e.g., UT, (44-UT)) retained. Date and locality text clear. Notes 'DT Day 6/3/75' added at bottom with no explanation but transcribed as is."
+  },
+  "page_1": {
+    "Coll. Act.#": "0364",
+    "Continent": "N. Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": {
+      "Ocean-Region/Const.": "CATANBA"
+    },
+    "ST": "N.C",
+    "Co": "MUHLENBERG",
+    "Locality": "MALLARD CREEK AT MALLARD CR ROAD",
+    "Date": "5/27/75",
+    "Time": "",
+    "Coll'rs": "STARNES, UT REFQ",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "mod",
+    "Width": "10-15'",
+    "Depth": "0.5-2'",
+    "Color": "",
+    "Substrate": "SAND / GRAVEL",
+    "Veget.": "",
+    "Environs": "CHANNEL",
+    "Comments": [
+      {
+        "Species": "Notropis chloreistus",
+        "Count": 16,
+        "Notes": "UT"
+      },
+      {
+        "Species": "N. chlorochepalus",
+        "Count": 54,
+        "Notes": "(UT-44)"
+      },
+      {
+        "Species": "Ethostoma olmstedi maculatum",
+        "Count": 4,
+        "Notes": "UT"
+      },
+      {
+        "Species": "Nocomis leptocephalus",
+        "Count": 9,
+        "Notes": ""
+      },
+      {
+        "Species": "Clinostomus funduloides",
+        "Count": 2,
+        "Notes": ""
+      }
+    ]
+  },
+  "page_2": {
+    "Coll.#": "364",
+    "Drainage/System": "",
+    "ST": "NC",
+    "Co": "",
+    "Locality": "Mallard Cr",
+    "Date": "5/??/75",
+    "Time": "",
+    "Coll'rs": "",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "(species list attached)"
+  },
+  "page_3": {
+    "System": "Catawba",
+    "Date": "5/27/75",
+    "Collection #": "CT2",
+    "Locality": "Mallard Cr. at Mallard Cr. Road",
+    "Co.": "Muhlenberg",
+    "St.": "N.C.",
+    "Depth": "½-2'",
+    "Width": "10-15'",
+    "Current": "mod",
+    "Shore": "Channel",
+    "Temp": "",
+    "Substrate": "man/gravel",
+    "Collectors": "Starnes, UT & CC",
+    "Collection Data": [
+      {
+        "No.": 1,
+        "Species": "Notropis chloreistus",
+        "No. coll'd.": 16,
+        "Cat. #": "UT"
+      },
+      {
+        "No.": 2,
+        "Species": "N. chlorochepalus",
+        "No. coll'd.": 54,
+        "Cat. #": "(44-UT)"
+      },
+      {
+        "No.": 3,
+        "Species": "Ethestoma olmstedi maculatum",
+        "No. coll'd.": 4,
+        "Cat. #": "UT"
+      },
+      {
+        "No.": 4,
+        "Species": "Nocomis leptocephalus",
+        "No. coll'd.": 9,
+        "Cat. #": ""
+      },
+      {
+        "No.": 5,
+        "Species": "Clinostomus funduloides",
+        "No. coll'd.": 2,
+        "Cat. #": ""
+      }
+    ],
+    "Signature": "DT Day",
+    "Signature Date": "6/3/75",
+    "Additional Date": "2/1/83"
+  }
+}

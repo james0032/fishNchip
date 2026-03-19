@@ -1,0 +1,87 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 form type: NCSM Aquatic/Marine Field Data Sheet. Collectors field was heavily scribbled; interpreted as 'Comm. fisherman'. ECOLOGICAL DATA contained two handwritten notes ('1 - Decapterus' and 'purchased by W.C. STARNES 6/8/78') which have been combined into the ECOLOGICAL DATA field. Page 2 form type: W.C. Starnes Collections card. Coll.# value is marked with a question mark as written. Species list entry 'Decapterus macrosoma?' includes the question mark as in original. Page 3 interpreted as free‐form notes; content is brief and legible.",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "8 Jun 1978",
+    "TIME": "",
+    "FIELD#": "WCS-0903",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila Island area (purchased at market in Pago Pago)",
+      "LAT": "14.3333 S",
+      "LONG": "170.6666 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "n/a",
+      "COLLECTORS": "Comm. fisherman",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": "1 - Decapterus / purchased by W.C. STARNES 6/8/78",
+    "ELEV.": "",
+    "STREAM WIDTH": "",
+    "MAX DEPTH": "",
+    "CURRENT": "",
+    "COLOR": "",
+    "TEMP": "",
+    "SALINITY": "",
+    "TIDE": "",
+    "BOTTOM TYPE": "",
+    "VEGETATION": "",
+    "SHORE TYPE": "",
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Drainage/System": "N. Pacific Ocean",
+    "Collector": "W.C. STARNES",
+    "Coll.#": "?",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "purchased at market - Pago Pago",
+    "Date": "6/8/78",
+    "Time": "",
+    "Coll'rs": "",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Shore.": "",
+    "Comments": "",
+    "SpeciesList": [
+      {
+        "No.": "",
+        "Spns.": "",
+        "Species": "Decapterus macrosoma?"
+      }
+    ]
+  },
+  "page_3": {
+    "form_type": "Free-form notes",
+    "text": "0903 x\nDecapterus macrosoma"
+  }
+}

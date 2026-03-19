@@ -1,0 +1,89 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1 identified as NCSM Aquatic/Marine Field Data Sheet",
+    "Page 2 identified as W.C. Starnes Collections Card",
+    "FIELD# on page 1 reads 'UCS-0005' – possibly 'WCS-0005' but transcribed exactly as seen",
+    "Regional Data on page 1 includes a circled code '001-155' with no printed label, included as HUC code",
+    "GENERAL HABITAT on page 1 reads 'few large upland creek' – legibility of the first word uncertain",
+    "LOCALITY on page 1 condensed from two handwritten lines, interpretation of 'air mi.' before distance assumed",
+    "COLLECTORS on page 2 abbreviated; assumed to be same three names from page 1",
+    "COMMENTS on page 2: 'Lampreys spawning L. appendix - 2' transcribed including dash and number",
+    "MAP SHEET on page 1 a single-letter scribble 'E' – transcribed as seen"
+  ],
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "3 Apr 1969",
+    "TIME": "",
+    "FIELD#": "UCS-0005",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Miss.",
+        "RIVER SUBBASINS": "Little Tenn",
+        "COUNTRY": "USA",
+        "ST./PROV.": "TN",
+        "HUC CODE": "001-155"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Monroe",
+      "MAP SHEET": "E",
+      "LOCALITY": "Citico Cr. ca. 1 mi. above mouth w/ Little Tennessee R. ca 16 air mi. E of Madisonville",
+      "LAT": "35.5273 N",
+      "LONG": "84.046 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, D.A. Etnier, R. Stiles",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "few large upland creek",
+      "ELEV.": "",
+      "STREAM WIDTH": "20-30",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "gravel etc.",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2126",
+    "ADD. NOTES/SPECIES LISTS ETC.": "* This area now impounded L. appendix -2 (for spawning clusters)"
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections Card",
+    "Coll#": "0005",
+    "Drainage/System": "Tenn/L. Tenn.",
+    "ST": "TN",
+    "Co": "Monroe",
+    "Locality": "Citico Cr. Ca. 1 mi. above mouth",
+    "Date": "3 Apr 1969",
+    "Time": "",
+    "Coll'rs": "W.C. Starnes, D.A. Ethier, R. Stiles",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Shore.": "",
+    "Comments": "Lampreys spawning L. appendix - 2",
+    "species list attached": ""
+  }
+}

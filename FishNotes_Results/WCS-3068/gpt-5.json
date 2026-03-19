@@ -1,0 +1,157 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "7 Jun 2014",
+    "TIME": "1350-1430 / 1530-1630",
+    "FIELD#": "WCS-3068 (No wcs#?)",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Chesapeake",
+        "RIVER SUBBASINS": "Rappahannock / Rapidan",
+        "COUNTRY": "USA",
+        "ST./PROV.": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Orange",
+      "MAP SHEET": "~300m above Zoar Rd (SR-611)",
+      "LOCALITY": "Mine Run at Raccoon Ford Rd, just SSE of Bush Hill, 21.7 WNW of Fredericksburg",
+      "LAT": "38.3408 N",
+      "LONG": "77.8571 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "See 3059",
+      "METHOD CAPTURE": "bp shocker",
+      "DEPTH CAPTURE": "to 1.5",
+      "PRESERVATIVE": "Frml"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large piedmont creek",
+      "ELEV.": "",
+      "STREAM WIDTH": "12 m to 15",
+      "MAX DEPTH": "to 1.5 m",
+      "CURRENT": "mod / slow",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "COLOR": "slight",
+      "BOTTOM TYPE": "sand/gravel, rubble, some bedrock",
+      "VEGETATION": "",
+      "SHORE TYPE": "wooded"
+    },
+    "ACC.#": "1364",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "→"
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "name": "Anguilla",
+        "abundance": "common",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Lux. cornutus",
+        "abundance": "few",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Campostoma",
+        "abundance": "",
+        "count": "",
+        "notes": "?! Not accepted per distn in Jenkins & Burkhead"
+      },
+      {
+        "name": "Noc. leptocephalus",
+        "abundance": "few",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Notr. amoenus",
+        "abundance": "few",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "R. cataractae",
+        "abundance": "few",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "R. atratulus",
+        "abundance": "few",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "N. procne",
+        "abundance": "few",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Semu. corporalis",
+        "abundance": "few",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Cat. commersonii",
+        "abundance": "",
+        "count": "1-2",
+        "notes": ""
+      },
+      {
+        "name": "aths ?",
+        "abundance": "few",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "A. rupestris",
+        "abundance": "",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "L. auritus",
+        "abundance": "common",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "L. macro.",
+        "abundance": "few",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "L. cyanellus",
+        "abundance": "",
+        "count": "11",
+        "notes": "uncertain reading; may be ditto marks"
+      },
+      {
+        "name": "E. olmstedi",
+        "abundance": "few",
+        "count": "",
+        "notes": ""
+      }
+    ],
+    "text": ""
+  },
+  "TRANSCRIPTION NOTES": "Page 1 form type: NCSM Aquatic/Marine Field Data Sheet. Several entries are abbreviated and difficult to read. TIME shows two intervals; entered as '1350-1430 / 1530-1630'. FIELD# includes a parenthetical note and was transcribed literally. RIVER SUBBASINS read as 'Rappahannock / Rapidan'. COUNTIES interpreted as 'Orange'. The text '~300m above Zoar Rd (SR-611)' was written in the MAP SHEET field. LOCALITY lines were hard to decipher; recorded as 'Mine Run at Raccoon Ford Rd, just SSE of Bush Hill, 21.7 WNW of Fredericksburg'. LAT/LONG interpreted as decimal degrees '38.3408 N' and '77.8571 W'. METHOD CAPTURE read as 'bp shocker' (backpack electrofisher). CURRENT read as 'mod / slow'. COLOR read as 'slight'. ACC.# looked like '1364'. Page 2 is a handwritten species list with abbreviated scientific names. The 'Campostoma' line had '?!' and a side note 'Not accepted per distn in Jenkins & Burkhead'—captured under notes. One unclear entry appears as 'aths ? — few'; taxon could not be resolved. 'N. procne — few' was written to the side; treated as a separate species. For 'L. cyanellus' the marks look like '11'; this could be ditto marks; recorded as count '11' with an uncertainty note."
+}

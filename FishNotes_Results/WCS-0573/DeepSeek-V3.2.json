@@ -1,0 +1,70 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "identified_form": "NCSM Aquatic/Marine Field Data Sheet",
+      "notes": [
+        "All printed field labels are clear. Handwriting is mostly legible.",
+        "Under 'REGIONAL DATA' -> 'Marine', the label 'Substrate' is partially obscured by handwriting. The handwritten value appears to be 'SHELL / SAND', which fits the field, but the 'S' in 'SAND' is ambiguous (could be interpreted as a 'G', but 'SAND' is more contextually appropriate)."
+      ]
+    }
+  },
+  "page_1": {
+    "DATE": "08 FEB 1990",
+    "TIME": "0930-1530",
+    "FIELD#": "WCS-1015",
+    "REGIONAL DATA": {
+      "Freshwater": {
+        "Province": "TROPICAL",
+        "Zoogeogr Region": "",
+        "River": "",
+        "Drainage": "",
+        "Drainage Basin": ""
+      },
+      "Marine": {
+        "Ocean": "PACIFIC",
+        "Province": "PANAMANIAN",
+        "Reef": "",
+        "Zone": "INTERTIDAL",
+        "Bottom Type": "CORAL ROCK",
+        "Substrate": "SHELL / SAND",
+        "Coral/Spon. Cover": "SPONGE"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "FARALLON, BAY OF PANAMA, PACIFIC OCEAN, SIDE FACING ISLA DE LOS REYES, STREAMS RUNNING OVER ROCKY INTERTIDAL ZONE",
+      "LAT": "8.57333",
+      "LONG": "-79.03133",
+      "COUNTRY": "PANAMA",
+      "PROV/STATE": "",
+      "CO/MUNICIP": "PANAMA",
+      "METHOD CAPTURE": "SEINE, 6.1M X 1.2M",
+      "STREAM WIDTH": "10-100",
+      "MAX DEPTH": "0.5-1.0",
+      "CURRENT": "SLUGGISH",
+      "SALINITY": "SLIGHT"
+    },
+    "ECOLOGICAL DATA": {
+      "WATER": {
+        "Colour": "",
+        "Temp": "",
+        "pH": "",
+        "DO": "",
+        "Cond": ""
+      },
+      "SUBSTRATE": {
+        "%Mud": "",
+        "%Sand": "",
+        "%Gravel": "",
+        "%Rock": "",
+        "%Bedrock": ""
+      },
+      "COVER": {
+        "%Vegetation": "",
+        "%Woody Debris": "",
+        "%Macrophytes": ""
+      }
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC. ON BACK": ""
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: Some handwritten content is in cursive and hard to read, especially subscripts/abbreviations for collectors, method, certain comments, or partially scribbled text; I attempted best interpretation. The 'Current' field is abbreviated. Certain symbols/numbers in Comments field are hard to fully verify. Form type: W.C. Starnes Collections card. Page 2: All handwritten and legible. Form type: Free-form notes, no structured form. Page 3: Some scientific names have uncertainty marks (e.g., '?', abbreviations), and counts are sometimes grouped or have notes. The species Notropis girardi (?) has multiple query annotations. Form type: Species list card.",
+  "page_1": {
+    "W.C. STARNES COLLECTIONS": "WCS-0813",
+    "Coll.#": "AK/CM-1. 813",
+    "Drainage/System": "Arkansas/Seminole St. blk. Co. King Fisher",
+    "Locality": "Cimarron R. at okay. 8.2 mi. 56.7 mi. E. of (apparently abbreviated/unclear name)",
+    "Date": "27 July 1977",
+    "Time": "1600",
+    "Coll'rs": "W.C. & S.",
+    "Method": "12' seine",
+    "H2O Temp": "80°F",
+    "Current": "mod.",
+    "Width": "50'",
+    "Depth": "1-4'",
+    "Substrate": "sand & mud",
+    "Veget.": "",
+    "Color": "turbid",
+    "Shore": "field",
+    "Comments": "36.11150 N 98.16949 W. compass Appanuse highway has been relocated since 1977.",
+    "Coll. Act.#": "",
+    "species_list_attached": true
+  },
+  "page_2": {
+    "text": "DeLorme map still shows older route.\nCoordinates taken at the old crossing site (now called “20 Road”) according to GoogleEarth\nW. Starnes 12/9/2013"
+  },
+  "page_3": {
+    "species_list": [
+      {
+        "Species Name": "Hybognathus placitus",
+        "Count": "105",
+        "Notes": ""
+      },
+      {
+        "Species Name": "Notropis bairdi",
+        "Count": "58 (10=UT)",
+        "Notes": ""
+      },
+      {
+        "Species Name": "N. girardi",
+        "Count": "9 8 46-NCSM",
+        "Notes": "?"
+      },
+      {
+        "Species Name": "N. percnobramus? othanincles?",
+        "Count": "3",
+        "Notes": "?"
+      },
+      {
+        "Species Name": "Fundulus kansae stat.",
+        "Count": "10 7",
+        "Notes": ""
+      },
+      {
+        "Species Name": "Gambusia affinis",
+        "Count": "2",
+        "Notes": ""
+      },
+      {
+        "Species Name": "Lepomis juv. ? Macrochirus?",
+        "Count": "1",
+        "Notes": ""
+      }
+    ],
+    "Coll#": "AK/CM-1",
+    "Det.": "WCS 1/Feb/1979",
+    "WCS 12/2013": "",
+    "Reviewer": "V. Inkpad" 
+  }
+}

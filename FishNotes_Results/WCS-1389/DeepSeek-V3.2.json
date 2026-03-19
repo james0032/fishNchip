@@ -1,0 +1,47 @@
+{
+    "page_1": {
+        "NCSM Aquatic/Marine Field Data Sheet": {
+            "DATE": "9 Sep 2009",
+            "TIME": "1020-1145",
+            "FIELD#": "WCS-13208",
+            "REGIONAL DATA": {
+                "Freshwater": {
+                    "DRAINAGE": "Pamlico",
+                    "RIVER/BASIN": "Neuse",
+                    "COUNTY": "Craven",
+                    "ST": "NC"
+                },
+                "Marine": {
+                    "Drainage": "",
+                    "Ocean Region": "",
+                    "State": "",
+                    "Country": ""
+                }
+            },
+            "LOCALE DATA/COLLECTING INFORMATION": {
+                "LOCALITY": "Little Swift Cr, ca 0.2 km above SR 1115 bridge, ca 2.5 km SW of Cove City",
+                "LAT/LONG": "35.22664 / 35.22635 N, -77.35556 / -77.35539 W",
+                "METHOD CAPTURE": "Seine, 3.7 m, 3.2 mm mesh",
+                "STREAM WIDTH": "3-5 m",
+                "MAX DEPTH": "0.2 m",
+                "CURRENT": "slow",
+                "SALINITY": "",
+                "BOTTOM": "silt, sand",
+                "MISCELLANEOUS": ""
+            },
+            "ECOLOGICAL DATA": {
+                "HABITAT": "",
+                "SPECIES LIST/OTHER INFO": ""
+            },
+            "ACC.#": "",
+            "ADD. NOTES/SPECIES LISTS ETC.": ""
+        }
+    },
+    "page_2": {
+        "text": "Little Swift Cr WCS-13208    9 Sep 2009\nSeine - 3.7 m, 3.2 mm mesh.\n1  Notropis procne    5\n2  Notropis chalybaeus    11\n3  Esox americanus    1\n4  Erimyzon oblongus    10\n5  Lepomis auritus    1"
+    },
+    "TRANSCRIPTION NOTES": {
+        "page_1": "Form identified as 'NCSM Aquatic/Marine Field Data Sheet'. All fields transcribed as written. Some fields like SALINITY, HABITAT, and ACC.# were left blank on the form. The LAT/LONG format includes both start and end coordinates, separated with ' / ' as instructed. The 'LOCALITY' field spans the two printed lines as a single string. Method text fits the printed line area.",
+        "page_2": "Page is a free-form species list/notes. Transcribed as a single 'text' block. The content appears to be the species list referenced on the front of the form. Format is a numbered list with species name and count. The first line repeats locality, field number, and date. All text is legible."
+    }
+}

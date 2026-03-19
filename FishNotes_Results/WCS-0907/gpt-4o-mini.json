@@ -1,0 +1,124 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: Some handwriting is unclear, especially in the locality and collector fields. Page 2: Some entries are difficult to read due to smudging. Page 3: Unclear species names and format, some could be misinterpreted. Page 4: Writing is generally clear, but the species list has some potential ambiguities.",
+  "page_1": {
+    "DATE": "16 Jan 1978",
+    "TIME": "",
+    "FIELD#": "Fish-0907",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I, South Shore, Pago Pago.",
+      "LAT": "14.2760 S",
+      "LONG": "170.6700 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Smo 0897",
+      "COLLECTORS": "WC & LB Starnes",
+      "METHOD CAPTURE": "angling",
+      "DEPTH CAPTURE": "to 10m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small/large stream, upland/lowland, swamp; beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Drainage/System": "Pacific Ocean, Tutuila I",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "South Shore, Pago Pago.",
+    "Date": "6/10/78",
+    "Time": "",
+    "Coll'rs": "W.C. Starnes, R. Batty",
+    "Method": "angling",
+    "H2O Temp": "85",
+    "Current": "",
+    "Width": "2-3 ft",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Shore": "rocky beach",
+    "Comments": "",
+    "Species List": [
+      {
+        "No. Spns.": "",
+        "Species": "1 - (scarus melanopterus)"
+      }
+    ]
+  },
+  "page_3": {
+    "Species List": [
+      {
+        "Species": "Acanthropagrus microstoma"
+      },
+      {
+        "Species": "Lethrinus harak"
+      },
+      {
+        "Species": "L. ? (species illegible)"
+      },
+      {
+        "Species": "Scorpaenopsis ?? (Schultz)"
+      },
+      {
+        "Species": "Halichoeres centiquadrus"
+      },
+      {
+        "Species": "Baldistus undulatus"
+      }
+    ]
+  },
+  "page_4": {
+    "Species List": [
+      {
+        "Species": "Adicoryx microstomas"
+      },
+      {
+        "Species": "Lethrinus harak"
+      },
+      {
+        "Species": "L. ? (species illegible)"
+      },
+      {
+        "Species": "Scorpaenopsis ?? (Schultz)"
+      },
+      {
+        "Species": "Halichoeres centiquadrus"
+      },
+      {
+        "Species": "Baldistus undulatus"
+      }
+    ]
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "The date is ambiguous due to partially illegible handwriting. The word 'photos' could not be associated. Some letters are slightly smudged. The form type identified is 'NCSM Aquatic/Marine Field Data Sheet'.",
+    "page_2": "Some entries in the species list are abbreviated or incomplete, making it difficult to ascertain some counts. The form type is a 'Species List'."
+  },
+  "page_1": {
+    "DATE": "5 Sept 2013",
+    "TIME": "1200-1330",
+    "FIELD#": "WCS:3015",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Chesapeake Bay",
+        "BASIN (entering sea)": "Jones /",
+        "RIVER SUBBASINS": "Appomattox",
+        "COUNTRY": "USA",
+        "ST.PROV": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST.PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Chesterfield",
+      "MAP SHEET": "8M N 512",
+      "LOCALITY": "Brackish area of Appomattox R. ('The Stumpy Field')",
+      "LAT": "37.29767 N / 37.30108 N",
+      "LONG": "-77.63388 / -77.63777",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "V021/F",
+      "COLLECTORS": "W.C. Starnes, G.M. Hager, M.G. Godins, L.A. Weaver",
+      "METHOD CAPTURE": "Seine",
+      "DEPTH CAPTURE": "to 1m",
+      "PRESERVATIVE": "",
+      "ECOLOGICAL DATA": {
+        "GENERAL HABITAT": "large floored, backwater area",
+        "ELEV.": "",
+        "STREAM WIDTH": "",
+        "MAX DEPTH": "1m",
+        "CURRENT": "0",
+        "COLOR": "turbid",
+        "TEMP": "",
+        "SALINITY": "abundant SAV",
+        "TIDE": "",
+        "BOTTOM TYPE": "silt",
+        "VEGETATION": "",
+        "SHORE TYPE": "wooded",
+        "ACC.#": "12926",
+        "ADD. NOTES/SPECIES LISTS ETC. on back": "brought up from L. chad skin"
+      }
+    }
+  },
+  "page_2": {
+    "text": "",
+    "species_list": [
+      {
+        "number": "",
+        "name": "D. capelin",
+        "count": "abundant",
+        "notes": ""
+      },
+      {
+        "number": "",
+        "name": "C. carpio",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "number": "",
+        "name": "Not. crygolances",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "number": "",
+        "name": "A. catos",
+        "count": "few 2 ret'd (1 fur)",
+        "notes": "D. Neely (photos)"
+      },
+      {
+        "number": "",
+        "name": "A. nebulos",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "number": "",
+        "name": "Essex nigri",
+        "count": "common",
+        "notes": "Gambrocia holbrooki"
+      },
+      {
+        "number": "",
+        "name": "Morone americana",
+        "count": "about",
+        "notes": ""
+      },
+      {
+        "number": "",
+        "name": "Ehi.golobus",
+        "count": "2 observed",
+        "notes": ""
+      },
+      {
+        "number": "",
+        "name": "L. macro",
+        "count": "about",
+        "notes": ""
+      },
+      {
+        "number": "",
+        "name": "L. microlophus",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "",
+        "name": "Puca flavescens",
+        "count": "few",
+        "notes": "(ret'd)"
+      },
+      {
+        "number": "",
+        "name": "E. fusiform",
+        "count": "1",
+        "notes": "(ret'd)"
+      },
+      {
+        "number": "",
+        "name": "M. salmoides",
+        "count": "abundant",
+        "notes": ""
+      },
+      {
+        "number": "",
+        "name": "P. nigrom",
+        "count": "few",
+        "notes": ""
+      }
+    ]
+  }
+}

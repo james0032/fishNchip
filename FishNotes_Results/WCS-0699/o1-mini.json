@@ -1,0 +1,44 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 interpreted as a species list card; species spelling 'Etheostoma asprigene' transcribed exactly though may be unusual. Collector name 'T. Obrien' without apostrophe. No field label for ‘Det’ – treated as 'Det'. Page 2 is a W.C. Starnes Collections card. Comments field contains two handwritten lines joined with newline. Time field blank. 'Ag’d' in comments transcribed literally. Abbreviations (N.Am., USA) transcribed as written.",
+  "page_1": {
+    "Form Type": "Species list card",
+    "Drainage/System": "MISSISSIPPI R. (La.)",
+    "Subdrainage": "THOMPSONS CR.",
+    "Coll#": "699",
+    "Locality": "Alexander Cr. 3 mi S St. Francisville at abandoned La.-Ark. RR trestle, West Feliciana Par., La.",
+    "Date": "21 Oct 1975",
+    "Collectors": "J.V. Conner, T. Obrien",
+    "Species List": [
+      {
+        "No.": "01",
+        "Scientific Name": "Etheostoma asprigene",
+        "Count": "17"
+      }
+    ],
+    "Det": "WCS 1/81"
+  },
+  "page_2": {
+    "Form Type": "W.C. Starnes Collections",
+    "Coll. Act.#": "699",
+    "Continent": "N.Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Miss. R.",
+    "Ocean-Region/Const.": "Thompson Cr.",
+    "ST": "La.",
+    "Co": "West Feliciana",
+    "Locality": "Alexander Cr. - 3 mi S St. Francisville at abandoned La.-Ark. R.R. trestle",
+    "Date": "21 Oct 1975",
+    "Time": "",
+    "Coll'rs": "J.V. Conner, T. O'Brien",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "* Ag'd - 1976 - Gift J.V. Conner (JVC #734)\n17 - Etheostoma asprigene"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet; all fields were legible except for some handwritings and unclear values on page 2. Page 2 consists of a mixed species list and free-form notes. Some values required interpretation, particularly due to crossed-out texts.",
+  "page_1": {
+    "DATE": "25 Sept 2013",
+    "TIME": "1015-1215",
+    "FIELD#": "WCS-2033",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Chosapoke",
+        "BASIN (entering sea)": "Chosapoke",
+        "RIVER SUBBASINS": "Rappahannock",
+        "COUNTRY": "USA",
+        "ST/PROV": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Richmond",
+      "MAP SHEET": "lower",
+      "LOCALITY": "Cat Point Critical Road, 6.5 air mi NNE Tappahannock",
+      "LAT": "38.0160 /",
+      "LONG": "76.8139",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "S. Hackerman / M. Blum",
+      "METHOD CAPTURE": "EFB",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large tidal creek (small/large stream, upland/lowland, swamp, beach, etc.)",
+      "ELEV": "200 m",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "1-3 m",
+      "CURRENT": "tidy",
+      "COLOR": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "517 sand",
+      "VEGETATION": "Hydrilla, Nypa",
+      "SHORE TYPE": "Forested",
+      "ACC.#": "127926",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  },
+  "page_2": {
+    "text": "Dmin - absent common\nL. osseus - few (2 rated)\nChannel #1 - 502TL 1034gr. (elipmids) - species\nD. caped. - 2 N/K\nAlosa - 1 ref. of S. H.\nOzygulle - absent - N/K\nNot f. hudsonius - Com\nHydr. regius ? - Few\nE. obliques - common\n\nA. nebulosus - few (2 rated)\nE. sagnis - 2 (1 rated)\nE. nigra - common\nM. americana - absent\nL. amitis - few\nL. gibbosus - common\nL. modc - few\nM. salmoides - absent\nP. annectens - common\nE. olmositi - common\nK. zathermus - 2 (1 total)"
+  }
+}

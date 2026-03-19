@@ -1,0 +1,75 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Handwritten species names are legible except the scribbled out text on line 2 was ignored as instructed. Form type: Species list card.",
+    "page_2": "Some handwritten entries legible, especially locality and substrate. Comments section is moderately difficult to read but transcribed to best ability. Form type: W.C. Starnes Collections card."
+  },
+  "page_1": {
+    "header": "TENNESSEE/CLINCH/EMORY  Coll# 265",
+    "site": "Emory R. at Nemo @ 4 air mi WSW Wartburg, Morgan Co., Th.",
+    "date": "24 July 1974",
+    "collectors": "W. Starnes, G. Boronow, M. Hughs, G. Schuster",
+    "species_list": [
+      {
+        "number": "01",
+        "species": "Hybopsis monocha",
+        "count": "8"
+      },
+      {
+        "number": "02",
+        "species": "Notropis coccogenis",
+        "count": "4",
+        "notes": "d/c"
+      },
+      {
+        "number": "03",
+        "species": "N. galacturus",
+        "count": "4"
+      },
+      {
+        "number": "04",
+        "species": "N. leuciodus",
+        "count": "20"
+      },
+      {
+        "number": "05",
+        "species": "N. photogenis",
+        "count": "23"
+      },
+      {
+        "number": "06",
+        "species": "N. telescopus",
+        "count": "3",
+        "notes": "d/c"
+      },
+      {
+        "number": "07",
+        "species": "N. volucellus",
+        "count": "3"
+      }
+    ],
+    "det": "WCS 1/23/75"
+  },
+  "page_2": {
+    "header": "W. C. STARNES COLLECTIONS  Coll. Act.# 265",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Tenn.",
+    "Ocean-Region/Const.": "Clinch/Emory",
+    "ST": "Tn.",
+    "Co": "Morgan",
+    "Locality": "Emory R. - Nemo @ 4 air mi WSW Wartburg",
+    "Date": "24 July 1974",
+    "Time": "",
+    "Coll'rs": "WCS, G. Boronow, M. Hughes, G. Schuster",
+    "Method": "seine",
+    "H2O Temp": "86°",
+    "Current": "fast",
+    "Width": "15-100'",
+    "Depth": "3' & 4'",
+    "Color": "clear",
+    "Substrate": "boulder, sandy bedrock, gravel",
+    "Veget.": "",
+    "Environs": "gravel beach, bush",
+    "Comments": "H. monacha from head of pool at base of shale infcesd. Observed (while snorkeling) to concentrate in that area."
+  }
+}

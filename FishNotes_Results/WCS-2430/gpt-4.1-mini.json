@@ -1,0 +1,72 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+      "uncertainties": [
+        "Some handwritten text is difficult to fully decipher, particularly in the PRINCIPAL DRAINAGE, RIVER SUBBASINS, and ECOLOGICAL DATA sections.",
+        "The PRESERVATIVE field includes 'formol etc.' which is somewhat unclear but transcribed as written.",
+        "Tide and temperature fields left blank, presumed empty rather than illegible.",
+        "Scribbled-out text ignored as instructed."
+      ],
+      "legibility_issues": "Handwriting is cursive and sometimes compressed, causing minor ambiguity in interpretation.",
+      "form_type_page_2": "Blank page"
+    }
+  },
+  "page_1": {
+    "DATE": "1 June 2003",
+    "TIME": "1030-1200",
+    "FIELD#": "WCS-2430 = MESR-2003-16",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Apalachicola",
+          "RIVER SUBBASINS": "Red/Constitu"
+        },
+        "COUNTRY": "USA",
+        "ST./PROV.": "ARK"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Calhoun",
+      "MAP SHEET": "",
+      "LOCALITY": "Locust Bayou at US 278 (= ARK 4), 9.6 air mi E Camden",
+      "LAT": "33.5580",
+      "LONG": "92.6759",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Wm Sec 2426",
+      "COLLECTORS": "Sec 2426",
+      "METHOD CAPTURE": "12' seine",
+      "DEPTH CAPTURE": "to 1 mt",
+      "PRESERVATIVE": "formol etc."
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "med. large lowland creek",
+      "ELEV.": "",
+      "STREAM WIDTH": "5-10 m",
+      "MAX DEPTH": "1 mt",
+      "CURRENT": "slug.",
+      "COLOR": "muddy",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "silty sand, detritus",
+      "VEGETATION": "thick in open areas",
+      "SHORE TYPE": "lowland forest"
+    },
+    "ACC.#": "11363",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_2": {
+    "text": ""
+  }
+}

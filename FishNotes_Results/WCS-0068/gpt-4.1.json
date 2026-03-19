@@ -1,0 +1,78 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: A 'North Carolina State Museum of Natural Sciences Aquatic/Marine Field Data Sheet' form was used. Some handwritten fields contained illegible or ambiguous handwriting, especially names in the COLLECTORS field, and within the RIVER SUBBASINS. Date format and page numbering mostly clear, though some abbreviation (e.g., 'No. Am.' for continent, possible 'Duck/D. Feeler' for river subbasins) was tricky. The FIELD# handwriting is slightly unclear but appears to be 'WCS-0068'. Much of the lower ECOLOGICAL DATA section is unfilled. Page 2: A W.C. Starnes Collections card format. Most handwritten text is reasonably clear; 'Tray Co.' is likely 'Trace Cr.' or 'Creek', and the comment numbers '438-701?' includes an uncertain last digit. Some generic card fields left intentionally blank.",
+  "page_1": {
+    "form_type": "North Carolina State Museum of Natural Sciences Aquatic/Marine Field Data Sheet",
+    "DATE": "5 Oct 1971",
+    "TIME": "",
+    "FIELD#": "WCS-0068",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "No. Am.",
+        "PRINCIPAL DRAINAGE": "6101-131",
+        "BASIN (entering sea)": "Miss.",
+        "RIVER SUBBASINS": "Duck/Dn Feeler",
+        "COUNTRY": "USA",
+        "ST/PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Lewis",
+      "MAP SHEET": "",
+      "LOCALITY": "Trace Cr. (no further data)",
+      "LAT": "35.4610 N",
+      "LONG": "87.6278 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Probably B. D. D. Starnes et al. + Chas Ne",
+      "METHOD CAPTURE": "unknown",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "(small/ large stream, upland/lowland, swamp; beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "August 1971 -- at WTN"
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "068",
+      "Drainage/System": "",
+      "St./Co.": "Lewis",
+      "Locality": "Trace Cr.",
+      "Date": "",
+      "Time": "",
+      "Coll'rs": "",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Color": "",
+      "Shore": "",
+      "Comments": "438-701? (species list attached)"
+    }
+  }
+}

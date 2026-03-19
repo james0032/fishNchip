@@ -1,0 +1,100 @@
+```json
+{
+    "TRANSCRIPTION NOTES": {
+        "page_1": "The main section headings on the form are faint but legible (e.g., REGIONAL DATA, ECOLOGICAL DATA). All handwritten text is legible and clearly associated with fields. The form matches the 'NCSM Aquatic/Marine Field Data Sheet' type described.",
+        "page_2": "The species list on the back of the form is handwritten and legible. It matches the 'Species list card' type described. Two lines of 'Notes' were added at the top, outside the printed columns.",
+        "page_3": "The card matches the 'W.C. Starnes Collections card' type. All handwritten text is legible and clearly associated with fields. 'Coll. Act.#' has a value that differs from the FIELD# on page 1, suggesting it's a separate collection record."
+    },
+    "page_1": {
+        "DATE": "21 JUN 2024",
+        "TIME": "1200-1430",
+        "FIELD#": "WCS-12345",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "DRAINAGE / SYSTEM": "Roanoke",
+                "STREAM / LAKE": "Roanoke River"
+            },
+            "MARINE": {
+                "COASTAL / OFFSHORE": "",
+                "BAY / SOUND": "",
+                "OCEAN / SEA": ""
+            }
+        },
+        "LOCALE DATA / COLLECTING INFORMATION": {
+            "COUNTRY": "USA",
+            "STATE": "NC",
+            "COUNTY": "Martin",
+            "LOCALITY": "Roanoke River at US 258 bridge, ~4.2 mi E of Oak City",
+            "LAT/LONG": "35.98765 / -77.12345",
+            "METHOD CAPTURE": "Backpack electrofisher, 50 m reach"
+        },
+        "ECOLOGICAL DATA": {
+            "STREAM WIDTH": "8.2",
+            "MAX DEPTH": "1.2",
+            "CURRENT": "Mod. fast",
+            "SALINITY": "",
+            "SUBSTRATE": "Sand, silt, some woody debris",
+            "VEGETATION": "Sparse; water willow patches",
+            "WATER TEMP": "22.5",
+            "PH": "",
+            "TURBIDITY": "Clear",
+            "DO": "7.8",
+            "COMMENTS": "Bank full, flow stable"
+        },
+        "ACC.#": "A.2024.12345",
+        "ADD. NOTES / SPECIES LISTS ETC.": "(see back)"
+    },
+    "page_2": {
+        "notes": "Fishes captured during electrofishing run. Large adult Roanoke Bass observed (not captured).",
+        "species_list": [
+            {
+                "number": "1",
+                "species_name": "Lepomis auritus",
+                "count": "4",
+                "notes": "2 adults, 2 juv."
+            },
+            {
+                "number": "2",
+                "species_name": "Etheostoma olmstedi",
+                "count": "12",
+                "notes": ""
+            },
+            {
+                "number": "3",
+                "species_name": "Notropis amoenus",
+                "count": "~25",
+                "notes": "school, est. count"
+            },
+            {
+                "number": "4",
+                "species_name": "Ameiurus nebulosus",
+                "count": "1",
+                "notes": ""
+            }
+        ]
+    },
+    "page_3": {
+        "Coll. Act.#": "WCS-9876",
+        "Continent": "N. America",
+        "Country": "USA",
+        "Drainage/System/Subsyst.": "Roanoke / Roanoke River",
+        "Ocean-Region/Const.": "",
+        "ST": "NC",
+        "Co": "Martin",
+        "Locality": "Tributary to Roanoke River, off SR 1402",
+        "Date": "22 JUN 2024",
+        "Time": "1000-1130",
+        "Coll'rs": "W.C. Starnes, J. Doe",
+        "Method": "Seine, 20'",
+        "H2O Temp": "23.0",
+        "Current": "Slow",
+        "Width": "3.5",
+        "Depth": "0.5",
+        "Color": "Stained",
+        "Substrate": "Sand, mud",
+        "Veget.": "Dense",
+        "Environs": "Wooded, shaded",
+        "Comments": "Quick survey, high water."
+    }
+}
+```

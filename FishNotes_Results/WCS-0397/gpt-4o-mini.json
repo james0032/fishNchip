@@ -1,0 +1,73 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Handwritten text includes some unclear characters. Species numbers may not be consistent. The form type identified is 'Species list card'.",
+    "page_2": "The form type identified is 'W.C. Starnes Collections card'. Some handwritten notes are unclear."
+  },
+  "page_1": {
+    "No": [
+      7,
+      2,
+      10,
+      1,
+      14,
+      14,
+      2,
+      2,
+      15,
+      42,
+      2,
+      6
+    ],
+    "Species": [
+      "Gambusia affinis",
+      "Cyprinodon variegatus",
+      "Mugil curema",
+      "M. cephalus",
+      "Lagodon rhomboides",
+      "Leiotomus xanthurus",
+      "Paralichthys lethostigma",
+      "Strongylura marina",
+      "Menidia menidia",
+      "M. beryllina",
+      "Gobiosoma bosci",
+      "Eucinostomus melanopterus"
+    ],
+    "Cat#": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "text": "Specimens added from second jar 5/78 - recheck id's & recount before cataloging"
+  },
+  "page_2": {
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "W. Cen Atlantic",
+    "ST": "NC",
+    "Co": "Carteret",
+    "Locality": "Bogue Sound, west end on island side",
+    "Date": "6/30/95",
+    "Time": "",
+    "Coll'rs": "W.C.S, L. Retson",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "Specimens - slightly flaccid (orig. prev. defective) / old notes not located (10/95)"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "TRANSCRIPTION NOTES": "This form is a structured data sheet with several sections, including location, collection information, and species list. Key observations: 1) The LAT/LONG fields for both the start and end points contain multiple numbers; the transcribed values represent the most likely interpretation (N 34° 59.460', W 76° 30.240' / N 34° 59.460', W 76° 30.240'). 2) The METHOD CAPTURE field contains abbreviations: '2- 25' seine' is likely '2-25 ft seine' and '15' minnow traps' is likely '15 minnow traps'. 3) Some form fields are left blank. 4) The SPECIES LIST section is transcribed as an array of objects, each with fields for 'Number', 'Name', 'Count', and 'Notes'. Some entries in the list have strike-throughs. A line is drawn below entry 7 (Anchoa mitchilli). Entries after this line (No. 8, 9, 10) appear to be an addendum and are included. Handwriting is generally legible.",
+  "page_1": {
+    "DATE": "18 OCT 1999",
+    "TIME": "1100-1200",
+    "FIELD#": "WCS-5442",
+    "REGIONAL DATA": {
+      "freshwater": {
+        "COUNTY": "Carteret",
+        "STATE": "NC",
+        "DRAINAGE": "",
+        "RIVER": ""
+      },
+      "marine": {
+        "COAST": "Atlantic",
+        "OCEAN-REGION": "",
+        "SUPRA-LITTORAL ZONE": ""
+      }
+    },
+    "LOCALE DATA / COLLECTING INFORMATION": {
+      "LOCALITY": "Beaufort Channel, east side of the old draw bridge, between the bridge and the railroad trestle, at low tide. (Shoal area).",
+      "LAT/LONG": "N 34° 59.460', W 76° 30.240' / N 34° 59.460', W 76° 30.240'",
+      "H2O TEMP (°C)": "22.0",
+      "METHOD CAPTURE": "2- 25' seine, 15' minnow traps",
+      "STREAM WIDTH (m)": "",
+      "MAX DEPTH (m)": "",
+      "CURRENT": "sluggish",
+      "SALINITY": "Brackish"
+    },
+    "ECOLOGICAL DATA": {
+      "BOTTOM": "Sand, silt",
+      "VEGETATION": "None",
+      "POLLUTION": "",
+      "SITE DISTURBANCE": "",
+      "LIGHT": "",
+      "WEATHER": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "",
+    "SPECIES LIST": [
+      {
+        "Number": "1",
+        "Name": "Opsanus tau",
+        "Count": "5",
+        "Notes": ""
+      },
+      {
+        "Number": "2",
+        "Name": "Gobiosoma bosc",
+        "Count": "45",
+        "Notes": ""
+      },
+      {
+        "Number": "3",
+        "Name": "Fundulus heteroclitus",
+        "Count": "10",
+        "Notes": ""
+      },
+      {
+        "Number": "4",
+        "Name": "Menidia menidia",
+        "Count": "6",
+        "Notes": ""
+      },
+      {
+        "Number": "5",
+        "Name": "Gobiosoma ginsburgi",
+        "Count": "20",
+        "Notes": ""
+      },
+      {
+        "Number": "6",
+        "Name": "Leiostomus xanthurus",
+        "Count": "6",
+        "Notes": ""
+      },
+      {
+        "Number": "7",
+        "Name": "Anchoa mitchilli",
+        "Count": "2",
+        "Notes": ""
+      },
+      {
+        "Number": "8",
+        "Name": "Opsanus tau",
+        "Count": "",
+        "Notes": "(from minnow trap)"
+      },
+      {
+        "Number": "9",
+        "Name": "Gobiosoma bosc",
+        "Count": "",
+        "Notes": ""
+      },
+      {
+        "Number": "10",
+        "Name": "Fundulus heteroclitus",
+        "Count": "",
+        "Notes": ""
+      }
+    ]
+  }
+}

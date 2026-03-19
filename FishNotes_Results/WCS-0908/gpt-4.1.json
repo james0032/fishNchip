@@ -1,0 +1,96 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet, with some challenging handwritten fields, especially in collectors’ names. The name 'P. Betty' is somewhat ambiguous due to handwriting, but appears to be correct. On Page 2 (a W.C. Starnes collections card), the text orientation is rotated and some fields are challenging to read, especially species notes and names, and possibly 'E. melanstoma' under species. All legible content and structure is preserved; fields with ambiguous values are noted.",
+  "page_1": {
+    "FORM_TYPE": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "11 Jun 1978",
+    "TIME": "1130-1400",
+    "FIELD#": "WCS-6908",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I., east end at Cape Matatula",
+      "LAT": "14.2358",
+      "LONG": "170.5476 w",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "see 089",
+      "COLLECTORS": "WC & CB Starnes, P. Betty",
+      "METHOD CAPTURE": "angling",
+      "DEPTH CAPTURE TO": "11'",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2126",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "on back"
+  },
+  "page_2": {
+    "FORM_TYPE": "W.C. Starnes Collections card/notes",
+    "Coll. Act.#": "6908",
+    "Continent": "",
+    "Country": "Am. Samoa",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "Pacific",
+    "ST": "",
+    "Co": "",
+    "Locality": "Tutuila I. east end at Cape Matatula Point",
+    "Date": "11/VI/78",
+    "Time": "1130",
+    "Coll'rs": "W.C. Starnes, P. Betty",
+    "Method": "Angling",
+    "H2O Temp": "28C",
+    "Current": "tidal",
+    "Width": "",
+    "Depth": "10'",
+    "Color": "",
+    "Substrate": "large rock",
+    "Veget.": "",
+    "Environs": "",
+    "Shore": "rocky cliffs",
+    "Comments": "* 2 sharks seen, 1 possibly 4-5', C. melanostoma; other larger. 7 - possibly Synodus forbesi (good I.D. from large broad L. Sordamina jaws)",
+    "Species_List": [
+      {
+        "No. Spns.": "",
+        "Species": "* 2 sharks seen, 1 possibly 4-5', C. melanostoma; other larger."
+      },
+      {
+        "No. Spns.": "7",
+        "Species": "possibly Synodus forbesi (good I.D. from large broad L. Sordamina jaws)"
+      },
+      {
+        "No. Spns.": "1",
+        "Species": "large jack - 18 syn cont."
+      }
+    ]
+  }
+}

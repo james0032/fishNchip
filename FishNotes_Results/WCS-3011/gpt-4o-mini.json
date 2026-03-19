@@ -1,0 +1,58 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Some entries were unclear due to handwriting, especially in the LOCALITY section. Some letters were difficult to read, and the habitat description had vague symbols. The method of capture was noted but not clearly indicated.",
+    "page_2": "Handwriting was mostly legible, but some species names and notes were unclear. The layout of notes is somewhat mixed and could be better structured."
+  },
+  "page_1": {
+    "DATE": "3 Sep 2013",
+    "TIME": "1600-1700",
+    "FIELD#": "WCS-3011",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "Chesapeake Bay",
+        "RIVER SUBBASINS": "Potomac",
+        "COUNTRY": "USA",
+        "ST.PROV": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST.PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "LOCALITY": "Accokeek Creek, lower tidal marsh, for 8.3-8.4",
+      "LAT": "38.36654",
+      "LONG": "77.33878",
+      "OTHER COORDS": "38.36654 / 77.32758",
+      "VESSEL": "",
+      "CRUISE": "WCS",
+      "STA#": "360",
+      "PERMIT": "VDGIF",
+      "COLLECTORS": "See 360"
+    },
+    "METHOD CAPTURE": "EF boat",
+    "DEPTH CAPTURE": "2 m",
+    "PRESERVATIVE": "",
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large tidal creek w/ varying sav. etc.",
+      "ELEV": "7 m",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "2 m",
+      "CURRENT": "slug",
+      "COLOR": "light-tan",
+      "BOTTOM TYPE": "mud/sand",
+      "VEGETATION": "Hydrilla & other",
+      "SHORE TYPE": "wood"
+    },
+    "ACC.#": "12926",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "text": "Same as 3010 except: No Hyb. , Erimyzon, M. sax, plus - Cat. commensalii - 1 rest’d"
+  }
+}

@@ -1,0 +1,64 @@
+```json
+{
+    "TRANSCRIPTION NOTES": "Page 1 appears to be a structured 'NCSM Aquatic/Marine Field Data Sheet'. Most entries are clear. Some fields like 'METHOD CAPTURE' and 'SALINITY' have minor overwriting but are legible. Page 2 is a structured 'W.C. Starnes Collections card' with handwritten entries. The 'Coll. Act.#' on page 2 matches the 'ACC.#' on page 1. The 'Locality' entry on page 2 is very condensed; all text between the lines is transcribed. 'Current' and 'Color' entries are abbreviations.",
+    "page_1": {
+        "DATE": "7 May 1991",
+        "TIME": "1630-1730",
+        "FIELD#": "WCS-2122",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "DRAINAGE": "Kobuk R."
+            },
+            "MARINE": {
+                "REGION": "",
+                "OCEAN/SEA": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "Kobuk R. at Shungnak, about 12 mi upstream of Kobuk village, about 10 mi upstream of Squirrel R.",
+            "LAT/LONG": "66.883 / 157.132",
+            "METHOD CAPTURE": "Seine, 25 ft.",
+            "STREAM WIDTH": "100-200 m",
+            "MAX DEPTH": "1.0 m",
+            "CURRENT": "slow",
+            "SALINITY": "fresh"
+        },
+        "ECOLOGICAL DATA": {
+            "AIR TEMP": "",
+            "WATER TEMP": "",
+            "CLARITY": "",
+            "pH": "",
+            "DO": "",
+            "CONDUCTIVITY": "",
+            "BOTTOM": "Sand / silt",
+            "VEGETATION": "",
+            "EMERGENT VEG": ""
+        },
+        "ACC.#": "2122",
+        "ADD. NOTES/SPECIES LISTS ETC.": ""
+    },
+    "page_2": {
+        "Coll. Act.#": "2122",
+        "Continent": "N. Amer.",
+        "Country": "USA",
+        "Drainage/System/Subsyst.": "Kobuk R.",
+        "Ocean-Region/Const.": "",
+        "ST": "AK",
+        "Co": "",
+        "Locality": "Kobuk R. at Shungnak, about 12 mi upstream of Kobuk village, about 10 mi upstream of Squirrel R.",
+        "Date": "7-V-1991",
+        "Time": "1630-1730",
+        "Coll'rs": "Starnes",
+        "Method": "Seine",
+        "H2O Temp": "",
+        "Current": "sl",
+        "Width": "100-200 m",
+        "Depth": "1.0 m",
+        "Color": "clr",
+        "Substrate": "sand/silt",
+        "Veget.": "",
+        "Environs": "",
+        "Comments": ""
+    }
+}
+```

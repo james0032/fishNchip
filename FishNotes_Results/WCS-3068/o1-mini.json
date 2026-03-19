@@ -1,0 +1,126 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: form type NCSM Aquatic/Marine Field Data Sheet. Uncertain reading: RIVER SUBBASINS 'Rapidan'; LOCALITY text messy (Burchill vs. Burkettville); METHOD CAPTURE 'bp shocker' possibly 'backpack electrofisher'; ECOLOGICAL DATA CURRENT 'mod/slw' uncertain; COLOR 'slight stained' uncertain. Page 2: form type free-form species list. Uncertain species abbreviations (Lx., Noc., Sem.); counts noted as '' ambiguous; species 'cats?' unclear; margin scribble 'N/R' unassigned.",
+  "page_1": {
+    "DATE": "7 Jun 2014",
+    "TIME": "1350-1430 / 1530-1630",
+    "FIELD#": "WCS-3068 (No USFS #)",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Chesapeake",
+          "RIVER SUBBASINS": "Rappahannock / Rapidan"
+        },
+        "COUNTRY": "USA",
+        "ST./PROV.": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Orange",
+      "MAP SHEET": "~300 m above Zoar Rd (SR-611)",
+      "LOCALITY": "Mine Run at Raccoon Ford Rd (Goochland) 21.7 W&M just SSE of Burchill; 3 air mi SE of Fredericksburg",
+      "LAT": "38.34078 N",
+      "LONG": "77.85771 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "See 3059",
+      "METHOD CAPTURE": "bp shocker",
+      "DEPTH CAPTURE": "to 1.5",
+      "PRESERVATIVE": "formol"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large piedmont creek",
+      "ELEV.": "",
+      "STREAM WIDTH": "12+ m",
+      "MAX DEPTH": "to 1.5 m",
+      "CURRENT": "mod/slw",
+      "COLOR": "slight stained",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "sand/gravel, rubble, some bedrock",
+      "VEGETATION": "",
+      "SHORE TYPE": "wooded"
+    },
+    "ACC.#": "13044",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "species": "Anguilla",
+        "count": "common"
+      },
+      {
+        "species": "Lx. cornutus",
+        "count": "few"
+      },
+      {
+        "species": "Campostoma",
+        "count": "/?!",
+        "notes": "Not accepted per list in Jenkins & Burkhead"
+      },
+      {
+        "species": "Noc. leptocephalus",
+        "count": "few"
+      },
+      {
+        "species": "Noc. amoenus",
+        "count": "''"
+      },
+      {
+        "species": "R. cataractae",
+        "count": "few"
+      },
+      {
+        "species": "N. procne",
+        "count": "few"
+      },
+      {
+        "species": "R. atratulus",
+        "count": "few"
+      },
+      {
+        "species": "Sem. corporalis",
+        "count": "few"
+      },
+      {
+        "species": "Cat. commersonii",
+        "count": "1-2"
+      },
+      {
+        "species": "cats?",
+        "count": "few"
+      },
+      {
+        "species": "A. rupestris",
+        "count": "1"
+      },
+      {
+        "species": "L. aenurus",
+        "count": "common"
+      },
+      {
+        "species": "L. macro",
+        "count": "few"
+      },
+      {
+        "species": "L. cyanellus",
+        "count": "''"
+      },
+      {
+        "species": "E. olmsdadi",
+        "count": "few"
+      }
+    ]
+  }
+}

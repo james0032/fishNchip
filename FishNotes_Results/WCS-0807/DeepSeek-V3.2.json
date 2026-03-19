@@ -1,0 +1,148 @@
+```json
+{
+    "TRANSCRIPTION NOTES": "Page 1: NCSM Aquatic/Marine Field Data Sheet, mostly typed with handwritten entries. Legible but some fields partially filled. 'SALINITY' field appears to have '0.0' written on the line; treated as handwritten value. Page 2: Likely the back of the form titled 'ADD. NOTES/SPECIES LISTS ETC.' Contains a structured species list table with handwritten entries, some crossed out. Crossed-out rows ('A. transmontanus', 'A. transmontanus', 'D. auriculatus') were ignored. All other handwriting is legible.",
+    "page_1": {
+        "DATE": "19 DEC 2002",
+        "TIME": "0830-1100",
+        "FIELD#": "WCS-1519",
+        "REGIONAL DATA": {
+            "FRESH WATER": {
+                "STATE/PROV": "VA",
+                "COUNTY/PARISH": "Augusta",
+                "DRAINAGE": "Potomac",
+                "STREAM/LAKE NAME": "South R. Shenandoah R."
+            },
+            "MARINE": {
+                "OCEAN": "",
+                "MAJOR REGION": "",
+                "MINOR REGION": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "Rt. 726, rt. 608 bridge near Mt. Solon, 7.6 mi (by Rd) N. of Mt. Solon, 0.2 mi. S. of Augusta Springs.",
+            "LAT/LONG": "38.27188N / 78.65121W",
+            "METHOD CAPTURE": "Backpack electrofisher, seine (2x3 m)",
+            "STREAM WIDTH": "5-7",
+            "MAX DEPTH": "0.2",
+            "CURRENT": "mod",
+            "WATER TEMP": "",
+            "PH": "",
+            "SALINITY": "0.0",
+            "TURBIDITY": "",
+            "DISSOLVED O2": ""
+        },
+        "ECOLOGICAL DATA": {
+            "SIZE POOL/RUN/RIFT/EDDY": "",
+            "DOMINANT SUBSTRATE": "",
+            "VEGETATION": "",
+            "AQUATIC VEG": "",
+            "COMMENTS": "",
+            "PHYSIOGNOMY": ""
+        },
+        "ACC.#": "",
+        "ADD. NOTES/SPECIES LISTS ETC. ON BACK": "(see page 2)"
+    },
+    "page_2": {
+        "table_title": "ADD. NOTES/SPECIES LISTS ETC.",
+        "species_list": [
+            {
+                "#": "1",
+                "Name": "L. macrochirus",
+                "# Fish": "3",
+                "Notes": ""
+            },
+            {
+                "#": "2",
+                "Name": "N. crysoleucas",
+                "# Fish": "2",
+                "Notes": ""
+            },
+            {
+                "#": "3",
+                "Name": "L. cyanellus",
+                "# Fish": "5",
+                "Notes": ""
+            },
+            {
+                "#": "4",
+                "Name": "M. dolomieu",
+                "# Fish": "1",
+                "Notes": ""
+            },
+            {
+                "#": "5",
+                "Name": "P. nigromaculatus",
+                "# Fish": "5",
+                "Notes": ""
+            },
+            {
+                "#": "6",
+                "Name": "P. vigilax",
+                "# Fish": "11",
+                "Notes": ""
+            },
+            {
+                "#": "7",
+                "Name": "A. rupestris",
+                "# Fish": "2",
+                "Notes": ""
+            },
+            {
+                "#": "8",
+                "Name": "R. atratulus",
+                "# Fish": "28",
+                "Notes": ""
+            },
+            {
+                "#": "9",
+                "Name": "N. proene",
+                "# Fish": "3",
+                "Notes": ""
+            },
+            {
+                "#": "10",
+                "Name": "C. anomalum",
+                "# Fish": "1",
+                "Notes": ""
+            },
+            {
+                "#": "11",
+                "Name": "C. bairdi",
+                "# Fish": "2",
+                "Notes": ""
+            },
+            {
+                "#": "12",
+                "Name": "N. bifrenatus",
+                "# Fish": "1",
+                "Notes": ""
+            },
+            {
+                "#": "13",
+                "Name": "N. insignis",
+                "# Fish": "23",
+                "Notes": ""
+            },
+            {
+                "#": "14",
+                "Name": "P. gurita",
+                "# Fish": "2",
+                "Notes": ""
+            },
+            {
+                "#": "15",
+                "Name": "E. olmstedi",
+                "# Fish": "2",
+                "Notes": ""
+            },
+            {
+                "#": "16",
+                "Name": "A. natalis",
+                "# Fish": "2",
+                "Notes": ""
+            }
+        ],
+        "additional_notes": ""
+    }
+}
+```

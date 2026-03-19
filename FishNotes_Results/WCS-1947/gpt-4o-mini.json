@@ -1,0 +1,84 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "The field labels and structure match an NCSM Aquatic/Marine Field Data Sheet. Some handwritten entries are challenging to read due to legibility issues, particularly the species list section, where counts and notes may be misread.",
+    "page_2": "The second page contains additional notes and clarifications related to the species observed, but some parts of the handwriting are partially obscured or illegible."
+  },
+  "page_1": {
+    "DATE": "20 Mar 1997",
+    "FIELD NO.": "WCS # 1947",
+    "STA. NO.": "",
+    "LL.": "by W.C. Starnes, R.S. Tchakerian, J.F. Fitzpatrick, L. Fullbright, J. T. Turek, and C. R. Rivers, Gonwilliams, J. Negus.",
+    "CHART": "Bart Carter / Mark Fong / Steve Farley",
+    "LOCALITY": "TN / Monroe Co. / lower Chickamauga",
+    "ECO. HABITAT": "inflow to reservoir",
+    "VEGETATION": "",
+    "BOTTOM": "silt, sand, detritus,vegetated",
+    "TYPE SHORE": "",
+    "DIST. SHORE": "",
+    "AREA SAMPLED": "360+ m",
+    "WATER TEMP.": "",
+    "SALINITY": "",
+    "TURBIDITY": "slight muck",
+    "CURRENT": "sluggish",
+    "DEPTH WATER": "",
+    "EOTH CAPTURE": "1.5 ft",
+    "METHOD CAPTURE": "boat shocker",
+    "PRESERVATIVE": "formal",
+    "PHOTOGRAPHS": "yes, see rev.",
+    "GENERAL NOTES": [
+      {
+        "Species": "Cyprinus carpio",
+        "Count": "30+",
+        "Notes": "(1 net)"
+      },
+      {
+        "Species": "Ictiobus bubalus",
+        "Count": "30+",
+        "Notes": "(2 net)"
+      },
+      {
+        "Species": "I. niger",
+        "Count": "40+",
+        "Notes": "(sew-9 ret.)"
+      },
+      {
+        "Species": "Mox. anisurum",
+        "Count": "4",
+        "Notes": "RES (fully tab), 18"
+      },
+      {
+        "Species": "M. erythrum",
+        "Count": "15+",
+        "Notes": "(>1, 6-RES, 1/3 dev. tab)"
+      },
+      {
+        "Species": "M. duquesni",
+        "Count": "1",
+        "Notes": "(>RES, givs - 1 wcsn)"
+      },
+      {
+        "Species": "Ict. punctatus",
+        "Count": "1 ML"
+      },
+      {
+        "Species": "Macropterus salmoides",
+        "Count": "5+",
+        "Notes": "N/R"
+      },
+      {
+        "Species": "L. macrochirus",
+        "Count": "3-4",
+        "Notes": "N/R"
+      },
+      {
+        "Species": "L. auritus",
+        "Count": "",
+        "Notes": "(2 wcsn)"
+      }
+    ],
+    "text": ""
+  },
+  "page_2": {
+    "text": "Photos: M. anisurum @ 375 mm SL I. niger @ 300 SL\nBurt Carter\nMark Fong (Tenn)\nSteve Farley UT\nPhotos: 375 SL E. cyprinus\n375 SL M. anisurum ♂\n300 SL I. niger ♂"
+  }
+}

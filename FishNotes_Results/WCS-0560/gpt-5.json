@@ -1,0 +1,77 @@
+{
+  "page_1": {
+    "form_type": "Species list card",
+    "System": "Atlantic coast rivers, St Fla",
+    "Date": "3/26/76",
+    "Time": "0830",
+    "Collr": "",
+    "Locality": "Indian R., 2 mi S Ft. Pierce",
+    "Coll'rs": "W. H. S.",
+    "Method": "Seine",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "50?",
+    "Depth": "1.5",
+    "Substrate": "",
+    "Veget": "",
+    "Shore": "",
+    "species_list": [
+      {
+        "No.": "1",
+        "Species": "Gymnura micrura",
+        "Cat# / notes": "retained"
+      },
+      {
+        "No.": "9",
+        "Species": "Anchoa mitchelli",
+        "Cat# / notes": "discarded due to deterioration 10/29/85"
+      },
+      {
+        "No.": "1",
+        "Species": "Synodus foetens",
+        "Cat# / notes": "discarded due to deterioration 10/29/85"
+      },
+      {
+        "No.": "1",
+        "Species": "Leostomus xanthurus",
+        "Cat# / notes": "discarded due to deterioration 10/29/85"
+      },
+      {
+        "No.": "1",
+        "Species": "Mugil curema",
+        "Cat# / notes": "discarded due to deterioration 10/29/85"
+      },
+      {
+        "No.": "1;",
+        "Species": "Achirus lenaeatus",
+        "Cat# / notes": "discarded due to deterioration 10/29/85"
+      }
+    ],
+    "text": "560; WNA/FL-1; notes on right margin include 'retained' and 'discarded due to deterioration 10/29/85'; 'to 385 10/95'; 'kkkkkkk'."
+  },
+  "page_2": {
+    "form_type": "W.C. STARNES COLLECTIONS",
+    "Coll. Act.#": "566",
+    "Continent": "",
+    "Country": "",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "W Cen Atl",
+    "ST": "FL",
+    "Co": "St Lucie",
+    "Locality": "Indian R., E side ca 2 mi S Ft. Pierce Beach",
+    "Date": "3/26/76",
+    "Time": "",
+    "Coll'rs": "Wes, L. Starnes",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "Seine 5' x 8'",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "sp. list -> 5 x 8; Gymnura micrura -- only sp. still retained"
+  },
+  "TRANSCRIPTION NOTES": "Page 1 is a species list card; handwriting is faint and some items are overwritten. 'System' text appears to read 'Atlantic coast rivers, St Fla' but was difficult to make out; treat as uncertain. Locality on page 1 was hard to read; page 2 clarifies the longer description. The initials for 'Coll'rs' on page 1 look like 'W. H. S.' and are uncertain; page 2 lists 'Wes, L. Starnes'. Width on page 1 looks like '50?' and is transcribed with the question mark. Several margin notes appear: 'retained', 'discarded due to deterioration 10/29/85', 'to 385 10/95', and a string 'kkkkkkk'. Species spelling preserved as written (e.g., 'Leostomus xanthurus', 'Achirus lenaeatus'); common modern spellings may differ. Page 2 is a W.C. Starnes Collections summary card. 'Substrate' line contains 'Seine 5' x 8'' even though it is gear rather than substrate, transcribed as written. 'Ocean-Region/Const.' reads 'W Cen Atl' (Western Central Atlantic)."
+}

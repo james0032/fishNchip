@@ -1,0 +1,66 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1: Form identified as NCSM Aquatic/Marine Field Data Sheet.",
+    "DATE field shows a leading slash before 'June 2003'; transcribed as 'June 2003'.",
+    "RIVER SUBBASINS handwritten as 'Red / Ouachita'.",
+    "STREAM WIDTH appears as '$5-10m'; transcribed as '5-10 m'.",
+    "CURRENT handwritten 'slog' interpreted as 'slow'.",
+    "BOTTOM TYPE handwritten 'silty sand, detritus'.",
+    "PRESERVATIVE handwritten 'formald e t c.'.",
+    "Unassociated bottom corner text '3.2 / 96' omitted."
+  ],
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "June 2003",
+    "TIME": "1030-1200",
+    "FIELD#": "WCS-2430 = MSE-2003-16",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Atchafalaya",
+          "RIVER SUBBASINS": "Red / Ouachita"
+        },
+        "COUNTRY": "USA",
+        "ST/PROV": "Ark."
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Calhoun",
+      "MAP SHEET": "",
+      "LOCALITY": "Locust Bayou at US 278 (= Ark 4), 9.6 air mi E Camden",
+      "LAT/LONG": "33.5580 / 92.6759",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "See 2426",
+      "COLLECTORS": "See 2426",
+      "METHOD CAPTURE": "12' seine",
+      "DEPTH CAPTURE": "to 1 m",
+      "PRESERVATIVE": "formald e t c."
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "med.-large lowland creek",
+      "ELEV.": "",
+      "STREAM WIDTH": "5-10 m",
+      "MAX DEPTH": "1 m",
+      "CURRENT": "slow",
+      "COLOR": "muddy",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "silty sand, detritus",
+      "VEGETATION": "Thick in open areas",
+      "SHORE TYPE": "lowland forest"
+    },
+    "ACC.#": "11363",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "6 Jun 2000",
+    "TIME": "12-1300",
+    "FIELD#": "WCS 2199",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "0101-163",
+        "BASIN (entering sea)": "Miss.",
+        "RIVER SUBBASINS": "Ohio/Tenn/ Little R",
+        "COUNTRY": "USA",
+        "ST./PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Blount",
+      "MAP SHEET": "",
+      "LOCALITY": "Little R. at US 411, 5 mi E Maryville",
+      "LAT": "35.7856",
+      "LONG": "83.5829",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "See 2189",
+      "COLLECTORS": "See 2189",
+      "METHOD CAPTURE": "12' seine; bp shocker",
+      "DEPTH CAPTURE": "to 3'",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland river",
+      "ELEV.": "",
+      "STREAM WIDTH": "60-100",
+      "MAX DEPTH": "5'+",
+      "CURRENT": "fast",
+      "COLOR": "turbid",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "gravel/pebble/sand/silt",
+      "VEGETATION": "Justicia",
+      "SHORE TYPE": "field/ rip. trees"
+    },
+    "ACC.#": "6431",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "(*import from Cocke Co.)"
+  },
+  "page_2": {
+    "text": ""
+  },
+  "TRANSCRIPTION NOTES": [
+    "Form type on page 1: NCSM Aquatic/Marine Field Data Sheet. Page 2 appears blank.",
+    "Some handwriting was difficult to read. Uncertain or best-effort readings include: PRINCIPAL DRAINAGE ('0101-163'); RIVER SUBBASINS ('Ohio/Tenn/ Little R'); LAT ('35.7856') and LONG ('83.5829'); CURRENT read as 'fast'; VEGETATION read as 'Justicia'.",
+    "The 'MAP SHEET' entry was present but illegible; left blank.",
+    "METHOD CAPTURE shows '12' seine' with a second line that appears to read 'bp shocker' (backpack shocker); both recorded in the same field separated by a semicolon.",
+    "MAX DEPTH written as '5'+', transcribed as '5'+.",
+    "Bottom note at the bottom of page reads '(*import from Cocke Co.)' — wording uncertain.",
+    "Marginal notations near the LAT/LONG area (e.g., 'lo', 'wp 47') were not associated with specific fields and were not entered."
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "page_1": {
+    "form_type": "W. C. STARNES COLLECTIONS card",
+    "Coll. Act.#": "1371",
+    "Continent": "N. Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "Sacramento",
+    "ST": "Cal.",
+    "Co": "Solano",
+    "Locality": "Suisun Marsh S Suisun City",
+    "City": "",
+    "Date": "12 June 1981",
+    "Time": "10-1200",
+    "Coll'rs": "W. & L. Starnes, P. Moyle, B. Herbold",
+    "Method": "seine",
+    "H2O Temp": "68°",
+    "Current": "0",
+    "Width": "4",
+    "Depth": "4.25",
+    "Color": "turbid",
+    "Substrate": "silt sand",
+    "Veget.": "tule",
+    "Environs": "tule marsh",
+    "Comments": "Pogonichthys from mid-channel mostly.",
+    "Additional notes": "16' tide; 38 1808 122 2407"
+  },
+  "page_2": {
+    "type": "Species list card",
+    "header": {
+      "region": "SACREMENTO",
+      "Coll#": "1371",
+      "location": "Suisun Marsh S Suisun City, Solano Co., Cal.",
+      "date": "12 June 1981",
+      "collectors": "W & L. Starnes, P. Moyle"
+    },
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Dorosoma petenense",
+        "count": "3",
+        "notes": ""
+      },
+      {
+        "number": "02",
+        "name": "Hypomesus transpacificus",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "03",
+        "name": "Pogonichthys macrolepidotus",
+        "count": "22",
+        "notes": "(4 UT)"
+      },
+      {
+        "number": "04",
+        "name": "Ptychocheilus grandis",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "05",
+        "name": "Catostomus occidentalis",
+        "count": "8",
+        "notes": ""
+      },
+      {
+        "number": "06",
+        "name": "Menidia beryllina",
+        "count": "12",
+        "notes": ""
+      },
+      {
+        "number": "07",
+        "name": "Gasterosteus aculeatus",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "08",
+        "name": "Cottus asper",
+        "count": "5",
+        "notes": ""
+      },
+      {
+        "number": "09",
+        "name": "Leptocottus armatus",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "10",
+        "name": "Morone saxatilis",
+        "count": "25",
+        "notes": "(4 UT)"
+      },
+      {
+        "number": "11",
+        "name": "Hysterocarpus traski",
+        "count": "21",
+        "notes": ""
+      },
+      {
+        "number": "12",
+        "name": "Acanthogobius flavimanus",
+        "count": "",
+        "notes": ""
+      }
+    ],
+    "notes": "Det WCS 8/81"
+  },
+  "TRANSCRIPTION NOTES": "Page 1 is a W. C. Starnes Collections card. Some handwriting difficult to interpret: the method may include a quantity or length before 'seine' but was not fully legible; captured simply as 'seine'. The collectors line appears to include 'B. Herbold' in addition to W. & L. Starnes and P. Moyle. A small note '16' tide' appears near the date area; stored under Additional notes. Unlabeled numbers at the bottom ('38 1808 122 2407') appear to be coordinates; included under Additional notes. The color/units for width and depth were not given; values transcribed as written. The Coll. Act.# had extra markings but the clear value '1371' is recorded. Page 2 is a typed species list card. The region header is typed as 'SACREMENTO' (sic). Species #03 and #10 have notes '(4 UT)'; species #12 has no count shown. The determination note 'Det WCS 8/81' is recorded under notes. Count for Hysterocarpus traski read as '21' though the digit was slightly smudged."
+}

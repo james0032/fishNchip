@@ -1,0 +1,80 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: NCSM Aquatic/Marine Field Data Sheet. Some handwritten text was difficult to read, especially locality details and collector names. Some abbreviations and shorthand were interpreted to the best of ability but may not be perfect, e.g., 'Trib. to Bear Cr. at TN 95, 0.8 air mi E cit. of TN 58, 10.5 air mi NE Kingston'. The depth capture, elev, temp, salinity, tide, bottom type, vegetation, shore type, and current fields were left blank on the form. Partial legibility on collectors' last names due to handwriting. ECOLOGICAL DATA general habitat was transcribed as 'small upland branch'.",
+    "page_2": "Form type: W.C. Starnes Collections card. Handwriting somewhat cramped but mostly legible. Some abbreviations such as 'Tenn/Clin.' interpreted as 'Tennessee/Clinch'. Collector names confirmed as in page 1. Some blanks present on H2O Temp, Current, Width, Depth, Substrate, Vegetation, Color, Shore. Comments field truncated but shows '3 ph. tennessi...' presumably species count or note indicating '3'."
+  },
+  "page_1": {
+    "DATE": "20 Apr 1971",
+    "TIME": "",
+    "FIELD#": "WCS-0054",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Miss.",
+        "RIVER SUBBASINS": "Ohio / Tenn / Clinch",
+        "COUNTRY": "USA",
+        "ST./PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Roane",
+      "MAP SHEET": "",
+      "LOCALITY": "Trib. to Bear Cr. at TN 95, 0.8 air mi E cit. of TN 58, 10.5 air mi NE Kingston",
+      "LAT": "35.9453 N",
+      "LONG": "84.3774 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, D.A. Starnes, M.A. Perry",
+      "METHOD CAPTURE": "Seine"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "small upland branch",
+      "(small/large stream, upland/lowland, swamp, beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "3 - Ph. tennesseesis"
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "0054",
+      "Drainage/System": "Tenn / Clin.",
+      "St.": "TN",
+      "Co.": "Roane",
+      "Locality": "Trib. to Bear Cr. at TN 95",
+      "Date": "6/20/71",
+      "Time": "",
+      "Coll'rs": "W.C. Starnes, D.A. Starnes, M. Perry",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Color": "",
+      "Shore": "",
+      "Comments": "3 ph. tennesseisis",
+      "species list attached": ""
+    }
+  }
+}

@@ -1,0 +1,43 @@
+```json
+{
+    "TRANSCRIPTION NOTES": {
+        "page_1": [
+            "Form identified as 'NCSM Aquatic/Marine Field Data Sheet'. Text is generally legible and clearly associated with fields.",
+            "Some uncertainty in reading the date month abbreviation. Appears to be 'APR' but could also be 'AUR'. Transcription uses 'APR'.",
+            "In 'METHOD CAPTURE', 'seine' is written. The length of the seine (e.g., '20 ft', '40 m') is commonly noted on these forms but is not written on this page. Only the word 'seine' is transcribed.",
+            "Handwritten numbers for 'LATITUDE' and 'LONGITUDE' are clear, but the printed label for the latter is faint and partially cut off ('LONGITU...')."
+        ]
+    },
+    "page_1": {
+        "DATE": "19 APR 1982",
+        "TIME": "1100-1230",
+        "FIELD#": "WCS-082",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "DRAINAGE": "Cape Fear"
+            },
+            "MARINE": {
+                "REGION": "",
+                "CONSTITUENCY": ""
+            }
+        },
+        "LOCALE DATA / COLLECTING INFORMATION": {
+            "LOCALITY": "Trib. to Big Creek at State Road 1446 (Lake Waccamaw Road)",
+            "LATITUDE": "34.36100 / 34.36060",
+            "LONGITUDE": "-78.49600 / -78.49720",
+            "METHOD CAPTURE": "seine",
+            "STREAM WIDTH": "1-3 m",
+            "MAX DEPTH": "0.3 m",
+            "CURRENT": "slow",
+            "SALINITY": ""
+        },
+        "ECOLOGICAL DATA": {
+            "ENVIRONS": "cypr-grass marsh",
+            "SUBSTRATE": "silt, detritus",
+            "VEGETATION": "cypr-grass, water lily"
+        },
+        "ACC.#": "",
+        "ADD. NOTES / SPECIES LISTS ETC.": ""
+    }
+}
+```

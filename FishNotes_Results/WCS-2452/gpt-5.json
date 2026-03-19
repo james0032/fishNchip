@@ -1,0 +1,73 @@
+{
+  "page_1": {
+    "form_type": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES - AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "4 June 2003",
+    "TIME": "2030 - 2115",
+    "FIELD#": "WCS-2452; note: = ??? 2003-41 (annotation under field#)",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Miss.",
+        "BASIN (entering sea)": "Arkansas (handwritten, partially unclear)",
+        "RIVER SUBBASINS": "White",
+        "COUNTRY": "USA",
+        "ST./PROV.": "AR"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Independence",
+      "MAP SHEET": "",
+      "LOCALITY": "Sullivan Creek at Sandtown Rd., ca. 9.3 air mi N ctr Batesville",
+      "LAT": "35.9039",
+      "LONG": "91.6357",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "See 2456",
+      "COLLECTORS": "WCS 2451",
+      "METHOD CAPTURE": "12' seine",
+      "DEPTH CAPTURE": "to 1 m",
+      "PRESERVATIVE": "form + etoh"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "a med-large upland creek",
+      "ELEV.": "",
+      "STREAM WIDTH": "6-10 m",
+      "MAX DEPTH": "1 m",
+      "CURRENT": "fast",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "rubble, gravel, silt/sand",
+      "VEGETATION": "",
+      "SHORE TYPE": "bluffs, rip-rap, woods, etc"
+    },
+    "ACC.#": "11363",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "→"
+  },
+  "page_2": {
+    "text": ""
+  },
+  "TRANSCRIPTION NOTES": [
+    "Form type: NCSM Aquatic/Marine Field Data Sheet.",
+    "Handwritten diagonal at top right reads something like '6/26/02' but is not tied to a field; ignored.",
+    "FIELD# annotation under 'WCS-2452' is unclear; looks like '= ... 2003-41'. Kept as ambiguous note.",
+    "BASIN (entering sea) appears to be 'Arkansas', but handwriting is messy; marked as partially unclear.",
+    "LOCALITY line wraps; captured as a single field including 'ca. 9.3 air mi N ctr Batesville'.",
+    "LAT/LONG decimals are somewhat hard to read; LONG could be 91.6357 (possibly 91.6257).",
+    "PERMIT looks like 'See 2456'.",
+    "COLLECTORS line is unusual; appears to say 'WCS 2451' rather than names; transcribed literally.",
+    "PRESERVATIVE appears as 'form + etoh' (formalin and ethanol abbreviated); handwriting is faint.",
+    "GENERAL HABITAT line likely 'a med-large upland creek'; initial character could be 'a' or 'to'.",
+    "SHORE TYPE likely reads 'bluffs, rip-rap, woods, etc'; last word could be 'wds'.",
+    "Back of sheet (page 2) is blank; no species list present."
+  ]
+}

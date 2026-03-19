@@ -1,0 +1,87 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "11-12 Jun 1978",
+    "TIME": "",
+    "FIELD#": "WCS-0909",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific O.",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila Is., s shore, about 3.5 air mi. SW of Pago Pago, Pala Lagoon (w bank)",
+      "LAT": "14.3333 S",
+      "LONG": "170.780 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "See 0887",
+      "COLLECTORS": "WC & LB Starnes, P. Batty",
+      "METHOD CAPTURE": "gill net; angling; 25' seine",
+      "DEPTH CAPTURE": "to 1.5 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2676",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll. Act.#": "909",
+    "Continent": "",
+    "Country": "Am. Samoa",
+    "Drainage/System/Subsyst.": "Pacif O.",
+    "Ocean-Region/Const.": "",
+    "ST": "",
+    "Co": "",
+    "Locality": "Tutuila Is., s shore, Pala Lagoon (w bank)",
+    "Date": "11-12 Jun 1978",
+    "Time": "",
+    "Coll'rs": "W.C. & L.B. Starnes; P. Batty",
+    "Method": "gill net; seine; angling",
+    "H2O Temp": "81°",
+    "Current": "0",
+    "Width": "",
+    "Depth": "1-4",
+    "Color": "",
+    "Substrate": "sand and fine sediments",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "",
+    "No. spns.": "3 species",
+    "Species": ""
+  },
+  "page_3": {
+    "form_type": "Free-form notes / species names",
+    "text": "Siganus spinus?  C- gobies?  Scorpaenids (young)!  Epine- abifurcatus?  Goby?  Wh- ? ( ? )  Myripristis ?  Pempheris ? hollandi?  Gerres oyena  Belonid needlefish? (coast)  Flounder ?  A. sp.2 (C) (wet board)  Cheilodipterus quinquelineatus  [additional faint/illegible species notes]"
+  },
+  "TRANSCRIPTION NOTES": "Overall legibility was poor in places. Page 1 is the NCSM Aquatic/Marine Field Data Sheet. Date clearly reads 11–12 Jun 1978; time not entered. Coordinates were difficult to read; latitude appeared as 14.3333 S, longitude as 170.780 W (some digits were faint). Locality line included 'Tutuila Is., s shore, about 3.5 air mi. SW of Pago Pago, Pala Lagoon (w bank)'. 'Method Capture' had multiple entries written above/below the line; I combined them as 'gill net; angling; 25' seine'. Depth capture noted 'to 1.5 m'. A small annotation appears at the top right of the page (checkmark and date-like note) with no associated field; it was not transcribed into a field. Page 2 is a W.C. Starnes collections card rotated on the scan; several fields were faint. Readable items included country 'Am. Samoa', drainage 'Pacif O.', collectors, and methods. H2O temperature looked like '81°'; current marked '0'; depth '1-4' (units not provided). Substrate read as 'sand and fine sediments'. Other fields (Veget., Environs, Comments) contained handwriting that was too faint to decipher and were left blank. Bottom line included '3 species'. Page 3 is a very faint handwritten species/notes sheet; many names were uncertain. I transcribed exactly what could be made out with question marks preserved; numerous words remained illegible. Where readings were uncertain, this has been noted here rather than in the field values."
+}

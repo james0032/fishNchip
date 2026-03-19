@@ -1,0 +1,37 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a pre-printed 'NCSM AQUATIC / MARINE FIELD DATA SHEET' with several sections. Most handwriting is clear. 'METHOD CAPTURE' and 'LOCALITY' fields contain text extending across multiple printed lines, which has been transcribed as a single field value. 'LOCALITY' includes text on the line and above the second line. The 'TIME' field has a single time range with a possible trailing '??' that is difficult to decipher and is included as is. The 'FIELD#' format is WCS- plus a number, but the first character of the number is ambiguous: it resembles a '4' but might be a '9'; it is transcribed as '4097' based on typical format. The latitude and longitude are clearly two sets of coordinates; they have been separated with ' / '. The bottom section 'ADD. NOTES / SPECIES LISTS / etc. (SEE BACK)' is crossed out with a large 'X'. The field 'REGIONAL DATA: MARINE: OCEAN-REGION / CONST' was likely intended for marine data but was left blank; the 'FRESHWATER' subsection was used instead.",
+  "page_1": {
+    "NCSM AQUATIC / MARINE FIELD DATA SHEET": {
+      "DATE": "26 APR 1999",
+      "TIME": "0830-1100?",
+      "FIELD#": "WCS-4097",
+      "REGIONAL DATA": {
+        "FRESHWATER": {
+          "CONTINENT": "N. AMERICA",
+          "DRAINAGE / SYSTEM / SUBSYST": "CATAWBA RIVER / Lake Wylie / Cowans Ford",
+          "COUNTRY": "USA",
+          "STATE / PROVINCE": "NC",
+          "COUNTY": "MECKLENBURG"
+        },
+        "MARINE": {
+          "OCEAN-REGION / CONST": ""
+        }
+      },
+      "LOCALE DATA / COLLECTING INFORMATION": {
+        "LOCALITY": "McAlpine Creek; at end of Boyer St.; just above mouth",
+        "LAT / LONG (OR TRS)": "35.18095 N / 80.93943 W // 35.18095 N / 80.93943 W",
+        "METHOD CAPTURE": "Seine: 20 ft. 1/4\" mesh; single haul downstream",
+        "STREAM WIDTH / MAX DEPTH (m)": "5 / 0.3",
+        "CURRENT": "Slow"
+      },
+      "ECOLOGICAL DATA": {
+        "TEMP (H2O or AIR)": "18.5",
+        "SALINITY (qualitative)": "",
+        "pH": "",
+        "REMARKS": "Creek channelized but vegetated margins; water clear; bottom sand & silt"
+      },
+      "ACC.#": "",
+      "ADD. NOTES / SPECIES LISTS / etc. (SEE BACK)": "(Crossed out with large 'X')"
+    }
+  }
+}

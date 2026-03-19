@@ -1,0 +1,116 @@
+{
+  "page_1": {
+    "form_type": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES — AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "13 Jun 1978",
+    "TIME": "1900-2000",
+    "FIELD#": "WCS-0912",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": "Am. Samoa"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I., south shore, Pago Pago harbor in Pago Pago",
+      "LAT": "",
+      "LONG": "",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "See 0897",
+      "COLLECTORS": "WC + LB Starnes, P. Batty",
+      "METHOD CAPTURE": "angling",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "(small/ large stream, upland/lowland, swamp; beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "276",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Drainage/System": "Pacific O.",
+    "Collector": "W.C. STARNES",
+    "Coll#": "912",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "Tutuila I., S. shore, Pago Pago",
+    "Date": "6/13/78",
+    "Time": "19-2000",
+    "Coll'rs": "W.C.S., P. Batty",
+    "Method": "angling",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "1-1.5'",
+    "Color": "",
+    "Substrate": "rock rubble",
+    "Veget.": "",
+    "Environs": "",
+    "Shore": "rock",
+    "Comments": "",
+    "species_list": [
+      {
+        "No. Spns.": "1",
+        "Species": "Therapon jarbua - lg. spn. cont."
+      }
+    ]
+  },
+  "page_3": {
+    "form_type": "Species list (handwritten/typed, faint)",
+    "species_list": [
+      {
+        "Species": "Apogon kallopterus"
+      },
+      {
+        "Species": "Lutjanus fulvus"
+      },
+      {
+        "Species": "Therapon"
+      }
+    ]
+  },
+  "page_4": {
+    "form_type": "Species list card",
+    "card_id": "0912x",
+    "species_list": [
+      {
+        "Species": "Apogon kallopterus"
+      },
+      {
+        "Species": "Lutjanus fulvous"
+      },
+      {
+        "Species": "Therapon"
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": "Form types: Page 1 is the NCSM Aquatic/Marine Field Data Sheet; Page 2 is a W.C. Starnes collections card; Pages 3–4 are species list cards. Several items were difficult to read. Page 1 LAT/LONG values are written but too faint/ambiguous to decipher, so they are left blank. The permit note looks like “See 0897” (could be read as “Sec 0897”). Collector surname for P. Batty/Baty appears with both spellings across pages; “Batty” is used here. Page 2 H2O temperature value is unclear/illegible; left blank. Depth appears as ‘1-1.5′’. Substrate interpreted as ‘rock rubble’ and shore as ‘rock’. Species note on Page 2 reads ‘lg. spn. cont.’; text preserved as written. Species spellings vary: ‘Lutjanus fulvus’ (p.3) vs ‘Lutjanus fulvous’ (p.4); both transcribed as written on each page."
+}

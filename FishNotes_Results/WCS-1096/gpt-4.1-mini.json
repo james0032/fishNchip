@@ -1,0 +1,89 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form identified as a Species list card. Text typographically clear, no smudges. Species names and counts clearly discernible.",
+    "page_2": "Form identified as W.C. Starnes Collections card. Handwriting legible but with slight overwriting in some words (e.g. 'Albemarle', 'Stokes'). Some abbreviations or unclear labels (e.g., 'H2O Temp') interpreted as water temperature. Text slightly cluttered but field associations clear."
+  },
+  "page_1": {
+    "Collection Information": {
+      "ALBEMARLE/ROANOKE/DAN R.": "",
+      "Coll#": "1096",
+      "Locality": "Pinch Out Cr. - NC 66 @ 3 mi E NC 89 jct, Stokes Co., N.C.",
+      "Date": "8 July 1979",
+      "Collectors": "W. & L. Starnes"
+    },
+    "Species List": [
+      {
+        "Number": "01",
+        "Species": "Campostoma anomalum",
+        "Count": "1"
+      },
+      {
+        "Number": "02",
+        "Species": "Clinostomus funduloides",
+        "Count": "6"
+      },
+      {
+        "Number": "03",
+        "Species": "Nocomis leptocephalus",
+        "Count": "3"
+      },
+      {
+        "Number": "04",
+        "Species": "Notropis chiliticus",
+        "Count": "9"
+      },
+      {
+        "Number": "05",
+        "Species": "Phoxinus oreas",
+        "Count": "2"
+      },
+      {
+        "Number": "06",
+        "Species": "Semotilus atromaculatus",
+        "Count": "1"
+      },
+      {
+        "Number": "07",
+        "Species": "Hypentelium roanokense",
+        "Count": "1"
+      },
+      {
+        "Number": "08",
+        "Species": "Noturus insignis",
+        "Count": "1"
+      },
+      {
+        "Number": "09",
+        "Species": "Lepomis cyanellus",
+        "Count": "1",
+        "Notes": "✓ (check mark present)"
+      },
+      {
+        "Number": "10",
+        "Species": "Etheostoma flabellare",
+        "Count": "7"
+      }
+    ],
+    "Determined By": "WCS 12/79"
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "1096",
+      "Drainage/System": "Albemarle/Roan. St NC Co. Stokes",
+      "Locality": "Pinch Out Cr. NC 66 3 mi E NC 89 jct",
+      "Date": "8 July 1979",
+      "Time": "1600",
+      "Collectors": "W. & L. S.",
+      "Method": "seine",
+      "H2O Temp": "Current post-algn (post-algae?)",
+      "Width": "12-15",
+      "Depth": "1-2",
+      "Substrate": "rubble - sand - silt",
+      "Veget.": "2",
+      "Color": "clear",
+      "Shore": "field, bush, woods",
+      "Comments": "",
+      "species_list_attached": true
+    }
+  }
+}

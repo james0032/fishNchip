@@ -1,0 +1,107 @@
+```json
+{
+    "TRANSCRIPTION NOTES": "Page 1: NCSM Aquatic/Marine Field Data Sheet form, all handwriting appears legible and clearly associated with fields. No crossed-out text. Page 2: Free-form notes on the reverse of the form. Handwriting is legible; 'Notes' section is clearly labeled. Page 3: 'W.C. Starnes Collections' card. Some field entries are short and written next to the printed labels. 'ST', 'Co', 'H2O Temp', and 'Current' fields appear to be blank. 'Coll'rs' and 'Environs' fields are partially completed with unclear handwriting. The 'Locality' entry is written on two lines; all legible text has been included. The species list on page 4 is a separate, typed document attached to the collection. It is a clean list with species names and counts; the 'NCSM' column is blank.",
+    "page_1": {
+        "DATE": "8 JUL 1985",
+        "TIME": "0830-1100",
+        "FIELD#": "WCS-1520",
+        "REGIONAL DATA": {
+            "FRESH WATER": {
+                "DRAINAGE": "GULF",
+                "COUNTY / DISTRICT": "Hancock"
+            },
+            "MARINE": {
+                "REGION": "",
+                "COMMUNITY": ""
+            }
+        },
+        "LOCALE DATA / COLLECTING INFORMATION": {
+            "LOCALITY": "W Bear Cr. ca 6 mi. S of Picayune 2.4mi. N of Hwy 603 bridge in Kiln",
+            "LAT / LONG": "30.43557 / 30.42594",
+            "ELEVATION / DEPTH": "",
+            "METHOD OF CAPTURE": "Seine 15'",
+            "STREAM WIDTH / MAX DEPTH": "10m / 2m",
+            "CURRENT": "mod.",
+            "SALINITY": "sl.",
+            "TEMP (C)": "25.5",
+            "pH": "6.5",
+            "CONDUCTIVITY": "",
+            "DISS. OXYGEN": "",
+            "TURBIDITY": "",
+            "COLOR": "T"
+        },
+        "ECOLOGICAL DATA": {
+            "SUBSTRATE": "Sand & silt",
+            "VEGETATION": "",
+            "ENVIRONS": ""
+        },
+        "ACC.#": "1985-0448",
+        "ADD. NOTES / SPECIES LISTS ETC. ON BACK": ""
+    },
+    "page_2": {
+        "text": "Notes: Site: Low gradient sandy-bottomed stream w/ moderate current. Surrounding habitat is lowland pine forest. Water slightly tea-colored.  Fish community dominated by Fundulus and Gambusia. Collected at 3 stations in same creek."
+    },
+    "page_3": {
+        "Coll. Act.#": "1520",
+        "Continent": "N. AMERICA",
+        "Country": "USA",
+        "Drainage/System/Subsyst.": "GULF",
+        "Ocean-Region/Const.": "",
+        "ST": "",
+        "Co": "",
+        "Locality": "W. Bear Cr. ca 6 mi. S of Picayune  2.4 mi. N of Hwy 603 bridge, Kiln Hancock Co., MS",
+        "Date": "8 JUL 1985",
+        "Time": "0830-1100",
+        "Coll'rs": "Starnes, C",
+        "Method": "Seine",
+        "H2O Temp": "",
+        "Current": "",
+        "Width": "10 m",
+        "Depth": "2 m",
+        "Color": "T",
+        "Substrate": "Sand & silt",
+        "Veget.": "",
+        "Environs": "pine",
+        "Comments": ""
+    },
+    "page_4": {
+        "species_list": [
+            {
+                "NCSM": "",
+                "SPECIES": "Fundulus notatus",
+                "COUNT": "12"
+            },
+            {
+                "NCSM": "",
+                "SPECIES": "Gambusia affinis",
+                "COUNT": "25"
+            },
+            {
+                "NCSM": "",
+                "SPECIES": "Lepomis megalotis",
+                "COUNT": "3"
+            },
+            {
+                "NCSM": "",
+                "SPECIES": "Lepomis cyanellus",
+                "COUNT": "1"
+            },
+            {
+                "NCSM": "",
+                "SPECIES": "Notropis texanus",
+                "COUNT": "8"
+            },
+            {
+                "NCSM": "",
+                "SPECIES": "Notropis venustus",
+                "COUNT": "5"
+            },
+            {
+                "NCSM": "",
+                "SPECIES": "Etheostoma swaini",
+                "COUNT": "2"
+            }
+        ]
+    }
+}
+```

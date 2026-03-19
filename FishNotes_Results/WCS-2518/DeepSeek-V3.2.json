@@ -1,0 +1,98 @@
+```json
+{
+    "TRANSCRIPTION NOTES": [
+        "Page 1: This is an NCSM Aquatic/Marine Field Data Sheet. The handwriting is generally clear, but the values for FIELD#, LOCALITY, and LAT/LONG appear to be printed labels, not handwritten data. The 'NCSM AQUATIC/MARINE FIELD DATA SHEET' header is a form title, not a field value. 'ECOLOGICAL DATA' and 'REGIONAL DATA' are section headers.",
+        "Page 1: The date '24 OCT 2017' is handwritten.",
+        "Page 1: The time field appears to have been left blank.",
+        "Page 1: 'FIELD#' field is empty.",
+        "Page 1: 'REGIONAL DATA' sections (Freshwater: Drainage, Marine: Ocean Region / Continental Coast) are blank.",
+        "Page 1: 'LOCALE DATA/COLLECTING INFORMATION' section: Most fields (STATE/COUNTRY, STREAM/BAY/RIVER, COUNTY/LOCALITY, LAT/LONG, LOCALITY, LAT/LONG, METHOD CAPTURE) are blank except for 'LOCALITY' which appears to have the handwritten text 'BROAD RIVER' spanning the two lines. The word 'RIVER' is partly on the lower line.",
+        "Page 1: 'ECOLOGICAL DATA' section: All fields (STREAM WIDTH (m), MAX DEPTH (m), CURRENT, SALINITY) are blank.",
+        "Page 1: 'ACC.#' and 'ADD. NOTES/SPECIES LISTS ETC. (back)' fields are blank.",
+        "Page 2: This is a Wildlife Resources Commission (WRC) Field Card titled 'W.C. Starnes Collections'. The printed card structure is clear. The handwriting is neat but some sections have multiple entries or are partially filled.",
+        "Page 2: 'Coll. Act.#' is handwritten as 'WCS-11196'.",
+        "Page 2: 'Continent' is handwritten as 'North America'.",
+        "Page 2: 'Country' is handwritten as 'USA'.",
+        "Page 2: 'Drainage/System/Subsyst.' is handwritten as 'Broad River' and possibly a continuation 'upper?' on the line below is unclear; transcribed as 'Broad River upper?'.",
+        "Page 2: 'Ocean-Region/Const.' is blank.",
+        "Page 2: 'ST' (State) is handwritten as 'NC'.",
+        "Page 2: 'Co' (County) is handwritten as 'Macon'.",
+        "Page 2: 'Locality' is handwritten as 'ca. 1km above confluence of Ramey Branch on S side of road'.",
+        "Page 2: 'Date' is handwritten as '24 Oct 2017'.",
+        "Page 2: 'Time' is blank.",
+        "Page 2: \"Coll'rs\" (Collectors) is handwritten as 'M.A. Goforth'.",
+        "Page 2: 'Method' is handwritten as 'seine, 8' X 6'' (1/8\" mesh)'.",
+        "Page 2: 'H2O Temp' is blank.",
+        "Page 2: 'Current' is handwritten as 'fast'.",
+        "Page 2: 'Width' is handwritten as 'ca. 2 m'.",
+        "Page 2: 'Depth' is handwritten as 'ca. 0.5 m'.",
+        "Page 2: 'Color' is blank.",
+        "Page 2: 'Substrate' is handwritten as 'rock/cobble'.",
+        "Page 2: 'Veget.' (Vegetation) is blank.",
+        "Page 2: 'Environs' is blank.",
+        "Page 2: 'Comments' is blank.",
+        "Page 3: This page appears to be a species list/field notes page. The header '24 Oct 2017, 2:40pm' and 'Broad River, ca. 1 km above confluence of Ramey Branch, on S side of road, Macon Co., NC' are clearly written. The main content is a list of fish species with abbreviations/notes, and a final note about a turtle. The list is structured but not in a formal table.",
+        "Page 3: The species list includes handwritten abbreviations and counts. 'Semotilus atromaculatus' has the notation '3-4 juv'. All other species have 'ad' or 'adult' indicated. 'Campostoma anomalum' has a notation that may be '10+ ad'. The final entry is for 'Trachemys scripta' (turtle) with the note 'released'. The word 'released' could also be interpreted as 'released?'; transcribed as 'released'.",
+        "Page 3: The final line 'Field no. WCS-11196' is clearly written at the bottom.",
+        "Page 4: This is a blank NCSM Aquatic/Marine Field Data Sheet back page, as indicated by the printed instruction 'ADD. NOTES/SPECIES LISTS ETC. (back)'. There is no handwritten or printed content on this page."
+    ],
+    "page_1": {
+        "DATE": "24 OCT 2017",
+        "TIME": "",
+        "FIELD#": "",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "Drainage": ""
+            },
+            "MARINE": {
+                "Ocean Region / Continental Coast": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "STATE/COUNTRY": "",
+            "STREAM/BAY/RIVER": "",
+            "COUNTY/LOCALITY": "",
+            "LAT/LONG": "",
+            "LOCALITY": "BROAD RIVER",
+            "METHOD CAPTURE": ""
+        },
+        "ECOLOGICAL DATA": {
+            "STREAM WIDTH (m)": "",
+            "MAX DEPTH (m)": "",
+            "CURRENT": "",
+            "SALINITY": ""
+        },
+        "ACC.#": "",
+        "ADD. NOTES/SPECIES LISTS ETC. (back)": ""
+    },
+    "page_2": {
+        "Coll. Act.#": "WCS-11196",
+        "Continent": "North America",
+        "Country": "USA",
+        "Drainage/System/Subsyst.": "Broad River upper?",
+        "Ocean-Region/Const.": "",
+        "ST": "NC",
+        "Co": "Macon",
+        "Locality": "ca. 1km above confluence of Ramey Branch on S side of road",
+        "Date": "24 Oct 2017",
+        "Time": "",
+        "Coll'rs": "M.A. Goforth",
+        "Method": "seine, 8' X 6' (1/8\" mesh)",
+        "H2O Temp": "",
+        "Current": "fast",
+        "Width": "ca. 2 m",
+        "Depth": "ca. 0.5 m",
+        "Color": "",
+        "Substrate": "rock/cobble",
+        "Veget.": "",
+        "Environs": "",
+        "Comments": ""
+    },
+    "page_3": {
+        "text": "24 Oct 2017, 2:40pm\nBroad River, ca. 1 km above confluence of Ramey Branch, on S side of road, Macon Co., NC\nSemotilus atromaculatus 3-4 juv\nRhinichthys cataractae 5 ad\nCampostoma anomalum 10+ ad\nLepomis cyanellus 4 ad\nLepomis macrochirus 2 ad\nMicropterus salmoides 4 ad\nTrachemys scripta released\nField no. WCS-11196"
+    },
+    "page_4": {
+        "text": ""
+    }
+}
+```

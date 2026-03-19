@@ -1,0 +1,164 @@
+```json
+{
+    "TRANSCRIPTION NOTES": {
+        "page_1": [
+            "Form type: NCSM Aquatic/Marine Field Data Sheet.",
+            "The form appears to be filled out with a combination of clear writing and some abbreviations. Most text is legible.",
+            "In the 'REGIONAL DATA' -> 'LOCALITY' section, the second line of the printed field ('County, township, area, etc.) appears to be used, though the writing does not clearly fill the separate lines of the printed field. The transcribed text is the single written line.",
+            "In the 'ECOLOGICAL DATA' section, the text for 'METHOD CAPTURE' starts on the line and continues below; the second part 'in main channel' is included in the value.",
+            "A faint ink smudge is present on the 'ACC.#' field. It appears to be the numbers '0' or '6' but is not clearly part of the written number '113' and is ignored.",
+            "The back of the page has 'ADD. NOTES / SPECIES LISTS / ETC.' printed at the top. The written content appears to be free-form notes, transcribed as a text block."
+        ],
+        "page_2": [
+            "Form type: NCSM Aquatic/Marine Field Data Sheet (second page of a two-page set, referencing the same FIELD# and DATE).",
+            "The 'ADD. NOTES / SPECIES LISTS / ETC.' section is a structured species list with columns. It is transcribed as an array of objects.",
+            "Handwriting is generally clear. Some species names are abbreviated (e.g., 'Pse. o.' for 'Pseudoacris ornata', 'Esox a.' for 'Esox americanus').",
+            "The 'Count' column heading is printed. A 'No.' column header is written by hand, likely indicating a running tally number for the species list. It is included as a key in the species list objects.",
+            "The note about 'Trap' under 'C. cyprinus' is included in the 'notes' field for that species."
+        ]
+    },
+    "page_1": {
+        "DATE": "19 Sep 1992",
+        "TIME": "1030-1200",
+        "FIELD#": "WCS-1777",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "DRAINAGE": "Black R.",
+                "SYSTEM": "",
+                "SUBSYSTEM": ""
+            },
+            "MARINE": {
+                "OCEAN/REGION": "",
+                "CONSTITUENT": ""
+            },
+            "CONTINENT": "No. Amer",
+            "COUNTRY": "USA",
+            "STATE": "NC",
+            "COUNTY": "Sampson",
+            "LOCALITY": "about 1.5 mi SW of Harrells. Along US 421 bridge, Harrells (?)"
+        },
+        "LOCALE DATA / COLLECTING INFORMATION": {
+            "LAT/LONG": "34.727 / 34.721",
+            "SITE NAME": "Black River",
+            "METHOD CAPTURE": "1 seine, 6m in main channel",
+            "STREAM WIDTH": "15 m",
+            "MAX DEPTH": "3.5 m",
+            "CURRENT": "moderate",
+            "SALINITY": "",
+            "WATER TEMP": "21 C",
+            "TURBIDITY": "",
+            "PH": "",
+            "DISS O2": "",
+            "LIGHT METER": ""
+        },
+        "ECOLOGICAL DATA": {
+            "SUBSTRATE": "clay, muck, sand",
+            "EMERGENT VEGETATION": "",
+            "SUBMERGED VEGETATION": "",
+            "AQUATIC INVERTEBRATES": "",
+            "ASSOCIATED FISH": "",
+            "COLLECTORS": "WC Starnes"
+        },
+        "ACC.#": "113",
+        "text": ""
+    },
+    "page_2": {
+        "FIELD#": "WCS-1777",
+        "DATE": "19 Sep 1992",
+        "ADDITIONAL NOTES / SPECIES LISTS / ETC.": {
+            "species_list": [
+                {
+                    "No.": "1",
+                    "Name": "Lepisosteus osseus",
+                    "Count": "1",
+                    "notes": ""
+                },
+                {
+                    "No.": "2",
+                    "Name": "Notemigonus crysoleucas",
+                    "Count": "3",
+                    "notes": ""
+                },
+                {
+                    "No.": "3",
+                    "Name": "Notropis chalybaeus",
+                    "Count": "7",
+                    "notes": ""
+                },
+                {
+                    "No.": "4",
+                    "Name": "Notropis maculatus",
+                    "Count": "5",
+                    "notes": ""
+                },
+                {
+                    "No.": "5",
+                    "Name": "Erimyzon oblongus",
+                    "Count": "6",
+                    "notes": ""
+                },
+                {
+                    "No.": "6",
+                    "Name": "Lepomis auritus",
+                    "Count": "1",
+                    "notes": ""
+                },
+                {
+                    "No.": "7",
+                    "Name": "Lepomis gulosus",
+                    "Count": "1",
+                    "notes": ""
+                },
+                {
+                    "No.": "8",
+                    "Name": "Lepomis macrochirus",
+                    "Count": "5",
+                    "notes": ""
+                },
+                {
+                    "No.": "9",
+                    "Name": "Lepomis punctatus",
+                    "Count": "5",
+                    "notes": ""
+                },
+                {
+                    "No.": "10",
+                    "Name": "Micropterus salmoides",
+                    "Count": "1",
+                    "notes": ""
+                },
+                {
+                    "No.": "11",
+                    "Name": "Pomoxis nigromaculatus",
+                    "Count": "2",
+                    "notes": ""
+                },
+                {
+                    "No.": "12",
+                    "Name": "C. cyprinus",
+                    "Count": "1",
+                    "notes": "Trap"
+                },
+                {
+                    "No.": "13",
+                    "Name": "Pse. o.",
+                    "Count": "3",
+                    "notes": ""
+                },
+                {
+                    "No.": "14",
+                    "Name": "Esox a.",
+                    "Count": "1",
+                    "notes": ""
+                },
+                {
+                    "No.": "15",
+                    "Name": "A. calva",
+                    "Count": "1",
+                    "notes": ""
+                }
+            ]
+        }
+    }
+}
+```

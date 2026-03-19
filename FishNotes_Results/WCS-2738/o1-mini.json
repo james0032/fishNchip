@@ -1,0 +1,104 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1 identified as NCSM Aquatic/Marine Field Data Sheet.",
+    "Uncertain reading of basin name 'Añasco'; original hand-writing ambiguous.",
+    "METHOD CAPTURE field reads '2 lp Shachner'—uncertain of exact spelling and meaning.",
+    "LOCALITY spans multiple lines: merged into a single string separated by ' / '.",
+    "Page 2 identified as free-form species/tally notes.",
+    "Line 'Syciidum sp large'—uncertain genus spelling (Syciidum vs. Syciadium).",
+    "Line '(blue insides)' uncertain reading of handwritten note.",
+    "Entries F52, F53-58, F-59-63 and G1-G9 have uncertain symbols for male (♂), female (♀), and Roman numerals/quotation marks."
+  ],
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "22 Jul 2002",
+    "TIME": "1120-1145",
+    "FIELD#": "WCS-2738",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "Añasco",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "Puerto Rico",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Las Marias",
+      "MAP SHEET": "",
+      "LOCALITY": "Rio Caseyes at end of climb NW off P.R. Rt. 397 / 3.8 air mi WSW Las Marias",
+      "LAT": "18.2381° N",
+      "LONG": "67.6455° W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Same as 2720",
+      "METHOD CAPTURE": "2 lp Shachner",
+      "DEPTH CAPTURE": "to 0.5 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "NCSU Stat # 37E"
+  },
+  "page_2": {
+    "form_type": "Free-form notes",
+    "header": "Vial/tag #",
+    "entries": [
+      {
+        "tag": "F4",
+        "notes": "Syciidum sp large"
+      },
+      {
+        "tag": "F42-50",
+        "notes": "S. punctatum? (blue insides)"
+      },
+      {
+        "tag": "F51",
+        "notes": "S. sp. - large"
+      },
+      {
+        "tag": "F52",
+        "notes": "S punt.? ♂"
+      },
+      {
+        "tag": "F53-58",
+        "notes": "S   ♀?"
+      },
+      {
+        "tag": "F-59-63",
+        "notes": "S.  ♂?"
+      },
+      {
+        "tag": "F-64-81",
+        "notes": "S. sp.?"
+      },
+      {
+        "tag": "G1- G9",
+        "notes": "II  \"\""
+      }
+    ]
+  }
+}

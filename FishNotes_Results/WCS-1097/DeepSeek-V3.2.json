@@ -1,0 +1,87 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet with structured sections. Page 2 appears to be a species list card with a typed header and handwritten entries. On Page 1: The 'LOCALE DATA/COLLECTING INFORMATION' section is partially overwritten with 'SIDE' and 'SITE' notes that are difficult to parse fully. Handwritten text in the bottom right corner ('Side of road', 'W of 1911') is not clearly associated with a form field and is included in a catch-all notes field for that section. 'HABITAT' has a continuation line connecting 'boulders' and 'cobble'. On Page 2: Some text is smudged or faint. The header 'WCS-11508' is typed and 'SPECIES COLLECTED' is handwritten. The species list entries are numbered and contain counts, names, and some notes. The 'NOTES' field contains a mix of abbreviations and uncertain readings for 'Specimens' and 'PAPLATE?'. The very bottom of the page has a note that is mostly illegible; only 'All' and 'Tide Creek?' can be reasonably made out.",
+  "page_1": {
+    "DATE": "26 MAY 2023",
+    "TIME": "1200-1300",
+    "FIELD#": "WCS-11508",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "DRAINAGE": "Neuse R. Basin"
+      },
+      "MARINE": {
+        "OCEAN": "",
+        "SUBREGION": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTRY": "USA",
+      "STATE": "NC",
+      "COUNTY": "Wake",
+      "LOCALITY": "Crabtree Creek, in Raleigh, along upstream side of Anderson Dr. bridge",
+      "LAT/LONG": "35.79465N, -78.66452W / 35.79478N, -78.66442W",
+      "NOTES": "Side of road. W of 1911"
+    },
+    "ECOLOGICAL DATA": {
+      "HABITAT": "small stream, boulders, cobble, gravel, sand",
+      "METHOD CAPTURE": "kicked seine (10' bag seine)",
+      "STREAM WIDTH": "3-5 m",
+      "MAX DEPTH": "0.3 mt",
+      "CURRENT": "mod.",
+      "WATER TEMP": "22",
+      "pH": "",
+      "COND": "",
+      "TURBIDITY": "",
+      "SALINITY": "",
+      "ADD. NOTES": ""
+    },
+    "ACC.#": "WCS-11508"
+  },
+  "page_2": {
+    "COLLECTION NO.": "WCS-11508",
+    "SPECIES COLLECTED": [
+      {
+        "NO.": "1",
+        "SPECIES": "Luxilus chrysocephalus",
+        "NO. INDIVIDUALS": "1",
+        "NOTES": "juvenile"
+      },
+      {
+        "NO.": "2",
+        "SPECIES": "Nocomis leptocephalus",
+        "NO. INDIVIDUALS": "2",
+        "NOTES": "Specimen? PAPLATE?"
+      },
+      {
+        "NO.": "3",
+        "SPECIES": "Semotilus atromaculatus",
+        "NO. INDIVIDUALS": "4",
+        "NOTES": ""
+      },
+      {
+        "NO.": "4",
+        "SPECIES": "Lepomis macrochirus",
+        "NO. INDIVIDUALS": "6",
+        "NOTES": ""
+      },
+      {
+        "NO.": "5",
+        "SPECIES": "Lepomis auritus",
+        "NO. INDIVIDUALS": "1",
+        "NOTES": ""
+      },
+      {
+        "NO.": "6",
+        "SPECIES": "Micropterus salmoides",
+        "NO. INDIVIDUALS": "1",
+        "NOTES": ""
+      },
+      {
+        "NO.": "7",
+        "SPECIES": "Etheostoma olmstedi",
+        "NO. INDIVIDUALS": "2",
+        "NOTES": ""
+      }
+    ],
+    "text": "All ... Tide Creek? ... [illegible]"
+  }
+}

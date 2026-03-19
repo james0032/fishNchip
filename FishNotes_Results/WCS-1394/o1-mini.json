@@ -1,0 +1,73 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a typed species tally card (W.C. Starnes Collections species list). Page 2 is a W.C. Starnes Collections data card. Abbreviations transcribed as written (e.g. 'med.' for Current, 'conif. forest' for Environs). Quotation marks chosen to enclose all field values exactly. No fields were illegible beyond minor abbreviation expansions noted.",
+  "page_1": {
+    "FormType": "Species list card",
+    "Drainage": "KLAMATH (lower)",
+    "Coll#": "1394",
+    "Locality": "Spencer Cr. @ 4 mi above Klamath R. @ 15 air mi W Klamath Falls, Klamath Co., Ore.",
+    "Date": "21 June 1981",
+    "Collectors": "W & L Starnes",
+    "SpeciesList": [
+      {
+        "No": "01",
+        "Name": "Lampetra lethophaga?",
+        "Count": "1",
+        "Notes": "185 mm TL, teeth mod. well-dev., gut non-func.(?), but buccal 14% of TL (?!) (found dead)"
+      },
+      {
+        "No": "02",
+        "Name": "Salmo gairdneri",
+        "Count": "2",
+        "Notes": ""
+      },
+      {
+        "No": "03",
+        "Name": "Rhinichthys osculus",
+        "Count": "33",
+        "Notes": ""
+      },
+      {
+        "No": "04",
+        "Name": "Catostomus rimiculus",
+        "Count": "1",
+        "Notes": "Det WCS 8/81"
+      },
+      {
+        "No": "05",
+        "Name": "Gasterosteus aculeatus",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "No": "06",
+        "Name": "Cottus klamathensis?",
+        "Count": "1",
+        "Notes": ""
+      }
+    ]
+  },
+  "page_2": {
+    "FormType": "W. C. Starnes Collections card",
+    "Coll. Act.#": "1394",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Klamath",
+    "Ocean-Region/Const.": "",
+    "ST": "Ore.",
+    "Co": "Klamath",
+    "Locality": "Spencer Cr. c. 4 mi above confl. w/ Klamath R. @ 15 air mi W Klamath Falls",
+    "Date": "21 June 1981",
+    "Time": "",
+    "Coll'rs": "W. & L. S.",
+    "Method": "seine",
+    "H2O Temp": "60°",
+    "Current": "med.",
+    "Width": "12-15'",
+    "Depth": "1-4'",
+    "Color": "Clear",
+    "Substrate": "silt, sand, debris",
+    "Veget.": "thick marginal mats",
+    "Environs": "rip. bush, meadows, conif. forest",
+    "Comments": ""
+  }
+}

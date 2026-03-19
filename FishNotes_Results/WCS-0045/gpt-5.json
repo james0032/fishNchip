@@ -1,0 +1,89 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "6 Jan 1970",
+    "TIME": "",
+    "FIELD#": "WCS-0045",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Miss.",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "Ohio / Kanawha / New / Little",
+        "COUNTRY": "USA",
+        "ST/PROV": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Floyd",
+      "MAP SHEET": "",
+      "LOCALITY": "Laurel Cr. at Rt 663, (Rt 705?) at Sowers, 7.1 air mi NNW Floyd",
+      "LAT": "37.0656 N",
+      "LONG": "80.3786 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes & R.W. Burkhead",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "Rt 663 is across river & doesn't cross Laurel C. (according to topos)"
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll#": "0045. V.",
+    "Drainage/System": "Ohio / Kanawha / New Va Co. Floyd",
+    "Locality": "Laurel Cr. at Rt. 663",
+    "Date": "6 Jan 1970",
+    "Time": "",
+    "Coll'rs": "W.C.S., Burkhead",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Wid'th": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "N. platyrhynchus (species list attached)"
+  },
+  "TRANSCRIPTION NOTES": [
+    "Page 1 is an NCSM Aquatic/Marine Field Data Sheet; page 2 is a W.C. Starnes Collections card.",
+    "DATE appears to read '6 Jan 1970'; a later annotation '2/8/01' near the header was ignored.",
+    "CONTINENT read as 'N. Am.' though the final letters are somewhat cramped.",
+    "PRINCIPAL DRAINAGE interpreted as 'Miss.'; BASIN (entering sea) left blank because no clear entry.",
+    "RIVER SUBBASINS read as 'Ohio / Kanawha / New / Little' though handwriting is tight and slashed; components and order could be uncertain.",
+    "LOCALITY includes an uncertain parenthetical '(Rt 705?)' — the second route number is hard to read (looks like '705' with a trailing character).",
+    "LAT/LONG were read as '37.0656 N' and '80.3786 W'; decimal placement inferred from style used on these forms, but the small marks could be degree/decimal notations.",
+    "Collectors read as 'W.C. Starnes & R.W. Burkhead'.",
+    "Margin note 'according to topos' included with the additional notes.",
+    "A small circled number near the left margin was present but illegible; omitted.",
+    "On page 2, 'Coll#' includes a trailing 'V.'; exact meaning unclear but transcribed literally.",
+    "Drainage/System line read as 'Ohio / Kanawha / New Va Co. Floyd' — 'Va Co. Floyd' indicates Virginia, Floyd County; spacing and punctuation follow the card.",
+    "Comments line shows 'N. platyrhynchus' clearly; additional words are scratched-out/ambiguous and were not transcribed per instructions."
+  ]
+}

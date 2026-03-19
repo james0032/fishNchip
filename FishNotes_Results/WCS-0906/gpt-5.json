@@ -1,0 +1,98 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "10 Jan 197?",
+    "TIME": "1200-1400",
+    "FIELD#": "WCS-09?6",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "(Gaeman Bank)",
+      "LOCALITY": "Tutuila I., offshore reef about 5 km S Pago Pago",
+      "LAT": "14.3393 S",
+      "LONG": "170.66 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Sm 087",
+      "COLLECTORS": "W C + L B Starnes, R C Wass",
+      "METHOD CAPTURE": "spear",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "→"
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Country": "Am. Samoa",
+    "Locality": "Tutuila I., offshore reef; ~2.8 mi S (easterly) of Pago Pago Harbor",
+    "Lat": "14.3340",
+    "Long": "170.6600",
+    "Date": "",
+    "Time": "",
+    "Coll'rs": "W.C. Starnes; R. Wass",
+    "Method": "spears",
+    "H2O Temp": "80°",
+    "Current": "light",
+    "Width": "",
+    "Depth": "3-5",
+    "Color": "",
+    "Substrate": "coral (rock)",
+    "Veget.": "",
+    "Environs/Shore": "",
+    "species_list": [
+      {
+        "species": "small parrotfish",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "S. ?",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "E. chlorurus juveniles",
+        "count": "",
+        "notes": ""
+      }
+    ],
+    "Cat#": "",
+    "No.": ""
+  },
+  "page_3": {
+    "text": "Very faint, largely illegible card with scattered words including: 'Substrate', 'Shore', 'light'. No other discernible entries."
+  },
+  "TRANSCRIPTION NOTES": "Overall legibility was poor, with many handwritten entries faint or overwritten. Page 1 is the NCSM Aquatic/Marine Field Data Sheet. The DATE appears to read '10 Jan 197?' — final digit unclear; a later annotation '2/18/82' is present near the header but not tied to any field and was not transcribed. FIELD# shows 'WCS-09?6' with the last digits overwritten; uncertain. MAP SHEET text looks like '(Gaeman Bank)' but the first letter is unclear. LOCALITY on page 1 interpreted as 'Tutuila I., offshore reef about 5 km S Pago Pago'; intervening words partially illegible. Permit looks like 'Sm 087' (possibly 'Samoa 087'). Method 'spear' may have an annotation above (possibly 'SCUBA'); only 'spear' was transcribed. ACC.# clearly '2176'. Page 2 is a W.C. Starnes collection card. 'Am. Samoa' and coordinates 14.3340 / 170.6600 are clear. Locality note '~2.8 mi S (easterly) of Pago Pago Harbor' is best reading; direction annotation uncertain. H2O Temp '80°', Current 'light', Depth '3-5' are legible. Substrate appears to include 'coral (rock)'; parentheses indicate uncertainty. The species list at bottom is difficult to read; we captured 'small parrotfish', 'S. ?', and 'E. chlorurus juveniles' as written, with question mark preserved where present. Date/Time not legible on the card. Page 3 is another faint card; almost all entries are illegible; we recorded only a few isolated readable words and treated it as free-form notes."
+}

@@ -1,0 +1,76 @@
+{
+  "page_1": {
+    "form": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES — AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "4 Aug 1979",
+    "TIME": "0900-1200",
+    "FIELD#": "WCS-1113",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Atlantic",
+        "OCEAN SUBBASIN": "Gulf of Maine",
+        "COUNTRY (if coastal collection)": "USA",
+        "ST./PROV.": "ME"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Hancock",
+      "MAP SHEET": "",
+      "LOCALITY": "Gulf of Maine, off Mount Desert I, 8 mi E Seal Harbor",
+      "LAT": "44.2820 N",
+      "LONG": "68.0940 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "N/A",
+      "COLLECTORS": "W.C. & L.B. Starnes, C.C. Swift, G.H. Burgess, et al.",
+      "METHOD CAPTURE": "angling",
+      "DEPTH CAPTURE": "40-50 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form": "W.C. STARNES COLLECTIONS card",
+    "Coll#": "1113",
+    "Drainage/System": "W N Atlantic; St Me Co Hancock",
+    "Locality": "Gulf of Maine — 3 mi. E. Seal Harbor",
+    "Date": "4 Aug 1979",
+    "Time": "0900-1200",
+    "Coll'rs": "W.C. & L.B. S., C. Swift, G. Burgess, etc.",
+    "Method": "deep ang/jigs",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "130'",
+    "Color": "blue",
+    "Substrate": "rocky?",
+    "Veget": "",
+    "Shore": "",
+    "Comments": "dogfish; (species list attached)"
+  },
+  "TRANSCRIPTION NOTES": "Form types: page_1 is an NCSM Aquatic/Marine Field Data Sheet; page_2 is a W.C. Starnes Collections card. Several handwritten items were difficult to read. Page_1: The state/province under FOR MARINE ONLY appears to be 'ME', but the second letter is not perfectly clear and could be misread as 'MN'. LOCALITY second line contains additional small notations near the margin that were not fully legible; the clearly readable portion '8 mi E Seal Harbor' is transcribed. LAT/LONG decimals were interpreted as 44.2820 N and 68.0940 W; final digits somewhat faint. 'DEPTH CAPTURE' likely reads '40-50 m'; this value also appears near the ECOLOGICAL DATA area. Page_2: 'Drainage/System' line combines several notations ('W N Atlantic; St Me Co Hancock'). Method appears to read 'deep ang/jigs' (possibly 'deep angle/jigs' or 'deep and jigs'); uncertainty noted. Depth appears to be '130'' (feet). Color likely 'blue'. Comments include 'dogfish'; the preceding short word may be 'Cal' or similar and was unclear; '(species list attached)' printed note included."
+}

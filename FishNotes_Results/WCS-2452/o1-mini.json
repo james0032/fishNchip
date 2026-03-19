@@ -1,0 +1,57 @@
+{
+  "TRANSCRIPTION NOTES": "Date and time fields appear overwritten: original 'June 2003' then '4/2/02'; time '2030' crossed and '2115' added. PRINCIPAL DRAINAGE 'Miss.' clear; BASIN (entering sea) indecipherable scribble, left blank. RIVER SUBBASINS reads 'White'. Permit field reads 'Sec 2426', uncertain. COLLECTORS reads 'See 2451', uncertain. METHOD CAPTURE reads \"12' seine\"; DEPTH CAPTURE reads '1 m' (possibly 'to 1 m'). GENERAL HABITAT appears as 'med.-large upland creek'; SHORE TYPE is ambiguous 'fields, rip wooded'. STREAM WIDTH and MAX DEPTH left blank. Page 2 is blank.",
+  "page_1": {
+    "DATE": "June 2003 / 4/2/02",
+    "TIME": "2030 / 2115",
+    "FIELD#": "WCS-2452 = MSR-2003-41",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Miss.",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "White",
+        "COUNTRY": "USA",
+        "ST./PROV.": "AR"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Independence",
+      "MAP SHEET": "",
+      "LOCALITY": "Sullivan Creek at Sandtown Rd., ca. 9.3 air mi N of Batesville",
+      "LAT": "35.9038",
+      "LONG": "91.6357",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Sec 2426",
+      "COLLECTORS": "See 2451",
+      "METHOD CAPTURE": "12' seine",
+      "DEPTH CAPTURE": "1 m",
+      "PRESERVATIVE": "formalin etc."
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "med.-large upland creek",
+      "ELEV.": "6-10 m",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "fast",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "rubble, gravel, silt/sand",
+      "VEGETATION": "",
+      "SHORE TYPE": "fields, rip wooded"
+    },
+    "ACC.#": "11363",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_2": {}
+}

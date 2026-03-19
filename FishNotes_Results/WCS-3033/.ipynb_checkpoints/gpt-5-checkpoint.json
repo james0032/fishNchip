@@ -1,0 +1,168 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "25 Sept '13",
+    "TIME": "1015-1215",
+    "FIELD#": "WCS-3033",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Chesapeake",
+        "RIVER SUBBASINS": "Rappahannock",
+        "COUNTRY": "USA",
+        "ST/PROV.": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Richmond",
+      "MAP SHEET": "lower",
+      "LOCALITY": "Cat Point Cr. tidal reach, 6.5 air mi NNE Tappahannock",
+      "LAT": "38.0474 N / 38.0160",
+      "LONG": "76.8757 W / 76.81359",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Sammons + S. Herrmann; M. Blomma?",
+      "METHOD CAPTURE": "EFB",
+      "DEPTH CAPTURE": "1 m +",
+      "PRESERVATIVE": "",
+      "notes (margin)": "WSP 4-8 -> 60 (trawls); Photos 11-1-8"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large Tidal Creek",
+      "(small/ large stream, upland/lowland, swamp, beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "200 m +",
+      "MAX DEPTH": "1-3 m",
+      "CURRENT": "tidal",
+      "COLOR": "murky",
+      "TEMP.": "66°",
+      "SALINITY": "1.0",
+      "TIDE": "",
+      "BOTTOM TYPE": "Silty Sand",
+      "VEGETATION": "Hydrilla; Najas",
+      "SHORE TYPE": "Forested"
+    },
+    "ACC.#": "127926",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "see page_2"
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "species": "Amia",
+        "count_or_abundance": "common",
+        "notes": ""
+      },
+      {
+        "species": "L. osseus",
+        "count_or_abundance": "few",
+        "notes": "2 ret'd"
+      },
+      {
+        "species": "Channa #1",
+        "count_or_abundance": "",
+        "notes": "502 TL 1034 gr."
+      },
+      {
+        "species": "D. ceped.",
+        "count_or_abundance": "2 n/r",
+        "notes": "(clipped) - to S. Herrmann"
+      },
+      {
+        "species": "Alosa",
+        "count_or_abundance": "1",
+        "notes": "rel'd"
+      },
+      {
+        "species": "B. tyrannus",
+        "count_or_abundance": "abund.",
+        "notes": "n/r"
+      },
+      {
+        "species": "N. hudsonius",
+        "count_or_abundance": "common",
+        "notes": ""
+      },
+      {
+        "species": "Hybognathus regius ?",
+        "count_or_abundance": "few",
+        "notes": ""
+      },
+      {
+        "species": "E. oblongus",
+        "count_or_abundance": "common",
+        "notes": ""
+      },
+      {
+        "species": "A. nebulosus",
+        "count_or_abundance": "few",
+        "notes": "+2 ret'd"
+      },
+      {
+        "species": "Esox americanus",
+        "count_or_abundance": "2",
+        "notes": "1 ret'd"
+      },
+      {
+        "species": "E. niger",
+        "count_or_abundance": "1",
+        "notes": "large n/r"
+      },
+      {
+        "species": "M. americanus/americana",
+        "count_or_abundance": "common-abundant",
+        "notes": ""
+      },
+      {
+        "species": "L. auritus",
+        "count_or_abundance": "few",
+        "notes": ""
+      },
+      {
+        "species": "L. gulosus",
+        "count_or_abundance": "",
+        "notes": ""
+      },
+      {
+        "species": "L. macrochirus",
+        "count_or_abundance": "common",
+        "notes": ""
+      },
+      {
+        "species": "M. salmoides",
+        "count_or_abundance": "few",
+        "notes": ""
+      },
+      {
+        "species": "P. annularis",
+        "count_or_abundance": "abundant",
+        "notes": ""
+      },
+      {
+        "species": "E. olmstedi",
+        "count_or_abundance": "common",
+        "notes": ""
+      },
+      {
+        "species": "Menidia beryllina",
+        "count_or_abundance": "",
+        "notes": "(blue?) YOY w/p"
+      },
+      {
+        "species": "R. atherinus (unclear)",
+        "count_or_abundance": "2",
+        "notes": "1 total"
+      }
+    ],
+    "text": "Note -> [illegible] barrel."
+  },
+  "TRANSCRIPTION NOTES": "Form type page_1: NCSM Aquatic/Marine Field Data Sheet. Page_2: free-form species list. Many handwritten items were difficult to decipher; uncertain or illegible parts are marked with '?' or noted as unclear. DATE shows '25 Sept' with a small '13; interpreted as 25 Sept '13. Collectors were difficult to read; appears 'Sammons + S. Herrmann; M. Blomma?' Lat/Long show two values each; second set of decimals, especially LONG ('76.81359'), was hard to read. LOCALITY read as 'Cat Point Cr. tidal reach, 6.5 air mi NNE Tappahannock' though some letters were ambiguous. METHOD CAPTURE interpreted as 'EFB' (electrofishing boat); handwriting could also read as 'EPB/EFB'. STREAM WIDTH read as '200 m +' and TEMP as '66°'. In the species list, several abbreviated scientific names were hard to interpret: 'B. tyrannus' (likely Brevoortia tyrannus), 'Hybognathus regius ?' contains the writer's '?', 'M. americanus/americana' is uncertain (likely Morone americana), and the last line 'R. atherinus' is unclear. Additional marginal note on page_1 ('WSP 4-8 -> 60 (trawls); Photos 11-1-8') may not relate to a specific field."
+}

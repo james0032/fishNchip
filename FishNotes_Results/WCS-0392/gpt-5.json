@@ -1,0 +1,99 @@
+{
+  "page_1": {
+    "form_type": "W. C. STARNES COLLECTIONS",
+    "Coll. Act.#": "392",
+    "Continent": "N. Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "NEUSE",
+    "ST": "N.C",
+    "Co": "PITT/BEANFORt",
+    "Locality": "CREEPING SWAMP AT NC 102",
+    "Date": "6/29/75",
+    "Time": "",
+    "Coll'rs": "STARNES, BETSON",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "0",
+    "Width": "25'",
+    "Depth": "2'",
+    "Color": "",
+    "Substrate": "MUD",
+    "Veget.": "MYRIDPHYLUM",
+    "Environs": "CYPRESS SWAMP",
+    "Comments": "GAMBUSIA AFFINS 11 NR; UMBRA PYGMAEA 6; APHEDODERUS SAYANOS 2; FUNDULUS LEXUOSTUM 12; CHOLOGASTER CORNUTA 2; ELASSOMA ZONATUM 8; ENNEACANTHUS GLORIOSA 4; ETHOSTOMA SURIFERUM 2"
+  },
+  "page_2": {
+    "form_type": "Species list card",
+    "System": "Neuse",
+    "Date": "6/29/75",
+    "Collection #": "NW?",
+    "Locality": "Creeping Swamp at NC 102",
+    "Co.": "Pitt & Beaufort, N.C.",
+    "Depth": "2'",
+    "Width": "25'",
+    "Current": "0",
+    "Shore": "cypress swamp",
+    "Temp": "",
+    "Substrate": "mud & Myriophyllum",
+    "Collectors": "W.C.S., GLD",
+    "Collection Data": [
+      {
+        "No.": "1",
+        "Species": "Gambusia affinis*",
+        "No. coll'd.": "10",
+        "Cat. #": ""
+      },
+      {
+        "No.": "2",
+        "Species": "Umbra pygmaea",
+        "No. coll'd.": "6",
+        "Cat. #": "1"
+      },
+      {
+        "No.": "3",
+        "Species": "Aphredoderus sayanus",
+        "No. coll'd.": "2",
+        "Cat. #": ""
+      },
+      {
+        "No.": "4",
+        "Species": "Fundulus",
+        "No. coll'd.": "12",
+        "Cat. #": "2"
+      },
+      {
+        "No.": "5",
+        "Species": "Chologaster cornuta",
+        "No. coll'd.": "2",
+        "Cat. #": "3"
+      },
+      {
+        "No.": "6",
+        "Species": "Elassoma zonatum",
+        "No. coll'd.": "8",
+        "Cat. #": "4"
+      },
+      {
+        "No.": "7",
+        "Species": "Enneacanthus gloriosus*",
+        "No. coll'd.": "2",
+        "Cat. #": "N/R"
+      },
+      {
+        "No.": "8",
+        "Species": "E.",
+        "No. coll'd.": "4",
+        "Cat. #": "5"
+      },
+      {
+        "No.": "9",
+        "Species": "Etheostoma suriferum",
+        "No. coll'd.": "2",
+        "Cat. #": "6"
+      }
+    ],
+    "Notes": "* species abundant - many N/R.  DWS 7/2/75.  2/6/83"
+  },
+  "TRANSCRIPTION NOTES": "Form types: Page 1 is a W. C. STARNES COLLECTIONS card; Page 2 is a species list card. Several handwritten items were difficult to read. Page 1: county written as 'PITT/BEANFORt' (uncertain; likely 'Beaufort'). Vegetation appears as 'MYRIDPHYLUM' though likely intended 'Myriophyllum'. Comments contain species names as written, including misspellings (e.g., 'GAMBUSIA AFFINS', 'APHEDODERUS SAYANOS', 'FUNDULUS LEXUOSTUM', 'ENNEACANTHUS GLORIOSA', 'ETHOSTOMA SURIFERUM'). 'NR' appears next to Gambusia in comments; retained as-is. Page 2: 'Collection #' field looks like 'NW?' with a large '392' written near the top of the page but not clearly in the field. Collectors read as 'W.C.S., GLD' (initials uncertain). Row 4 species name beyond 'Fundulus' was overwritten and largely illegible; crossed-out segments ignored. Row 8 shows only 'E.' with heavily scribbled/overwritten species epithet; recorded as 'E.' with count and catalog number as written. Row 9 species epithet read as 'suriferum' but handwriting was faint; spelling uncertain. Counts were taken from the legible numerals on the card; row 1 could be '10' or '18'—entered as '10'."
+}

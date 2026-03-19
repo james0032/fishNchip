@@ -1,0 +1,195 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "The field for the ocean data was left blank. Some entries were hard to read, specifically in the regional data and locality.",
+    "page_2": "Handwriting was somewhat difficult to interpret in places, and some species names might not be complete. It appears that the species list was in a slightly different format."
+  },
+  "page_1": {
+    "DATE": "13 Nov 2011",
+    "TIME": "1310-1450",
+    "FIELD#": "WCS-2978",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Miss.",
+        "BASIN (entering sea)": "Clin/Trent",
+        "RIVER SUBBASINS": "Clin.",
+        "COUNTRY": "U.S.A.",
+        "ST.PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST.PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Hancock",
+      "MAP SHEET": "",
+      "LOCALITY": "Clin. R. at Frost Ford by Timarie\nRoberts Rd / 104 m above Panther.",
+      "LAT": "36.38027 N",
+      "LONG": "83.15029 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Su 2967",
+      "METHOD CAPTURE": "6' seine",
+      "DEPTH CAPTURE": "1 m",
+      "PRESERVATIVE": "",
+      "ECOSYSTEM": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "med. Riffle valley river (small/large stream, upland/lowland, swamp, beach, etc.)",
+      "ELEV.": "50 m",
+      "STREAM WIDTH": "2 m",
+      "MAX DEPTH": "2 m",
+      "CURRENT": "fast",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "gravel/sand, ledge rock",
+      "VEGETATION": "",
+      "SHORE TYPE": "fields & riparian trees",
+      "ACC.#": "12646",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": "* Frost Ford is a local name, NOT found on most maps"
+    }
+  },
+  "page_2": {
+    "text": "Species List\nLargemouth Bass (Micropterus salmoides)\nHyp. coryphinus\nCyp. galactura\nLux. chrysocephalus\nNoc. micropterus\nNot. sp (Sutton)\nN. taksconus\nN. leucosternum\nPim. notatus\nMicropterus salmoides\nNot. chloithrum\nFund. catenatus\nCorydoras\nLarg. acutis\nHyb. rapistris\nM. dolomieu\nL. maculatus\nE. c. cummun\nE. caecum\nE. watsoni\nE. demersum\nE. medicis\nP. fish\nE. tenerum\nE. uliginosum\nE. zander",
+    "species": [
+      {
+        "name": "Largemouth Bass",
+        "count": "abundant",
+        "notes": ""
+      },
+      {
+        "name": "Hypophthalmichthys molitrix",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "name": "Cyp. galactura",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "name": "Lux. chrysocephalus",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "name": "Noc. micropterus",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "name": "Not. sp (Sutton)",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "N. taksconus",
+        "count": "abundant",
+        "notes": ""
+      },
+      {
+        "name": "N. leucosternum",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Pim. notatus",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Micropterus salmoides",
+        "count": "abundant",
+        "notes": ""
+      },
+      {
+        "name": "Not. chloithrum",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "Fund. catenatus",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "name": "Corydoras",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "name": "Larg. acutis",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "name": "Hyb. rapistris",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "M. dolomieu",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "name": "L. maculatus",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "E. cummun",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "name": "E. caecum",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "name": "E. watsoni",
+        "count": "abundant",
+        "notes": ""
+      },
+      {
+        "name": "E. demersum",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "name": "E. medicis",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "name": "P. fish",
+        "count": "abundant",
+        "notes": ""
+      },
+      {
+        "name": "E. tenerum",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "name": "E. uliginosum",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "name": "E. zander",
+        "count": "common",
+        "notes": ""
+      }
+    ]
+  }
+}

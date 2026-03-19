@@ -1,0 +1,170 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet. FIELD# 'UCS-2/75' uncertain. Map sheet entry 'immdiately' illegible. Collector names especially 'AD Fitzsospr', 'ME Funk?' uncertain. ADD. NOTES species name 'C. macrquarensis' uncertain spelling. Page 2 is a free‐form species list card. Many species names and counts are handwritten with abbreviated genus names (e.g. 'Chaenobrythis', 'P. nigromus', 'E. gibbosus') and notes like 'USGS' or 'N/R' that were difficult to read. Some margin scribbles and overwritten text have been ignored.",
+  "page_1": {
+    "DATE": "28 Jan 2000",
+    "TIME": "0900-1730",
+    "FIELD#": "UCS-2/75",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Amer",
+        "PRINCIPAL DRAINAGE": "Snake C.",
+        "BASIN (entering sea)": "FL Minor Coasts",
+        "RIVER SUBBASINS": "Biscayne Bay west",
+        "COUNTRY": "USA",
+        "ST./PROV.": "FL"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Miami-Dade",
+      "MAP SHEET": "immdiately",
+      "LOCALITY": "Snake Creek Canal, 1 km reach, W of US 441, ca 1 mi S Broward Co. line",
+      "LAT": "25.9604° N",
+      "LONG": "80.2093° W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "W/ USGS",
+      "COLLECTORS": "See 2/73 W.C. Starnes, GM Hagin, JC Fullbright, AD Fitzsospr, ME Funk, JD Williams + et al.",
+      "METHOD CAPTURE": "Shore boat",
+      "DEPTH CAPTURE": "1-4",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large canal w/ sloughed banks etc.",
+      "ELEV.": "",
+      "STREAM WIDTH": "55 m",
+      "MAX DEPTH": "15+",
+      "CURRENT": "0",
+      "COLOR": "slight dark stain",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "marly sediment, sands, detritus",
+      "VEGETATION": "abund. submersed",
+      "SHORE TYPE": "grassy banks, some cane etc."
+    },
+    "ACC.#": "6731",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "rice nets & 1 large C. macrquarensis in bucket w/ prior collection"
+  },
+  "page_2": {
+    "species": [
+      {
+        "name": "Ctenopharyngodon",
+        "count": "1",
+        "note": "N/R"
+      },
+      {
+        "name": "F. chrysotus",
+        "count": "",
+        "note": ""
+      },
+      {
+        "name": "F. seminolis",
+        "count": "",
+        "note": ""
+      },
+      {
+        "name": "Gambusia",
+        "count": "",
+        "note": "USGS"
+      },
+      {
+        "name": "Lucania",
+        "count": "",
+        "note": ""
+      },
+      {
+        "name": "Heterandria",
+        "count": "",
+        "note": ""
+      },
+      {
+        "name": "Poecilia",
+        "count": "",
+        "note": ""
+      },
+      {
+        "name": "Belonesox",
+        "count": "1",
+        "note": ""
+      },
+      {
+        "name": "Monopterus",
+        "count": "",
+        "note": "# 48 add. some USGS"
+      },
+      {
+        "name": "Centropomus undecimalis",
+        "count": "1",
+        "note": "14/15 N/R"
+      },
+      {
+        "name": "Chaenobrythis",
+        "count": "",
+        "note": ".05 USGS"
+      },
+      {
+        "name": "L. macrochirus",
+        "count": "",
+        "note": "N/R many"
+      },
+      {
+        "name": "L. microlophus",
+        "count": "",
+        "note": "N/R many"
+      },
+      {
+        "name": "M. salmoides",
+        "count": "",
+        "note": "N/R few"
+      },
+      {
+        "name": "L. puncti",
+        "count": "",
+        "note": "USGS"
+      },
+      {
+        "name": "P. nigromus",
+        "count": "1",
+        "note": "N/R"
+      },
+      {
+        "name": "L. marquensis",
+        "count": "",
+        "note": "few"
+      },
+      {
+        "name": "E. gibbosus",
+        "count": "",
+        "note": ""
+      },
+      {
+        "name": "Hemichromis letourneuxi",
+        "count": "",
+        "note": "abundant"
+      },
+      {
+        "name": "Cichl. bimaculatus",
+        "count": "",
+        "note": "abundant"
+      },
+      {
+        "name": "Tilapia mariae",
+        "count": "",
+        "note": "(CIGEGS?)"
+      },
+      {
+        "name": "Cich. macquarensis",
+        "count": "10-12",
+        "note": ""
+      }
+    ]
+  }
+}

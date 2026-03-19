@@ -1,0 +1,84 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+      "legibility": "Some letters were partially overwritten and hard to read.",
+      "uncertainties": "Basin and River Subbasins had parts obscured."
+    },
+    "page_2": {
+      "form_type": "W.C. Starnes Collections Card",
+      "legibility": "Most text is readable, except for some letters in the locality and comments."
+    }
+  },
+  "page_1": {
+    "DATE": "9 May 1991",
+    "TIME": "",
+    "FIELD#": "WCS-0063",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Sutle",
+        "BASIN (entering sea)": "Sutle",
+        "RIVER SUBBASINS": "Western",
+        "COUNTRY": "USA",
+        "ST/PROV.": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Mecklenburg",
+      "MAP SHEET": "",
+      "LOCALITY": "Catawba R. Lake Norman Reservoir",
+      "LAT": "35.4846",
+      "LONG": "80.949",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Chris Smith",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small/ large stream, upland/lowland, swamp; beach, etc.)",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "275",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Coll#": "0063",
+    "Drainage/System": "/Catawba, St. NC Co. Mecklenburg",
+    "Locality": "Lake Norman Res.",
+    "Date": "14 Aug 1991",
+    "Time": "",
+    "Coll'rs": "Chris Smith",
+    "Method": "",
+    "H2O Temp": "",
+    "Currnt": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "Aged 91  / C. Smith (species list attached)"
+  }
+}

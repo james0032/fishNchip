@@ -1,0 +1,90 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: W.C. Starnes Collections species tally card. Some heavily overwritten text particularly in the header; locality is partly struck through and re-written. Some handwritten annotations not directly linked to form fields (e.g., 'kkkkkkk').",
+    "page_2": "Form type: W.C. Starnes Collections main data sheet. Some handwritten text is dense and cursive, with possible ambiguity in specific vegetation/substrate and comments. The phrase 'sp. list -> 5 x 8' may refer to a reference to species list size or related documentation. No major illegibility but very cursive handwriting."
+  },
+  "page_1": {
+    "System": "Atlantic coast river St. Fla.",
+    "W.C. STARNES": "",
+    "Date": "3/26/76",
+    "Time": "18.30",
+    "Collr.": "W.C.S.",
+    "Locality": "Indian R. ca 2 mi. S. Ft. Pierce Beach",
+    "Coll'rs": "W.C.S.",
+    "Method": "Seine",
+    "H2O Temp": "70°",
+    "Current": "in",
+    "Width": "500",
+    "Depth": "1-3",
+    "Substrate": "sand/mud",
+    "Veget": "weeds",
+    "Shore": "mangroves",
+    "species_list": [
+      {
+        "No.": "1",
+        "Species": "Gymnura micrura",
+        "Cat#": "WCS-1",
+        "Notes": "retained"
+      },
+      {
+        "No.": "9",
+        "Species": "Anchoa mitchelli",
+        "Cat#": "",
+        "Notes": ""
+      },
+      {
+        "No.": "1",
+        "Species": "Synodus foetens",
+        "Cat#": "",
+        "Notes": ""
+      },
+      {
+        "No.": "1",
+        "Species": "Leostomus xanthurus",
+        "Cat#": "",
+        "Notes": ""
+      },
+      {
+        "No.": "1",
+        "Species": "Mugil curema",
+        "Cat#": "",
+        "Notes": ""
+      },
+      {
+        "No.": "1",
+        "Species": "Achirus lineatus",
+        "Cat#": "",
+        "Notes": ""
+      }
+    ],
+    "handwritten_notes": [
+      "discarded due to determiner 10/29/95",
+      "to 345 10/95",
+      "kkkkkkk"
+    ]
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": "",
+    "Coll. Act.#": "566",
+    "Continent": "",
+    "Country": "",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "W ConAtl",
+    "ST": "FL",
+    "Co": "St. Lucie",
+    "Locality": "Indian R., E side ca 2 mi S Ft. Pierce Beach",
+    "Date": "3/26/76",
+    "Time": "",
+    "Coll'rs": "WCS, L. Starnes",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "Sea 5 x 8 \"",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "sp. list -> 5 x 8\nGymnura micrura -- only sp. still retained"
+  }
+}

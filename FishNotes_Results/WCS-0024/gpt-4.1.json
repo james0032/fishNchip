@@ -1,0 +1,79 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is an 'NCSM Aquatic/Marine Field Data Sheet' form. Some handwritten text is very cramped, especially in 'RIVER SUBBASINS', 'LOCALITY', and associated coordinates, which contained additional notes or crossed-out text. The text in 'ADD. NOTES/SPECIES LISTS ETC. on back' was a mix of abbreviations and shorthand, with 'E. virginian' possibly meaning 'Etheostoma virginianum'. 'COUNTIES' has 'Coffee' and possibly some parenthetical notes, some of which are ambiguous. Page 2 is a 'W.C. Starnes Collections' card. Some abbreviations and handwriting were somewhat unclear (e.g., 'Coll'rs.' and some localities and codes), but were reasonably legible. Some columns (e.g. 'Drainage/System') had information written over or erased, with only partial entries visible.",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "24 Sep 1969 / 10/17/69",
+    "TIME": "",
+    "FIELD#": "WCS.0024",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Miss.",
+        "BASIN (entering sea)": "Miss.",
+        "RIVER SUBBASINS": "Ohio / Caney Fk./Collins / Barron Fk.",
+        "COUNTRY": "USA",
+        "ST/PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Coffee (Manchester Br. or next trib. w.)",
+      "MAP SHEET": "",
+      "LOCALITY": "Tributary to West Fork, Hickory C. at TN 55 just S of Warren. 35.589 / 88.949 co. line / 12.16 13.3",
+      "LAT": "35.589",
+      "LONG": "88.949",
+      "OTHER COORDS": "co. line / 12.16 13.3 / Out 500 ft",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "McMinnville",
+      "COLLECTORS": "R.W. Barchard",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "(small/ large stream, upland/lowland, swamp; beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "Coll. Act'd 12/69 -- E. virginian"
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll#": "024",
+    "Drainage/System": "",
+    "St.": "",
+    "Co.": "Coffee",
+    "Locality": "Trib. to W. Fork. Hickory Cr.",
+    "Date": "",
+    "Time": "",
+    "Coll'rs.": "",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "Aq'd 12/69 = UT Coll (species list attached) 69-25"
+  }
+}

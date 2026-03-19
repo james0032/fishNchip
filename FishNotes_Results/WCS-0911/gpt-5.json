@@ -1,0 +1,116 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "12 Jun 1978",
+    "TIME": "1500-1730",
+    "FIELD#": "WCS-0911",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific O.",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I., south shore, near Pago, Faga Nua Nua",
+      "LAT": "",
+      "LONG": "",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "See 087",
+      "COLLECTORS": "W C & L B Starnes",
+      "METHOD CAPTURE": "angling",
+      "DEPTH CAPTURE": "to 12 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Drainage/System": "Pacific O.",
+    "Collector": "W.C. STARNES",
+    "Coll#": "06911",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "Tutuila I., south shore, Faga Nua Nua",
+    "Date": "6/12/78",
+    "Time": "15-1730",
+    "Coll'rs": "W.C. & L.B. Starnes",
+    "Method": "angling",
+    "H2O Temp.": "85°",
+    "Current": "tidal",
+    "Width": "",
+    "Depth": "3-40",
+    "Color": "",
+    "Substrate": "coral/rock",
+    "Veget.": "",
+    "Shore": "rock rubble beach",
+    "Environs": "",
+    "Comments": "(1 Kyphosus - lg. spm. cent.)",
+    "Species list": []
+  },
+  "page_3": {
+    "form_type": "Free-form notes (species)",
+    "text": "Kyphosus vaigiensis\ngrunt - Scolopsis trilineata\nEpinephelus merra -1\nE. sp. ??\nParapercis clathrata"
+  },
+  "page_4": {
+    "form_type": "Species list card",
+    "header": "0911x",
+    "species_list": [
+      {
+        "species": "Kyphosus vaigiensis",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "Scolopsis trilineata",
+        "count": "",
+        "notes": "grunt"
+      },
+      {
+        "species": "Epinephelus merra",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "species": "E. sp. ??",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "Parapercis clathrata",
+        "count": "",
+        "notes": ""
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": "Overall legibility fair; several handwritten items were faint. Page 1 is the NCSM Aquatic/Marine Field Data Sheet. The LAT/LONG values were present but too indistinct to read accurately (appeared to indicate ~14° S and ~170° W); these fields were left blank. LOCALITY handwriting was difficult; interpreted as 'Tutuila I., south shore, near Pago, Faga Nua Nua'. PERMIT looked like 'See 087' but could be another number; uncertain. Collectors read as 'W C & L B Starnes'. Page 2 is a W.C. Starnes collection card; some text was typed with handwritten additions. 'Locality' contained similar wording and may include minor spelling ambiguities; 'Shore' read as 'rock rubble beach'. H2O Temp interpreted as '85°'; 'Current' read as 'tidal'. Page 3 is a faint handwritten species note card; species names transcribed as best as possible. Page 4 is a clearer handwritten species list; a header '0911x' appears at top. The count '-1' after Epinephelus merra was interpreted as 1 specimen."
+}

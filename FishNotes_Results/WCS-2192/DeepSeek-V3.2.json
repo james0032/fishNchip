@@ -1,0 +1,102 @@
+{
+    "TRANSCRIPTION NOTES": [
+        "Page 1 is a structured NCSM Aquatic/Marine Field Data Sheet with some smudging near the bottom. 'LAT/LONG' field contains two sets of coordinates separated by a slash; this separation is clear on the form.",
+        "Page 2 is a W.C. Starnes Collection card. The handwriting is generally clear. The 'ST', 'Co' (State, County), and 'Locality' fields are concatenated into one line on the card but transcribed into separate fields. 'Width' and 'Depth' values are written with units.",
+        "Page 3 is a handwritten species list. Most handwriting is legible. The entry for species #3 ('Percina sp.') has a smudged count; best read as '1'. A checkmark next to 'Cottus' is interpreted as a note. The printed 'Date' field at the top is filled, but 'Time' is blank."
+    ],
+    "page_1": {
+        "DATE": "16 Jul 1984",
+        "TIME": "0830-1100",
+        "FIELD#": "WCS-2000",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "CONTINENT": "North America",
+                "COUNTRY": "U.S.A.",
+                "STATE": "VA",
+                "COUNTY": "Grayson",
+                "DRAINAGE": "New",
+                "STREAM": "Fox Creek"
+            },
+            "MARINE": {
+                "OCEAN/REGION": "",
+                "ISLAND/CONTINENT": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "Along VA 603, 0.5 mi. N jct. VA 604, 1.0 mi. W Whitetop.",
+            "LAT/LONG": "36.62946 -81.59970 / 36.62941 -81.60016",
+            "METHOD OF CAPTURE": "Seine, 10' (3 mm mesh)"
+        },
+        "ECOLOGICAL DATA": {
+            "STREAM WIDTH": "~6 m",
+            "MAX DEPTH": "1.5 m",
+            "CURRENT": "moderate",
+            "SUBSTRATE": "gravel/cobble",
+            "SALINITY": "",
+            "H2O TEMP": "20 C",
+            "OTHER": "Water clear"
+        },
+        "ACC.#": "1984-0719",
+        "ADD. NOTES/SPECIES LISTS ETC.": "On back of sheet. See following cards."
+    },
+    "page_2": {
+        "Coll. Act.#": "WCS-2000",
+        "Continent": "N. Amer.",
+        "Country": "U.S.A.",
+        "Drainage/System/Subsyst.": "New R.",
+        "Ocean-Region/Const.": "",
+        "ST": "VA",
+        "Co": "Grayson",
+        "Locality": "Fox Cr. at VA 603, 0.5 mi. N jct. VA 604",
+        "Date": "16-Jul-84",
+        "Time": "0830-1100",
+        "Coll'rs": "W.C. Starnes, D.A. Etnier",
+        "Method": "Seine, 10'",
+        "H2O Temp": "20 C",
+        "Current": "mod",
+        "Width": "~6 m",
+        "Depth": "1.5 m",
+        "Color": "clear",
+        "Substrate": "gvl/cbl",
+        "Veget.": "none",
+        "Environs": "pasture",
+        "Comments": "See species list."
+    },
+    "page_3": {
+        "Date": "16 Jul 1984",
+        "Time": "",
+        "Site": "WCS-2000",
+        "Species List": [
+            {
+                "No.": "1",
+                "Species": "Campostoma anomalum",
+                "Count": "22",
+                "Notes": ""
+            },
+            {
+                "No.": "2",
+                "Species": "Rhinichthys atratulus",
+                "Count": "15",
+                "Notes": ""
+            },
+            {
+                "No.": "3",
+                "Species": "Percina sp.",
+                "Count": "1",
+                "Notes": "cf. P. roanoka"
+            },
+            {
+                "No.": "4",
+                "Species": "Cottus bairdi",
+                "Count": "6",
+                "Notes": ""
+            },
+            {
+                "No.": "5",
+                "Species": "Cottus sp.",
+                "Count": "2",
+                "Notes": "√ (checkmark)"
+            }
+        ]
+    }
+}

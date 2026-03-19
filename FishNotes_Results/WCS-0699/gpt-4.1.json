@@ -1,0 +1,49 @@
+{
+  "TRANSCRIPTION NOTES": "All content was clearly legible, with no significant ambiguities. A mix of W.C. Starnes Collections card and typed/handwritten species list cards appears. Parentheses and abbreviations were transcribed as written.",
+  "page_1": {
+    "Header": {
+      "System/Drainage": "MISSISSIPPI R. (La.)/THOMPSONS CR.",
+      "Coll#": "699"
+    },
+    "Locality": "Alexander Cr. 3 mi S St. Francisville at abandoned La.-Ark. RR trestle, West Feliciana Par., La.",
+    "Date and Collectors": "21 Oct 1975. J.V. Conner, T. Obrien",
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Etheostoma asprigene",
+        "count": "17"
+      }
+    ],
+    "Determination": "Det WCS 1/81"
+  },
+  "page_2": {
+    "Header": {
+      "Form": "W. C. STARNES COLLECTIONS",
+      "Coll. Act.#": "699"
+    },
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Miss. R.",
+    "Ocean-Region/Const.": "Thompson G.",
+    "ST": "La.",
+    "Co": "West Feliciana",
+    "Locality": "Alexander G. - 3 mi S St. Francisville at abandoned La.-Ark. R.R. trestle",
+    "Date": "21 Oct 1975",
+    "Time": "",
+    "Coll'rs": "J.V. Conner, T. O'Brien",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": [
+      "* Aq's - 1976 - Gift J.V. Conner (JVC #234)",
+      "17 - Etheostoma asprigene"
+    ],
+    "Footer": "Collection Lists Filed Separately by Drainage/System, Ocean-Region/Const., or Continent/Country/ST. (Territorials)."
+  }
+}

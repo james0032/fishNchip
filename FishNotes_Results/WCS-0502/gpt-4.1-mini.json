@@ -1,0 +1,58 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "W.C. Starnes Collections card. Some words were difficult to read such as the crossing-out of 'Broad-Congaree' which was corrected to 'Broad-Congaree'. Some handwritten words were in cursive and unclear but transcribed to best ability. Time has two readings '1700' and '1830' written one above the other; interpreted as two time intervals.",
+    "page_2": "W.C. Starnes Collections data continuation card. Text is lightly printed and handwritten information overlaps with the reverse side of the sheet causing some difficulty. 'current' field has been recorded as 'strong' per top card. Substrate text included 'cobble, gravel, sand.' Some crossed-out words ignored. Shore was transcribed as 'wood/marsh'.",
+    "page_3": "Free-form handwritten notes. Legible but with some abbreviations and short forms like 'abt' for 'about', 'w/' for 'with', 'USC'—potentially University of South Carolina. Names and titles like 'Dr. Joseph - Director' and 'Dr. Burnell - head of survey' are noted. Bottom corner has a handwritten '4/6/83' date.",
+    "General": "No species list or tally present in the provided pages."
+  },
+  "page_1": {
+    "W. C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "502",
+      "Continent": "N. Am",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "",
+      "Ocean-Region/Const.": "BROAD - CONGAREE",
+      "ST": "N.C",
+      "Co": "POLK",
+      "Locality": "N. FK PAOLET RIVER, 1/4 mi BELOW INTERSECTION OF US 76 & NC 108",
+      "Date": "12/11/75",
+      "Time": "1700 / 1830",
+      "Coll'rs": "W & L S",
+      "Method": "SEINE",
+      "H2O Temp": "44°",
+      "Current": "STRONG",
+      "Width": "25-40",
+      "Depth": "0.5-2.5'",
+      "Color": "",
+      "Substrate": "SAND, GRAVEL, COBBLE",
+      "Veget.": "",
+      "Environs": "WOOD, PARK",
+      "Comments": "THALLOSINUM ASSOC. w/PART. SANDY SUBSTRATE VISITED CHARLESTON MUSEUM - NOTES ON ORIGINAL CARD."
+    }
+  },
+  "page_2": {
+    "System": "Broad - Congaree",
+    "Date": "12/11/75 1830",
+    "Collection #": "502",
+    "Locality": "N. FK Pacolet R. 1/4 mi. bb below intersection of US #76 & N.C. 108",
+    "Co.": "Polk",
+    "St.": "N.C.",
+    "Depth": "0.5-2.5",
+    "Width": "25-40",
+    "Current": "strong",
+    "Shore": "wood/marsh",
+    "Temp": "44°",
+    "Substrate": "cobble, gravel, sand",
+    "Collectors": "WCS, LDB",
+    "Collection Data": {
+      "No.": "",
+      "Species": "",
+      "No. coll'd.": "",
+      "Cat. #": ""
+    },
+    "Additional Notes": "Thallasinum assoc. w/ part sandy substrate"
+  },
+  "page_3": {
+    "text": "12/11/75\nReeds Givhan Ferry St. Paul about 2300.\nToo late to enter, camped 200 yds down along timber trail accm 14 from park entrance. (Big Bamboo)\n12/12\nVisited Charleston Museum about 1000.\nMet Al Sardine, went thru uncataloged USC material. Got E. pubescens loan.\nLeft resume for job and talked it up.\nLeft museum about 1500 went to Givie marine lab & Marine Room Solo. Bill Harlan on sabatical at USNM. Paid up application.\n& 1700 - ote at Bowen Island off Hwy 171 between Charlston & Folly Beach!\n1830 - Left for Gas.\nDr. Joseph - Director\nDr. Burrell - head of survey\n\nBowen Is.\nMiss Rindse\nMiss Margaret\nRalph Mossenberg\n\n4/6/83"
+  }
+}

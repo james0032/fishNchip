@@ -1,0 +1,27 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 appears to be a 'W.C. Starnes Collections card' form. Handwriting is generally clear. The 'LOCALITY' field is long and runs across the card, with potential for minor word segmentation issues. The 'DATE' field is slightly smudged but legible. The 'METHOD' entry for 'Electrofishing' has a short, possibly abbreviated prefix ('Sml?') that is uncertain. 'Current' and 'Width' fields have abbreviations ('Slg.' for 'Sluggish', 'm' for meters). 'Environs' field appears blank.",
+  "page_1": {
+    "W.C. STARNES COLLECTIONS": "",
+    "Coll. Act.#": "WCS-1127",
+    "Continent": "N. Amer.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Catawba / Watauga / W. Fk.",
+    "Ocean-Region/Const.": "",
+    "ST": "NC",
+    "Co": "Watauga",
+    "Locality": "W. Fk. New River at SR 1110, .5 mi. SE of Foscoe (N. of Boone)",
+    "Date": "25 OCT 1979",
+    "Time": "1100",
+    "Coll'rs": "C. E. McGrath",
+    "Method": "Sml? Electrofishing",
+    "H2O Temp": "13°C",
+    "Current": "Slg.",
+    "Width": "4-10 m",
+    "Depth": ".2-.4",
+    "Color": "Clear",
+    "Substrate": "Silt / Grv. / Rub.",
+    "Veget.": "None",
+    "Environs": "",
+    "Comments": ""
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a structured NCSM Aquatic/Marine Field Data Sheet. All handwriting is generally clear and legible. No issues with text association. Page 2 appears to be the reverse side of the same form, containing free-form notes and a species list. The species list is structured but does not have printed column headers; transcription interprets the three visible columns as 'Number', 'Name', and 'Notes'. 'Add. Notes' section text is clear.",
+  "page_1": {
+    "DATE": "14 Mar 1992",
+    "TIME": "1400-1630",
+    "FIELD#": "WCS-1141",
+    "REGIONAL DATA": {
+      "freshwater": {
+        "STATE": "SC",
+        "COUNTY": "Horry",
+        "QUAD": "",
+        "DRAINAGE": "Waccamaw River"
+      },
+      "marine": {
+        "REGION": "",
+        "COUNTRY": "",
+        "SUBREGION": "",
+        "SHEET #": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "Briarcliffe Acres, private pond just W of Highway 17 N of Little River",
+      "LAT/LONG": "33.86667 / -78.60611",
+      "METHOD CAPTURE": "Seine 15-ft minnow seine; backpack electrofisher (Coefort), hook & line",
+      "STREAM WIDTH": "60m",
+      "MAX DEPTH": "2.5m",
+      "CURRENT": "none",
+      "SALINITY": "slight"
+    },
+    "ECOLOGICAL DATA": {
+      "TEMP (air/water)": "16 / 17",
+      "pH": "7.0",
+      "WATER COLOR": "Brown",
+      "SUBSTRATE": "Muck, sand, silt, some wood",
+      "EMERGENT VEGETATION": "Sparse",
+      "SUBMERGED VEGETATION": "Sparse (Potamogeton)",
+      "OVERHEAD COVER": "Heavy hardwood",
+      "ADDITIONAL NOTES": "Pond formed by damming of salt marsh/bay."
+    },
+    "ACC.#": ""
+  },
+  "page_2": {
+    "ADD. NOTES/SPECIES LISTS ETC.": {
+      "text": "Carp absent from pond (observed in nearby ponds). All fish in good condition except several Lepomis macrochirus with bacterial infections.",
+      "Species List": [
+        {
+          "Number": "1",
+          "Name": "Esox americanus",
+          "Notes": "1 adult; seined"
+        },
+        {
+          "Number": "2",
+          "Name": "Notemigonus crysoleucas",
+          "Notes": "many; seined"
+        },
+        {
+          "Number": "3",
+          "Name": "Lepomis macrochirus",
+          "Notes": "~ 200; electrofished; 2 with bacterial infection"
+        },
+        {
+          "Number": "4",
+          "Name": "Lepomis auritus",
+          "Notes": "~ 12; electrofished"
+        },
+        {
+          "Number": "5",
+          "Name": "Micropterus salmoides",
+          "Notes": "~ 40; 1 taken by hook & line"
+        },
+        {
+          "Number": "6",
+          "Name": "Etheostoma olmstedi",
+          "Notes": "1; seined"
+        },
+        {
+          "Number": "7",
+          "Name": "Fundulus heteroclitus",
+          "Notes": "2; seined"
+        }
+      ]
+    }
+  }
+}

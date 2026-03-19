@@ -1,0 +1,85 @@
+{
+  "TRANSCRIPTION NOTES": "Some cursive handwriting and abbreviations were challenging to read, especially collector initials and specific notations (e.g., in comments fields on page 1 and species/notations on back of card in page 2). Best attempts were made with context. Some smaller words are unclear (e.g., preceding 'riffle' and 'milestone' on page 2). The forms identified: Page 1 & 2 are W.C. Starnes Collections cards (front and back). Page 3 is a North Carolina State Museum of Natural Sciences Aquatic/Marine Field Data Sheet. All fields left blank on the sheets remain as ''.",
+  "page_1": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "1191",
+      "drainage/System": "Tenn. / Little",
+      "St": "TN",
+      "Co": "Blount",
+      "locality": "Little R. - US 411, ca 6 mi E. Maryville",
+      "Date": "11 Apr 1980",
+      "Time": "2100-2230",
+      "coll'rs": "W.C.S., J. Harris, A.E. Bogan",
+      "Method": "12' seine",
+      "20 Temp.": "",
+      "Current": "fast",
+      "Width": "6'",
+      "Depth": "1.5-2.0'",
+      "substrate": "cobble, gravel",
+      "Veget.": "pool-side",
+      "Color": "clear",
+      "Shore": "pasture - brush",
+      "Comments": "Madtom seemingly more abundant after 2130. - H. anguilla fas is very shallow (3\") riffles. (species list attached) (over)"
+    }
+  },
+  "page_2": {
+    "text": "is apparent pre-spawning aggregation\n1 ♀ taken in deeper riffle near milestone\n- N. photogenis in 1 riffle area\n* Nuptial E. jessiae still in gravel-sand run - below riffle\n+ 4 Appraisal proxima picked up in earlier sample mainstem riffle"
+  },
+  "page_3": {
+    "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES": {
+      "AQUATIC/MARINE FIELD DATA SHEET": {
+        "DATE": "11 Apr 80",
+        "TIME": "2100-2230",
+        "FIELD#": "WCS-1191",
+        "REGIONAL DATA": {
+          "FOR FRESHWATER ONLY": {
+            "CONTINENT": "N. Am.",
+            "PRINCIPAL DRAINAGE": "",
+            "BASIN (entering sea)": "Miss.",
+            "RIVER SUBBASINS": "Tenn / Little",
+            "COUNTRY": "USA",
+            "ST./PROV.": "TN"
+          },
+          "FOR MARINE ONLY": {
+            "OCEAN": "",
+            "OCEAN SUBBASIN": "",
+            "COUNTRY (if coastal collection)": "",
+            "ST./PROV.": ""
+          }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+          "COUNTIES": "Blount",
+          "MAP SHEET": "",
+          "LOCALITY": "Little R. at US411 5 air mi. e(or ca) Maryville",
+          "LAT": "35.7965 N",
+          "LONG": "83.8829 W",
+          "OTHER COORDS": "",
+          "LO VESSEL": "",
+          "CRUISE": "",
+          "STA#": "",
+          "PERMIT": "",
+          "COLLECTORS": "W.C. Starnes, L.B. Starnes, J.L. Harris, A.E. Bogan, C. Bogan",
+          "METHOD CAPTURE": "12' seine",
+          "DEPTH CAPTURE": "to 2'",
+          "PRESERVATIVE": ""
+        },
+        "ECOLOGICAL DATA": {
+          "GENERAL HABITAT": "Small upland river",
+          "ELEV.": "",
+          "STREAM WIDTH": "",
+          "MAX DEPTH": "",
+          "CURRENT": "",
+          "COLOR": "",
+          "TEMP": "",
+          "SALINITY": "",
+          "TIDE": "",
+          "BOTTOM TYPE": "",
+          "VEGETATION": "",
+          "SHORE TYPE": ""
+        },
+        "ACC.#": "2176",
+        "ADD. NOTES/SPECIES LISTS ETC. on back": "mainly sampling for N. eleutherus for later col. Stkg."
+      }
+    }
+  }
+}

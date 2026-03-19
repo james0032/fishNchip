@@ -1,0 +1,48 @@
+{
+  "page_1": {
+    "header": {
+      "Drainage/System": "PEEDEE/WACCAMAW R.",
+      "Coll#": "1086",
+      "Locality": "Lake Waccamaw - N shore, ¼ mi W of public beach, Columbus Co., N.C.",
+      "Date": "6 July 1979",
+      "Collectors": "W. Starnes, R. Shute, K. Tipton",
+      "Det": "WCS 12/79"
+    },
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Etheostoma perlongum",
+        "count": "14",
+        "notes": ""
+      },
+      {
+        "number": "02",
+        "name": "Perca flavescens",
+        "count": "1",
+        "notes": ""
+      }
+    ]
+  },
+  "page_2": {
+    "form_name": "W.C. STARNES COLLECTIONS",
+    "Coll#": "1086",
+    "Drainage/System": "Peedee/Waccamaw",
+    "ST": "NC",
+    "Co": "Columbus",
+    "Locality": "Lake Waccamaw - N. shore, ¼ mi W. of public beach",
+    "Date": "6 July 1979",
+    "Time": "1900",
+    "Coll'rs": "WCS, R. Shute, K. Tipton",
+    "Method": "seine",
+    "H2O Temp": "~80°",
+    "Current": "0",
+    "Width": "",
+    "Depth": "1-2'",
+    "Color": "acid stain",
+    "Substrate": "sand",
+    "Veget.": "spatterdock",
+    "Shore": "exposed - w/ loose logs",
+    "Comments": "E. perlongum in spatterdock root areas (species list attached)"
+  },
+  "TRANSCRIPTION NOTES": "Page 1 is a typed species list card; the heading reads 'PEEDEE/WACCAMAW R.' and a collection number is given. 'Det WCS 12/79' interpreted as determiner/date. Page 2 is a handwritten W.C. Starnes Collections card. Some handwriting was difficult to read: 'Veget.' interpreted as 'spatterdock'; 'Shore' line interpreted as 'exposed - w/ loose logs' (wording uncertain); water temperature noted with an approximate sign '~80°'. Time appears to be '1900' but could be read ambiguously due to handwriting. All other fields were transcribed as seen; blank fields left empty."
+}

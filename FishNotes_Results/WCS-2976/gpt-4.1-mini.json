@@ -1,0 +1,203 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: NCSM Aquatic/Marine Field Data Sheet. Handwriting legible, some abbreviations and short forms used (e.g. 'med.', 'fast/mod.', 'clean'). Latitude/Longitude partly crossed out but one clear set is given. Field# has a strikethrough on an earlier number. Method capture includes text above and below line merged in one field. Locality spans two printed lines with multiple details and references to Panthera and Google. \"Frost Ford\" annotated twice with note that it is a local name not found on most maps.",
+    "page_2": "Species list with shorthand species codes and abundance notes (e.g. \"few\", \"abund.\", \"common\", \"2\"). Some species names abbreviated or partial, some inconsistencies in capitalization and spelling. Handwriting somewhat cluttered but mostly legible. Contains a note '2 + clipped (placed w/ WCS-2978 to keep separate)'. List of taxa apparently fish species or related organisms with counts or abundance designations."
+  },
+  "page_1": {
+    "DATE": "13 Nov 2011",
+    "TIME": "1310-1450",
+    "FIELD#": "WCS-2976",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Missi",
+          "RIVER SUBBASINS": "Ohio / Tenn / Clinch"
+        },
+        "COUNTRY": "USA",
+        "ST./PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Hancock",
+      "MAP SHEET": "X",
+      "LOCALITY": "Clinch R. at Frost Ford by Jimmie Roberts Rd (rm 0.4 mi above Panthera) 3.6 air mi E of Sneedville Google",
+      "LAT": "36.5362 N",
+      "LONG": "83.1509 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "TnWRA",
+      "COLLECTORS": "Su 2967",
+      "METHOD CAPTURE": "60 ft. seine / 10 m +",
+      "PRESERVATIVE": "formale + eth."
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "med. ledge & valley river",
+      "ELEV.": "",
+      "STREAM WIDTH": "50 mt",
+      "MAX DEPTH": "2 mt",
+      "CURRENT": "fast/mod.",
+      "COLOR": "clean",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "gravel, sand, ledge, rocky, rubble",
+      "VEGETATION": "podust",
+      "SHORE TYPE": "fields & riparian trees etc"
+    },
+    "ACC.#": "12486",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "* Frost Ford is a local name, not found on most maps"
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "species": "Lampreys Icthyomyzon sp.",
+        "count": "2 + clipped",
+        "notes": "(placed w/ WCS-2978 to keep separate)"
+      },
+      {
+        "species": "Campostoma",
+        "count": "abund.",
+        "notes": ""
+      },
+      {
+        "species": "Hy. omolops",
+        "count": "",
+        "notes": "abund."
+      },
+      {
+        "species": "Cyp. galactura",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "species": "Lux - chrysocyp.",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "species": "Noc. micropage",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "species": "Notr sp. (santin)",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "species": "N. telescopus",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "species": "N. leucodon",
+        "count": "abund.",
+        "notes": ""
+      },
+      {
+        "species": "Pim rotatus",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "species": "Mlox dlug.",
+        "count": "abund.",
+        "notes": ""
+      },
+      {
+        "species": "Not. eleuthers",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "species": "Fund. catatrans",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "species": "othis cordum",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "Lago - amitius",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "species": "Hmb. ruspatoris",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "species": "M.c. dolomia",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "species": "L. mawaltos",
+        "count": "absent",
+        "notes": ""
+      },
+      {
+        "species": "E. caensenus",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "species": "E. coerulan",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "E. newmami",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "species": "E. ruti",
+        "count": "absent",
+        "notes": ""
+      },
+      {
+        "species": "E. dermonti",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "species": "E. medidae",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "species": "P. cviris",
+        "count": "abund.",
+        "notes": ""
+      },
+      {
+        "species": "E. temaurensis",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "species": "E. vurrentos",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "species": "E. zoden",
+        "count": "common",
+        "notes": ""
+      }
+    ]
+  }
+}

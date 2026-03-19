@@ -1,0 +1,92 @@
+{
+  "page_1": {
+    "DATE": "29 Nov 1969",
+    "TIME": "",
+    "FIELD#": "WCS-0028",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Mobile",
+          "RIVER SUBBASINS": "Alt./Coosa/ Oostanaula/ Conasauga",
+          "COUNTRY": "U.S.A.",
+          "ST./PROV.": "TN"
+        }
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Bradley",
+      "MAP SHEET": "",
+      "LOCALITY": "Conasauga R. at TN 74 0.3 mi N GA state line",
+      "LAT": "34.9910 N",
+      "LONG": "84.7754 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "D.A. Etnier et al.",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "Aq'd 12/69 -- E. r-pestris"
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "0028",
+      "Drainage/System": "",
+      "St.": "",
+      "Co.": "",
+      "Locality": "Conasauga R. at TN 74",
+      "Date": "11/29/69",
+      "Time": "",
+      "Coll'rs": "",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Color": "",
+      "Shore": "",
+      "Comments": "Aq'd 12/69 (species list attached)"
+    }
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1": [
+      "Form type: NCSM Aquatic/Marine Field Data Sheet",
+      "Minor ambiguity in handwriting of river subbasins; interpreted as 'Alt./Coosa/ Oostanaula/ Conasauga'.",
+      "Handwritten note on bottom right: 'Aq'd 12/69 -- E. r-pestris' assumed as additional notes.",
+      "Many ecological data fields left blank."
+    ],
+    "page_2": [
+      "Form type: W.C. Starnes Collections card",
+      "Many fields left blank; date transcribed from handwriting.",
+      "Locality wording matches page 1.",
+      "Handwritten comments note species list attachment."
+    ]
+  }
+}

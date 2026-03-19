@@ -1,0 +1,84 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Some handwritten text partially illegible or overwritten, especially in locality and coordinates. Form identified as NCSM Aquatic/Marine Field Data Sheet.",
+    "page_2": "Some crossed out text retained when clearly readable. Columns on second page aligned visually by judgment. Form identified as W.C. Starnes Collections card. Some notes appear shorthand and difficult to interpret (e.g. abbreviations) but were transcribed as-is."
+  },
+  "page_1": {
+    "DATE": "8 Jan 1988",
+    "TIME": "1230-1630",
+    "FIELD#": "WCS-0906 2/11/82",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I., S shore W of Pago Pago ^ reef area at Alega",
+      "LAT": "14.28° S3",
+      "LONG": "170.6800",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "See 0897",
+      "COLLECTORS": "W.C. & L.B. Starnes",
+      "METHOD CAPTURE": "angling, seine, handnet",
+      "DEPTH CAPTURE": "5 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Drainage/System": "Pacific",
+    "Co.": "Am. Samoa",
+    "St.": "Tutuila I.",
+    "Locality": "Tutuila I. WCS + LB Starnes (com’n coll.)",
+    "Date": "8/1/88",
+    "Time": "12:30 - 16:30",
+    "Coll’rs": "WCS",
+    "Method": "angling, seine, handnet",
+    "H2O Temp": "85°",
+    "Current": "tidal",
+    "Width": "",
+    "Depth": "1.65 m",
+    "Color": "",
+    "Substrate": "coral rubl. & coral",
+    "Veget.": "",
+    "Environs": "",
+    "Shore": "rocky",
+    "No. Spns.": "",
+    "Species": "",
+    "Comments": "",
+    "Numbers": {
+      "No. Spns.": ["14,286", "16,561"]
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a structured NCSM Aquatic/Marine Field Data Sheet. Handwriting is generally legible. A few potential uncertainties: The value under 'FIELD#' could be 'WCS-1121' or 'WCS-1124' (the last digit is ambiguous, leaning towards '1'). The 'HORIZONTAL DATUM' field is crossed out, but the text 'WGS 84' is written clearly below it and is transcribed. 'SALINITY' field has the written text 'slight' clearly legible. The back of the page (page 2) contains free-form notes and a species list. Handwriting on the back is somewhat cramped and less formal. The species list appears to have 5 entries, with the first and last entries potentially being habitat or general notes rather than species lines. Transcription attempts to capture all legible text.",
+  "page_1": {
+    "NCSM Aquatic/Marine Field Data Sheet": {
+      "DATE": "31 Aug 1995",
+      "TIME": "0945",
+      "FIELD#": "WCS-1121",
+      "REGIONAL DATA": {
+        "FRESH": "USA, NC, Carteret Co.",
+        "MARINE": "USA, NC, Carteret Co., off Harkers Island, Cape Lookout, Lighthouse Cove"
+      },
+      "LOCALE DATA/COLLECTING INFORMATION": {
+        "LOCALITY": "Small intertidal creek draining into Lighthouse Cove, Cape Lookout.  N side of Cove, E of lighthouse & S of Island",
+        "LAT/LONG": "34 37.19'N / 76 32.37'W",
+        "HORIZONTAL DATUM": "WGS 84",
+        "DEPTH": "intertidal",
+        "SUBSTRATE": "mud, sand, shell",
+        "VEGETATION": "Spartina, Distichlis"
+      },
+      "ECOLOGICAL DATA": {
+        "METHOD CAPTURE": "seine (10', 1/8\" mesh)",
+        "H2O TEMP": "28.5 C",
+        "STREAM WIDTH": "1 m",
+        "MAX DEPTH": "0.15 m",
+        "CURRENT": "none",
+        "SALINITY": "slight",
+        "pH": "",
+        "TURBIDITY": "",
+        "CLOUD COVER": "clear",
+        "ADDITIONAL NOTES": ""
+      },
+      "ACC.#": "190200-190220"
+    }
+  },
+  "page_2": {
+    "text": "NCSM Aquatic/Marine Field Data Sheet (back) ADD. NOTES/SPECIES LISTS ETC.\nCollected at low tide, small pool in intertidal creek.  Water still, clear.  28.5 C, no current.  1/8\" minnow seine.  Mud, sand, shell bottom.  Slight salinity.",
+    "Species List": [
+      {
+        "entry": "Fundulus confluentus (3)"
+      },
+      {
+        "entry": "Mugil cephalus (2- 30 mm)"
+      },
+      {
+        "entry": "Lucania parva (1)"
+      },
+      {
+        "entry": "Menidia beryllina (1)"
+      },
+      {
+        "entry": "Notes: Also small goby, not captured"
+      }
+    ]
+  }
+}

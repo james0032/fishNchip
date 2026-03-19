@@ -1,0 +1,87 @@
+```json
+{
+    "TRANSCRIPTION NOTES": {
+        "page_1_notes": "Form type: NCSM Aquatic/Marine Field Data Sheet (front). All text is typed. 'LOCALITY' and 'LAT/LONG' fields use the two printed lines. 'METHOD CAPTURE' has text on the line and below it. 'ECO. DATA' values are written on the line for WIDTH and DEPTH, and adjacent to checkboxes for others. All readings are certain.",
+        "page_2_notes": "Form type: NCSM Aquatic/Marine Field Data Sheet (back). The 'SPECIES LIST' is a typed table. The 'ACC. NO.' and 'ADD. NOTES/SPECIES LISTS ETC.' sections are blank. All readings are certain.",
+        "page_3_notes": "Form type: W.C. Starnes Collections card. All fields are handwritten. The 'Coll. Act.#' appears as both 'WCS-119' and 'WCS-119a'. 'Ocean-Region/Const.' is 'USA' (which appears more aligned with country, but transcribed as written). 'ST' and 'Co' are left blank, with locality providing state and county info. 'Date' is in mm/dd/yy format. Some values are written above the line (e.g., 'Method', 'H2O Temp'). All readings are certain."
+    },
+    "page_1": {
+        "DATE": "18 MAR 1970",
+        "TIME": "0830-1100",
+        "FIELD#": "WCS-119",
+        "REGIONAL DATA": {
+            "freshwater": {
+                "DRAINAGE": "WACCAMAW R."
+            },
+            "marine": {
+                "DRAINAGE/OCEAN-REGION": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "BULL CREEK AT JCT. OF NC RTS 1301 / & 1304 SW OF SUPPLY, BRUNSWICK CO., NC",
+            "LAT/LONG": "33° 52' 15\" N / 78° 42' 45\" W",
+            "METHOD CAPTURE": "SEINE / 50 FT, 1/8\" MESH",
+            "COLLECTORS": "MULHOLLAND, B. & R. HILDEBRAND"
+        },
+        "ECOLOGICAL DATA": {
+            "STREAM WIDTH": "25 FT.",
+            "MAX DEPTH": "0.6 M.",
+            "CURRENT": "SLOW",
+            "SALINITY": "SLIGHT",
+            "CONDUCTIVITY": "",
+            "H20 TEMP": "",
+            "pH": "",
+            "SUBSTRATE": "SAND/SILT",
+            "VEGETATION": "SPARSE"
+        },
+        "ACC.#": ""
+    },
+    "page_2": {
+        "SPECIES LIST": [
+            {
+                "No.": "1",
+                "Name": "Fundulus heteroclitus",
+                "Number": "16",
+                "Notes": "MULTILORUS POPULATION"
+            },
+            {
+                "No.": "2",
+                "Name": "Fundulus majalis",
+                "Number": "1",
+                "Notes": ""
+            },
+            {
+                "No.": "3",
+                "Name": "Mugil cephalus",
+                "Number": "1",
+                "Notes": ""
+            }
+        ],
+        "ACC. NO.": "",
+        "ADD. NOTES/SPECIES LISTS ETC.": ""
+    },
+    "page_3": {
+        "Coll. Act.#": "WCS-119a",
+        "Continent": "N. AMERICA",
+        "Country": "U. S. A.",
+        "Drainage/System/Subsyst.": "Waccamaw R.",
+        "Ocean-Region/Const.": "USA",
+        "ST": "",
+        "Co": "",
+        "Locality": "BULL CK. AT JCT. OF RTS 1301 & 1304 SW OF SUPPLY, BRUNSWICK CO., N. C.",
+        "Date": "3/18/70",
+        "Time": "0830-1100",
+        "Coll'rs": "MULHOLLAND, B. & R. HILDEBRAND",
+        "Method": "SEINE, 50', 1/8\" MESH",
+        "H2O Temp": "15.5 C.",
+        "Current": "slow",
+        "Width": "25'",
+        "Depth": "0.6 m.",
+        "Color": "",
+        "Substrate": "sand/silt",
+        "Veget.": "sparse",
+        "Environs": "",
+        "Comments": ""
+    }
+}
+```

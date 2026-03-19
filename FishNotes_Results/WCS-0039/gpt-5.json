@@ -1,0 +1,85 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "4 Sept 1970",
+    "TIME": "",
+    "FIELD#": "WCS - 0639",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Amer.",
+        "PRINCIPAL DRAINAGE": "Chesapeake Bay",
+        "RIVER SUBBASINS": "Patuxent / Little Patuxent",
+        "COUNTRY": "USA",
+        "ST/PROV": "MD"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Howard",
+      "MAP SHEET": "",
+      "LOCALITY": "Middle Branch Patuxent R. at Triadelphia Rd. 6.5 mi nw of Columbia",
+      "LAT": "39.2820 N",
+      "LONG": "76.940 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll#": "0639",
+    "Drainage/System": "Patuxent",
+    "ST": "Md.",
+    "Co": "Howard",
+    "Locality": "Middle Branch Patuxent R. at Triadelphia Rd.",
+    "Date": "4 Sept 1970",
+    "Time": "",
+    "Coll'rs": "WCS",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Shore": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "E. fuscum, N. procne sk., L. cornutus (species list attached)"
+  },
+  "TRANSCRIPTION NOTES": [
+    "Page 1 is an NCSM Aquatic/Marine Field Data Sheet; page 2 is a W.C. Starnes Collections card.",
+    "LAT/LONG on page 1 were hard to read; transcribed as '39.2820 N' and '76.940 W'. Some characters were faint and degree symbols were omitted.",
+    "The 'PRINCIPAL DRAINAGE' entry 'Chesapeake Bay' was somewhat cramped/overwritten.",
+    "Page 1 shows an unattached notation near the ST/PROV area that looks like '0652 - 058'; no dedicated field matched this, so it was not placed in a field.",
+    "Collector's name read as 'W.C. Starnes'.",
+    "Page 2 'Comments' were difficult to decipher; best reading is 'E. fuscum, N. procne sk., L. cornutus'. Species abbreviations are uncertain.",
+    "Some minor marginal marks and check marks were present but not clearly tied to fields."
+  ]
+}

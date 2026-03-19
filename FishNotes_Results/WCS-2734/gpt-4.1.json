@@ -1,0 +1,91 @@
+{
+  "TRANSCRIPTION NOTES": "Some of the handwritten text—particularly collector names and some abbreviations in species names—was difficult to read and may be approximated. Page 1 is the 'NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET'. There is a note near the collector's name that may read 'Sam oss 2720', which is unclear. Various shorthand notations for fish species appear on page 2; some were hard to distinguish (e.g., Agonostomus, Gobiomorus). There were some corrections and crossing out, which were ignored. The species tallies are a bit ambiguous due to the handwriting but were matched as well as possible to the layout. There is also some shorthand (e.g. 'ret'd' for 'retained', 'comm.' for 'common', 'sp' for 'species').",
+  "page_1": {
+    "DATE": "21 July 2009",
+    "TIME": "1055-1110",
+    "FIELD#": "WCS-2734",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Guayanjibo",
+          "RIVER SUBBASINS": ""
+        },
+        "COUNTRY": "Puerto Rico",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "Mun.": "",
+      "COUNTIES": "San German",
+      "MAP SHEET": "",
+      "LOCALITY": "Rio Hoconuco at P.R. Rt 358, 2.8 air mi. NNW San German",
+      "LAT": "18.1180",
+      "LONG": "67.0627",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Sam oss 2720",
+      "METHOD CAPTURE": "2' bp",
+      "DEPTH CAPTURE": "0.2m",
+      "PRESERVATIVE": "4% formalin",
+      "Shade": "Shade"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland stream",
+      "(small/large stream, upland/lowland, swamp, beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "2-3m",
+      "MAX DEPTH": "0.5m",
+      "CURRENT": "mod.",
+      "COLOR": "clean",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "small rock, gravel",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "1234",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "NCSM SHT# 356a 6-7 (Kristin)"
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "name": "Xiphophorus",
+        "count": "1",
+        "notes": "ret'd"
+      },
+      {
+        "name": "Agonostomus",
+        "count": "common",
+        "notes": "(3 ret'd)"
+      },
+      {
+        "name": "Gobiomorus",
+        "count": "1",
+        "notes": "ret'd"
+      },
+      {
+        "name": "Sicydium",
+        "count": "40+",
+        "notes": ""
+      }
+    ],
+    "notes": [
+      "Vial/Tag #5",
+      "E-05 - Sicydium sp",
+      "E-44",
+      "E-25 - Blue",
+      "punctatum 2"
+    ]
+  }
+}

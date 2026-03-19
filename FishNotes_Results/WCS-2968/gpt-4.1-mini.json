@@ -1,0 +1,173 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+      "uncertainties": "Some handwriting is difficult to read, especially locality details and some small notes written around the form.",
+      "notes": "METHOD CAPTURE line contains 'bp shocker' but the depth capture is partially abbreviated ('to 1mt') and includes '12' Seirie' which was hard to confirm spelling exactly.",
+      "handwritten_additional_notes": "Up ~1 ft. Collecting somewhat different"
+    },
+    "page_2": {
+      "form_type": "Species list card",
+      "uncertainties": "Some species names are abbreviated or partially crossed out and uncertain (e.g., 'Lux.', 'N.', 'Phm.', 'M.', 'M. salmoides'). Also special chars or shorthand in names (e.g., 'dog.?' or '?').",
+      "notes": "Annotations like '- abund.', '- common', and numbers like '3-4' are interpreted as abundance counts or frequencies."
+    }
+  },
+  "page_1": {
+    "DATE": "9 Nov 2011",
+    "TIME": "1515-1650",
+    "FIELD#": "WCS-2968",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Missi",
+          "RIVER SUBBASINS": "Ohio / Tenn / Little",
+          "COUNTRY": "USA",
+          "ST./PROV.": "Blount"
+        }
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Blount",
+      "MAP SHEET": "",
+      "LOCALITY": "Little R. 200 mt road below Melrose Mill, by old wall/pw 40 7.5 air mi E ctr. of Maryville",
+      "LAT": "35.7497",
+      "LONG": "83.8371",
+      "OTHER COORDS": "(Google ctr. search)",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "TWRRA 1189",
+      "COLLECTORS": "W.C. Starnes, B.H. Tracy, P. Clagmack, E. Hanneman",
+      "METHOD CAPTURE": "bp shocker",
+      "DEPTH CAPTURE": "to 1 mt",
+      "PRESERVATIVE": "formel etha",
+      "ECOLOGICAL DATA": {
+        "GENERAL HABITAT": "Small upland river",
+        "ELEV.": "25-50 mt",
+        "STREAM WIDTH": "12 mt",
+        "MAX DEPTH": "2 m",
+        "CURRENT": "fast",
+        "COLOR": "clear",
+        "TEMP": "",
+        "SALINITY": "",
+        "TIDE": "",
+        "BOTTOM TYPE": "cobbly, bedrock, large gravel, sand",
+        "VEGETATION": "Justicia stubble",
+        "SHORE TYPE": "rip. gravel, overls & shrubby"
+      },
+      "ACC.#": "12646",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": "up ~1 ft. collecting somewhat different"
+    }
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "species": "Lepomis annasocota",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "species": "Campston",
+        "count": "abund.",
+        "notes": ""
+      },
+      {
+        "species": "Eriimysta insignis",
+        "count": "3-4",
+        "notes": ""
+      },
+      {
+        "species": "Hyopsia ambigs",
+        "count": "abund.",
+        "notes": ""
+      },
+      {
+        "species": "Lux. cocco.",
+        "count": "abund",
+        "notes": ""
+      },
+      {
+        "species": "Lux. chryscephalus",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "species": "Noc micropigon",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "species": "N. telescopus",
+        "count": "abund.",
+        "notes": ""
+      },
+      {
+        "species": "Phen. orampos",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "species": "Z. renorniatus",
+        "count": "abund",
+        "notes": "klip. nigrican / Mix dog.?"
+      },
+      {
+        "species": "E. mission-comp",
+        "count": "",
+        "notes": "abund"
+      },
+      {
+        "species": "E. blocistrin Found",
+        "count": "",
+        "notes": "catosters"
+      },
+      {
+        "species": "E. vot-e^abund",
+        "count": "",
+        "notes": "Cattos carolina"
+      },
+      {
+        "species": "E. smale-i",
+        "count": "",
+        "notes": "carolina"
+      },
+      {
+        "species": "E. ultimatari",
+        "count": "",
+        "notes": "armatus"
+      },
+      {
+        "species": "P. camplet b-7",
+        "count": "1-2",
+        "notes": "zygottos?"
+      },
+      {
+        "species": "L. morrow",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "species": "Ambloplatis",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "species": "M. dubormieur",
+        "count": "2-3",
+        "notes": ""
+      },
+      {
+        "species": "M. sal-moides",
+        "count": "1",
+        "notes": ""
+      }
+    ]
+  }
+}

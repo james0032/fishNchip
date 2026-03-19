@@ -1,0 +1,129 @@
+```json
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a pre-printed 'NCSM Aquatic/Marine Field Data Sheet' with clear handwriting, mostly in pencil, that is generally legible. Some field values (e.g., TIME, METHOD CAPTURE, CURRENT, SALINITY, VEGETATION) are written above or below the printed lines and have been transcribed accordingly. The page includes both 'FRESHWATER' and 'MARINE' sections of 'REGIONAL DATA'. The 'LOCALITY' entry spans two lines. Page 2 is a blank page with no writing, printing, or markings. Page 3 is a handwritten 'Species list card' (or 'DATA ENTRY' page) with three columns: a species number (or 'ACC.#'), a species name, and a count. The handwriting is clear and legible. No other content is present on page 3.",
+  "page_1": {
+    "DATE": "28 APR 1978",
+    "TIME": "0830-1100",
+    "FIELD#": "WCS-1404",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "DRAINAGE/SUB-BASIN": "CUMBERLAND",
+        "STATE": "KY",
+        "COUNTY": "CLINTON"
+      },
+      "MARINE": {
+        "OCEAN/SEA": "",
+        "OTHER": ""
+      }
+    },
+    "LOCALE DATA": {
+      "LOCALITY": "Cumberland River, ca. 3 air miles W of Albany, KY. Upstream of bridge on KY 738",
+      "LAT./LONG.": "36.69130 / -85.17530",
+      "METHOD CAPTURE": "seine: 20'x6', 3/16\"mesh  electrofishing boat: shoreline, 6-10'",
+      "WATER TEMP": "17",
+      "STREAM WIDTH / MAX DEPTH": "90 / 3.0",
+      "CURRENT": "sluggish",
+      "SALINITY": "fresh"
+    },
+    "ECOLOGICAL DATA": {
+      "SUBSTRATE": "silt, sand, mud",
+      "VEGETATION": "dense willow & buttonbush along banks; some Chara on bottom",
+      "ENVIRONS": "river ca. 90 m wide, moderate current, pool area ca. 250 m long"
+    },
+    "ACC.#": "",
+    "ADD. NOTES": "Very muddy seine samples. Some electrofishing done along willow-choked bank; many large centrarchids collected here."
+  },
+  "page_2": {
+    "text": ""
+  },
+  "page_3": {
+    "DATA ENTRY": [
+      {
+        "ACC.# / NO.": "1",
+        "SPECIES": "Lepisosteus osseus",
+        "COUNT": "4"
+      },
+      {
+        "ACC.# / NO.": "2",
+        "SPECIES": "Lepisosteus spatula",
+        "COUNT": "1"
+      },
+      {
+        "ACC.# / NO.": "3",
+        "SPECIES": "Notemigonus crysoleucas",
+        "COUNT": "16"
+      },
+      {
+        "ACC.# / NO.": "4",
+        "SPECIES": "Notropis chrosomus",
+        "COUNT": "23"
+      },
+      {
+        "ACC.# / NO.": "5",
+        "SPECIES": "Notropis rubellus",
+        "COUNT": "5"
+      },
+      {
+        "ACC.# / NO.": "6",
+        "SPECIES": "Pimephales vigilax",
+        "COUNT": "1"
+      },
+      {
+        "ACC.# / NO.": "7",
+        "SPECIES": "Carpiodes cyprinus",
+        "COUNT": "1"
+      },
+      {
+        "ACC.# / NO.": "8",
+        "SPECIES": "Ictiobus bubalus",
+        "COUNT": "2"
+      },
+      {
+        "ACC.# / NO.": "9",
+        "SPECIES": "Ameiurus natalis",
+        "COUNT": "1"
+      },
+      {
+        "ACC.# / NO.": "10",
+        "SPECIES": "Ameiurus nebulosus",
+        "COUNT": "4"
+      },
+      {
+        "ACC.# / NO.": "11",
+        "SPECIES": "Ictalurus punctatus",
+        "COUNT": "8"
+      },
+      {
+        "ACC.# / NO.": "12",
+        "SPECIES": "Pylodictis olivaris",
+        "COUNT": "1"
+      },
+      {
+        "ACC.# / NO.": "13",
+        "SPECIES": "Morone chrysops",
+        "COUNT": "1"
+      },
+      {
+        "ACC.# / NO.": "14",
+        "SPECIES": "Lepomis cyanellus",
+        "COUNT": "23"
+      },
+      {
+        "ACC.# / NO.": "15",
+        "SPECIES": "Lepomis macrochirus",
+        "COUNT": "31"
+      },
+      {
+        "ACC.# / NO.": "16",
+        "SPECIES": "Micropterus punctulatus",
+        "COUNT": "1"
+      },
+      {
+        "ACC.# / NO.": "17",
+        "SPECIES": "Micropterus salmoides",
+        "COUNT": "3"
+      }
+    ]
+  }
+}
+```

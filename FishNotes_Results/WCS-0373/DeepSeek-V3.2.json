@@ -1,0 +1,88 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1 appears to be a 'W.C. Starnes Collections' card, with handwritten entries. The printed label at the top reads 'W.C. STARNES COLLECTIONS'.",
+    "Page 2 appears to be the reverse side of a 'W.C. Starnes Collections' card, used for a species list and notes.",
+    "Most handwriting is legible, but some values are compact or abbreviated.",
+    "The printed field 'H2O Temp' contains both a numeral '26.5' and a handwritten '°C'. The unit is transcribed as part of the value.",
+    "The printed field 'Date' contains the full date; the field 'Time' is blank.",
+    "The printed field 'Coll'rs' (collectors) contains two names; the second name appears after a dash and is transcribed as written.",
+    "The printed field 'Method' contains multiple handwritten annotations and corrections. All legible text is transcribed, but a crossed-out 'boat' is omitted.",
+    "On Page 2, the species list is a numbered table. The header 'Abundance' has a subscript 'N' which is transcribed as part of the key.",
+    "On Page 2, the final numbered entry '5.' under 'Comments' was left blank."
+  ],
+  "page_1": {
+    "Card Title": "W.C. STARNES COLLECTIONS",
+    "Coll. Act.#": "WCS-2845",
+    "Continent": "N. Amer.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Gulf of Mexico",
+    "Ocean-Region/Const.": "NE Gulf",
+    "ST": "FL",
+    "Co": "Franklin",
+    "Locality": "East of Carabelle, along C-30 ca. 1.9 mi NE of jet w/ US 98/319, Apalachicola NF",
+    "Date": "30 Apr 1996",
+    "Time": "",
+    "Coll'rs": "Rohde, F. – Wm. Tate",
+    "Method": "1.5m seine, dip nets, bucket",
+    "H2O Temp": "26.5 °C",
+    "Current": "slack",
+    "Width": "~0.9 m",
+    "Depth": "0.2-0.3 m",
+    "Color": "clear",
+    "Substrate": "sand, silt, gravel",
+    "Veget.": "filamentous algae",
+    "Environs": "ditch, heavily shaded",
+    "Comments": "collected for parasites (Rohde)"
+  },
+  "page_2": {
+    "Card Title": "W.C. STARNES COLLECTIONS",
+    "Table": [
+      {
+        "Number": "1.",
+        "Name": "Poecilia latipinna",
+        "Abundance_N": ">150 juv/ad",
+        "Notes": ""
+      },
+      {
+        "Number": "2.",
+        "Name": "Gambusia holbrooki",
+        "Abundance_N": "~18 juv/ad",
+        "Notes": ""
+      },
+      {
+        "Number": "3.",
+        "Name": "Heterandria formosa",
+        "Abundance_N": "~30 juv/ad",
+        "Notes": ""
+      },
+      {
+        "Number": "4.",
+        "Name": "Fundulus chrysotus",
+        "Abundance_N": "4",
+        "Notes": "preserved"
+      }
+    ],
+    "Comments": [
+      {
+        "Number": "1.",
+        "Text": "Collected for Parasites by Rohde – Fish #’s as listed above."
+      },
+      {
+        "Number": "2.",
+        "Text": "Samples from 1-3 to E. Kellicott; Fundulus chrysotus to R. Robins (UF)."
+      },
+      {
+        "Number": "3.",
+        "Text": "Photos of live specimens."
+      },
+      {
+        "Number": "4.",
+        "Text": "Lots: Poecilia latipinna WCS-2845/001, Gambusia holbrooki WCS-2845/002, Heterandria formosa WCS-2845/003, Fundulus chrysotus WCS-2845/004."
+      },
+      {
+        "Number": "5.",
+        "Text": ""
+      }
+    ]
+  }
+}

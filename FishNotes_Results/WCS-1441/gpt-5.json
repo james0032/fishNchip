@@ -1,0 +1,44 @@
+{
+  "page_1": {
+    "Header": "ATLANTIC/W NOR/Nor. Carolina",
+    "Coll#": "1441",
+    "Locality": "Bradley Creek estuarary at Wrightsville Ave., New Hanover Co., NC.",
+    "Date": "9 Oct 1981",
+    "Collectors": "D. Etnier, P. Shute, A, Haines",
+    "species_list": [
+      {
+        "no": "01",
+        "name": "Fundulus luciae",
+        "count": "4",
+        "notes": ""
+      }
+    ],
+    "Determiner": "Det Etnier 10/81"
+  },
+  "page_2": {
+    "W. C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "1441",
+      "Continent": "N. Am",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "Atlantic/",
+      "Ocean-Region/Const.": "W Nor",
+      "ST": "N.C.",
+      "Co": "New Hanover",
+      "Locality": "Bradley C. estuarary - Wrightsville Ave",
+      "Date": "9 Oct 1981",
+      "Time": "",
+      "Coll'rs": "D. Etnier, P. Shute, A. Haines",
+      "Method": "seine",
+      "H2O Temp": "71°",
+      "Current": "puddles",
+      "Width": "",
+      "Depth": "",
+      "Color": "",
+      "Substrate": "mud.",
+      "Veget.": "Spartina",
+      "Environs": "Marsh",
+      "Comments": "salinity - 1-5 ppt\nAq'd - 11/81 (& DAE) - 4 - Fundulus luciae"
+    }
+  },
+  "TRANSCRIPTION NOTES": "Form types: page_1 appears to be a typed species list card; page_2 is a W. C. STARNES COLLECTIONS form. Uncertainties: On page_1, the word 'estuarary' is transcribed as written (likely intended 'estuary'); collector appears as 'A, Haines' on the typed line—period/comma placement unclear. On page_2, 'Continent' read as 'N. Am'; 'Ocean-Region/Const.' read as 'W Nor'. The temperature was interpreted as '71°' under H2O Temp, though its placement was slightly offset. The Comments second line was difficult to read; transcribed as 'Aq'd - 11/81 (& DAE) - 4 - Fundulus luciae'—the exact abbreviation ('Aq'd' and 'DAE') may be approximate. Coll. Act.# shows small marks; taken as '1441'."
+}

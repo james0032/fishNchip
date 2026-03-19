@@ -1,0 +1,64 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form identified as NCSM Aquatic/Marine Field Data Sheet. Some handwritten text is abbreviated and difficult to fully interpret (e.g. 'Sitking' may be 'Sinking', 'MDC' as permit authority). LAT field unclear: '37.3099' per context is likely '37.3099' with some overwriting. Method Capture section has multiple lines of handwritten note, some abbreviated. Some words like 'MZ', 'N Am.', and 'fast/med' are guesses based on context.",
+    "page_2": "Form appears to be a free-form handwritten species list or notes. Species names are abbreviated or using initials (e.g. 'L. megalotis', 'E. unisinium' [uncertain spelling]), with some notes about counts or sides. Legibility generally good but some words uncertain or abbreviated like 'side small dosh'."
+  },
+  "page_1": {
+    "DATE": "17 July 2007",
+    "TIME": "1830 - 1945",
+    "FIELD#": "WCS-2609",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Miss.",
+          "RIVER SUBBASINS": "White / Black / Current"
+        },
+        "COUNTRY": "USA",
+        "ST./PROV.": "MO"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Shannon",
+      "MAP SHEET": "EE of",
+      "LOCALITY": "Sitking Creek above MO 19, 11.0 air mi NNW of Eminence",
+      "GPS": {
+        "LAT": "37.3099 N",
+        "LONG": "91.4120 W",
+        "OTHER COORDS": ""
+      },
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "MDC 13574",
+      "COLLECTORS": "WC Starnes, ME Rainy",
+      "METHOD CAPTURE": "6 ft, 12' seines  //  to 10 m",
+      "PRESERVATIVE": "formal / ethanol"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large upland creek",
+      "ELEV.": "10 m",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "2 m",
+      "CURRENT": "fast / med",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "gravel, cobble, sand",
+      "VEGETATION": "",
+      "SHORE TYPE": "forest"
+    },
+    "ACC.#": "12153",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "text": "Lox.\n\nL. megalotis teen N / 2\nE. unizonum\nE. uniporium? - 1 small / side dosh"
+  }
+}

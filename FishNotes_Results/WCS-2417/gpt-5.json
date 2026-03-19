@@ -1,0 +1,74 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "29 May 2003",
+    "TIME": "1020-1145",
+    "FIELD#": "WCS-2417",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "0101; 187",
+        "BASIN (entering sea)": "Miss.",
+        "RIVER SUBBASINS": "ohi/cumb",
+        "COUNTRY": "USA",
+        "ST/PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Smith",
+      "MAP SHEET": "",
+      "LOCALITY": "Dixon Creek at Dixon Springs Rd. ca 1/4 mi N TN 25; ca 9 air mi NW Carthage",
+      "LAT": "36.3082°N",
+      "LONG": "86.0489°W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "TWRA 1189",
+      "COLLECTORS": "W.C. Starnes, G.B. Hogue, M.E. Raley, A.K. Howard, D.R. Hewitt",
+      "METHOD CAPTURE": "bp shocker / 12' seine",
+      "DEPTH CAPTURE TO": "1 m",
+      "PRESERVATIVE": "formalin + EtOH"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland Nash. Basin stream",
+      "ELEV.": "",
+      "STREAM WIDTH": "to 20'",
+      "MAX DEPTH": "to 4'",
+      "CURRENT": "fast / sluggish",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "gravel, cobble, sand",
+      "VEGETATION": "",
+      "SHORE TYPE": "fields / rip. woods"
+    },
+    "ACC.#": "11363",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "text": ""
+  },
+  "TRANSCRIPTION NOTES": [
+    "Form type: NCSM Aquatic/Marine Field Data Sheet (page 1). Page 2 appears blank.",
+    "TIME had a second range crossed out; only 1020-1145 was transcribed.",
+    "PRINCIPAL DRAINAGE looks like numeric codes '0101; 187' — uncertain punctuation and exact digits.",
+    "BASIN read as 'Miss.'; handwriting could also be interpreted as 'M/SS.'",
+    "RIVER SUBBASINS read as 'ohi/cumb' (Ohio/Cumberland) — letter case and punctuation uncertain.",
+    "LOCALITY: the segment 'ca 1/4 mi N TN 25' was hard to read and could be 'ca 4 mi N of TN 25'.",
+    "Coordinates: interpreted as 36.3082°N and 86.0489°W; final digits were faint.",
+    "Collectors: last name read as 'D.R. Hewitt' — handwriting uncertain.",
+    "METHOD CAPTURE interpreted as 'bp shocker / 12' seine' (bp = backpack); initial letters were ambiguous.",
+    "PRESERVATIVE read as 'formalin + EtOH'.",
+    "GENERAL HABITAT interpreted as 'Small upland Nash. Basin stream' — middle words were difficult to decipher.",
+    "CURRENT read as 'fast / sluggish'; second word abbreviated 'slg'.",
+    "COLOR field had writing that was too faint/unclear to read with confidence, so left blank."
+  ]
+}

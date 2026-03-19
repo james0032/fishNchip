@@ -1,0 +1,81 @@
+{
+  "TRANSCRIPTION NOTES": "The form type identified is 'NCSM Aquatic/Marine Field Data Sheet'. Some fields were challenging to read due to handwriting quality. The 'Basin' field shows a close approximation of 'Matilde', and the 'Collector' name appears to be 'Sam' with some uncertainty. Additionally, minor legibility issues exist in the 'Map Sheet' and 'Other Coords'. Some text is fragmented or appears unclear.",
+  "page_1": {
+    "DATE": "17 July 2009",
+    "TIME": "1300 - 1330",
+    "FIELD#": "WCS-2726",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "Río Camuy",
+        "BASIN (entering sea)": "Matilde",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Ponce",
+      "MAP SHEET": "Carita Ponsera",
+      "LOCALITY": "Río Camuy at PR 123",
+      "LAT": "18.02479 N",
+      "LONG": "66.6609 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Sam a 2720",
+      "METHOD CAPTURE": "2 bp",
+      "DEPTH CAPTURE": "10 m",
+      "PRESERVATIVE": "Shaker",
+      "ECOLOGICAL DATA": {
+        "GENERAL HABITAT": "Small upland stream (small/large stream, upland/lowland, swamp, beach, etc.)",
+        "ELEV.": "15 - 20",
+        "STREAM WIDTH": "0.5 m",
+        "MAX DEPTH": "",
+        "CURRENT": "sluggish",
+        "COLOR": "clear",
+        "TEMP": "",
+        "SALINITY": "",
+        "TIDE": "",
+        "BOTTOM TYPE": "cobble, gravel, sand, veget.",
+        "VEGETATION": "floating algae",
+        "SHORE TYPE": "riparian",
+        "ACC.#": "12344",
+        "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+      }
+    }
+  },
+  "page_2": {
+    "text": "Aguático - Común\nAwaoros - P.  / Poca.\nGaburmín - \"\" \nSe ayat  - Común \nEléctrico 9° - 1\nVial/tag #5\nC  22-68 - Siáydini\n",
+    "Species list": [
+      {
+        "species": "Aguático",
+        "count": "Común"
+      },
+      {
+        "species": "Awaoros",
+        "count": "Poca."
+      },
+      {
+        "species": "Gaburmín",
+        "count": "\"\""
+      },
+      {
+        "species": "Se ayat",
+        "count": "Común"
+      },
+      {
+        "species": "Eléctrico",
+        "count": "1"
+      }
+    ]
+  }
+}

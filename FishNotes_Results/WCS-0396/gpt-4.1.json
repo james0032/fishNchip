@@ -1,0 +1,126 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1: Form identified as a 'W.C. Starnes Collections card.' Handwritten cursive is sometimes ambiguous, especially with locality and names. The abbreviation W.C.L.S. is presumed a collector's name. Some field crossings and overwriting present, e.g., in 'Coll#' and in the 'Comments' section.",
+    "Page 2: A typed 'Species List card' with handwritten entries. Some species names were difficult to decipher due to cursive; attempts were made to match recognized species names. The number '3' next to 'E. vittium' and the word 'given' after some entries were included verbatim. The text 'at WCS 7/4/75' not clearly associated with any field, added as is; date at bottom '2/6/83' included."
+  ],
+  "page_1": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "0396",
+      "Drainage/System": "Neuse",
+      "St": "N.C.",
+      "Co": "Lenoir",
+      "Locality": "Neuse R. at Rt. 1002 S. La Grange",
+      "Date": "29 June 1975",
+      "Time": "",
+      "Coll'rs": "W.C.L.S.",
+      "Method": "seine, No. CN",
+      "H2O Temp": "",
+      "Current": "mod.",
+      "Width": "200'",
+      "Depth": "5-3'",
+      "Color": "",
+      "Substrate": "sand",
+      "Veget": "",
+      "Shore": "sand bottom",
+      "Environs": "",
+      "Comments": "2 jars  Sp. list and field notes (species list attached)"
+    }
+  },
+  "page_2": {
+    "System": "Neuse",
+    "Date": "6/29/75",
+    "Collection #": "NU-13",
+    "Locality": "Neuse River at rte. 1002",
+    "Co.": "Lenoir",
+    "St.": "N.C.",
+    "Depth": ".5-3'",
+    "Width": "200'",
+    "Current": "mod.",
+    "Shore": "sand",
+    "Temp": "",
+    "Substrate": "sand",
+    "Collectors": "WCS, WCL",
+    "Collection Data": [
+      {
+        "No.": "1",
+        "Species": "Hybognathus nuchalis",
+        "No. coll'd.": "39",
+        "Cat. #": ""
+      },
+      {
+        "No.": "2",
+        "Species": "Notropis analostanus",
+        "No. coll'd.": "35",
+        "Cat. #": ""
+      },
+      {
+        "No.": "3",
+        "Species": "N. americanus",
+        "No. coll'd.": "1",
+        "Cat. #": ""
+      },
+      {
+        "No.": "4",
+        "Species": "N. procne",
+        "No. coll'd.": "1",
+        "Cat. #": ""
+      },
+      {
+        "No.": "5",
+        "Species": "Moxostoma macrolepidotum",
+        "No. coll'd.": "1",
+        "Cat. #": "(giv.)"
+      },
+      {
+        "No.": "6",
+        "Species": "Ictalurus punctatus",
+        "No. coll'd.": "2",
+        "Cat. #": "( \" )"
+      },
+      {
+        "No.": "7",
+        "Species": "Noturus insignis",
+        "No. coll'd.": "3",
+        "Cat. #": ""
+      },
+      {
+        "No.": "8",
+        "Species": "Strongylura marina",
+        "No. coll'd.": "1",
+        "Cat. #": "(giv.)"
+      },
+      {
+        "No.": "9",
+        "Species": "Percina peltata",
+        "No. coll'd.": "5",
+        "Cat. #": ""
+      },
+      {
+        "No.": "10",
+        "Species": "Etheostoma olmstedi",
+        "No. coll'd.": "23",
+        "Cat. #": ""
+      },
+      {
+        "No.": "11",
+        "Species": "E. vitreum",
+        "No. coll'd.": "39",
+        "Cat. #": ""
+      },
+      {
+        "No.": "12",
+        "Species": "Elassoma zonatum",
+        "No. coll'd.": "1",
+        "Cat. #": ""
+      },
+      {
+        "No.": "13",
+        "Species": "Paralichthys lethostigma",
+        "No. coll'd.": "1",
+        "Cat. #": ""
+      }
+    ],
+    "Notes": "at WCS 7/4/75",
+    "Date at bottom": "2/6/83"
+  }
+}

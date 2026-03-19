@@ -1,0 +1,105 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is the NCSM Aquatic/Marine Field Data Sheet. Some handwritten text, especially species or locality names, is partially ambiguous but generally legible. Page 2 is a W.C. Starnes Collections card. Some text on substrate/vegetation is slightly ambiguous, possibly 'sand & coral', 'scattered', and 'bank, mangrove.' Coordinates appear at different precisions (decimal vs. dddmm formats). Page 3 contains freeform handwritten species notes; a few species names and some parentheses/abbreviations are indistinct, but best guesses provided. Page 4 is a typed/handwritten species list card, which is clear and legible. Unsure of some exact spellings of a few fish species due to cursive and faint writing.",
+  "page_1": {
+    "FORM_TYPE": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "16 Jun 1979",
+    "TIME": "2030-1100",
+    "FIELD#": "WCS-0919",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I., S shore ca. 3.5 mi SW Pago Pago, Palo Lagoon (W. bank) near new airport",
+      "LAT": "14° 3333 S",
+      "LONG": "170° 7000 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Sec. 0887",
+      "COLLECTORS": "WC & LB Starnes",
+      "METHOD CAPTURE": "25' seine\n note seining",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "FORM_TYPE": "W.C. Starnes Collections card",
+    "Drainage/System": "Pacific O.",
+    "Coll.#": "6919",
+    "Co.": "",
+    "St.": "",
+    "Locality": "Tutuila I. Palo Lagoon",
+    "Date": "6/16/79",
+    "Time": "0830-1100",
+    "Coll'rs": "W.C. & L.S.",
+    "Method": "seine",
+    "H2O Temp.": "75°",
+    "Current": "",
+    "Width": "",
+    "Depth": "1-3'",
+    "Substrate": "sand & coral",
+    "Color": "",
+    "Veget.": "scattered",
+    "Shore": "bank, mangrove",
+    "Environs": "",
+    "Comments": "",
+    "No. Spns./Species": "",
+    "Coordinates": {
+      "LAT": "14.3240",
+      "LONG": "170.7125"
+    }
+  },
+  "page_3": {
+    "text": "Parupeneus barbarinus?\nSiganus spinus?\nMugil vaigiensis\nM. troscheli - macrorysis (marobylsis? Possibly = macrorysis)\nM. seheh (liver scaled)\nPeriophthalmus koelreuteri\n(bunny) Petroscirtes mitratus\nAmblygobius phalaena (vert. bars - caudal ocellus)\n\nChoeroichthys sculptus (pipefish)\nFlammeo samnara\nHepsetia pinguis (silverside)\nApogon lateralis (m. bt. shark)\nA. exostigma (under b.t. shark, Copper bone)\nA. variegatus (candle/juvenile)"
+  },
+  "page_4": {
+    "species_list": [
+      {"species": "Choeroichthys sculptus", "notes": "pipefish"},
+      {"species": "Flammeo samnara", "notes": ""},
+      {"species": "Hepsetia pinguis", "notes": "silverside"},
+      {"species": "Apogon lateralis", "notes": ""},
+      {"species": "A. exostigma", "notes": ""},
+      {"species": "A. variegatus", "notes": ""},
+      {"species": "Parupenaeus barbarinus", "notes": ""},
+      {"species": "Siganus spinus?", "notes": ""},
+      {"species": "Mugil vaigiensis", "notes": ""},
+      {"species": "M. troscheli?", "notes": "= macrulysis"},
+      {"species": "M. seheh", "notes": "liver scaled"},
+      {"species": "Periophthalmus koelreuteri", "notes": ""},
+      {"species": "Petroscirtes mitratus", "notes": "blenning"},
+      {"species": "Amblygobius phalaena", "notes": "vert. bars - caudal ocellus"}
+    ]
+  }
+}

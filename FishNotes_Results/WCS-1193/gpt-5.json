@@ -1,0 +1,81 @@
+{
+  "page_1": {
+    "form_type": "W.C. STARNES COLLECTIONS card",
+    "Coll#": "1193",
+    "Drainage/System": "Mobile/Ala/Coosa/Conasauga",
+    "ST & Co.": "Bradley",
+    "Locality": "Conasauga R.: TN 74, ca. 13 mi SSE Ctr. Cleveland",
+    "Date": "19 Apr 1980",
+    "Time": "1430-1700",
+    "Coll'rs": "W.C. Starnes, L.B. Starnes, J. Wojtowicz",
+    "Method": "12' seine",
+    "H2O Temp": "",
+    "Current": "fast",
+    "Width": "50'",
+    "Depth": "1-5'",
+    "Substrate": "gravel, cobb.",
+    "Veget.": "",
+    "Color": "clr",
+    "Shore": "silt + rock",
+    "Comments": "Recent erosion on N bank (over) 34.9964 84.7753 (species list attached)"
+  },
+  "page_2": {
+    "text": "P. antesella - just gravel riffle areas in compact cob.\nE. stigmaticum - mod. cont. gravel areas slightly beyond spawning peak??\nP. cf. catenatus - extremely red scarlet. D. band - perhaps approaching spawning cond."
+  },
+  "page_3": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "19 Apr 1980",
+    "TIME": "1430-1700",
+    "FIELD#": "WCS-1193",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "Mob/Ala",
+        "RIVER SUBBASINS": "Coosa/Conasauga",
+        "COUNTRY": "USA",
+        "ST./PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Bradley",
+      "MAP SHEET": "",
+      "LOCALITY": "Conasauga R. at TN 74, ca. 13 mi SSE Ctr Cleveland",
+      "LAT": "34.9964",
+      "LONG": "84.7753",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "WC Starnes, LB Starnes, J. Wojtowicz",
+      "METHOD CAPTURE": "12' seine",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "(small/ large stream, upland/lowland, swamp, beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "TRANSCRIPTION NOTES": "Three pages: (1) W.C. Starnes Collections card; (2) free-form species notes; (3) NCSM Aquatic/Marine Field Data Sheet. Several handwritten items were difficult to read due to cursive and light ink. Page 1 'Drainage/System' interpreted as 'Mobile/Ala/Coosa/Conasauga' based on page 3; 'Current' appears to read 'fast' but was faint; 'Width' looked like 50' and 'Depth' like 1-5'; 'Substrate' reads 'gravel, cobb.'; 'Color clr' and 'Shore silt + rock' are best readings. Coordinates written in comments as 34.9964 84.7753; the first digit of latitude could be misread (looked close to 34/35). Collector surname 'J. Wojtowicz' uncertain; handwriting could represent a different spelling. Page 2 species notes: spellings uncertain; interpreted as 'P. antesella', 'E. stigmaticum', and 'P. cf. catenatus'; no counts were given, so preserved as text. Page 3 date reads '19 Apr 1980' and matches spring breeding notes on page 2; page 1 month could be misread; both taken as April. Many ecological data fields on page 3 were left blank on the form."
+}

@@ -1,0 +1,107 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet with some difficulty reading certain locality and river subbasin names. Page 2 is a handwritten species list with some uncertainty in species names and abbreviations. Some text is difficult to read and some abbreviations are unclear.",
+  "page_1": {
+    "DATE": "29 Aug 2009",
+    "TIME": "1230",
+    "FIELD#": "WCS-2753",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Miss",
+          "RIVER SUBBASINS": "Chiq/Trent / Dr. wood"
+        },
+        "COUNTRY": "USA",
+        "ST./PROV.": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Madison",
+      "MAP SHEET": "GSR 1303",
+      "LOCALITY": "Shut-in A. at Lower Shut-in G. Rd #2 md crossing ^ N off US 25/70 2.6 air mi NW Hot Springs",
+      "GPS": {
+        "LAT": "35 9.138",
+        "LONG": "82.8665"
+      },
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NC1062",
+      "COLLECTORS": "See 2751",
+      "METHOD CAPTURE": "bp shocker",
+      "DEPTH CAPTURE": "to 0.5m",
+      "PRESERVATIVE": "formol etoh",
+      "TIME CAPTURE": "594 secs"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small semi montane creek",
+      "ELEV.": "2-4 m",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "to 1 m",
+      "CURRENT": "fast / ml",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "boulder, rubble, sand, silt",
+      "VEGETATION": "",
+      "SHORE TYPE": "to roadside + rip. veget."
+    },
+    "ACC.#": "12344",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "name": "Cyp. galactus",
+        "notes": "com"
+      },
+      {
+        "name": "Campostoma",
+        "notes": "com"
+      },
+      {
+        "name": "Noc. micro.",
+        "notes": "com (1 large std)"
+      },
+      {
+        "name": "Notr. leuciodus",
+        "notes": "few"
+      },
+      {
+        "name": "H. nigricin",
+        "notes": "2-3"
+      },
+      {
+        "name": "Mox. duquesni?",
+        "notes": "1 rectal"
+      },
+      {
+        "name": "M. dobermani",
+        "notes": "com"
+      },
+      {
+        "name": "E. ruf.",
+        "notes": "few"
+      },
+      {
+        "name": "E. cf flab",
+        "notes": "1"
+      },
+      {
+        "name": "E. blermoto",
+        "notes": "few"
+      },
+      {
+        "name": "Cottus carolinian",
+        "notes": "few (low abundance) concentrated on habitat, possibly near top of range is Creek"
+      }
+    ]
+  }
+}

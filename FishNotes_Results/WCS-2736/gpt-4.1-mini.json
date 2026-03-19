@@ -1,0 +1,95 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "The date field contains two crossed-out dates; the extracted date is the one written clearly. Some text around MAP SHEET and other locality descriptions were overwritten several times; only the legible parts included. Some handwriting is difficult to interpret but transcribed to the best ability. Form identified as NCSM Aquatic/Marine Field Data Sheet.",
+    "page_2": "The species list contains shorthand abundance notes, mostly abbreviated. Some scientific names are fragmented (e.g. 'Pom. crocro' may be Pomacea crocea). 'Vial/Test #' is handwritten and slightly unclear but transcribed as is. Freeform notes with minor uncertainty about the intended words. No specific form structure besides lists and notes."
+  },
+  "page_1": {
+    "DATE": "21 July 2009",
+    "TIME": "1630-1715",
+    "FIELD#": "WCS-2736",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Rio Yaquez",
+          "RIVER SUBBASINS": ""
+        },
+        "COUNTRY": "Puerto Rico",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "mun.": "Mayaguez",
+      "counties": "Mayaguez",
+      "MAP SHEET": "along S side of PR Rt-106/251 and Tris Crossing highway",
+      "LOCALITY": "Rio Yaquez n. 1.8 air mi ENE (tr. Mayaguez)",
+      "LAT": "18.2087 N",
+      "LONG": "67.1152 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "See 2720",
+      "METHOD CAPTURE": "2 bp shocker",
+      "DEPTH CAPTURE": "to 1 m",
+      "PRESERVATIVE": "some ethanol"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "med upland creek & small tris",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "rubble, cobble siltsand boulder gravel",
+      "VEGETATION": "",
+      "SHORE TYPE": "riparian marsh"
+    },
+    "ACC.#": "12344",
+    "ADD. NOTES/SPECIES LISTS ETC.": "clay silt"
+  },
+  "page_2": {
+    "SpeciesList": [
+      {
+        "name": "Anguilla",
+        "notes": "common"
+      },
+      {
+        "name": "Agonostomus",
+        "notes": "abund."
+      },
+      {
+        "name": "Pom. crocro",
+        "notes": "common"
+      },
+      {
+        "name": "Awaous",
+        "notes": "\"\""
+      },
+      {
+        "name": "Gobronovos",
+        "notes": "\"\""
+      },
+      {
+        "name": "Sicydium",
+        "notes": "\"\" (mostly smaller juvenile)"
+      }
+    ],
+    "Vial/Test #s": {
+      "F04-723": {
+        "species": "Sicydium sp.",
+        "description": "1 - eel whole in invert ethanol bottle"
+      }
+    }
+  }
+}

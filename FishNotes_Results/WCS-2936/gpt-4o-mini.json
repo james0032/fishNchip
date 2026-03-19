@@ -1,0 +1,139 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Fields read without uncertainty. All handwriting is legible.",
+    "page_2": "Page contains a list of species with counts; some species names may have minor legibility issues."
+  },
+  "page_1": {
+    "DATE": "13 Sep 2011",
+    "TIME": "0945-1245 / 1800-1530",
+    "FIELD#": "WCS-2936",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Miss R.",
+        "BASIN (entering sea)": "Ohio/tn/ Little",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "USA",
+        "ST./PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Blount",
+      "MAP SHEET": "",
+      "LOCALITY": "Little R. by TN 73 200 m below conf. L/y",
+      "LAT": "35.6012",
+      "LONG": "-83.7092",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NPS GRSM-201-SC-0652",
+      "COLLECTORS": "W.C. Starnes, G. R. Hayse, M. Moorman, T. Cuffney, E. Staud, D. Houghton, R. Knight, Kathryn Kilb",
+      "METHOD CAPTURE": "Backpack electrofisher",
+      "DEPTH CAPTURE": "To 15 m",
+      "PRESERVATIVE": "",
+      "ECOLOGICAL DATA": {
+        "GENERAL HABITAT": "Small mountain river\n(small/large stream, upland/lowland, swamp, beach, etc.)",
+        "ELEV.": "30 m",
+        "STREAM WIDTH": "82-3 m",
+        "MAX DEPTH": "",
+        "CURRENT": "fast",
+        "COLOR": "",
+        "TEMP": "",
+        "SALINITY": "",
+        "TIDE": "",
+        "BOTTOM TYPE": "Boulders, gravel, sandy",
+        "VEGETATION": "",
+        "SHORE TYPE": "forest"
+      },
+      "ACC.#": "12646",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  },
+  "page_2": {
+    "text": "",
+    "species_list": [
+      {
+        "name": "Lamprey?",
+        "count": "|",
+        "notes": ""
+      },
+      {
+        "name": "Campostoma anomalum",
+        "count": "few",
+        "notes": "27"
+      },
+      {
+        "name": "Cyprinus galalchra",
+        "count": "common",
+        "notes": "1000+?"
+      },
+      {
+        "name": "Hybopsis amblops",
+        "count": "common",
+        "notes": "43"
+      },
+      {
+        "name": "Luxilus coccogenis",
+        "count": "abundant",
+        "notes": "151"
+      },
+      {
+        "name": "Notropis microptery",
+        "count": "common",
+        "notes": "30"
+      },
+      {
+        "name": "Notrophis leuciscus",
+        "count": "abundant",
+        "notes": "165"
+      },
+      {
+        "name": "Notropis taeniatus",
+        "count": "common",
+        "notes": "181"
+      },
+      {
+        "name": "Hyoptilus nigrinus",
+        "count": "few",
+        "notes": "11"
+      },
+      {
+        "name": "Catus carolinus",
+        "count": "common",
+        "notes": "26"
+      },
+      {
+        "name": "M. s. dalomieu",
+        "count": "few",
+        "notes": "6"
+      },
+      {
+        "name": "E. newmarii",
+        "count": "few",
+        "notes": "9"
+      },
+      {
+        "name": "E. ruf.",
+        "count": "common",
+        "notes": "54"
+      },
+      {
+        "name": "E. tenneseensis",
+        "count": "few",
+        "notes": "31"
+      },
+      {
+        "name": "E. vulcanatum",
+        "count": "rare",
+        "notes": "4"
+      }
+    ]
+  }
+}

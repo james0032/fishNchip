@@ -1,0 +1,122 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: uncertain reading for METHOD CAPTURE text (\"6 p shocker 12' seine\" inferred), ADD. NOTES/SPECIES LISTS ETC. text is partially illegible (road names, abbreviations). Page 2: many abbreviated genus/species names uncertain (e.g. L. chrysocycle?, Lox. coecutus). The final line may refer to non‐fish taxa (crayfish, snails).",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "2 Nov 2008",
+    "TIME": "1640-1730",
+    "FIELD#": "WCS-2700",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Miss.",
+        "RIVER SUBBASINS": "Ohio / Tenn / Sequatchie",
+        "COUNTRY": "USA",
+        "ST./PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Sequatchie Co",
+      "MAP SHEET": "",
+      "LOCALITY": "Sequatchie R., shoals in - 300 m above TN 111 (~ Rm 49). 2.8 air mi NE Dunlap",
+      "LAT": "35.3049 N",
+      "LONG": "85.3518 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, M.E. Raley, B.H. Tracey",
+      "METHOD CAPTURE": "6 p shocker 12' seine",
+      "DEPTH CAPTURE": "to 0.2 m",
+      "PRESERVATIVE": "formal & eth."
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "small upland river",
+      "ELEV.": "20-30",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "fast / slg",
+      "COLOR": "clear",
+      "BOTTOM TYPE": "gravel, rubble, bedrock",
+      "VEGETATION": "",
+      "SHORE TYPE": "rip banks detritus"
+    },
+    "ACC.#": "12302",
+    "ADD. NOTES/SPECIES LISTS ETC.": "accessed from deadend rd. off Hayden Rd. on Wilson Hill (or watch LX#?), E side of river (Delorme software & old GoogleEarth disagrees w/ Delorme Gazetteer on road names)."
+  },
+  "page_2": {
+    "form_type": "Free-form species list",
+    "entries": [
+      {
+        "species": "L. chrysocycle?",
+        "notes": ""
+      },
+      {
+        "species": "Lox. coecutus",
+        "notes": "abund."
+      },
+      {
+        "species": "L. iris?",
+        "notes": "few"
+      },
+      {
+        "species": "Nac. micropogon",
+        "notes": ""
+      },
+      {
+        "species": "Not sp. \"santini\"?",
+        "notes": ""
+      },
+      {
+        "species": "Hyp. nigricans",
+        "notes": "few"
+      },
+      {
+        "species": "Lab. siccatus",
+        "notes": "1"
+      },
+      {
+        "species": "Cot. carolina",
+        "notes": "few"
+      },
+      {
+        "species": "L. ornatus",
+        "notes": "few"
+      },
+      {
+        "species": "E. blennioides",
+        "notes": "common"
+      },
+      {
+        "species": "E. stigma?",
+        "notes": "few"
+      },
+      {
+        "species": "E. tennesseensis",
+        "notes": "''"
+      },
+      {
+        "species": "E. newmani",
+        "notes": "''"
+      },
+      {
+        "species": "E. atriflumtra",
+        "notes": "about!"
+      },
+      {
+        "species": "E. zonatus",
+        "notes": "few"
+      },
+      {
+        "species": "",
+        "notes": "crayfish? & snails"
+      }
+    ]
+  }
+}

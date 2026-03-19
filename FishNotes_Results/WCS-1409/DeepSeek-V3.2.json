@@ -1,0 +1,51 @@
+```json
+{
+    "TRANSCRIPTION NOTES": [
+        "This document appears to be a two-page 'NCSM Aquatic/Marine Field Data Sheet', consisting of a structured front (page_1) and a free-form notes/species list back (page_2).",
+        "Page 1: All handwriting is fairly clear, with no significant legibility issues.",
+        "Page 2: Contains free-form notes and a species list. Handwriting is slightly cramped but legible. The bottom of the page has 'BOTTOM' handwritten, likely indicating notes about the substrate/collection area.",
+        "Specific Notes:",
+        "- 'FIELD#' matches the format 'WCS-NNNN', transcribed as written.",
+        "- 'LAT/LONG' coordinates are provided for start and end points, separated by ' / '.",
+        "- 'TIME' is provided as two separate intervals, separated by ' / '.",
+        "- 'Salinity' is transcribed exactly as 'Slght' (likely an abbreviation for 'slight').",
+        "- In the 'NCSM' section, a checkmark is next to 'Freshwater' with no entry for 'Marine', implying a freshwater collection event.",
+        "- 'METHOD CAPTURE' entry is lengthy and spans above, on, and below the line; all text is transcribed as a single string.",
+        "- The word after 'Fish' in the species list on page 2 is unclear; it appears to be 'spp' (species) and is transcribed as such.",
+        "- The numbers in the species list are ambiguous; they appear to be counts and are transcribed as the numeral '1'.",
+        "- 'ADD. NOTES' on page 2 includes multiple entries; they are transcribed as written, preserving the apparent line breaks."
+    ],
+    "page_1": {
+        "DATE": "13 Mar 1997",
+        "TIME": "1000-1200 / 1400-1600",
+        "FIELD#": "WCS-1007",
+        "REGIONAL DATA": {
+            "Freshwater": "√",
+            "Marine": "",
+            "CONTINENT": "N. America",
+            "COUNTRY": "U.S.A.",
+            "STATE": "NC",
+            "DRAINAGE/SYSTEM/SUB-SYSTEM": "Roanoke River Drainage"
+        },
+        "LOCALITY": "Lake Benson, Wake Co., NC. Shoreline from dam to swimming beach and return.",
+        "LAT/LONG": "35.77939° -78.61339° / 35.77889° -78.61195°",
+        "METHOD CAPTURE": "1- seine (25'x 6') 2- minnow traps 3- night lights",
+        "STREAM WIDTH": "Shoreline / 0.5 m",
+        "MAX DEPTH": "1.5 m",
+        "CURRENT": "none",
+        "SALINITY": "Slght",
+        "ACC.#": "",
+        "ECOLOGICAL DATA": {
+            "WATER QUALITY": "",
+            "TEMPERATURE": "16°C",
+            "pH": "",
+            "D.O.": "",
+            "CONDUCTIVITY": "",
+            "ADDITIONAL OBSERVATIONS": "Water clarity good. Sunny. Shoreline varied: dam, rip-rap, sandy beach."
+        }
+    },
+    "page_2": {
+        "text": "ADD. NOTES / SPECIES LISTS ETC.\nNCSM Field # WCS-1007\n13 March 1997\nLake Benson, Wake Co., NC.\nSeine, traps, night lights.\nSpecies List:\n1. Lepomis auritus - 1\n2. Lepomis macrochirus - 1\n3. Lepomis gulosus - 1\n4. Lepomis microlophus - 1\n5. Notemigonus crysoleucas - 1\n6. Fish spp - 1\nBOTTOM: Sand/silt with leaf litter."
+    }
+}
+```

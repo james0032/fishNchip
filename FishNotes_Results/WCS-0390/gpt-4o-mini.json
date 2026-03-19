@@ -1,0 +1,170 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Some handwritten text had smudges making it difficult to read clearly. The form type is identified as W.C. Starnes Collections card.",
+    "page_2": "Some handwriting was unclear, particularly on species counts. The form type is identified as a species list card."
+  },
+  "page_1": {
+    "Coll. Act.#": "390",
+    "Continent": "N.Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "Neuse",
+    "ST": "N.C.",
+    "Co": "Craven/Pitt",
+    "Locality": "Creeping Swamp at US43",
+    "Date": "6/28/75",
+    "Time": "",
+    "Coll'rs": "WCS, Betson, McCormick",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "Slug",
+    "Width": "50",
+    "Depth": "5-6",
+    "Color": "",
+    "Substrate": "Mud",
+    "Veget.": "",
+    "Environs": "Woods",
+    "Comments": "Collected behind wire, not channelized drain - high, muddy."
+  },
+  "page_1_species": [
+    {
+      "No.": "1",
+      "Species": "Esox Americanus",
+      "No. coll'd": "2",
+      "Comments": "w/r"
+    },
+    {
+      "No.": "2",
+      "Species": "Umbra Pygmaea",
+      "No. coll'd": "27",
+      "Comments": ""
+    },
+    {
+      "No.": "3",
+      "Species": "Gambusia Affinis",
+      "No. coll'd": "3",
+      "Comments": ""
+    },
+    {
+      "No.": "4",
+      "Species": "Chologaster Cornuti",
+      "No. coll'd": "1",
+      "Comments": ""
+    },
+    {
+      "No.": "5",
+      "Species": "Aphredoderus Sayanus",
+      "No. coll'd": "8",
+      "Comments": ""
+    },
+    {
+      "No.": "6",
+      "Species": "Acantharchus Pomotis",
+      "No. coll'd": "1",
+      "Comments": ""
+    },
+    {
+      "No.": "7",
+      "Species": "Centrarchus Macropterus",
+      "No. coll'd": "1",
+      "Comments": ""
+    },
+    {
+      "No.": "8",
+      "Species": "Enneacanthus Glorious",
+      "No. coll'd": "2",
+      "Comments": ""
+    },
+    {
+      "No.": "9",
+      "Species": "E. Obesus",
+      "No. coll'd": "37",
+      "Comments": ""
+    },
+    {
+      "No.": "10",
+      "Species": "Ammia Calva",
+      "No. coll'd": "",
+      "Comments": "Observed by McCormick"
+    }
+  ],
+  "page_2": {
+    "System": "Neuse",
+    "Date": "6/28/75",
+    "Collection": "#110-12",
+    "Locality": "Creeping Swamp at US43",
+    "Depth": "5-6",
+    "Width": "50",
+    "Current": "Slug",
+    "Shore": "Wooded",
+    "Temp": "",
+    "Substrate": "Mud",
+    "Collectors": "WCS, LDB, McCormick",
+    "Coll behind State wire": "",
+    "Not Channelized": "Collected Data",
+    "River high muddy": "",
+    "text": "Reproduction occurring. Sample largely a 25' x 49' area in vegetation."
+  },
+  "page_2_species": [
+    {
+      "No.": "1",
+      "Species": "Esox Americanus",
+      "No. coll'd": "2",
+      "Cat. #": "n/r"
+    },
+    {
+      "No.": "2",
+      "Species": "Umbra Pygmaea",
+      "No. coll'd": "27",
+      "Cat. #": "45-1-2"
+    },
+    {
+      "No.": "3",
+      "Species": "Gambusia Affinis",
+      "No. coll'd": "3",
+      "Cat. #": "1"
+    },
+    {
+      "No.": "4",
+      "Species": "Chologaster Cornuti",
+      "No. coll'd": "1",
+      "Cat. #": "I"
+    },
+    {
+      "No.": "5",
+      "Species": "Aphredoderus Sayanus",
+      "No. coll'd": "8",
+      "Cat. #": ""
+    },
+    {
+      "No.": "6",
+      "Species": "Acantharchus Pomotis",
+      "No. coll'd": "1",
+      "Cat. #": ""
+    },
+    {
+      "No.": "7",
+      "Species": "Centrarchus Macropterus",
+      "No. coll'd": "1",
+      "Cat. #": ""
+    },
+    {
+      "No.": "8",
+      "Species": "Enneacanthus Glorious",
+      "No. coll'd": "2",
+      "Cat. #": "I"
+    },
+    {
+      "No.": "9",
+      "Species": "E. Obesus",
+      "No. coll'd": "37",
+      "Cat. #": "164-7-4"
+    },
+    {
+      "No.": "10",
+      "Species": "Ammia Calva",
+      "No. coll'd": "",
+      "Cat. #": "Observed by McCormick"
+    }
+  ]
+}

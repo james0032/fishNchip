@@ -1,0 +1,106 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "19 Jun 1978",
+    "TIME": "",
+    "FIELD#": "WCS-0917",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I., east shore, ca. 3.5 mi SW Pago Pago, entrance channel to Pala Lagoon at S; near airport",
+      "LAT": "14.3380 S",
+      "LONG": "170.7080 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Gov 0897",
+      "COLLECTORS": "WC + LD Starnes, P. Batty",
+      "METHOD CAPTURE": "angling",
+      "DEPTH CAPTURE": "7 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Drainage/System": "Pacif. O.",
+    "W.C. STARNES": "0917",
+    "Coll.#": "",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "Tutuila I., S. sh., Pala Lagoon entrance channel",
+    "Date": "6/19/78",
+    "Time": "",
+    "Coll'rs": "W. J. & S. P. Batty",
+    "Method": "angling",
+    "H2O Temp": "85°",
+    "Current": "strong tidal",
+    "Width": "",
+    "Depth": "26'",
+    "Color": "",
+    "Substrate": "rocky",
+    "Veget.": "",
+    "Shore": "grassy (airport)",
+    "Comments": ""
+  },
+  "page_3": {
+    "form_type": "Species list (back of card)",
+    "species_list": [
+      {
+        "species": "Epinephelus merra",
+        "notes": "?"
+      },
+      {
+        "species": "Apogon exostigma",
+        "notes": ""
+      }
+    ]
+  },
+  "page_4": {
+    "form_type": "Species list card",
+    "header": "0917x",
+    "species_list": [
+      {
+        "species": "Epinephelus merra",
+        "notes": "?"
+      },
+      {
+        "species": "Apogon exostigma",
+        "notes": ""
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet. Date appears as '19 Jun 1978' (the handwritten month was difficult to read and could be misread as Jan; card on page 2 confirms June). A small annotation '2/15/82' appears near the top right of page 1 without a label and was not placed in a field. Locality on page 1 is cramped and partly overwritten; wording transcribed as best as possible; page 2 provides a clearer version. The 'PERMIT' entry on page 1 is difficult to decipher and was read as 'Gov 0897' but may differ. 'DEPTH CAPTURE' on page 1 reads '7 m', whereas page 2 lists 'Depth 26'' (~8 m); both are transcribed as written on their respective pages. Collectors on page 1 read 'WC + LD Starnes, P. Batty'; page 2 lists 'W. J. & S. P. Batty' as collectors; names and initials are preserved as written on each page despite inconsistency. Coordinates on page 1 were read as '14.3380 S' and '170.7080 W'; decimal points and zeros were faint. Page 2 is a W.C. Starnes Collections card; some tiny printed headings (e.g., after 'Coll.#') were faint and left blank where unclear. Pages 3 and 4 are species list cards; only species names were present, without counts."
+}

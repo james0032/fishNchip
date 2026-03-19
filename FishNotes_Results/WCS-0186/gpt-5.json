@@ -1,0 +1,93 @@
+{
+  "page_1": {
+    "form_type": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES — AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "July, 1973",
+    "TIME": "",
+    "FIELD#": "WCS - 0186",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Atlantic",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "USA",
+        "ST/PROV": "SC"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Colleton",
+      "MAP SHEET": "",
+      "LOCALITY": "Edisto Beach / Edisto Beach State Park",
+      "LAT": "32.485 N",
+      "LONG": "80.3060 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, U. TN. Ich. Class",
+      "METHOD CAPTURE": "Angling / Seines",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "NOTES": "5 small hammerhead caught bank casting",
+      "GENERAL HABITAT": "",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "2'",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "BOTTOM TYPE": "Sand",
+      "VEGETATION": "",
+      "SHORE TYPE": "Beach"
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. STARNES COLLECTIONS card",
+    "Coll.#": "0186",
+    "Drainage/System": "W. N. Atl.",
+    "ST": "S.C.",
+    "Co": "Colleton",
+    "Locality": "Edisto Beach",
+    "Date": "July, 1973",
+    "Time": "",
+    "Coll'rs": "WCS, U.T. Ich. Class",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "sand",
+    "Color": "",
+    "Shore": "",
+    "Veget.": "",
+    "Comments": "specimens (bucket); species list attached"
+  },
+  "TRANSCRIPTION NOTES": [
+    "Form types: Page 1 is the NCSM Aquatic/Marine Field Data Sheet; Page 2 is a W.C. Starnes Collections card.",
+    "DATE on page 1 appears as 'July 1973'; I transcribed as 'July, 1973'.",
+    "FIELD# clearly reads 'WCS - 0186'.",
+    "FOR MARINE ONLY: 'Atlantic' and 'USA, SC' are legible; all other regional fields were blank.",
+    "LOCALITY first line includes 'Edisto Beach'; there are marks that may read '... pier', but they are unclear, so only 'Edisto Beach' was recorded. Second line reads 'Edisto Beach State Park'.",
+    "Coordinates interpreted as '32.485 N' and '80.3060 W' (decimal precision as written).",
+    "METHOD CAPTURE shows both 'Angling' and 'Seines'; recorded together separated by '/'.",
+    "ECOLOGICAL DATA note is somewhat cramped; interpreted as '5 small hammerhead caught bank casting'.",
+    "MAX DEPTH looks like '2'' (2 feet); units are not explicitly stated.",
+    "ACC.# read as '2176'.",
+    "Page 2 Coll.# shows '0186' with a trailing mark that might be a check or slash; recorded as '0186'.",
+    "Page 2 'Drainage/System' appears to read 'W. N. Atl.' (Western North Atlantic).",
+    "Page 2 'Comments' has additional words before '(species list attached)' that are hard to decipher; the readable portion 'specimens (bucket)' and '(species list attached)' were transcribed; any preceding illegible words were omitted."
+  ]
+}

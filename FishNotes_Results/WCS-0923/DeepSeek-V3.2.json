@@ -1,0 +1,36 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a typed 'W.C. Starnes Collections' card with additional hand-drawn 'Station Data' fields, some of which are pre-printed. Several fields contain multiple readings separated by dashes. Some writing is small and difficult to read, notably parts of the 'Drainage/System/Subsyst.' and 'Comments' fields. The field names from the card are used directly as keys, and the additional 'Station Data' fields are grouped under a 'STATION DATA' key in a nested object. The page is identified as a 'W.C. Starnes Collections Card with added Station Data'.",
+  "page_1": {
+    "Coll. Act.#": "WCS-1410",
+    "Continent": "N America",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Gulf of Mexico - Atlantic Coast",
+    "Ocean-Region/Const.": "",
+    "ST": "NC",
+    "Co": "Carteret",
+    "Locality": "Nelson's Bay just S of Harker's Island Bridge",
+    "Date": "21-23 Oct 1980",
+    "Time": "1000-1600 / 1000-1200 / 1200-1400",
+    "Coll'rs": "W.C. Starnes, C.R. Gilbert, L.R. Richardson",
+    "Method": "1 seine 30' minnow, 1 seine 15' bag",
+    "H2O Temp": "72°F-68°F",
+    "Current": "sluggish",
+    "Width": "",
+    "Depth": "",
+    "Color": "clear",
+    "Substrate": "mud, shells",
+    "Veget.": "sparse SAV",
+    "Environs": "Salt marsh, protected bay",
+    "Comments": "High tide (3-5') in early aft. each day. Many dead fundulus heteroclitus (presumably from cold kill prev. winter) in upper marsh areas.",
+    "STATION DATA": {
+      "Station #": "1",
+      "Date": "21 Oct 80",
+      "Time": "1400-1600",
+      "Salinity": "22 ppt",
+      "Dissolved O2": "7.4 ppm",
+      "Air Temp": "73°F",
+      "Weather": "Clear",
+      "Wind": "Light SW"
+    }
+  }
+}

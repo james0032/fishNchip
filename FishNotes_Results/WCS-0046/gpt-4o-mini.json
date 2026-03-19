@@ -1,0 +1,81 @@
+{
+  "TRANSCRIPTION NOTES": "Field # is written on the form as WCS-0046, but the '0046' is written in a different style. Some handwriting is unclear, particularly in the 'METHOD CAPTURE' and 'COMMENTS' sections. The localities are spread across two lines and need to be captured fully for accuracy. The collection card has some lines that could be part of a comment but are not clearly labeled. The second page is a summary card that belongs to the first form. It has a different layout but similar information about the collection.",
+  
+  "page_1": {
+    "DATE": "7 Jan 1970",
+    "TIME": "",
+    "FIELD#": "WCS-0046",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Chesapeake Bay",
+        "BASIN (entering sea)": "James",
+        "RIVER SUBBASINS": "Craig C."
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      },
+      "COUNTRY": "USA",
+      "ST/PROV": "VA",
+      "0052-029": ""
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Craig",
+      "MAP SHEET": "",
+      "LOCALITY": "Craig County at Rt. 621, co. 13 a mi. W of VA 311, 10 mi N Salem",
+      "LAT": "37.4081 N",
+      "LONG": "80.1772 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, R.W. Bouchard",
+      "METHOD CAPTURE": "Seine",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "0046",
+      "Drainage/System": "Pores",
+      "St": "Va.",
+      "Co": "Craig",
+      "Locality": "Craig G. at Rt. 621",
+      "Date": "7 Jan 1970",
+      "Time": "",
+      "Coll'rs": "W.C. Starnes, R.W. Bouchard",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Color": "",
+      "Shore": "",
+      "Comments": "Esocid p. retiglumma"
+    }
+  }
+}

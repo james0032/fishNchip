@@ -1,0 +1,119 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet. The river subbasins entry 'Chilhowee Dr. Mtnl' is uncertain. The handwritten '594 secs' beneath the preservative field was ambiguous, so it was appended to PRESERVATIVE. 'bp shocker' was taken as backpack shocker. Page 2 is a free-form species list; the note for Noc. micro. '(1 large ???)' was difficult to decipher. Species names and abbreviations reflect the original handwriting, which was sometimes unclear.",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "29 Aug 2009",
+    "TIME": "1230",
+    "FIELD#": "WCS-2753",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "BASIN (entering sea)": "Miss",
+        "RIVER SUBBASINS": "Chilhowee Dr. Mtnl",
+        "COUNTRY": "USA",
+        "ST/PROV": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Madison",
+      "MAP SHEET": "GSP1303",
+      "LOCALITY": "Shut-in Cr. at Lower Shut-in Cr. Rd & 2nd crossing N of US 25/70 2.6 air mi NW Hot Springs",
+      "GPS": {
+        "LAT": "35.4138",
+        "LONG": "82.8665",
+        "OTHER COORDS": ""
+      },
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NC 1062",
+      "COLLECTORS": "See 2751",
+      "METHOD CAPTURE": "bp shocker",
+      "DEPTH CAPTURE": "to 0.5 m",
+      "PRESERVATIVE": "formalin etc.; 594 secs"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small med semi montane creek",
+      "ELEV.": "",
+      "STREAM WIDTH": "2-4 m",
+      "MAX DEPTH": "to 1 m",
+      "CURRENT": "fast/med",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "boulder, pebbles, sand, silt",
+      "VEGETATION": "",
+      "SHORE TYPE": "terraced & riparian veget."
+    },
+    "ACC.#": "12349",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_2": {
+    "form_type": "free-form species list",
+    "species": [
+      {
+        "name": "Cyp. galactura",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "name": "Campostoma",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "name": "Noc. micro.",
+        "count": "11",
+        "notes": "1 large ???"
+      },
+      {
+        "name": "Noth. leuciodus",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "name": "H. nigricans",
+        "count": "2-3",
+        "notes": ""
+      },
+      {
+        "name": "Mox. duquesnei?",
+        "count": "1",
+        "notes": "rec'd"
+      },
+      {
+        "name": "M. dolomieu",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "name": "E. ruf.",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "name": "E. cf flab.",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "E. blennioides",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "name": "Cottus carolinae",
+        "count": "few",
+        "notes": ""
+      }
+    ],
+    "notes": "Low abundances concentrated on habitat, possibly near top of range in creek."
+  }
+}

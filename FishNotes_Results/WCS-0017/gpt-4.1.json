@@ -1,0 +1,77 @@
+{
+  "TRANSCRIPTION NOTES": "Some handwritten text, notably in collector names and river subbasin, had ambiguous handwriting but was transcribed to the best reasonable interpretation. The word in river subbasins resembles 'Cumb' and is assumed to be 'Cumb' for Cumberland. Collector names ('W.C. Starnes, R.W. Burkhead') are somewhat stylized but appear consistent across both pages. 'Bay S. Fk' in river subbasin is also penned in a way that makes 'Bay' uncertain, but the context suggests 'Big S. Fk' (likely Big South Fork). Handwritten date is clearly '7 Aug 1969'. The mark '0101-270' by the state/province field on page 1 is likely an internal code or label; included as transcribed. Both pages are structured forms: Page 1 is the NCSM Aquatic/Marine Field Data Sheet; Page 2 is a W.C. Starnes Collections summary card. No species list present.",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "7 Aug 1969",
+    "TIME": "",
+    "FIELD#": "WCS-0017",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Miss.",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "Ohio/Cumb / Big S. Fk",
+        "COUNTRY": "USA",
+        "ST/PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Pickett",
+      "MAP SHEET": "",
+      "LOCALITY": "Rock Cr. at TN 154 Ca 13 air mi NE Jamestown",
+      "LAT": "36.5735 N",
+      "LONG": "84.7866 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, R.W. Burkhead"
+    },
+    "METHOD CAPTURE": "",
+    "DEPTH CAPTURE": "",
+    "PRESERVATIVE": "",
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll.#": "0017/6",
+    "Drainage/System": "Cumb.",
+    "St/Co.": "TN Pickett",
+    "Locality": "Rock Cr. - TN/154",
+    "Date": "7. Aug. 1969",
+    "Time": "",
+    "Coll'rs": "WCS, Burkhead",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "b (species list attached)"
+  }
+}

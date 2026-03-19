@@ -1,0 +1,50 @@
+{
+  "TRANSCRIPTION NOTES": "The forms are from W.C. Starnes Collections. Handwritten text was mostly legible. Some words were hard to read due to handwriting style.",
+  "page_1": {
+    "Drainage/System": "Peedee/Waccamaw R.",
+    "Locality": "Lake Waccaw - N shore, ¼ mi W of public beach, Columbus Co., N.C.",
+    "Date": "6 July 1979",
+    "Time": "",
+    "Coll'rs": "W. Starnes, R. Shute, K. Tipton",
+    "Method": "",
+    "H2O Temp": "80°",
+    "Current": "",
+    "Width": "",
+    "Depth": "1-2'",
+    "Substrate": "sand",
+    "Veget.": "spatterdock",
+    "Color": "",
+    "Comments": "E. perlongum is spatterdock not cano",
+    "species_list": [
+      {
+        "number": "O1",
+        "name": "Etheostoma perlongum",
+        "count": "14",
+        "notes": ""
+      },
+      {
+        "number": "O2",
+        "name": "Perca flavescens",
+        "count": "1",
+        "notes": ""
+      }
+    ]
+  },
+  "page_2": {
+    "Drainage/System": "Peedee/Waccamaw St. Co. Columbus",
+    "Locality": "Lake Waccaw - N shore ¼ mi W of public beach.",
+    "Date": "6 July 1979",
+    "Time": "1900",
+    "Coll'rs": "W.S., R. Shute, K. Tipton",
+    "Method": "seine",
+    "H2O Temp": "80°",
+    "Current": "0",
+    "Width": "",
+    "Depth": "1-2'",
+    "Substrate": "sand",
+    "Veget.": "spatterdock",
+    "Color": "",
+    "Comments": "",
+    "species_list": []
+  }
+}

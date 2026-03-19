@@ -1,0 +1,78 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: Handwriting is mostly clear. Some overwritten words in the locality section—read as 'Indian R. ca 2 mi S. Ft. Pierce, St. Lucie, Fla (Beach)'. The substrate and vegetation sections were partially overwritten but interpreted per instructions. Crossed-out locality, substrate, and other text was ignored. In the species list, an annotation refers to 'discarded due to determination 10/29/55' for multiple species, and the Achirus line has added text about transfer (to 325, 10/95). Form type: W.C. Starnes field/species card. Page 2: Form is a standardized W.C. Starnes Collection card. Everything legible, a note refers to a species list → 5x8 (the preceding card); Gymnura micrura is noted as 'only sp. still retained'.",
+  "page_1": {
+    "System": "Atlantic Coast. St. Lucie. St. Fla.",
+    "W.C. STARNES": "",
+    "Date": "3/26/76",
+    "Time": "1830",
+    "Coll.": "",
+    "Locality": "Indian R. ca 2 mi S. Ft. Pierce, St. Lucie, Fla (Beach)",
+    "Coll'rs": "W. H. S.",
+    "Method": "Seine",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "50'",
+    "Depth": "1-3'",
+    "Substrate": "",
+    "Veget.": "",
+    "Shore": "",
+    "No.": "",
+    "Species list": [
+      {
+        "No.": "1",
+        "Species": "Gymnura micrura",
+        "Cat#": "retained"
+      },
+      {
+        "No.": "9",
+        "Species": "Anchoa mitchelli",
+        "Cat#": ""
+      },
+      {
+        "No.": "1",
+        "Species": "Synodus foetens",
+        "Cat#": ""
+      },
+      {
+        "No.": "1",
+        "Species": "Leostomus xanthurus",
+        "Cat#": "discarded due to determination 10/29/55"
+      },
+      {
+        "No.": "1",
+        "Species": "Mugil curema",
+        "Cat#": "discarded due to determination 10/29/55"
+      },
+      {
+        "No.": "1;",
+        "Species": "Achirus lineatus",
+        "Cat#": "to 325 10/95"
+      }
+    ]
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "566",
+      "Continent": "",
+      "Country": "",
+      "Drainage/System/Subsyst.": "",
+      "Ocean-Region/Const.": "W. Cent Atl",
+      "ST": "Fl",
+      "Co": "St. Lucie",
+      "Locality": "Indian R., E side, ca 2 mi S Ft. Pierce Beach",
+      "Date": "3/26/76",
+      "Time": "",
+      "Coll'rs": "Wes, L. Starnes",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Color": "",
+      "Substrate": "Sun, S, 5x8",
+      "Veget.": "",
+      "Environs": "",
+      "Comments": "sp. list → 5x8\nGymnura micrura -- only sp. still retained"
+    }
+  }
+}

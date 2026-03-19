@@ -1,0 +1,58 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "Species list card",
+      "uncertainties": "The species name 'Etheostoma perlongum' and 'Perca flavescens' assumed correct despite slight smudge near 'flavescens'.",
+      "legibility": "Clear typed text."
+    },
+    "page_2": {
+      "form_type": "W.C. Starnes Collections card",
+      "uncertainties": "Handwritten cursive occasionally difficult to fully decipher but context and matching fields from page 1 confirm reading.",
+      "legibility": "Some overlapping letters and inconsistent spacing in cursive writing.",
+      "unassociated_text": "None"
+    }
+  },
+  "page_1": {
+    "PEEDEE/WACCAMAW R.": {
+      "Coll#": "1086",
+      "Locality": "Lake Waccamaw - N shore, 1/4 mi W of public beach, Columbus Co., N.C.",
+      "Date": "6 July 1979",
+      "Collectors": "W. Starnes, R. Shute, K. Tipton",
+      "Species List": [
+        {
+          "Number": "01",
+          "Name": "Etheostoma perlongum",
+          "Count": "14"
+        },
+        {
+          "Number": "02",
+          "Name": "Perca flavescens",
+          "Count": "1"
+        }
+      ],
+      "Det": "WCS 12/79"
+    }
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "1086",
+      "Drainage/System": "Pee Dee / Waccamaw",
+      "ST": "NC",
+      "Co.": "Columbus",
+      "Locality": "Lake Waccamaw - N shore 1/4 mi W. of public beach",
+      "Date": "6 July 1979",
+      "Time": "1700",
+      "Coll'rs": "WCS, R. Shute, K.S. Tipton",
+      "Method": "seine",
+      "H2O Temp": "80°",
+      "Current": "0",
+      "Width": "",
+      "Depth": "1-2'",
+      "Substrate": "sand",
+      "Veget.": "spatterdock acid stain",
+      "Color": "",
+      "Shore": "open - w/home lots",
+      "Comments": "E. perlongum in spatterdock not near"
+    }
+  }
+}

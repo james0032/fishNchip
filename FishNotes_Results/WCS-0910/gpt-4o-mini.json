@@ -1,0 +1,168 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "The page is an NCSM Aquatic/Marine Field Data Sheet. Some fields have unclear or crossed-out text. 'LAT' and 'LONG' contain unclear digits.",
+    "page_2": "This page is a W.C. Starnes Collections card. Some text is hard to read due to smudging.",
+    "page_3": "This page contains species list information with potentially ambiguous characters.",
+    "page_4": "The page is a species list with some entries possibly illegible or incomplete."
+  },
+  "page_1": {
+    "DATE": "12 Jan 1978",
+    "TIME": "night",
+    "FIELD#": "WCS-0910",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "5",
+      "LOCALITY": "Tutuila I, off Taima Bank. 5 km S of island",
+      "LAT": "14.35.0 S",
+      "LONG": "170.6600",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Comm. Fishermen",
+      "METHOD CAPTURE": "hand line",
+      "DEPTH CAPTURE": "2-300 m",
+      "PRESERVATIVE": "",
+      "ECOLOGICAL DATA": {
+        "text": "identified by W. Starnes 6/12/78"
+      },
+      "GENERAL HABITAT": "",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": "",
+      "ACC.#": "276",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  },
+  "page_2": {
+    "Drainage/System": "Pacific O.",
+    "W.C. STARNES": "0910",
+    "Coll.#": "15",
+    "Co": "Am. Samoa",
+    "St": "",
+    "Locality": "Tutuila I, Fish Market - Pago Pago",
+    "Date": "6/12/78",
+    "Time": "",
+    "Coll'rs": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Shore": "",
+    "Comments": "Reported caught 6 km off Taima bank 5 km S of Tutuila",
+    "No. Spns.": "",
+    "Species": ""
+  },
+  "page_3": {
+    "text": "Canthigaster marmoratus - 1 (Jab Trigger)\n\n\n\n"
+  },
+  "page_4": [
+    {
+      "No.": "",
+      "Species": "Eel"
+    },
+    {
+      "No.": "",
+      "Species": "Mugil vaigiensis"
+    },
+    {
+      "No.": "",
+      "Species": "M. sehet (Small scales)"
+    },
+    {
+      "No.": "",
+      "Species": "Flammeo sammarra"
+    },
+    {
+      "No.": "",
+      "Species": "Apogon laterata"
+    },
+    {
+      "No.": "",
+      "Species": "A. sp. ? (4) (Vert. bars)"
+    },
+    {
+      "No.": "",
+      "Species": "Cheilodipterus quinquelineatus"
+    },
+    {
+      "No.": "",
+      "Species": "Lutjanus monostigmus"
+    },
+    {
+      "No.": "",
+      "Species": "L. fulvius"
+    },
+    {
+      "No.": "",
+      "Species": "Siganus spinus?"
+    },
+    {
+      "No.": "",
+      "Species": "Caranx ianumblis?"
+    },
+    {
+      "No.": "",
+      "Species": "Scomberoides lysan-1"
+    },
+    {
+      "No.": "",
+      "Species": "Eupomacentrus albisquatus"
+    },
+    {
+      "No.": "",
+      "Species": "Gob"
+    },
+    {
+      "No.": "",
+      "Species": "Mulloidichthys flavolineatus"
+    },
+    {
+      "No.": "",
+      "Species": "P? b? (cant read)"
+    },
+    {
+      "No.": "",
+      "Species": "Gerres oyena"
+    },
+    {
+      "No.": "",
+      "Species": "Bothus pantherinus (count)"
+    },
+    {
+      "No.": "",
+      "Species": "Surgeon?"
+    },
+    {
+      "No.": "",
+      "Species": "-blenny- Petroscirtes mitratus (1-?)"
+    }
+  ]
+}

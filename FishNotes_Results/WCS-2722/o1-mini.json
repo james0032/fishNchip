@@ -1,0 +1,66 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: identified as NCSM Aquatic/Marine Field Data Sheet. Some handwritten notes in ADD. NOTES section partially crossed out; retained only the legible note about the road name. Map Sheet annotation uncertain (‘0.25 mi’). Page 2 & 3: free‐form species/vial notes; many scientific names and counts difficult to read precisely (uncertain spelling of genera and counts).",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "16 July 2005",
+    "TIME": "0830-0900",
+    "FIELD#": "WCS-2722",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Fajardo",
+          "RIVER SUBBASINS": ""
+        },
+        "COUNTRY": "Puerto Rico",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES/Municipio": "Fajardo",
+      "MAP SHEET": "0.25 mi",
+      "LOCALITY": "Quebrada Juan Diego at Rd 976 at Calle las Gavachas",
+      "LAT": "18.22763° N",
+      "LONG": "65.71661° W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Same as 2720",
+      "METHOD CAPTURE": "shocker (2 bp)",
+      "DEPTH CAPTURE": "to 0.5 m",
+      "PRESERVATIVE": "formalin, ethanol"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "small upland stream",
+      "ELEV.": "",
+      "STREAM WIDTH": "2-4 m",
+      "MAX DEPTH": "0.5 m",
+      "CURRENT": "mod.",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "cobble/rubble, gravel",
+      "VEGETATION": "",
+      "SHORE TYPE": "rip. trees &c."
+    },
+    "ACC.#": "12344",
+    "ADD. NOTES/SPECIES LISTS ETC.": "road connecting rte 576 & Calle las Gavachas is unnamed on Google maps"
+  },
+  "page_2": {
+    "form_type": "Free-form species/vial notes",
+    "text": "Anguilla - Comus 1/12\nAgonostomus ,, (few reds)\nAlbauros 1 value\nElectris 1 ,,\nStegocypridinus? in 47\n\nDNFA Vials/tags\nTag A71 = Sicygidium spp. -> 81\nB1-B36 = ‚ 11\nB37 = Electris\nB38 = Acanus"
+  },
+  "page_3": {
+    "form_type": "Free-form measurements/photographed specimens",
+    "text": "1 - large Sicygidium photographed - 88/106 SL / TL\n1 small '' '' 54/65 B->19"
+  }
+}

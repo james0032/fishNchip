@@ -1,0 +1,120 @@
+{
+  "TRANSCRIPTION NOTES": "Form type: W.C. Starnes Collections card. Page 1 has clear legibility. Page 2 has some crossed-out text and unclear handwriting inconsistencies.",
+  "page_1": {
+    "Coll. Act.#": "386",
+    "Continent": "Nam",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "Neuse",
+    "ST": "N.C.",
+    "Co": "Pitt",
+    "Locality": "Swift CR at Co. Rd. 1126",
+    "Date": "6/27/75",
+    "Time": "",
+    "Coll'rs": "Starnes, Betson",
+    "Method": "seine",
+    "H2O Temp": "",
+    "Current": "0",
+    "Width": "5-20",
+    "Depth": "2",
+    "Color": "",
+    "Substrate": "mud",
+    "Veget.": "",
+    "Environs": "Old channel / woods",
+    "Comments": "List\nflow 0; isolated pools, fish concentrated"
+  },
+  "page_2": {
+    "System": "Neuse",
+    "Date": "6/27/75",
+    "Collection #": "NU#1",
+    "Depth": "2",
+    "Width": "5-20",
+    "Current": "0",
+    "Shore": "",
+    "Temp": "",
+    "Substrate": "mud",
+    "Collectors": "Starnes, Betson",
+    "Flow 0; isolated pools, fish concentrated": "",
+    "Collection Data": [
+      {
+        "No.": "1",
+        "Species": "Esox americanus americanus",
+        "No. coll'd": "3",
+        "Cat. #": ""
+      },
+      {
+        "No.": "2",
+        "Species": "Notropis volucellus",
+        "No. coll'd": "10",
+        "Cat. #": ""
+      },
+      {
+        "No.": "3",
+        "Species": "Etheostoma sennetti",
+        "No. coll'd": "6",
+        "Cat. #": ""
+      },
+      {
+        "No.": "4",
+        "Species": "Ictalurus natalis",
+        "No. coll'd": "7",
+        "Cat. #": ""
+      },
+      {
+        "No.": "5",
+        "Species": "I. nebulosus",
+        "No. coll'd": "1",
+        "Cat. #": ""
+      },
+      {
+        "No.": "6",
+        "Species": "Gambusia affinis",
+        "No. coll'd": "18",
+        "Cat. #": ""
+      },
+      {
+        "No.": "7",
+        "Species": "Aphelodorus sayanus",
+        "No. coll'd": "1",
+        "Cat. #": ""
+      },
+      {
+        "No.": "8",
+        "Species": "Centrachus macrotis",
+        "No. coll'd": "1",
+        "Cat. #": ""
+      },
+      {
+        "No.": "9",
+        "Species": "Ernacerthum glabratus",
+        "No. coll'd": "3",
+        "Cat. #": ""
+      },
+      {
+        "No.": "10",
+        "Species": "Seyonim nigritus",
+        "No. coll'd": "5",
+        "Cat. #": ""
+      },
+      {
+        "No.": "11",
+        "Species": "L. gibbosum",
+        "No. coll'd": "8",
+        "Cat. #": ""
+      },
+      {
+        "No.": "12",
+        "Species": "L. glaucum",
+        "No. coll'd": "3",
+        "Cat. #": ""
+      },
+      {
+        "No.": "13",
+        "Species": "L. histrionicum",
+        "No. coll'd": "4",
+        "Cat. #": ""
+      }
+    ],
+    "text": "Rebound! 12\" Tetratum \nso 5-6 Eory, may Seporin, Gamin"
+  }
+}

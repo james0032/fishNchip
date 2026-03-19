@@ -1,0 +1,79 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: Form type identified as a typed species list card (header 'UMPQUA/S UMPQUA', Coll# 1399). All printed and typed text was clear; species list entries transcribed exactly, including parenthetical notes. Page 2: Form type identified as a W.C. Starnes Collections card. Some handwritten entries required interpretation: the time was recorded as '12-1400 / 25min', water temperature as '65-75', current as 'med', depth as '1-4+'; locality includes an uncertain parenthetical '(-OHalla?)'. Comments line includes the asterisk and abbreviations exactly as written. No fields were left blank except where clearly empty on the form.",
+  "page_1": {
+    "Form_Type": "Species list card",
+    "Drainage": "UMPQUA/S UMPQUA",
+    "Coll#": "1399",
+    "Locality": "Lookingglass Cr. at Ore. 42 0.4 mi E Tennile, Douglas Co., Ore.",
+    "Date": "27 June 1981",
+    "Collectors": "W & L Starnes, C. Gilbert, G. Burgess",
+    "Species_List": [
+      {
+        "Number": "01",
+        "Species": "Oregonichthys crameri",
+        "Count": "52",
+        "Notes": "(4-REJ, 5-UT)"
+      },
+      {
+        "Number": "02",
+        "Species": "Ptychocheilus umpquae",
+        "Count": "14",
+        "Notes": ""
+      },
+      {
+        "Number": "03",
+        "Species": "Richardonius balteatus",
+        "Count": "54",
+        "Notes": "(10-UT)"
+      },
+      {
+        "Number": "04",
+        "Species": "Catostomus macrocheilus",
+        "Count": "22",
+        "Notes": ""
+      },
+      {
+        "Number": "05",
+        "Species": "Gasterosteus aculeatus",
+        "Count": "18",
+        "Notes": ""
+      },
+      {
+        "Number": "06",
+        "Species": "Cottus perplexus",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "Number": "07",
+        "Species": "Lepomis macrochirus",
+        "Count": "1",
+        "Notes": ""
+      }
+    ]
+  },
+  "page_2": {
+    "Form_Type": "W.C. Starnes Collections card",
+    "Coll. Act.#": "1399",
+    "Continent": "N. Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Umpqua/ S. Umpqua",
+    "Ocean-Region/Const.": "",
+    "ST": "Ore.",
+    "Co": "Douglas",
+    "Locality": "Lookingglass Cr. (-OHalla?) on 42 0.4 mi E Tennile",
+    "Date": "27 June 1981",
+    "Time": "12-1400 / 25min",
+    "Coll'rs": "W. & L. S., G. Burgess",
+    "Method": "",
+    "H2O Temp": "65-75",
+    "Current": "med",
+    "Width": "40'",
+    "Depth": "1-4+",
+    "Color": "turbid",
+    "Substrate": "large cobble, silt-gravel",
+    "Veget.": "coontail in pools.",
+    "Environs": "acid, brush, rip. trees, fields",
+    "Comments": "* - Oregonichthys from slack water - most from vegetated side pool. - Many additional spm ret. by CBG."
+  }
+}

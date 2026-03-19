@@ -1,0 +1,79 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: NCSM Aquatic/Marine Field Data Sheet. Some handwritten text was difficult to fully decipher, especially locality and some method capture annotations, but most are interpreted confidently. The date 'July 1977' was partially overwritten and the year is partly unclear but appears to be 1977 based on related card. 'Angling' and 'seine' were written on the same line, with unclear relation. Max depth '2-3' is assumed depth range in meters, units not stated. 'Summer hammerhead caught beach casting' note in ecological data may be informal; wording uncertain. LAT and LONG coordinates are partially complete, missing seconds. 'Data rec 4/7/01 wc' inside circle is recorded in the ST/PROV field but it is probably a side note and was included as is. Crossed-out or overwritten text ignored.",
+    "page_2": "Form type: W.C. Starnes Collections card. Many abbreviations and some text unclear due to handwriting. 'W.N.M.' in Drainage/System unclear what it stands for. Comments line has three species names or terms (S pimelodus, Synapt palumni-(bucket)?), partly unclear, probably species names or collection notes, written very small and abbreviated. Coll. # 0186 matches page 1 Field# for reference. Date 'July 1973' likely because it does not match page 1 date, indicating data discrepancy or different decades. Overall handwriting moderately legible but many fields are brief or shorthand.",
+    "general": "No species list or tallies found in the provided pages. Some fields left blank as no text was present."
+  },
+  "page_1": {
+    "DATE": "July 1977",
+    "TIME": "",
+    "FIELD#": "WCS-0186",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Atlantic",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "USA",
+        "ST/PROV": "SC",
+        "NOTE": "data rec 4/7/01 wc"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Colleton",
+      "MAP SHEET": "",
+      "LOCALITY": "Edisto Beach at \u00a0\u00a0\u00a0 Edisto Beach State Park",
+      "Di.": "32.4950 N 80.3060 W",
+      "LAT": "",
+      "LONG": "",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, U.T. Ich. Class",
+      "METHOD CAPTURE": "Angling / seine",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": "",
+      "ECOLOGICAL DATA": {
+        "GENERAL HABITAT": "Summer hammerhead caught beach casting",
+        "ELEV.": "",
+        "STREAM WIDTH": "",
+        "MAX DEPTH": "2-3",
+        "CURRENT": "",
+        "COLOR": "",
+        "TEMP": "",
+        "SALINITY": "",
+        "TIDE": "",
+        "BOTTOM TYPE": "sand",
+        "VEGETATION": "",
+        "SHORE TYPE": "beach"
+      },
+      "ACC.#": "2176",
+      "ADD. NOTES/SPECIES LISTS ETC.": "on back \u2192"
+    }
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll.#": "0186",
+      "Drainage/System": "W.N.M.",
+      "St": "SC",
+      "Co": "Colleton",
+      "Locality": "Edisto Beach",
+      "Date": "July 1973",
+      "Time": "",
+      "Coll'rs": "WCS, U.T. Ich. class",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Color": "",
+      "Shore": "",
+      "Veget.": "",
+      "Comments": "S pimelodus, Synapt palumni- (bucket)"
+    }
+  }
+}

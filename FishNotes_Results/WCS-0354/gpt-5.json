@@ -1,0 +1,52 @@
+{
+  "page_1": {
+    "type": "Species list card",
+    "Header": "TENNESSEE/FRENCH BROAD/LITTLE PIGEON",
+    "Coll#": "354",
+    "Locality": "Road Prong (trib. W Prong L. Pigeon R.) @ 1/2 mi above mouth, & 7 air mi S Gatlinburg, GSMNP, Seveir Co., Tn.",
+    "Date": "26 Apr. 1975",
+    "Collectors": "W. & L. Starnes",
+    "Species list": [
+      {
+        "no.": "01",
+        "name": "Salvelinus fontinalis",
+        "count": "1",
+        "notes": ""
+      }
+    ],
+    "Determination": "Det WCS 1975"
+  },
+  "page_2": {
+    "form_type": "W. C. STARNES COLLECTIONS",
+    "Coll. Act.#": "0354",
+    "Drainage/System/Subsyst.": "Tenn./ Fr. Bd.",
+    "Ocean-Region/Const.": "L. Pigeon",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "ST": "TN",
+    "Co": "Seveir",
+    "Locality": "Road Prong- c. 1/2 mi above confl. w/ W. Prong Little Pigeon R. @ 7 air mi S Gatlinburg (GSMNP)",
+    "Date": "26 Apr 1975",
+    "Time": "",
+    "Coll'rs": "W. & L.S.",
+    "Method": "Anglg",
+    "H2O Temp": "w 55°",
+    "Current": "const.",
+    "Width": "6-10",
+    "Depth": ".5-2'",
+    "Color": "clear",
+    "Substrate": "boulder, sand",
+    "Veget.": "",
+    "Environs": "mountain veget., rocky sho",
+    "Comments": "Taken in pool about 100' above uppermost Chimney Trail crossing",
+    "Species list": [
+      {
+        "no.": "1",
+        "name": "Salvelinus fontinalis",
+        "count": "",
+        "notes": ""
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": "Form types: page_1 is a typed species list card; page_2 is a W.C. Starnes Collections card. Several handwritten items were difficult to read: On page_2, 'Method' appears abbreviated as 'Anglg' (likely 'Angling'); transcribed exactly as written. 'H2O Temp' shows 'w 55°' (interpreted as water temp 55°); kept verbatim. 'Current' looks like 'const.' though current is usually described as fast/moderate; transcribed as seen. 'Environs' second descriptor is unclear — appears 'rocky sho...' (possibly 'shore' or 'shoal'); transcribed as 'rocky sho'. County is written 'Seveir' (common alternate misspelling of Sevier); kept as written. On page_1 locality spelling 'Seveir Co., Tn.' kept as typed."
+}

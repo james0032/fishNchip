@@ -1,0 +1,85 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "The form is partially smudged, especially in the LAT and LONG fields. Some letters are unclear due to handwriting quality.",
+    "page_2": "The second page has a clear summary but some handwriting is difficult to read, especially in the Comments section."
+  },
+  "page_1": {
+    "DATE": "12 Jun 1978",
+    "TIME": "1800",
+    "FIELD#": "WCS-0920",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "07600 - 001",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV": "Ami S."
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tuchila I, 5 miles, or 3.5 air mi. SW Pago Pago, Technica stream (Papa Stream) entering",
+      "LAT": "14.3393 S",
+      "LONG": "170.7080 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Gen 0967",
+      "COLLECTORS": "WC & LB Starnes",
+      "METHOD CAPTURE": "seine",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small/large stream, upland/lowland, swamp, beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": "",
+      "ACC.#": "",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  },
+  "page_2": {
+    "Drainage/System": "Trout River, I. O. Starnes",
+    "Coll. Act.#": "0920",
+    "Continent": "",
+    "Country": "",
+    "Drainage/System/Subsyst.": "Tuchila T. (Papa Stream)",
+    "Ocean-Region/Const.": "",
+    "ST": "",
+    "Co": "",
+    "Locality": "Tuchila T. Stream, P. Pago. I. A. O. Starnes",
+    "Date": "12 Jun 1978",
+    "Time": "1800",
+    "Coll'rs": "W. C. Starnes",
+    "Method": "seine",
+    "H2O Temp": "25",
+    "Current": "moderate", 
+    "Width": "7.8",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "silt",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "Also: around Palau; No other species seen.",
+    "LAT": "14.3163",
+    "LONG": "170.7103"
+  }
+}

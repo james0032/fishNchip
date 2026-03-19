@@ -1,0 +1,96 @@
+{
+  "TRANSCRIPTION NOTES": "Identified form type as 'NCSM Aquatic/Marine Field Data Sheet' for the first page and 'W.C. Starnes Collections card' for the second and third pages. Some handwriting is unclear, particularly in the ecological data section. Certain segments of text are abbreviated or ambiguous in their meaning.",
+  "page_1": {
+    "DATE": "7 Jun 1978",
+    "TIME": "1900-2000",
+    "FIELD#": "WCS-0898",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Sam.",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "S. shore,",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I. / South Pago Harbor at Utulei behind Rainmaker Hotel",
+      "LAT": "14.23495",
+      "LONG": "170.47800",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "11",
+      "METHOD CAPTURE": "angling",
+      "DEPTH CAPTURE": "to 5m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small/ large stream, upland/lowland, swamp; beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Drainage/System": "Pacific O.",
+    "Co": "Am.",
+    "St": "",
+    "Locality": "Tutuila I. / South Pago Bay at Utulei behind Rainmaker Hotel",
+    "Date": "6/7/78",
+    "Time": "19:2000",
+    "Coll'rs": "W. C. Starnes",
+    "Method": "angling",
+    "H2O Temp": "-85°",
+    "Current": "tide",
+    "Width": "",
+    "Depth": "1-1.5'",
+    "Substrate": "rock",
+    "Veget.": "",
+    "Shore": "rocky",
+    "Comments": "Jack in large open coast.",
+    "Species List": []
+  },
+  "page_3": {
+    "": {
+      "Chalceus maculatus": "",
+      "Atherina": "",
+      "No. Spns.": "",
+      "Species": "",
+      "A. tiere": "",
+      "Flammeo": ""
+    },
+    "Species List": []
+  },
+  "page_4": {
+    "": {
+      "Cheilodipterus macrodon": "",
+      "Caranx sexfacatus": "",
+      "Adiorix diadema": "",
+      "A. tiere": "",
+      "Flammeo samara": ""
+    },
+    "Species List": []
+  }
+}

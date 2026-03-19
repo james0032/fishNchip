@@ -1,0 +1,89 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet. The DATE field contains a handwritten notation '1-25 Jul 1977' which was difficult to read. The MARINE ONLY ST./PROV. field has a note 'Data ref. 10/5?' which is uncertain. METHOD CAPTURE is given as 'Seine' but no length is specified. Page 2 appears to be the back of the sheet, with two items: a W.C. Starnes Collections card (left) and species/herp lists (center and right). On the left card the date '7/1-27-2000' (or '7-1-27-2000') is very unclear. The printed card fields are mostly blank; only Substrate='sand' and Vegetation='none' were filled. The central fish species list has 11 entries but a couple of species names (e.g. #7, Ictalurus punctatus?) are only partially legible. The additional fish list at right ('8 Etheostoma lepidum Backsed?' and '2 Percina caprodes carbonaria') is also hard to read. The herp list ('Graptemys geographica 1 cvbr', 'Gastrophryne olivacea 2 cvbr') and the note 'E. Gray mand mm' are abbreviated and uncertain.",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "1-25 Jul 1977",
+    "TIME": "",
+    "FIELD#": "WCS-0783",
+    "REGIONAL_DATA": {
+      "FRESHWATER_ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL_DRAINAGE": "",
+        "BASIN_(entering sea)": "San Antonio Bay",
+        "RIVER_SUBBASINS": "Guadalupe",
+        "COUNTRY": "N. Am.",
+        "ST./PROV.": "TX"
+      },
+      "MARINE_ONLY": {
+        "OCEAN": "",
+        "OCEAN_SUBBASIN": "",
+        "COUNTRY_(if coastal collection)": "",
+        "ST./PROV.": "Data ref. 10/5?"
+      }
+    },
+    "LOCALE_DATA/COLLECTING_INFORMATION": {
+      "COUNTIES": "Kerr",
+      "MAP_SHEET": "",
+      "LOCALITY": "Guadalupe R. below dam, below Kerrville St. Park, ca. 4.5 mi SE Kerrville",
+      "LAT": "29.7850 N",
+      "LONG": "99.1067 W",
+      "OTHER_COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "TX POW",
+      "COLLECTORS": "W. C. & C. B. Starnes",
+      "METHOD_CAPTURE": "Seine",
+      "DEPTH_CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL_DATA": {
+      "GENERAL_HABITAT": "",
+      "ELEV.": "",
+      "STREAM_WIDTH": "",
+      "MAX_DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM_TYPE": "",
+      "VEGETATION": "",
+      "SHORE_TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD._NOTES/SPECIES_LISTS_ETC._on_back": "old # 5/60-3"
+  },
+  "page_2": {
+    "form_type": "Add. notes / Species lists (back of field data sheet)",
+    "W.C._Starnes_Collections_card": {
+      "Card_Number": "783",
+      "Date": "7/1-27-2000",
+      "Locality": "Guadalupe River below dam, Kerrville St. Park",
+      "Substrate": "sand",
+      "Vegetation": "none"
+    },
+    "fish_species_central": [
+      { "No.": "10", "Species": "Alosa chrysochloris" },
+      { "No.": "12", "Species": "Campostoma anomalum" },
+      { "No.": "10", "Species": "Notropis amabilis" },
+      { "No.": "23", "Species": "N. volucellus" },
+      { "No.": "11", "Species": "N. venustus" },
+      { "No.": "2", "Species": "Pimephales vigilax" },
+      { "No.": "4", "Species": "Ictalurus punctatus?" },
+      { "No.": "4", "Species": "Gambusia affinis" },
+      { "No.": "3", "Species": "Lepomis auritus" },
+      { "No.": "2", "Species": "Micropterus salmoides (salamodes)" },
+      { "No.": "5", "Species": "M. treculi (4 juvs)" }
+    ],
+    "fish_species_additional": [
+      { "No.": "8", "Species": "Etheostoma lepidum Backsed?" },
+      { "No.": "2", "Species": "Percina caprodes carbonaria" }
+    ],
+    "herps": [
+      { "Species": "Graptemys geographica", "No.": "1 cvbr" },
+      { "Species": "Gastrophryne olivacea", "No.": "2 cvbr" }
+    ],
+    "herps_note": "E. Gray mand mm"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1 form identified as NCSM Aquatic/Marine Field Data Sheet.",
+    "DATE field combined 'Sep.-Nov.' and '1978' as 'Sep.-Nov. 1978'.",
+    "TIME field blank on page 1.",
+    "FIELD# interpreted as '1158' after scratch-outs.",
+    "Freshwater section entries were crossed-out and ignored.",
+    "Marine section OCEAN and COUNTRY transcribed; OCEAN SUBBASIN and ST./PROV. left blank.",
+    "LOCALITY spans two lines and includes parentheses note.",
+    "Coordinates handwritten as '170.6666 W' and '14.2350' with an 'S' scribble; assumed LAT = '14.2350 S' and LON = '170.6666 W'.",
+    "Permit note 'to W. streams 1/16/79' appears alongside Collectors; transcribed under PERMIT.",
+    "COLLECTORS line had an initial crossed-out name; final entry 'P. Batty' used.",
+    "ECOLOGICAL DATA/GENERAL HABITAT scribbles largely illegible; transcribed verbatim as best judgment but uncertain.",
+    "Most habitat subfields (ELEV., STREAM WIDTH, etc.) were left blank.",
+    "ACC.# clearly '2176'.",
+    "Page 2 form identified as W.C. Starnes Collections card.",
+    "Header Coll# '1158' and secondary Coll. # 'WTP/SM-29' both transcribed.",
+    "DRAINAGE/SYSTEM filled 'W. Trop. Pacific'.",
+    "ST left blank, CO. interpreted as 'Am. Samoa'.",
+    "DATE '8 Sept. 1978'. TIME blank.",
+    "COLL'RS 'Peter Batty'. METHOD 'Angling'. All other habitat/environment fields blank.",
+    "COMMENTS include 'Gift - received 1/16/79' and side note '* quicklook filed 11/6/79'.",
+    "Page 3 identified as species list card tied to Coll# 'WTP/SM-29'.",
+    "Species names and counts transcribed exactly; determination note 'Det. Starnes 1/16/79'."
+  ],
+  "page_1": {
+    "FORM": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "Sep.-Nov. 1978",
+    "TIME": "",
+    "FIELD#": "1158",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "American Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila Island (no further data)",
+      "COORDINATES": {
+        "LATITUDE": "14.2350 S",
+        "LONGITUDE": "170.6666 W",
+        "OTHER COORDS": ""
+      },
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "to W. streams 1/16/79",
+      "COLLECTORS": "P. Batty",
+      "METHOD CAPTURE": "angling",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Vanilla lactis. Cluinus Rhamnacanthus for regally grlowing mixture reocrng stream E.C. Jones in late 1978"
+    },
+    "ELEV.": "",
+    "STREAM WIDTH": "",
+    "MAX DEPTH": "",
+    "CURRENT": "",
+    "COLOR": "",
+    "TEMP": "",
+    "SALINITY": "",
+    "TIDE": "",
+    "BOTTOM TYPE": "",
+    "VEGETATION": "",
+    "SHORE TYPE": "",
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "FORM": "W.C. STARNES COLLECTIONS",
+    "Coll#": "1158",
+    "Coll. #": "WTP/SM-29",
+    "Drainage/System": "W. Trop. Pacific",
+    "ST": "",
+    "Co.": "Am. Samoa",
+    "Locality": "Tutuila Island",
+    "Date": "8 Sept. 1978",
+    "Time": "",
+    "Coll'rs": "Peter Batty",
+    "Method": "Angling",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "Gift - received 1/16/79 * quicklook filed 11/6/79"
+  },
+  "page_3": {
+    "Coll#": "WTP/SM-29",
+    "species": [
+      {
+        "name": "Variola louti",
+        "count": "1"
+      },
+      {
+        "name": "Cheilinus rhodochromus",
+        "count": "1"
+      },
+      {
+        "name": "Rhinacanthus rectangularus",
+        "count": "1"
+      }
+    ],
+    "Det.": "Starnes 1/16/79"
+  }
+}

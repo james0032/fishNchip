@@ -1,0 +1,173 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "12 Jan 1978",
+    "TIME": "night",
+    "FIELD#": "WCS-0910",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I., off Taema Bank 5; some km S of island (no further data) (data: purchased at Pago Pago fish market)",
+      "LAT": "14.35 S",
+      "LONG": "170.66 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Comm. Fishermen",
+      "METHOD CAPTURE": "hand line",
+      "DEPTH CAPTURE": "2-300 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": "1- Neoscopelus pacificus -> USNM; 1- trigger fish. Acquired by W. Starnes 6/12/78",
+    "GENERAL HABITAT": "",
+    "(small/large stream, upland/lowland, swamp; beach, etc.)": "",
+    "ELEV.": "",
+    "STREAM WIDTH": "",
+    "MAX DEPTH": "",
+    "CURRENT": "",
+    "COLOR": "",
+    "TEMP": "",
+    "SALINITY": "",
+    "TIDE": "",
+    "BOTTOM TYPE": "",
+    "VEGETATION": "",
+    "SHORE TYPE": "",
+    "ACC.#": "216",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Drainage/System": "Pacific O.",
+    "Collector": "W.C. STARNES",
+    "Coll.#": "6910",
+    "Co.": "",
+    "St.": "",
+    "Locality": "Tutuila I. Fish Market - Pago Pago",
+    "Date": "6/12/78",
+    "Time": "",
+    "Coll'rs": "",
+    "Method": "angling",
+    "H2O Temp.": "",
+    "Current": "<",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Shore": "",
+    "Comments": "purchased frozen",
+    "No. Spns./Species (left)": [],
+    "No. Spns./Species (right)": [],
+    "text": "Reported caught off Taema banks 5+ km S of Tutuila. Large cardinalfish-like spm., from 3-400' depth = Neoscopelus pacificus. Pub. by Starnes & Morrow 1982."
+  },
+  "page_3": {
+    "form_type": "Free-form note",
+    "text": "Canthodermis maculatus - 1 (black trigger)"
+  },
+  "page_4": {
+    "form_type": "Species list card",
+    "header": "0910x",
+    "species_list": [
+      {
+        "name": "Eel",
+        "notes": "?"
+      },
+      {
+        "name": "Mugil vaigiensis",
+        "notes": ""
+      },
+      {
+        "name": "M. seheh",
+        "notes": "small scales"
+      },
+      {
+        "name": "Flammeo sammara",
+        "notes": ""
+      },
+      {
+        "name": "Apogon laterata",
+        "notes": ""
+      },
+      {
+        "name": "A. sp.?",
+        "notes": "(4) (vert. bars)"
+      },
+      {
+        "name": "Cheilodipterus quinqueleiheatus",
+        "notes": ""
+      },
+      {
+        "name": "Lutjanus monostigmus",
+        "notes": ""
+      },
+      {
+        "name": "L. fulvius",
+        "notes": ""
+      },
+      {
+        "name": "Siganus spinus?",
+        "notes": ""
+      },
+      {
+        "name": "Caranx ianoblis?",
+        "notes": ""
+      },
+      {
+        "name": "Scomberoides lysan",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "Eupomacentrus albifasciatus",
+        "notes": ""
+      },
+      {
+        "name": "Goby",
+        "notes": ""
+      },
+      {
+        "name": "Mulloidichthys flavolineatus",
+        "notes": ""
+      },
+      {
+        "name": "P? b?",
+        "notes": "(can't read)"
+      },
+      {
+        "name": "Gerres oyena",
+        "notes": ""
+      },
+      {
+        "name": "Bothus pantherinus",
+        "notes": "(count)"
+      },
+      {
+        "name": "Surgeon?",
+        "notes": ""
+      },
+      {
+        "name": "blenning - Petroscirtes mitrictus",
+        "count": "1",
+        "notes": "1 - ?"
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": "General: Handwritten entries are faint and sometimes overwritten. Page 1 is an NCSM Aquatic/Marine Field Data Sheet. TIME was written as 'night'. FIELD# read as WCS-0910. LOCALITY line includes multiple inline notes; cross-outs ignored. Coordinates are hard to read; interpreted as '14.35 S' and '170.66 W'. COLLECTORS read as 'Comm. Fishermen'. DEPTH CAPTURE appears to read '2-300 m'; another '60-90 m' is written near that area but association to a specific field was unclear and not transcribed to avoid guessing. ECOLOGICAL DATA contains two item notes and 'Acquired by W. Starnes 6/12/78'. ACC.# read as 216.\nPage 2 is a W.C. Starnes Collections card. Coll.# appears to be '6910'; a faint '-15' appears near the far right but context unclear. 'Current' shows a symbol resembling '<'. Comments read 'purchased frozen'. Additional notes to the right were transcribed into the 'text' field.\nPage 3 is a very faint free-form note; the only legible line reads 'Canthodermis maculatus - 1 (black trigger)'.\nPage 4 is a handwritten species list card headed '0910x'. Several species spellings are uncertain due to handwriting: 'M. seheh' (may be M. seheli), 'Flammeo sammara' (spelling uncertain), 'Apogon laterata' (likely 'lateratus'), 'Cheilodipterus quinqueleiheatus' (likely 'quinquelineatus'), 'Caranx ianoblis?' (likely 'ignobilis?'), and 'Petroscirtes mitrictus' (likely 'mitratus'). Question marks were retained where present. Counts were only explicitly given for 'Scomberoides lysan -1' and the blenny '(1 - ?)' and were captured as 'count' where possible."
+}

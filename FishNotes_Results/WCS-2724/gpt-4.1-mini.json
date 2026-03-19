@@ -1,0 +1,67 @@
+{
+  "page_1": {
+    "DATE": "7 July 2009",
+    "TIME": "0945-1015",
+    "FIELD#": "WCS-2724",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "turborn",
+          "RIVER SUBBASINS": ""
+        },
+        "COUNTRY": "Puerto Rico",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Municipio Ponce",
+      "MAP SHEET": "PE 124",
+      "LOCALITY": "Rio Indabon at 14 on NE side of Coto Laurel, 6.2 air min NE ctr. Ponce",
+      "LAT": "18.0499",
+      "LONG": "66.5444",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Some on 2720",
+      "METHOD CAPTURE": "2 l p shocker",
+      "DEPTH CAPTURE": "to 0.5 m",
+      "PRESERVATIVE": "formal ethanol"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small lowland creek w/ riddle/pools",
+      "ELEV.": "",
+      "STREAM WIDTH": "10-15 m",
+      "MAX DEPTH": "2 m",
+      "CURRENT": "mod",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "cobbly, groove, mud clays",
+      "VEGETATION": "",
+      "SHORE TYPE": "grass land"
+    },
+    "ACC.#": "12344",
+    "ADD. NOTES/SPECIES LISTS ETC. on back →": "NCSCU site #25A"
+  },
+  "page_2": {
+    "text": "Argonternus - abundant\nAwaous - common\nGobiomorus - few\nSicydium - absent (2-3 spp.?)\ntilapine? - yoy - 1\n\nVial/Tag #s\nD-66-77 - Sicydium\nB-78 - blue penetratum ?\nB-79 - slight blue ??\nB-80-81 - Sicydium sp.\nC-01-23 - \" \"\nC-24 - Awaous\nC-25-27 - Sicydium\nC-28 - Gobiomorus\n\nPhotos\nSicydium sp. - 4372-4426 - tag C-01\nBluish (?) (not punctatum ?) - 4427-4464 - tag C-06\nAwaous\nSicydium - small blue (not punctatum?)\nGobiomorus"
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1": "The handwriting for PRINCIPAL DRAINAGE BASIN is unclear but appears to say 'turborn'; some text above and below METHOD CAPTURE and DEPTH CAPTURE included. LOCATLITY spans two lines and includes a caret continuation. The CURRENT field value is abbreviated as 'mod'.",
+    "page_2": "The species names and notes are handwritten and partially unclear with question marks indicating uncertainty about species identification (e.g., Sicydium, tilapine?, blue penetratum). The characters in some vial/tag numbers and notes (e.g., 'yoy' for young of year) are abbreviated and partially ambiguous."
+  },
+  "form_types": {
+    "page_1": "NCSM Aquatic/Marine Field Data Sheet",
+    "page_2": "Free-form notes with species list and vial/tag references"
+  }
+}

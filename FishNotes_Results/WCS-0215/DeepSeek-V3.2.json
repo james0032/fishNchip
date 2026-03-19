@@ -1,0 +1,125 @@
+```json
+{
+    "TRANSCRIPTION NOTES": {
+        "page_1": "Form identified as 'NCSM Aquatic/Marine Field Data Sheet'. Some handwriting is small and slightly smudged, particularly in the 'ECOLOGICAL DATA' section. The value for 'TIME' uses periods as separators (e.g., '8.30-11.00') instead of colons. The word written on the 'METHOD CAPTURE' line appears to be 'seine'; it is smudged but this is the most likely reading. The number for 'LENGTH' next to 'seine' could be '20' or possibly '30'; '20' was chosen as the first digit appears more angular. Handwritten notes in the 'REGIONAL DATA' freshwater section under 'SALINITY' and 'ALTITUDE' are present but very small; 'slight' and '150' were the best readings.",
+        "page_2": "Form identified as 'NCSM Aquatic/Marine Field Data Sheet' reverse side, labeled 'ADD. NOTES/SPECIES LISTS ETC.'. Contains a structured species list in two columns (No. and Species) and free-form notes. The species list is clearly numbered and transcribed. The notes text is generally legible, though some words are compact and abbreviations are used (e.g., 'juvs' for juveniles).",
+        "page_3": "Form identified as 'W.C. Starnes Collections card'. Handwriting is generally clear. Some fields (Continent, Ocean-Region/Const.) are blank. 'Co' field contains 'Dekalb', which is likely DeKalb County. 'H2O Temp' is '21.5'. A handwritten 'J.R. Shute' appears at the bottom of the page, separate from the 'Coll'rs' field; this has been included as an unassociated note."
+    },
+    "page_1": {
+        "DATE": "1 MAY 1988",
+        "TIME": "8.30-11.00",
+        "FIELD#": "WCS-1123",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "DRAINAGE": "Mississippi River",
+                "RIVER": "Rock River",
+                "COUNTY": "Lee",
+                "STATE": "Illinois",
+                "LOCALITY": "Grand Detour, boat ramp and downstream.",
+                "LAT/LONG": "41.89167° N / 90.15417° W",
+                "SALINITY": "slight",
+                "ALTITUDE": "150"
+            },
+            "MARINE": ""
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "METHOD CAPTURE": "seine",
+            "LENGTH": "20",
+            "MESH": "",
+            "STREAM WIDTH": "25 m",
+            "MAX DEPTH": "1.5 m",
+            "CURRENT": "slow",
+            "SUBSTRATE": "silt",
+            "VEGETATION": "none",
+            "WATER CLARITY": "",
+            "WATER COLOR": ""
+        },
+        "ECOLOGICAL DATA": {
+            "HABITAT": "",
+            "REMARKS": "",
+            "SPECIMENS PRESERVED": "ethanol",
+            "PHOTOS/VIDEO": ""
+        },
+        "ACC.#": ""
+    },
+    "page_2": {
+        "ADD. NOTES/SPECIES LISTS ETC.": {
+            "species_list": [
+                {
+                    "No.": "1",
+                    "Species": "Semotilus atromaculatus"
+                },
+                {
+                    "No.": "2",
+                    "Species": "Campostoma anomalum"
+                },
+                {
+                    "No.": "3",
+                    "Species": "Cyprinella spiloptera"
+                },
+                {
+                    "No.": "4",
+                    "Species": "Notropis dorsalis"
+                },
+                {
+                    "No.": "5",
+                    "Species": "Pimephales notatus"
+                },
+                {
+                    "No.": "6",
+                    "Species": "Catostomus commersonii"
+                },
+                {
+                    "No.": "7",
+                    "Species": "Ictalurus punctatus (juvs)"
+                },
+                {
+                    "No.": "8",
+                    "Species": "Fundulus notatus"
+                },
+                {
+                    "No.": "9",
+                    "Species": "Lepomis cyanellus"
+                },
+                {
+                    "No.": "10",
+                    "Species": "Lepomis humilis"
+                },
+                {
+                    "No.": "11",
+                    "Species": "Lepomis macrochirus"
+                },
+                {
+                    "No.": "12",
+                    "Species": "Micropterus salmoides"
+                }
+            ],
+            "text": "All fish released except voucher specimens of #1 (5), #3 (5), #7 (5 juvs). Water clear, air temp 18 C."
+        }
+    },
+    "page_3": {
+        "Coll. Act.#": "WCS-1123",
+        "Continent": "",
+        "Country": "USA",
+        "Drainage/System/Subsyst.": "Mississippi R. / Rock R.",
+        "Ocean-Region/Const.": "",
+        "ST": "IL",
+        "Co": "Dekalb",
+        "Locality": "Grand Detour, boat ramp and downstream.",
+        "Date": "1 May 1988",
+        "Time": "0830-1100",
+        "Coll'rs": "W.C. Starnes",
+        "Method": "seine, 20'",
+        "H2O Temp": "21.5",
+        "Current": "slow",
+        "Width": "25 m",
+        "Depth": "1.5 m",
+        "Color": "clear",
+        "Substrate": "silt",
+        "Veget.": "none",
+        "Environs": "",
+        "Comments": "Species list on reverse. Vouchers collected.",
+        "unassociated_note": "J.R. Shute"
+    }
+}
+```

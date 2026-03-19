@@ -1,0 +1,146 @@
+```json
+{
+    "TRANSCRIPTION NOTES": {
+        "page_1": "Form identified as 'NCSM Aquatic/Marine Field Data Sheet'. Most handwriting is clear. Several fields in the 'REGIONAL DATA' section (e.g., 'FRESHWATER', 'MISSING', 'MARINE') appear to be used inconsistently; transcribed exactly as written, including checkmarks, 'X's, and circled or underlined text. The 'TIME' field's value '08:30 - 11:30' was written on two lines; transcribed as a single range. The word 'Cape' near 'RIVER' is written between lines but is part of the 'LOCALITY' field. The 'METHOD CAPTURE' line has text above ('Seine') and below the printed line; transcribed as a single string. The 'SALINITY' field has a checkmark; transcribed as 'X'.",
+        "page_2": "Form identified as continuation of 'NCSM Aquatic/Marine Field Data Sheet' back page, containing 'ADD. NOTES/SPECIES LISTS ETC.'. Contains free-form notes and a species list with columns 'Scientific Name', 'Number', and 'Notes'. Some species names in the list are abbreviated and somewhat unclear. The header text 'Species List from Seine Haul' is transcribed verbatim as part of the notes. The second paragraph of notes mentions fish species that are likely part of the narrative, not the structured list, and are transcribed accordingly. The text 'Including a few from dip net and/or seine in small pool' is transcribed as part of the notes. The final sentence 'Total fishes in list: 38.' is transcribed as part of the notes."
+    },
+    "page_1": {
+        "DATE": "20 Nov 1975",
+        "TIME": "08:30 - 11:30",
+        "FIELD#": "WCS-75-19",
+        "REGIONAL DATA": {
+            "FRESHWATER": "X",
+            "DRAINAGE": "Cape Fear River Basin",
+            "SYSTEM": "Haw",
+            "SUB SYSTEM": "",
+            "MISSING": {
+                "ORDER": "",
+                "SUBORDER": "?",
+                "REGION": "",
+                "CONST": ""
+            },
+            "MARINE": {
+                "OCEAN REGION": "X",
+                "CONSTITUENT": "Atlantic",
+                "COAST": "Cape Hatteras - Cape Lookout",
+                "BAY SOUND": "",
+                "RIVER": ""
+            }
+        },
+        "LOCALE DATA / COLLECTING INFORMATION": {
+            "LOCALITY": "Cape Fear River at the mouth of Deep River, below the dam at Moncure, Chatham Co., N.C.",
+            "LAT / LONG": "35.63333 / 79.08333",
+            "STREAM ORDER": "",
+            "METHOD CAPTURE": "Seine, 10' x 4', 1/4\" mesh",
+            "STREAM WIDTH / MAX DEPTH": "50 m / 1.5 m",
+            "SALINITY": "X",
+            "CURRENT": "sluggish"
+        },
+        "ECOLOGICAL DATA": {
+            "WATER": {
+                "COLOR": "clear",
+                "TEMPERATURE": "15"
+            },
+            "SUBSTRATE": {
+                "TYPE": "sandy",
+                "VEGETATION": "none",
+                "BOTTOM": "sandy",
+                "OTHER": ""
+            },
+            "SITE": {
+                "SLOPE": "",
+                "GRADIENT": ""
+            }
+        },
+        "ACC #": "",
+        "COLL'RS": "Rohde, Starnes",
+        "PREPARATOR": "",
+        "DEPT / GROUP": "ICH"
+    },
+    "page_2": {
+        "text": "Species List from Seine Haul in slack water near shore at mouth of Deep River (in Cape Fear River). Including a few from dip net and/or seine in small pool in sand bar. Total fishes in list: 38.",
+        "species_list": [
+            {
+                "Scientific Name": "Ictalurus punctatus",
+                "Number": "1",
+                "Notes": "juv"
+            },
+            {
+                "Scientific Name": "Lepomis auritus",
+                "Number": "1",
+                "Notes": "adult"
+            },
+            {
+                "Scientific Name": "Lepomis macrochirus",
+                "Number": "2",
+                "Notes": "adult"
+            },
+            {
+                "Scientific Name": "Lepomis punctatus",
+                "Number": "1",
+                "Notes": "adult"
+            },
+            {
+                "Scientific Name": "Lepomis cyanellus",
+                "Number": "2",
+                "Notes": "adult"
+            },
+            {
+                "Scientific Name": "Micropterus punctulatus",
+                "Number": "2",
+                "Notes": ""
+            },
+            {
+                "Scientific Name": "M. salmoides",
+                "Number": "1",
+                "Notes": ""
+            },
+            {
+                "Scientific Name": "Aplodinotus grunniens",
+                "Number": "4",
+                "Notes": ""
+            },
+            {
+                "Scientific Name": "Hybopsis hypsinotus",
+                "Number": "1",
+                "Notes": ""
+            },
+            {
+                "Scientific Name": "Pimephales notatus",
+                "Number": "1",
+                "Notes": ""
+            },
+            {
+                "Scientific Name": "Campsostoma anomalum",
+                "Number": "9",
+                "Notes": ""
+            },
+            {
+                "Scientific Name": "Nocomis leptocephalus",
+                "Number": "3",
+                "Notes": ""
+            },
+            {
+                "Scientific Name": "Cyprinella lutrensis",
+                "Number": "1",
+                "Notes": ""
+            },
+            {
+                "Scientific Name": "Notemigonus crysoleucas",
+                "Number": "7",
+                "Notes": ""
+            },
+            {
+                "Scientific Name": "Pomoxis nigromaculatus",
+                "Number": "1",
+                "Notes": ""
+            },
+            {
+                "Scientific Name": "Etheostoma nigrum",
+                "Number": "1",
+                "Notes": ""
+            }
+        ]
+    }
+}
+```

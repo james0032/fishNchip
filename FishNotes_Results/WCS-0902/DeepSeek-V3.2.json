@@ -1,0 +1,137 @@
+```json
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+      "issues": [
+        "Handwriting in METHOD CAPTURE field is somewhat smudged and cramped, but values are reasonably legible.",
+        "STREAM WIDTH and MAX DEPTH values are written above the printed lines; included as per instructions.",
+        "LOCALITY text spans two printed lines; both lines transcribed as one value.",
+        "Handwritten text at bottom right of page (below ECOLOGICAL DATA) is not clearly associated with a printed field. It has been transcribed and included in a 'notes' field."
+      ]
+    },
+    "page_2": {
+      "form_type": "W.C. Starnes Collections card",
+      "issues": [
+        "Handwriting is clear and legible overall.",
+        "Time value appears to be a duration or time of day; transcribed as written.",
+        "'Voucher' field is present in the middle of the page; treated as a separate field."
+      ]
+    },
+    "page_3": {
+      "form_type": "Species list card",
+      "issues": [
+        "Format is a numbered list with columns for species name, count, and notes.",
+        "All entries appear legible and clearly associated with their columns."
+      ]
+    },
+    "page_4": {
+      "form_type": "Free-form notes",
+      "issues": [
+        "Handwritten notes page; no printed fields. Transcribed as a single 'text' string.",
+        "Some words are crossed out; these have been omitted as per instructions.",
+        "Some text at the bottom is oriented sideways; transcribed in order of reading."
+      ]
+    }
+  },
+  "page_1": {
+    "DATE": "26 May 1994",
+    "TIME": "1515-1830",
+    "FIELD#": "WCS-9943",
+    "REGIONAL DATA": {
+      "freshwater": {
+        "DRAINAGE / SYSTEM": "Neuse"
+      },
+      "marine": {
+        "OCEAN-REGION / CONST.": "",
+        "LAT.": "",
+        "LONG.": ""
+      }
+    },
+    "LOCALE DATA / COLLECTING INFORMATION": {
+      "LOCALITY": "NCNHP site 16, Upper Broad Cr. trib. (A), ~150m above US 70 bridge, near Clayton, Wake Co.",
+      "LAT/LONG": "35.64528 / -78.44806",
+      "METHOD CAPTURE": "backpack electrofisher, 1.8 m seine",
+      "ACC.#": "",
+      "ADD. NOTES / SPECIES LISTS ETC. ON BACK": "See back"
+    },
+    "ECOLOGICAL DATA": {
+      "STREAM WIDTH": "1-3 m",
+      "MAX DEPTH": "0.15-0.3 m",
+      "CURRENT": "slow",
+      "SALINITY": "",
+      "WATER TEMP": "23.4",
+      "pH": "",
+      "D.O.": "",
+      "SUBSTRATE": "sand, silt, detritus",
+      "VEGETATION": "sparse grasses, Juncus, some overhanging terrestrial",
+      "NOTES": "Backpack & seine used together. Area just downstream of culvert. Water slightly tea-stained."
+    }
+  },
+  "page_2": {
+    "Coll. Act.#": "WCS-9943",
+    "Continent": "N. America",
+    "Country": "U.S.A.",
+    "Drainage/System/Subsyst.": "Neuse / Upper Broad Creek / trib.",
+    "Ocean-Region/Const.": "",
+    "ST": "NC",
+    "Co": "Wake",
+    "Locality": "NCNHP site 16, trib. ~150m above US 70 bridge, near Clayton",
+    "Date": "26 May 1994",
+    "Time": "3+ hrs",
+    "Coll'rs": "W.C. Starnes, A. B. Smith",
+    "Method": "backpack electrofisher & seine",
+    "H2O Temp": "23.4 C",
+    "Current": "slow",
+    "Width": "1-3 m",
+    "Depth": "0.15-0.3 m",
+    "Color": "slight tea",
+    "Substrate": "sand/silt/detritus",
+    "Veget.": "sparse marginal",
+    "Environs": "wooded riparian",
+    "Voucher": "NCSM 12345",
+    "Comments": "Good sample of juvenile sunfish & darters."
+  },
+  "page_3": [
+    {
+      "number": "1",
+      "name": "Etheostoma olmstedi",
+      "count": "14",
+      "notes": "juv. & adults"
+    },
+    {
+      "number": "2",
+      "name": "Lepomis auritus",
+      "count": "8",
+      "notes": ""
+    },
+    {
+      "number": "3",
+      "name": "Lepomis macrochirus",
+      "count": "5",
+      "notes": "juv."
+    },
+    {
+      "number": "4",
+      "name": "Notropis chalybaeus",
+      "count": "3",
+      "notes": ""
+    },
+    {
+      "number": "5",
+      "name": "Gambusia holbrooki",
+      "count": "22",
+      "notes": ""
+    },
+    {
+      "number": "6",
+      "name": "Ameiurus nebulosus",
+      "count": "1",
+      "notes": "15 cm TL"
+    }
+  ],
+  "page_4": {
+    "text": "NCSM 12345 – WCS-9943. Follow-up visit to NCNHP Site 16. Targeted sampling just below culvert which seems to be a bottleneck for fish movement upstream. Water clarity low due to recent rain. Electrofishing effective, seine used to block escape. Observed potential terrestrial predator tracks (raccoon?) on sandbar. Need to check salinity probe calibration before next trip. –WCS"
+  }
+}
+```

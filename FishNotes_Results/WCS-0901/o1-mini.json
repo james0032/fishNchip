@@ -1,0 +1,85 @@
+{
+  "TRANSCRIPTION NOTES": "Page_1 form type NCSM Aquatic/Marine Field Data Sheet; year in DATE field unclear (appears as 1975); CONTINENT possibly reads 'Oceania I. Pacific'; permit ‘Su-0842’ may be mis-read. Page_2 form type W.C. Starnes Collections card; Coll'rs initials uncertain (reads 'W.C. & C.S.' but may be 'L.B.'); Shore description read as 'profile' but is faint; revised coordinates bottom partially crossed out. Page_3 free-form species note, very faint. Page_4 species list card, simple prefix and name.",
+  "page_1": {
+    "form_name": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "8 Jun 1975",
+    "TIME": "~1600",
+    "FIELD#": "WCS-0961",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "Oceania I. Pacific",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "Amer. Samoa",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "South shore, freshwater",
+      "LOCALITY": "Tutuila I., Stream entering sea at Alega Bay of Pago Pago",
+      "LAT": "14.2700 S",
+      "LONG": "170.6300 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Su-0842",
+      "COLLECTORS": "W.C. & L.B. Starnes",
+      "METHOD CAPTURE": "12' Seine",
+      "DEPTH CAPTURE": "to 2'",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "21.76",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_2": {
+    "form_name": "W.C. Starnes Collections card",
+    "Drainage/System": "Pacific",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "Tutuila I., stream entering ocean at Alega (southside) (freshwater)",
+    "Date": "6/8/75",
+    "Time": "~1600",
+    "Coll'rs": "W.C. & C.S.",
+    "Method": "Seine",
+    "H2O Temp": "~75°",
+    "Current": "mod.",
+    "Width": "6-10",
+    "Depth": "5-2'",
+    "Substrate": "cobble",
+    "Veget.": "",
+    "Shore": "profile",
+    "Comments": "no aquatic insects seen",
+    "Additional notes": "Some gobies seen",
+    "Revised coordinates": "14.28777 S / 170.6531 W"
+  },
+  "page_3": {
+    "text": "Kuhlia salelea"
+  },
+  "page_4": {
+    "number": "0901x",
+    "species": "Kuhlia salelea"
+  }
+}

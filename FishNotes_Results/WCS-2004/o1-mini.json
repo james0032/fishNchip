@@ -1,0 +1,60 @@
+{
+  "TRANSCRIPTION NOTES": "RIVER SUBBASINS reading uncertain; Collectors list partly illegible (A.B. Burroughs, Brancgrad uncertain); Method Capture entries partly unclear, transcribed as '6' seine, light trap'; Page 2 species list is free-form with numerous abbreviations and uncertain taxon names, so provided raw text under page_2.text; legibility issues due to smudging and overwriting",
+  "page_1": {
+    "FORM TYPE": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "11 Oct 1977",
+    "TIME": "18-1900 / 23-2400",
+    "FIELD#": "WCS 2004",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "0101-147",
+        "BASIN (entering sea)": "Miss. R.",
+        "RIVER SUBBASINS": "Chi/Tsany / Hiwassee Valley",
+        "COUNTRY": "USA",
+        "ST/PROV.": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Cherokee",
+      "MAP SHEET": "Peachtree 7.5",
+      "LOCALITY": "Valley R. at Riverbend Campground, by US 19-74, R.M. 5 (ca. 3.5 mi NE Murphy)",
+      "LAT": "35.2726 N",
+      "LONG": "83.9822 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NCSMC 0599",
+      "COLLECTORS": "W.C. Starnes, K.D. Fitzpatrick, R.E. Jenkins, A.G. Gendron, A.B. Burroughs, Brancgrad, M.C. Clements",
+      "METHOD CAPTURE": "6' seine, light trap",
+      "DEPTH CAPTURE": "to 2'",
+      "PRESERVATIVE": "formalin"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland river in wide valley",
+      "ELEV.": "",
+      "STREAM WIDTH": "30-40",
+      "MAX DEPTH": "5-6'",
+      "CURRENT": "fast / slug",
+      "COLOR": "clear",
+      "TEMP": "18°C",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "bedrock, rubble, gravel, sand",
+      "VEGETATION": "Podostemum",
+      "SHORE TYPE": "riparian trees, ferns"
+    },
+    "ACC.#": "97-11-3",
+    "ADD. NOTES/SPECIES LISTS ETC.": "on back ->"
+  },
+  "page_2": {
+    "text": "Lux. coccagene - 17\nCyp. galostum - 3 ret.\nCampostoma - 20 ± 11 ret.\nHyba amblyops - 1\nNocomis micropogon - 30 ± (11 ret.)\nNotropis leuciscus - 8 ret.\nN. rubellus - 3\nN. spectrunculus - 25 14\nAmbloplites rupestris - 10 ± (2 ret.)\n2mcnitus - 4-5 (1 ret.)\nMox. cf. Etheostoma blennioides - 4-5 (3 ret.)  S. zebra - 3\nS. fulilluminatus - 2\nPercina wahda? - 3\nPercina aurantiaca - 5-6  sev. gen (2 ret.)\nN. dolomieu - 2-3 (1 ret)\nHypentelium n. salmoides - 1 av/kc\nHypotahlia 4-lusum\nCottus spp. - 39 ret.\nObsd. swimming:\n  max. sp. rigidich? in 2-3 adults (asap)\n  M. cincinnatum\n  M. degenieri\nHerps:\n  Sternotherus odoratus - 1 av/kc\n  Euricren sg. - 1 av/kc\n  Regina septemvitta - 1 av/kc\n  Thamnophis sirtalis - 1 av/kc\nLight trap overnite:\n  H. amblyops - 1, 4\n  N. spectr. - 11 (20-38)\n  N. telescopus - 1, 41"
+  }
+}

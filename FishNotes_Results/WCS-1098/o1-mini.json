@@ -1,0 +1,130 @@
+{
+  "TRANSCRIPTION NOTES": "- Uncertain reading of '1-Salvo 10/12' in Comments on page_3\n- Veget. field left blank; text 'clear' interpreted as Color\n- Shore interpreted as 'fields & bushes' based on handwriting\n- Form types: page_1 and page_2 are species list cards, page_3 is W.C. Starnes Collections card",
+  "page_1": {
+    "form_type": "Species list card",
+    "header": {
+      "Drainage/System": "OHIO/KANAWHA/NEW (N Fk)",
+      "Coll#": "1098",
+      "Locality": "New R. (N Fk) - off NC 88 just below Fig (town), Ashe Co., N.C.",
+      "Date": "8 July 1979",
+      "Collectors": "W. & L. Starnes"
+    },
+    "species_list": [
+      {
+        "number": "01",
+        "species": "Campostoma anomalum",
+        "count": "9",
+        "notes": ""
+      },
+      {
+        "number": "02",
+        "species": "Exoglossum laurae",
+        "count": "7",
+        "notes": "juv"
+      },
+      {
+        "number": "03",
+        "species": "Nocomis platyrhynchus",
+        "count": "3",
+        "notes": "juv"
+      },
+      {
+        "number": "04",
+        "species": "Notropis rubellus",
+        "count": "15",
+        "notes": ""
+      },
+      {
+        "number": "05",
+        "species": "N. photogenis",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "06",
+        "species": "N. scabriceps",
+        "count": "16",
+        "notes": ""
+      },
+      {
+        "number": "07",
+        "species": "Phenacobius teretulus",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "08",
+        "species": "Phoxinus oreas",
+        "count": "17",
+        "notes": ""
+      },
+      {
+        "number": "09",
+        "species": "Rhinichthys atratulus",
+        "count": "4",
+        "notes": ""
+      },
+      {
+        "number": "10",
+        "species": "R. cataractae",
+        "count": "5",
+        "notes": ""
+      }
+    ]
+  },
+  "page_2": {
+    "form_type": "Species list card",
+    "header": {
+      "Drainage/System": "OHIO/KANAWHA/NEW (N Fk)",
+      "Coll#": "1098 (cont'd)"
+    },
+    "species_list": [
+      {
+        "number": "11",
+        "species": "Semotilus atromaculatus",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "12",
+        "species": "Ambloplites rupestris",
+        "count": "3",
+        "notes": "juv"
+      },
+      {
+        "number": "13",
+        "species": "Lepomis gibbosus",
+        "count": "1*",
+        "notes": "unusual drainage record"
+      },
+      {
+        "number": "14",
+        "species": "Etheostoma flabellare",
+        "count": "11",
+        "notes": ""
+      }
+    ],
+    "Determined": "WCS 12/79"
+  },
+  "page_3": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll.#": "1098",
+    "Drainage/System": "Ohio/Kanwha/New",
+    "ST": "NC",
+    "Co": "Ashe",
+    "Locality": "North Fork New R. off NC 88 below Fig",
+    "Date": "8 July 1979",
+    "Time": "2130 - 2230",
+    "Coll'rs": "W. & L.S.",
+    "Method": "seine",
+    "H2O Temp": "70°",
+    "Current": "fast",
+    "Width": "30'",
+    "Depth": "1-3'",
+    "Substrate": "cobble & sand",
+    "Veget.": "",
+    "Color": "clear",
+    "Shore": "fields & bushes",
+    "Comments": "Checked by Game Warden 1-Salvo 10/12 (species list attached)"
+  }
+}

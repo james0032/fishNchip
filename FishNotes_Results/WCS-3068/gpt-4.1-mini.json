@@ -1,0 +1,80 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form is an NCSM Aquatic/Marine Field Data Sheet. Some handwritten text is difficult to decipher fully, especially in locality and ecological data sections where text is overwritten or abbreviated, making some words approximate.",
+    "page_2": "Species list includes several abbreviated genus and species names. Some species names and counts are unclear due to handwriting style (e.g., 'Lxk. cornutus', 'Pati. commersoni'). Notes indicate that one species is 'Not accepted per list in Jenkins of Burkhead'.",
+    "Legibility": "Overall legible with minor issues in ecological data and locality sections, and abbreviation of species names."
+  },
+  "page_1": {
+    "DATE": "7 Jun 2014",
+    "TIME": "1350-1430 / 1530-1630",
+    "FIELD#": "WCS-3068 (No uses #)",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "Chesapeake",
+        "RIVER SUBBASINS": "Rappahannock / Riordan",
+        "COUNTRY": "USA",
+        "ST./PROV.": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Orange",
+      "MAP SHEET": "~300 m above Zoar Rd (SR 611)",
+      "LOCALITY": "Mine Run Ford (Zoar Rd) just SSE 21.7 km of Burch Hill  air mi WAVD Fredericksburg",
+      "LAT": "38.34078 N",
+      "LONG": "77.85771 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "See 3059",
+      "METHOD CAPTURE": "bp shocker",
+      "DEPTH CAPTURE": "to 1.5",
+      "PRESERVATIVE": "formaldehyde"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large piedmont creek",
+      "(small / large stream, upland / lowland, swamp, beach, etc.)": "",
+      "ELEV.": "12 m",
+      "STREAM WIDTH": "to 1.5",
+      "MAX DEPTH": "cm",
+      "CURRENT": "mod / slw",
+      "COLOR": "slght",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "sand, gravel, rubble, some bedrock",
+      "VEGETATION": "",
+      "SHORE TYPE": "woody"
+    },
+    "ACC.#": "13644",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "species_list": [
+      {"species": "Anguilla", "count": "common", "notes": ""},
+      {"species": "Lux. cornutus", "count": "four", "notes": "Not accepted per list in Jenkins of Burkhead"},
+      {"species": "Campostoma", "count": "1 / 2 ?", "notes": ""},
+      {"species": "Noc. leptocephalus", "count": "few", "notes": ""},
+      {"species": "Notr. amoenus", "count": "''", "notes": ""},
+      {"species": "R. cataractae", "count": "few", "notes": "N. procne few"},
+      {"species": "R. atratulus", "count": "few", "notes": ""},
+      {"species": "Semm. corporalis", "count": "few", "notes": ""},
+      {"species": "Pati. commersoni", "count": "1-2", "notes": ""},
+      {"species": "atkis ?", "count": "few", "notes": ""},
+      {"species": "A. rupestris", "count": "1", "notes": ""},
+      {"species": "L. maculatus", "count": "common", "notes": ""},
+      {"species": "L. macro.", "count": "few", "notes": ""},
+      {"species": "L. cyanellus", "count": "''", "notes": ""},
+      {"species": "E. olmstedi", "count": "few", "notes": ""}
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "TRANSCRIPTION NOTES": "Some handwritten text was difficult to distinguish, primarily collector initials and some abbreviations. Field 'BASIN (entering sea)' is read as 'Mobile', but the subbasin lines have overlapping, unclear script that could be 'Al/Coosa', 'Oostanaula/Conasaga'. Collector name appears as 'D.A. Starnes & c.'; unsure about the last letter. There is a check mark and date ('1/15/70') at the top right, not associated with any form field. In LOCALITY, subscripting is slightly ambiguous due to stacking (possibly 'Conasauga R. at TN 74 0.3 mi N GA state line'). Coordinates and accession numbers are clear. The information on page 2 (collection card) is repeated, and some values are written more faintly. 'Species list attached' is stated, but no such list accompanies this scan. Both pages are pre-printed forms—the first is the NCSM Aquatic/Marine Field Data Sheet, and the second is a W.C. Starnes Collections card.",
+  "page_1": {
+    "Form Type": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "29 Nov 1969",
+    "TIME": "",
+    "FIELD#": "WCS - 0028",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "No. Am",
+        "PRINCIPAL DRAINAGE": "Mobile",
+        "BASIN (entering sea)": "Mobile",
+        "RIVER/SUBBASINS": "Al/Coosa / Oostanaula/Conasaga",
+        "COUNTRY": "USA",
+        "ST/PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Bradley",
+      "MAP SHEET": "",
+      "LOCALITY": "Conasauga R. at TN 74 0.3 mi N GA state line",
+      "LAT": "34.9910 N",
+      "LONG": "84.7357 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "D.A. Starnes & c."
+    },
+    "METHOD CAPTURE": "",
+    "DEPTH CAPTURE": "",
+    "PRESERVATIVE": "",
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "Ayd 12/69 -- S. reported"
+  },
+  "page_2": {
+    "Form Type": "W.C. STARNES COLLECTIONS",
+    "Coll#": "028",
+    "Drainage/System": "",
+    "St": "",
+    "Co": "",
+    "Locality": "Conasauga R., Tenn. 74",
+    "Date": "11/29/69",
+    "Time": "",
+    "Coll'rs": "",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "Ayd 12/69 (species list attached)"
+  }
+}

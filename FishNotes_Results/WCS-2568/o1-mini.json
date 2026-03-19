@@ -1,0 +1,70 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1 form identified as NCSM Aquatic/Marine Field Data Sheet",
+    "PRINCIPAL DRAINAGE BASIN (entering sea) 'L. Panhandle' uncertain reading",
+    "COLLECTORS second name 'K.D. Ahman' uncertain transcription",
+    "PERMIT 'MS DWFP' may represent MDWFP but handwritten letters unclear",
+    "PRESERVATIVE 'formalin & ethanol' inferred from 'formal' and 'ethanol' scribbles",
+    "GENERAL HABITAT transcription 'Small/mod coastal plain tannic-stained stream' uncertain",
+    "VEGETATION field illegible, left blank",
+    "Page 2 is blank except for handwritten note 'see sp. list'"
+  ],
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "20 July 2006",
+    "TIME": "1800-1910",
+    "FIELD#": "WCS-2568",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "L. Panhandle",
+          "RIVER SUBBASINS": "Tangipahoa"
+        },
+        "COUNTRY": "USA",
+        "ST./PROV.": "MS"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Pike",
+      "MAP SHEET": "",
+      "LOCALITY": "Tangipahoa R. at Martin Rd, 4.6 air mi WSW of McComb",
+      "LAT": "31.2252 N",
+      "LONG": "90.5300 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "MS DWFP",
+      "COLLECTORS": "W.C. Starnes, K.D. Ahman",
+      "METHOD CAPTURE": "12' seine",
+      "DEPTH CAPTURED": "1 m",
+      "PRESERVATIVE": "formalin & ethanol"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small/mod coastal plain tannic-stained stream",
+      "ELEV.": "",
+      "STREAM WIDTH": "20-40",
+      "MAX DEPTH": "2 m +",
+      "CURRENT": "slg.",
+      "COLOR": "tannic",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "gravel, silt",
+      "VEGETATION": "",
+      "SHORE TYPE": "wooded"
+    },
+    "ACC.#": "11979",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "Fishes sparse; only a few L. megalotis released. (Perhaps affected by drawdown impoundment?)"
+  },
+  "page_2": {
+    "text": "see sp. list"
+  }
+}

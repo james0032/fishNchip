@@ -1,0 +1,48 @@
+```json
+{
+    "TRANSCRIPTION NOTES": "The document is a single page NCSM Aquatic/Marine Field Data Sheet, front and back, with printed sections and handwritten entries. The front side is structured, while the back side contains a free-form species list and notes. Legibility is generally good. Uncertainties: The 'DEPTH' field appears to have a single value written clearly as '0.3', but the printed label is 'MAX DEPTH (m)'. In the species list on the back, the first species abbreviation after 'Gillichthys mirabilis' is unclear; it may be 'Juv.' (for Juvenile) or another similar short word. The word near 'prawn' on the back is ambiguous but looks like 'Palaemon'.",
+    "page_1": {
+        "NCSM AQUATIC/MARINE FIELD DATA SHEET": {
+            "DATE": "8 MAR 1988",
+            "TIME": "",
+            "FIELD#": "WCS-12165",
+            "REGIONAL DATA": {
+                "FRESHWATER": {
+                    "DRAINAGE/SUB-BASIN": "",
+                    "STREAM": ""
+                },
+                "MARINE": {
+                    "OCEAN": "",
+                    "BAY/ESTUARY/INLET": ""
+                }
+            },
+            "LOCALE DATA/COLLECTING INFORMATION": {
+                "LOCALITY": "North Shore of Bahia de San Quintin, Baja CA (Mexico) tideflats off Punta Mazo, 200-500m east of end of peninsula. Tidal channel connecting to bay at low tide",
+                "LAT/LONG": "30°31.02'N 115°56.08'W",
+                "METHOD CAPTURE": "Seine (15'x4')",
+                "STREAM WIDTH (m)": "",
+                "MAX DEPTH (m)": "0.3",
+                "SALINITY": "slight",
+                "CURRENT": "",
+                "COLLECTOR": "Rosenblatt, Findley, Swift",
+                "ACC.#": ""
+            },
+            "ECOLOGICAL DATA": {
+                "SUBSTRATE": "mud, shelly",
+                "AQUATIC VEGETATION": "",
+                "TERRESTRIAL VEGETATION": "",
+                "SHORE": "",
+                "CLARITY": "",
+                "H20 TEMP (C)": "12",
+                "AIR TEMP (C)": "",
+                "PH": "",
+                "CONDUCTIVITY": "",
+                "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+            }
+        }
+    },
+    "page_2": {
+        "text": "Bahia de San Quintin, N. shore tideflats off Punta Mazo, 200-500m E. of end of penin., tidal channel to bay at low tide. 15' seine. 30°31.02'N 115°56.08'W. Sal slight, water 12 C. depth to 0.3m, mud-shelly substrate.  8 Mar 1988. Findley, Rosenblatt, Swift.\n\n1. Gillichthys mirabilis 1 (Juv?) 70mm (TL) tide pool with Palaemon? prawn\n2. Gillichthys mirabilis 1 97mm (TL)\n3. Gobiidae 1 30mm (TL)\n4. Clevelandia ios 1 35mm (TL)\n5. Quietula y-cauda 5 25-30mm (TL) 2 in tide pool with #1"
+    }
+}
+```

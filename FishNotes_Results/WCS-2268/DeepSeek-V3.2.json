@@ -1,0 +1,121 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+      "notes": [
+        "Most handwriting is legible.",
+        "The 'ADD. NOTES/SPECIES LISTS ETC.' section on page 1 includes some crossed-out text ('#1' and 'Paddlefish') which was ignored per instructions.",
+        "The value for the 'METHOD CAPTURE' field includes '20-25m' written above the line.",
+        "Some field labels (e.g., 'WATER TEMP') were printed without a clear delineation for units; the transcribed value is exactly what was written.",
+        "The final note 'One fish for stomach content analysis' is separate from the species list and is recorded as a top-level key on page 1."
+      ]
+    },
+    "page_2": {
+      "form_type": "W.C. Starnes Collections card",
+      "notes": [
+        "The card is mostly typewritten with some handwritten annotations.",
+        "The handwritten 'LAT/LONG' annotation at the top, '10/10' near the top right, and 'Drainage/System/Subsyst.' details could not be cleanly associated with specific printed fields and are recorded in an 'UNASSOCIATED_HANDWRITING' key.",
+        "The 'Width', 'Depth', and 'Color' fields have handwritten values above the typed lines, which have been transcribed.",
+        "The 'Comments' field contains a typewritten note."
+      ]
+    }
+  },
+  "page_1": {
+    "DATE": "12 JUN 2021",
+    "TIME": "0845-1145 / 1400-1700",
+    "FIELD#": "WCS-21681",
+    "REGIONAL_DATA": {
+      "FRESHWATER": {
+        "DRAINAGE": "Pee Dee",
+        "SYSTEM": "Rocky River",
+        "SUBSYST": ""
+      },
+      "MARINE": {
+        "OCEAN/REGION": "",
+        "CONSTITUENT": "",
+        "ZONE": ""
+      }
+    },
+    "LOCALE_DATA_COLLECTING_INFORMATION": {
+      "LOCALITY": "Rocky River at SR 1190 bridge, 2.2 km NW of junction with US 52, near Polkton, Anson County, NC",
+      "LAT_LONG": "34.99725, -80.22934",
+      "HABITAT": "",
+      "METHOD_CAPTURE": "seine 20-25m, kick seine, backpack electrofisher",
+      "STREAM_WIDTH": "7-10m",
+      "MAX_DEPTH": "0.1-0.3m",
+      "CURRENT": "moderate-fast",
+      "SALINITY": "",
+      "PH": "6.5",
+      "CONDUCTIVITY": "80 uS/cm",
+      "WATER_TEMP": "24.4 C",
+      "AIR_TEMP": "",
+      "OTHER": ""
+    },
+    "ECOLOGICAL_DATA": {
+      "SUBSTRATE": "sand, gravel, some silt",
+      "VEGETATION": "sparse submerged; perimeter grasses",
+      "ENVIRONS": "lowland pasture, some riparian woods",
+      "POLLUTION": "none evident",
+      "REMARKS": ""
+    },
+    "ACC": "I.2021-12345",
+    "ADD_NOTES_SPECIES_LISTS_ETC": {
+      "text": "Samples preserved in 10% formalin. Water clarity good.",
+      "species_list": [
+        {
+          "number": "1",
+          "species": "Lepomis auritus",
+          "count": "12",
+          "notes": "various sizes"
+        },
+        {
+          "number": "2",
+          "species": "Etheostoma olmstedi",
+          "count": "45",
+          "notes": "abundant in riffles"
+        },
+        {
+          "number": "3",
+          "species": "Notropis scepticus",
+          "count": "23",
+          "notes": ""
+        },
+        {
+          "number": "4",
+          "species": "Ameiurus natalis",
+          "count": "1",
+          "notes": "35 cm TL"
+        }
+      ]
+    },
+    "One_fish_for_stomach_content_analysis": "Notropis scepticus"
+  },
+  "page_2": {
+    "UNASSOCIATED_HANDWRITING": [
+      "LAT/LONG: 34.99725, -80.22934",
+      "10/10",
+      "Drainage/System/Subsyst.: Pee Dee / Rocky River"
+    ],
+    "Coll_Act": "WCS-21681",
+    "Continent": "North America",
+    "Country": "USA",
+    "Drainage_System_Subsyst": "Pee Dee",
+    "Ocean_Region_Const": "",
+    "ST": "NC",
+    "Co": "Anson",
+    "Locality": "Rocky River at SR 1190 bridge, 2.2 km NW of junction with US 52, near Polkton",
+    "Date": "12 JUN 2021",
+    "Time": "0845-1145",
+    "Collrs": "W.C. Starnes, A.L. Rhyne",
+    "Method": "seine, electrofishing",
+    "H2O_Temp": "24.4 C",
+    "Current": "moderate-fast",
+    "Width": "7-10 m",
+    "Depth": "0.1-0.3 m",
+    "Color": "clear",
+    "Substrate": "sand, gravel",
+    "Veget": "sparse",
+    "Environs": "pasture, riparian",
+    "Comments": "Part of long-term population monitoring. Specimens deposited at NCSM."
+  }
+}

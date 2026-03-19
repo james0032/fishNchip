@@ -1,0 +1,66 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1 identified as NCSM Aquatic/Marine Field Data Sheet.",
+    "DATE field shows '6 May 200' with incomplete year; assumed to be '6 May 200'.",
+    "LOCALITY contains multiple scribbles and parentheses; transcribed as best readable.",
+    "GPS LAT '10.379? N' and LONG '098.799? E' have illegible last digits, indicated with '?'.",
+    "COLLECTORS field is heavily scribbled; uncertain text transcribed literally with '?' for illegible parts.",
+    "BOTTOM TYPE 'patchy sand/mud' is faint but most likely reading.",
+    "ADD. NOTES/SPECIES LISTS ETC. reads 'purchased at 2 markets in & near Kraburi'; earlier 'Kra Buri' crossed out.",
+    "Page 2 is blank."
+  ],
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "6 May 200",
+    "TIME": "",
+    "FIELD#": "WCS - 2253",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Indian",
+        "OCEAN SUBBASIN": "Andaman Sea",
+        "COUNTRY (if coastal collection)": "Myanmar - Thailand",
+        "ST./PROV.": "Ranong (Thailand) / Tanintharyi (Myanmar)"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "estuary",
+      "LOCALITY": "Mae Nam Kra Buri estuary (~ Ranong city.) from the markets in & near Kraburi town",
+      "GPS": {
+        "LAT": "10.379? N / 10.3800",
+        "LONG": "098.799? E / 098.7500",
+        "OTHER COORDS": ""
+      },
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Coll. w/ Thailand fisheries",
+      "COLLECTORS": "orig. Thai: fisherman / w/ PC line mad(?) W.C. Starnes, C. Vidithayanon, Jamya Jadejaroen, KD Ahnmann?"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Large estuary",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "patchy sand/mud",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "7410",
+    "ADD. NOTES/SPECIES LISTS ETC.": "purchased at 2 markets in & near Kraburi"
+  },
+  "page_2": {}
+}

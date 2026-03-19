@@ -1,0 +1,92 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 was identified as a W.C. Starnes Collections card with some handwritten annotations. The values for some fields were suspect due to unclear handwriting. Page 2 is a species list card, clearly structured but with some marginal notes. Overall legibility was good.",
+  "page_1": {
+    "Coll. Act.#": "Q389",
+    "Continent": "N.Am",
+    "Country": "U.S.A.",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "Neuse",
+    "ST": "N.C.",
+    "Co": "PITT",
+    "Locality": "Swift CR AT Co Rd 1923",
+    "Date": "6/28/95",
+    "Time": "",
+    "Coll'rs": "W.C. Starnes, L.D. B., J.F. McCormick",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "mod",
+    "Width": "40-60",
+    "Depth": "0.5-3",
+    "Color": "",
+    "Substrate": "Sand",
+    "Veget.": "",
+    "Environs": "Wooded",
+    "Comments": "Lepomis auritus - Abundant - Not retained; Notropis atherinoides 7 - 1; N. angustitus 20 - 2; N. amblops 1; Hybognathus nuchalis 4 - 3; Erimyzon succti 4 - 4; Etheostoma catus 1 - 4; Sypomni aureus* 2 - 5; Etheostoma olmstedi 1"
+  },
+  "page_2": {
+    "System": "Neuse",
+    "Date": "6/28/95",
+    "Collection #": "N4666",
+    "Locality": "Swift Creek at Co Rd 1923",
+    "Co": "PITT",
+    "St": "N.C.",
+    "Depth": "5-3",
+    "Width": "40-60",
+    "Current": "mod",
+    "Shore": "wooded",
+    "Temp": "",
+    "Substrate": "sand",
+    "Collector": "W.C. Starnes, L.D. B., J.F. McCormick",
+    "Species List": [
+      {
+        "No.": 1,
+        "Species": "Notropis dominicus altipinnis",
+        "No. coll'd.": 7,
+        "Cat. #": -1
+      },
+      {
+        "No.": 2,
+        "Species": "N. atherinoides",
+        "No. coll'd.": 20,
+        "Cat. #": -2
+      },
+      {
+        "No.": 3,
+        "Species": "N. amblops",
+        "No. coll'd.": 1,
+        "Cat. #": -3
+      },
+      {
+        "No.": 4,
+        "Species": "Hybognathus nuchalis",
+        "No. coll'd.": 4,
+        "Cat. #": -4
+      },
+      {
+        "No.": 5,
+        "Species": "Erimyzon succti",
+        "No. coll'd.": 4,
+        "Cat. #": -5
+      },
+      {
+        "No.": 6,
+        "Species": "Etheostoma catus",
+        "No. coll'd.": 1,
+        "Cat. #": -6
+      },
+      {
+        "No.": 7,
+        "Species": "Sypomni aureus",
+        "No. coll'd.": 2,
+        "Cat. #": -7
+      },
+      {
+        "No.": 8,
+        "Species": "Etheostoma olmstedi",
+        "No. coll'd.": 1,
+        "Cat. #": -8
+      }
+    ],
+    "text": "* Sypomni aureus is extremely abundant and not retained in bridge pool."
+  }
+}

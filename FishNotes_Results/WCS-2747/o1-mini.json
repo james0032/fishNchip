@@ -1,0 +1,156 @@
+{
+  "TRANSCRIPTION NOTES": "Uncertainties in reading of RIVER SUBBASINS (handwritten), MAP SHEET label, LOCALITY description (off NC highway and mileage to Asheville), METHOD CAPTURE (length of seine and parenthetical notes), PRESERVATIVE (two entries), some species abbreviations and spellings on page 2 are unclear.",
+  "page_1": {
+    "DATE": "28 Aug 2009",
+    "TIME": "1305-1440",
+    "FIELD#": "WCS-2747 = BHT-2009-28",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Miss. R.",
+          "RIVER SUBBASINS": "Ohio/Tenn./French Bd/Suwannee"
+        },
+        "COUNTRY": "USA",
+        "ST/PROV.": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Buncombe",
+      "MAP SHEET": "Gashes Cr./Azalea rds",
+      "LOCALITY": "Suwannee R. below & above dam at Azalea Rd off NC 8N side of river, 36 air mi E of Asheville",
+      "LAT": "35.5814° N",
+      "LONG": "82.4938° W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NC 1062",
+      "COLLECTORS": "W.C. Starnes, B.H. Tracy, E.M. Williams, G.L. Davidson",
+      "METHOD CAPTURE": "6' seine",
+      "DEPTH CAPTURE": "to 1 m",
+      "PRESERVATIVE": "formalin / ethanol"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "small upland river",
+      "ELEV.": "",
+      "STREAM WIDTH": "10-15 m",
+      "MAX DEPTH": "2 m",
+      "CURRENT": "fast/med",
+      "COLOR": "murky",
+      "TEMP": "22.6 C",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "large rubble, silty sand, debris, bedrock",
+      "VEGETATION": "podostem / Justicia",
+      "SHORE TYPE": "grass/sand/riparian woods"
+    },
+    "ACC.#": "12344",
+    "ADD. NOTES/SPECIES LISTS ETC.": "see back"
+  },
+  "page_2": {
+    "species": [
+      {
+        "species": "Hypop. amblyops",
+        "count": "",
+        "notes": "Few (below dam only)"
+      },
+      {
+        "species": "Cyp. galacturus",
+        "count": "",
+        "notes": "common"
+      },
+      {
+        "species": "Campostoma",
+        "count": "",
+        "notes": "common"
+      },
+      {
+        "species": "Noc. marginatus",
+        "count": "",
+        "notes": "''"
+      },
+      {
+        "species": "Lux. coccogen",
+        "count": "",
+        "notes": "''"
+      },
+      {
+        "species": "Notr. leuciodus",
+        "count": "",
+        "notes": "abund. (below dam only)"
+      },
+      {
+        "species": "Not. rubricroceus s.r.",
+        "count": "",
+        "notes": "common (above \"\" \"\")"
+      },
+      {
+        "species": "N. spectraculus",
+        "count": "",
+        "notes": "Few below \"\" \"\""
+      },
+      {
+        "species": "Rh. catostomus",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "species": "H. nigricans",
+        "count": "",
+        "notes": "common"
+      },
+      {
+        "species": "Lux. duxsonii",
+        "count": "3",
+        "notes": ""
+      },
+      {
+        "species": "A. platyrhynchos",
+        "count": "~3",
+        "notes": ""
+      },
+      {
+        "species": "Amblyo. rupestris",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "species": "L. aureus",
+        "count": "",
+        "notes": "Common"
+      },
+      {
+        "species": "M. dolomieu",
+        "count": "",
+        "notes": "3-4 YOY"
+      },
+      {
+        "species": "E. bloomides",
+        "count": "",
+        "notes": "~3 - below dam only"
+      },
+      {
+        "species": "E. rufuleatus",
+        "count": "",
+        "notes": "abund. - '' '' '' !!"
+      },
+      {
+        "species": "E. cf flab.",
+        "count": "",
+        "notes": "<1 below dam - common above"
+      },
+      {
+        "species": "P. cervides",
+        "count": "",
+        "notes": "few - below"
+      }
+    ]
+  }
+}

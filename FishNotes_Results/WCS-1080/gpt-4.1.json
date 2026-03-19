@@ -1,0 +1,45 @@
+{
+  "TRANSCRIPTION NOTES": "Page 2 (W.C. Starnes Collections card) handwriting is legible though old-fashioned; 'veg't.' and 'much' on Substrate field are transcribed as written, and 'clr' appears to indicate 'clear' for Color. All other form fields are present and transcribed for both pages. No major legibility issues detected. Page 1 is a typed species list card.",
+  "page_1": {
+    "Header": {
+      "Drainage/System": "PEEDEE/LUMBER",
+      "Coll#": "1080"
+    },
+    "Locality": "Stream - 0.5 mi N Pine Bluff on US 1, Moore Co., N.C.",
+    "Date": "5 July 1979",
+    "Collectors": "W. & L. Starnes",
+    "Species List": [
+      { "number": "01", "name": "Esox americanus", "count": "1" },
+      { "number": "02", "name": "Notemigonus crysoleucas", "count": "1" },
+      { "number": "03", "name": "Notropis cummingsae", "count": "2" },
+      { "number": "04", "name": "Erimyzon sucetta", "count": "4" },
+      { "number": "05", "name": "Enneacanthus gloriosus", "count": "4" },
+      { "number": "06", "name": "Etheostoma fusiforme", "count": "4" }
+    ],
+    "Determination": "Det WCS 12/79"
+  },
+  "page_2": {
+    "Header": {
+      "W.C. STARNES COLLECTIONS": "",
+      "Coll#": "1080"
+    },
+    "Drainage/System": "PeeDee/Lumber",
+    "St.": "",
+    "Co.": "Moore",
+    "Locality": "Stream. 0.5 mi. N Pine Bluff - US 1",
+    "Date": "5/July 1979",
+    "Time": "1400",
+    "Coll'rs": "W. & L. S.",
+    "Method": "seine",
+    "H2O Temp": "",
+    "Current": "sluggish",
+    "Width": "4-10'",
+    "Depth": "1-3'",
+    "Substrate": "veg't. - much",
+    "Veget.": "",
+    "Color": "clr",
+    "Shore": "bush",
+    "Environs": "",
+    "Comments": "appears to have received heavy sedimentation (species list attached)"
+  }
+}

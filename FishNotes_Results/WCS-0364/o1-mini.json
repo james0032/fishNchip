@@ -1,0 +1,119 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 and Page 2 are W.C. Starnes Collections cards (front and back). Page 3 is the species list card associated with Collection #0364. Readings of the county on Page 1 ('MUHLENBURG') and Page 3 ('Mecklenburg') may be misspelled or mis‐interpreted. The collector field on Page 1 ('STARNES, UT REF') is unclear. The scribble 'NC' on Page 2 is assumed to fill the 'St.' field. Species names and spellings in the Comments (Page 1) and Collection Data (Page 3) are transcribed exactly as written, though several appear to be nonstandard or misspelled. Missing or blank fields are represented as empty strings.",
+  "page_1": {
+    "Coll. Act. #": "0364",
+    "Continent": "N. Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "CATAWBA",
+    "ST": "N.C.",
+    "Co": "MUHLENBURG",
+    "Locality": "MALLARD CREEK AT MALLARD CR ROAD",
+    "Date": "5/27/75",
+    "Time": "",
+    "Coll'rs": "STARNES, UT REF",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "mod",
+    "Width": "10-15'",
+    "Depth": "0.5-2'",
+    "Color": "",
+    "Substrate": "SAND/GRAVEL",
+    "Veget.": "",
+    "Environs": "CHANNEL",
+    "Comments": [
+      {
+        "species": "NOTROPIS CHLORISTIUS",
+        "count": "16",
+        "note": "UT"
+      },
+      {
+        "species": "N. CHLOROCEPHALUS",
+        "count": "54",
+        "note": "(UT-44)"
+      },
+      {
+        "species": "ETHIOSTOMA CHLOROSTOMI MACULATUM",
+        "count": "4",
+        "note": "UT"
+      },
+      {
+        "species": "NOCOMUS LIPTOCEPHALUS",
+        "count": "9",
+        "note": ""
+      },
+      {
+        "species": "CLINOSTOMUS FUNDULOIDES",
+        "count": "2",
+        "note": ""
+      }
+    ]
+  },
+  "page_2": {
+    "Coll. #": "364",
+    "Drainage/System": "",
+    "St.": "NC",
+    "Co.": "",
+    "Locality": "Mallard Cr",
+    "Date": "5/27/75",
+    "Time": "",
+    "Coll'rs": "",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": ""
+  },
+  "page_3": {
+    "System": "Catawba",
+    "Date": "5/27/75",
+    "Collection #": "CT2",
+    "Locality": "Mallard Cr. at Mallard Cr. Road",
+    "Co.": "Mecklenburg",
+    "St.": "N.C.",
+    "Depth": "½-2'",
+    "Width": "10-15'",
+    "Current": "mod.",
+    "Shore": "channel",
+    "Temp": "",
+    "Substrate": "sand/gravel",
+    "Collectors": "Starnes, UT & FCE",
+    "Collection Data": [
+      {
+        "No.": "1",
+        "Species": "Notropis chloristus",
+        "No. coll'd.": "16",
+        "Cat. #": "UT"
+      },
+      {
+        "No.": "2",
+        "Species": "N. chlorocephalus",
+        "No. coll'd.": "54",
+        "Cat. #": "(44-UT)"
+      },
+      {
+        "No.": "3",
+        "Species": "Etheostoma chlorostomi maculatum",
+        "No. coll'd.": "4",
+        "Cat. #": "UT"
+      },
+      {
+        "No.": "4",
+        "Species": "Nocomus leptocephalus",
+        "No. coll'd.": "9",
+        "Cat. #": ""
+      },
+      {
+        "No.": "5",
+        "Species": "Clinostomus funduloides",
+        "No. coll'd.": "2",
+        "Cat. #": ""
+      }
+    ]
+  }
+}

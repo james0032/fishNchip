@@ -1,0 +1,77 @@
+```json
+{
+    "TRANSCRIPTION NOTES": {
+        "page_1": {
+            "issues": [
+                "Form type is the 'NCSM Aquatic/Marine Field Data Sheet'. The 'LOCALITY' field's handwritten entry spans two printed lines and extends beyond the space provided. The 'SALINITY' and 'SUBSTRATE' field values are abbreviated and somewhat unclear. The entry under 'ADD. NOTES/SPECIES LISTS ETC. ON BACK' is partially cut off by the scan. There is a handwritten number '8' to the right of 'ACC.#' that may be a page number, but is not part of the printed form fields."
+            ],
+            "legibility": "Generally good, with some minor smudging on left side."
+        },
+        "page_2": {
+            "issues": [
+                "Form type is the 'W.C. Starnes Collections card'. The 'LOCALITY' entry is dense and extends across multiple lines, possibly incorporating elements from the 'Date' and 'Time' fields. 'H2O Temp' is ambiguous: it appears to be '25° C' written on the line, but there is also a faint '20'? printed or written very faintly to the left that is crossed out and not transcribed. 'Comments' field contains a species name ('Gambusia affinis') that is not in a species list format. Some printed labels are faint (e.g., 'Veget.', 'Environs')."
+            ],
+            "legibility": "Good, with some faint printing and a single crossed-out value."
+        }
+    },
+    "page_1": {
+        "DATE": "22 Aug 1981",
+        "TIME": "0900 - 1200 / 1345 - 1500",
+        "FIELD#": "WCS-1228",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "DRAINAGE": "White Oak R.",
+                "COUNTY": "Carteret Co."
+            },
+            "MARINE": {
+                "REGION": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "White Oak R. at NC58 bridge, 3 mi. SE Swansboro.",
+            "LAT/LONG": "34.67645 N 77.13243 W",
+            "METHOD CAPTURE": "seine 15 ft.",
+            "STREAM WIDTH": "ca. 75 m",
+            "MAX DEPTH": "1.5 m",
+            "CURRENT": "sluggish",
+            "SALINITY": "slight"
+        },
+        "ECOLOGICAL DATA": {
+            "SURFACE WATER TEMP.": "28",
+            "AIR TEMP.": "31",
+            "WATER CLARITY": "2 m",
+            "COLOR": "greenish",
+            "pH": "",
+            "SUBSTRATE": "sand, mud",
+            "EMERGENT VEG.": "Spartina",
+            "SUB. VEG.": "",
+            "ALGAE": "some"
+        },
+        "ACC.#": "",
+        "ADD. NOTES/SPECIES LISTS ETC. ON BACK": "See attached list of fishes collected"
+    },
+    "page_2": {
+        "Coll. Act.#": "WCS-1228",
+        "Continent": "N. Amer.",
+        "Country": "U.S.A.",
+        "Drainage/System/Subsyst.": "White Oak River",
+        "Ocean-Region/Const.": "",
+        "ST": "NC",
+        "Co": "Carteret",
+        "Locality": "NC58 bridge, 3 mi SE Swansboro",
+        "Date": "22 Aug 1981",
+        "Time": "0900-1200; 1345-1500",
+        "Coll'rs": "W.C. Starnes",
+        "Method": "seine",
+        "H2O Temp": "25° C",
+        "Current": "sluggish",
+        "Width": "~75 m",
+        "Depth": "1.5 m",
+        "Color": "greenish",
+        "Substrate": "sand, mud",
+        "Veget.": "Spartina",
+        "Environs": "",
+        "Comments": "Gambusia affinis abundant. Salinity slight."
+    }
+}
+```

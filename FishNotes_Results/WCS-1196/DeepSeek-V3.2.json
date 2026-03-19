@@ -1,0 +1,31 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a structured 'NCSM Aquatic/Marine Field Data Sheet'. The writing is generally clear. All entries were transcribed as seen. The form is filled out for a freshwater collection. No significant legibility issues.",
+  "page_1": {
+    "DATE": "28 May 1975",
+    "TIME": "1500-1600",
+    "FIELD#": "WCS-1975",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "DRAINAGE/COUNTY": "Strawberry River Drainage, Lawrence Co. Ark."
+      },
+      "MARINE": {
+        "OCEAN/REGION/CONSTITUENCY": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "Strawberry River, 1.2 mi. W. of Arkansas Hwy. 25 near the community of Strawberry. (T. 14 N., R. 2 W.)"
+    },
+    "ECOLOGICAL DATA": {
+      "LAT/LONG": "36.02190°N / 91.96670°W",
+      "METHOD CAPTURE": "Seine, 10 ft.",
+      "STREAM WIDTH": "10-12 m",
+      "MAX DEPTH": "1.5 m",
+      "CURRENT": "moderate",
+      "BOTTOM": "gravel / gravel-cobble",
+      "SALINITY": "",
+      "COLLECTORS": "Starnes, Starnes, and Harris"
+    },
+    "ACC.#": "1975-0039",
+    "ADD. NOTES/SPECIES LISTS ETC. ON BACK": "Biodiversity Survey"
+  }
+}

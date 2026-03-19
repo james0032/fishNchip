@@ -1,0 +1,111 @@
+{
+  "TRANSCRIPTION NOTES": "Some handwritten parts, especially species names and collector names, were difficult to read. On page 2, the species name 'Therapon jarbua' is slightly unclear, but written closely to 'Therapon jarbua - lg. spn. cont.' Collector names are difficult to decipher in several places, but appear to be 'W. C. Starnes' and 'P. Batty'. On page 3, species names are faint and partly overwritten. The NCSM Aquatic/Marine Field Data Sheet appears on page 1, the W.C. Starnes Collections card appears on page 2, page 3 is a free-form species tally card, and page 4 is a typed/handwritten species list card.",
+  
+  "page_1": {
+    "DATE": "13 Jun 1988",
+    "TIME": "1840-2000",
+    "FIELD#": "WCS-0912",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": "Am. Samoa"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I., south shore, Pago Pago harbor in Pago Pago",
+      "LAT": "14.2250 / ",
+      "LONG": "170.68680",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "see 0897",
+      "COLLECTORS": "WC + LB Starnes, P. Batty",
+      "METHOD CAPTURE": "angling",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+
+  "page_2": {
+    "Drainage/System": "Pacific O.",
+    "Collector": "W.C. STARNES",
+    "Coll.#": "912",
+    "Coll. Act.#": "76",
+    "Continent": "",
+    "Country": "",
+    "Co.": "Am. Samoa",
+    "ST": "",
+    "Locality": "Tutuila I. S. shore, Pago Pago",
+    "Date": "6/13/88",
+    "Time": "19-2000",
+    "Coll'rs": "W. C. S., P. Batty",
+    "Method": "angling",
+    "H2O Temp": "25",
+    "Current": "",
+    "Width": "",
+    "Depth": "1-1 1/2",
+    "Color": "",
+    "Substrate": "rock rubble",
+    "Veget.": "",
+    "Environs": "",
+    "Shore": "dock",
+    "Comments": "",
+    "Species List": [
+      {
+        "No. Spns.": "1",
+        "Species": "Therapon jarbua",
+        "Notes": "lg. spn. cont."
+      }
+    ]
+  },
+
+  "page_3": {
+    "text": "Apogon kallopterus\nLutjanus fulvus\nTherapon"
+  },
+
+  "page_4": {
+    "Species List": [
+      {
+        "number": "",
+        "species": "Apogon kallopterus"
+      },
+      {
+        "number": "",
+        "species": "Lutjanus fulvus"
+      },
+      {
+        "number": "",
+        "species": "Therapon"
+      }
+    ]
+  }
+}

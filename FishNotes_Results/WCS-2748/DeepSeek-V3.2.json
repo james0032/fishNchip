@@ -1,0 +1,51 @@
+```json
+{
+    "TRANSCRIPTION NOTES": "Page 1 is a printed 'NCSM Aquatic/Marine Field Data Sheet' with sections filled by hand. All fields are handwritten. Most entries are legible, though the handwriting is sometimes stylized. The 'METHOD CAPTURE' entry appears to be written above and to the left of the printed label; the text 'SIDE-SCAN SONAR' is positioned above the main description. The 'STREAM WIDTH' entry is also written above the printed label. The coordinates are given in decimal degrees with five decimal places. 'MAX DEPTH' is given as '5 m' with the '5' written above the line. 'MUD' is written below the 'Substrate (type)' line, but clearly corresponds to that field. 'Water color' is clearly written in the appropriate section but straddles the 'Color' and 'Current' labels; the context of 'sluggish' is for 'Current'. No text appears to be crossed out.",
+    "page_1": {
+        "NCSM Aquatic/Marine Field Data Sheet": {
+            "DATE": "15 JUN 2002",
+            "TIME": "1230-1600",
+            "FIELD#": "WCS-10636",
+            "REGIONAL DATA": {
+                "FRESHWATER": {
+                    "CONTINENT": "North America",
+                    "COUNTRY": "USA",
+                    "STATE": "NC",
+                    "COUNTY": "Carteret",
+                    "DRAINAGE SYSTEM SUBSYSTEM": "Newport R. drainage",
+                    "STREAM TRIBUTARY": "Core Creek"
+                },
+                "MARINE": {
+                    "OCEAN": "",
+                    "REGION CONSTITUENT": ""
+                }
+            },
+            "LOCALE DATA/COLLECTING INFORMATION": {
+                "LOCALITY": "Core Creek, just upstream from SR 101 bridge",
+                "LAT/LONG": "34.79352N / 34.79580N, 76.85738W / 76.85368W",
+                "METHOD CAPTURE": "SIDE-SCAN SONAR to determine location of deep holes",
+                "HABITAT": "Main stream channel in sluggish section near mouth."
+            },
+            "ECOLOGICAL DATA": {
+                "STREAM WIDTH": "~30 m",
+                "MAX DEPTH": "5 m",
+                "CURRENT": "sluggish",
+                "WATER COLOR": "tea-stained",
+                "SALINITY": "fresh",
+                "WATER TEMP": "",
+                "pH": "",
+                "D.O.": "",
+                "CONDUCTIVITY": "",
+                "TURBIDITY": "",
+                "TIDAL INFLUENCE": "",
+                "BOTTOM": "",
+                "Substrate (type)": "MUD",
+                "OTHER": "",
+                "ADDITIONAL NOTES": "All fish located in deep holes (greater than 4m)."
+            },
+            "ACC.#": "",
+            "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+        }
+    }
+}
+```

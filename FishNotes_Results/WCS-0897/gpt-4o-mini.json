@@ -1,0 +1,90 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Fields are mostly legible, but Locality has some ambiguous characters.",
+    "page_2": "Some handwritten notes were difficult to decipher, especially in species lists.",
+    "page_3": "Some species names are unclear or incomplete.",
+    "page_4": "All names and counts are listed, some species were noted but had no counts."
+  },
+  "page_1": {
+    "DATE": "7 Jan 1978",
+    "TIME": "1100-1600",
+    "FIELD#": "WCS-0897",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "American Samoa",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila Island, South W of Pago Pago. Fagalau Beach, reef area",
+      "LAT": "14.30.233",
+      "LONG": "-170.6800",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes / C.B. Starnes",
+      "METHOD CAPTURE": "unknown, seine",
+      "DEPTH CAPTURE": "to 2 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small/large stream, upland/lowland, swamp, beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Drainage/System": "Pacific O.",
+    "W.C. STARNES": "6897",
+    "Coll. Act.#": "",
+    "Co.": "American Samoa",
+    "St.": "",
+    "Locality": "Pago Pago Beach, reef area",
+    "Date": "6/7/78",
+    "Time": "11:00-1600",
+    "Coll'rs": "W.C. S.",
+    "Method": "hand net/seine",
+    "H2O Temp": "85°",
+    "Current": "not tidal",
+    "Width": "",
+    "Depth": "1.30",
+    "Substrate": "coral, coral rock",
+    "Veget.": "cool, rubble",
+    "Environs": "",
+    "Comments": "not collected.",
+    "No. Spns.": "",
+    "Species": ""
+  },
+  "page_3": {
+    "text": "Sygnodus sp. (Schult) \n Scorpaenid\n Adiorix diadema\n Corythichthys intestinalis\n Cheilodipterus gunqueelineata\n Parupeneus ??\n Heniochus permutatus\n Chaetodon citrinellus\n Salarias faciatus\n Eupomacentrus albfaciatus\n Dasycyllus aruanus\n Gobiodon (2 sp.)\n 2 G\n Arothron nigropunctatus - puffer\n Asterropteryx semipunctatus? - smaller electric goby\n Eviota sp. - 1\n",
+    "interpretation": "A list of species along with their counts and a comment on a pufferspecies."
+  },
+  "page_4": {
+    "text": "0897 x\n Synodus sp. (Schultz)\n Scorpaenid\n Adiorix diadema\n Corythichthys intestinalis\n Cheilodipterus gunquilineata\n Parupeneus ??\n Heniochus permutatus\n Chaetodon citrinellus\n Salarias faciatus\n Eupomacentrus albfaciatus\n Dasycyllus aruanus\n Gobiodon (2 sp.)\n 2 G\n Arothron nigropunctatus - puffer\n Asterropteryx semipunctatus? - smaller electric goby\n Eviota sp. - 1"
+  }
+}

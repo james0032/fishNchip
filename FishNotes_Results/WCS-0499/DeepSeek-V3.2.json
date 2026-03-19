@@ -1,0 +1,66 @@
+```json
+{
+    "TRANSCRIPTION NOTES": "Page 1: NCSM Aquatic/Marine Field Data Sheet. Several fields have overwritten or smudged text. The 'TIME' field appears to have two entries. 'LAT/LONG' values have a continuation line and were combined. 'STREAM WIDTH' and 'MAX DEPTH' values are written above the line. 'METHOD CAPTURE' text is spread across multiple lines. 'OTHER NOTES' contains superscript-like numbers (e.g., 1/4) and abbreviations. Page 2: 'W.C. Starnes Collections' card. The form type is identified from a handwritten label. Field labels are mostly capitalized as printed. The 'Time' entry appears to be a start and end, separated with a slash. 'H2O Temp' has two values. The 'Comments' field is filled with detailed notes and what appears to be a species tally at the bottom ('1.4.3.0'), but it is left in the comments as written due to the format. Page 3: Free-form notes page. Text is a mix of typed and handwritten notes. The typed 'COLLECTOR:' line has handwritten 'Tracy'. Handwritten notes at the bottom are smudged in parts.",
+    "page_1": {
+        "NCSM Aquatic/Marine Field Data Sheet": {
+            "DATE": "8 JUL 2005",
+            "TIME": "0845-1200 / 1830-2030",
+            "FIELD#": "WCS-1445",
+            "REGIONAL DATA": {
+                "CONTINENT": "NA",
+                "COUNTRY": "USA",
+                "STATE": "NC",
+                "COUNTY": "Carteret",
+                "DRAINAGE": "White Oak River",
+                "RIVER SYSTEM": "Bogue Sound",
+                "DRAINAGE BASIN": "Atlantic",
+                "OCEAN-REGION/CONST.": "Western Atlantic"
+            },
+            "LOCALE DATA/COLLECTING INFORMATION": {
+                "LOCALITY": "Bogue Sound, between Emerald Isle & Indian Beach, W of Intracoastal Waterway",
+                "LAT/LONG": "34.65196°N / 34.65130°N / 077.03273°W / 077.02187°W",
+                "METHOD CAPTURE": "seine 10m\n(1/4\" mesh)\n+ angling",
+                "STREAM WIDTH": "100m+",
+                "MAX DEPTH": "1m",
+                "CURRENT": "sluggish",
+                "SALINITY": "slight",
+                "SUBSTRATE": "sandy/muddy",
+                "VEGETATION": "none",
+                "MISCELLANEOUS/OTHER NOTES": "no marsh vegetation: adjacent to channel"
+            },
+            "ECOLOGICAL DATA": {
+                "ENVIRONS": "dredged channel"
+            },
+            "ACC.#": "2005-1128"
+        }
+    },
+    "page_2": {
+        "W.C. Starnes Collections": {
+            "Coll. Act.#": "WCS-1445",
+            "Continent": "North America",
+            "Country": "USA",
+            "Drainage/System/Subsyst.": "Bogue Sound (White Oak River)",
+            "Ocean-Region/Const.": "Western Atlantic",
+            "ST": "NC",
+            "Co": "Carteret",
+            "Locality": "Bogue Sound, between Emerald Isle & Indian Beach, W of Intracoastal Waterway",
+            "Date": "8 July 2005",
+            "Time": "0845-1200 / 1830-2030",
+            "Coll'rs": "W.C. Starnes",
+            "Method": "Seine (10m) & angling",
+            "H2O Temp": "27 / 29",
+            "Current": "sluggish",
+            "Width": "100m+",
+            "Depth": "1m",
+            "Color": "",
+            "Substrate": "sandy/muddy",
+            "Veget.": "none",
+            "Environs": "dredged channel",
+            "Comments": "Salinity slight, 1/4\" mesh on seine. Bottom firm, but loose sediment on top. Water fairly clear. Tide coming in (rising) at second sampling period. Fish collected include: spot, croaker, whiting, pinfish, flounder, pipefish, speckled trout, lizardfish, needlefish, 1.4.3.0"
+        }
+    },
+    "page_3": {
+        "text": "NC 2005-1128\nCOLLECTOR: Tracy\n\nStation #1445\nBogue Sound, between Emerald Isle & Indian Beach, west of Intracoastal Waterway\nCarteret Co., NC\n8 July 2005\n0845-1200\nSeine (10m, 1/4\" mesh), angling\nWater temp: 27 C\nCurrent: sluggish\nWidth: 100m+\nDepth: 1m\nSubstrate: sand & mud\nSalinity: slight\nVegetation: none\nSurroundings: dredged channel\n1830-2030\nWater temp: 29 C\nFish collected: spot, croaker, whiting, pinfish, flounder, pipefish, speckled trout, lizardfish, needlefish\n"
+    }
+}
+```

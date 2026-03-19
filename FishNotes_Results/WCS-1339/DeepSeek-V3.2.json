@@ -1,0 +1,113 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a structured 'NCSM Aquatic/Marine Field Data Sheet'. The printed text is blue. Most handwriting is clear. Ambiguities: The first 'CO.' entry under 'LOCALE DATA' is smudged and difficult to read, possibly starting with 'C' but mostly obscured. 'WATER TEMP' is written as '25', but the unit is ambiguous, likely Celsius, but the 'C' character is not clearly written. Under 'STREAM ORDER', the written word resembles '2' but is ambiguous; it could be a '2' or a poorly formed '1'. Under 'PRECIPITATION', the writing is smudged and unclear. Under 'METHOD CAPTURE', the text is clear, but it's ambiguous whether the 'm' in '12m' is for meters. 'EFFORT' is written as '1 man-hr' but the hyphen is a scribbled line connecting the words. Under 'ECOLOGICAL DATA', the entries for 'WIDTH' and 'MAX DEPTH' are clear but the units are ambiguous; likely meters. 'SALINITY' is written as a word starting with 'sl...', likely 'slight'. Under 'ADD. NOTES/SPECIES LISTS ETC.', the species list is clearly numbered and transcribed. The last entry on the page, number 8, appears to be an addition as it is not aligned with the numbered list and has no number; it was transcribed as a continuation of the list. Page 2 is a structured 'W.C. Starnes Collections card'. Handwriting is clear. Ambiguities: The 'Continent' field is mostly obscured by a line but appears to read 'No. America'. The 'Coll. Act.#' is smudged; the number could be 'WCS-1127', but the 'WCS' part is written in a different style and location than the form's printed label. The 'Time' field is filled with a dash indicating no time. The 'Coll'rs' field is clear, but the name is somewhat stylized. The entries in the 'Current', 'Width', 'Depth', 'Color', 'Substrate', 'Veget.', and 'Environs' sections are clear but often abbreviated. The 'Comments' section is blank.",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "25 OCT 2005",
+    "TIME": "1300-1330",
+    "FIELD#": "WCS-1127",
+    "REGIONAL DATA": {
+      "freshwater": {
+        "CONTINENT": "N. America",
+        "COUNTRY": "USA",
+        "STATE": "SC",
+        "CO": "Horry",
+        "DRAINAGE": "Waccamaw River / At. Intra.",
+        "STREAM": ""
+      },
+      "marine": {
+        "OCEAN": "",
+        "REGION": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "Little R. ~ 0.4 rmi. W of jet. Co. Rd. 29 & 904 & just E of I-95 (on Co. Rd. 904).",
+      "CO.": "",
+      "LAT": "34° 09.254 N",
+      "LONG": "78° 57.748 W",
+      "METHOD CAPTURE": "Seine 12m",
+      "EFFORT": "1 man-hr"
+    },
+    "ECOLOGICAL DATA": {
+      "WATER TEMP": "25",
+      "STREAM ORDER": "2",
+      "PRECIPITATION": "",
+      "CURRENT": "sluggish",
+      "WIDTH": "5m",
+      "MAX DEPTH": "0.5m",
+      "SUBSTRATE": "silt",
+      "SALINITY": "slight",
+      "pH": "",
+      "D.O.": "",
+      "OTHER": ""
+    },
+    "ACC.": "",
+    "ADD. NOTES/SPECIES LISTS ETC.": {
+      "species_list": [
+        {
+          "number": "1",
+          "species": "Lepomis gulosus",
+          "count": "1"
+        },
+        {
+          "number": "2",
+          "species": "Lepomis punctatus",
+          "count": "11"
+        },
+        {
+          "number": "3",
+          "species": "Esox americanus",
+          "count": "1"
+        },
+        {
+          "number": "4",
+          "species": "Fundulus waccamensis",
+          "count": "5"
+        },
+        {
+          "number": "5",
+          "species": "Erimyzon sucetta",
+          "count": "3"
+        },
+        {
+          "number": "6",
+          "species": "Etheostoma fusiforme",
+          "count": "5"
+        },
+        {
+          "number": "7",
+          "species": "Menidia beryllina",
+          "count": "15"
+        },
+        {
+          "number": "8",
+          "species": "Gambusia holbrooki",
+          "count": "100+"
+        }
+      ]
+    }
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll. Act.#": "WCS-1127",
+    "Continent": "No. America",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Waccamaw River",
+    "Ocean-Region/Const.": "",
+    "ST": "SC",
+    "Co": "Horry",
+    "Locality": "Little River at Co. Rd. 904 just E. of I-95",
+    "Date": "25 OCT 2005",
+    "Time": "-",
+    "Coll'rs": "Starnes",
+    "Method": "seine",
+    "H2O Temp": "25C",
+    "Current": "sluggish",
+    "Width": "5m",
+    "Depth": "0.5m",
+    "Color": "clear",
+    "Substrate": "silt",
+    "Veget.": "none",
+    "Environs": "cypress swamp",
+    "Comments": ""
+  }
+}

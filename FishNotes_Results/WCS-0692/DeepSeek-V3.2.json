@@ -1,0 +1,66 @@
+```json
+{
+    "TRANSCRIPTION NOTES": "Overall legibility is good. Page 1 is an NCSM Aquatic/Marine Field Data Sheet. 'RIP' in the 'STREAM WIDTH / MAX DEPTH' field is likely an abbreviation for 'riprap' describing the substrate. The handwritten 'LOT' below the 'ACC. #' field is noted. Page 2 is a W.C. Starnes Collections card, with two separate date entries in the 'Date' field (12 and 13 October 1995) which have been transcribed as is. The 'Locality' entry contains a county designation 'Wake Co.' which is noted as potentially belonging under the 'Co' field. Some marginal abbreviations (e.g., 'S' next to 'Current') are included as part of the field values as they appear adjacent.",
+    "page_1": {
+        "NCSM AQUATIC/MARINE FIELD DATA SHEET": {
+            "DATE": "12-13 Oct 1995",
+            "TIME": "1700-1200",
+            "FIELD#": "WCS-1566",
+            "REGIONAL DATA": {
+                "FRESH WATER": {
+                    "DRAINAGE (SYSTEM/SUBSYSTEM)": "Neuse R.",
+                    "STREAM / LAKE / POND": "Neuse R. (impoundment)"
+                },
+                "MARINE": {
+                    "REGION (BAY/SOUND)": "",
+                    "STRATUM / NEARSHORE HABITAT": "",
+                    "TIDAL STATUS": "",
+                    "TEMP": "23° C"
+                }
+            },
+            "LOCALE DATA / COLLECTING INFORMATION": {
+                "LOCALITY": "Falls Lake dam tailrace near spillway\nRaleigh, Wake County, N.C.",
+                "LATITUDE / LONGITUDE": "35° 56' 20\" / 78° 36' 15\"",
+                "METHOD CAPTURE": "Seine, 25' bag seine",
+                "STREAM WIDTH / MAX DEPTH": "40 m / 4m",
+                "CURRENT": "fast",
+                "SALINITY": "",
+                "SALINITY (ppt)": "",
+                "SUBSTRATE / RIP / VEGETATION": "Sand, gravel, boulders / RIP / none",
+                "WATER COLOR": "Clear"
+            },
+            "ECOLOGICAL DATA": {
+                "ASSOCIATES": "",
+                "REMARKS": "Large reservoir tailrace.  Shoreline riprap on downstream side.  Water temp taken at surface."
+            },
+            "ACC. #": "1995- 13- 4",
+            "ADD. NOTES / SPECIES LISTS ETC.": "LOT"
+        }
+    },
+    "page_2": {
+        "W.C. STARNES COLLECTIONS CARD": {
+            "Coll. Act.#": "WCS-1566",
+            "Continent": "N. America",
+            "Country": "U.S.A.",
+            "Drainage/System/Subsyst.": "Neuse R. (impoundment)",
+            "Ocean-Region/Const.": "",
+            "ST": "NC",
+            "Co": "",
+            "Locality": "Wake Co., Raleigh: Falls Lake dam tailrace near spillway",
+            "Date": "12-13 October 1995",
+            "Time": "17:00-12:00",
+            "Coll'rs": "W.C. Starnes, M.H. Raley",
+            "Method": "Seine, 25' bag seine",
+            "H2O Temp": "23° C",
+            "Current": "fast S",
+            "Width": "40 m",
+            "Depth": "4 m",
+            "Color": "clear",
+            "Substrate": "sand, gravel, boulders",
+            "Veget.": "none",
+            "Environs": "shoreline riprap",
+            "Comments": "Reservoir tailrace"
+        }
+    }
+}
+```

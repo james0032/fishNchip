@@ -1,0 +1,39 @@
+{
+  "TRANSCRIPTION NOTES": "The PDF consists of one page containing a structured pre-printed form titled 'NCSM AQUATIC/MARINE FIELD DATA SHEET'. All data was handwritten and generally legible. There was no crossed-out text. Specific notes: 1. On the line under 'METHOD CAPTURE', the word 'trap' is written very close to the line, but appears to be part of the method. 2. For 'SALINITY', the writing 'None' is clear but positioned slightly below its line. 3. The 'LAT/LONG' field contains two sets of coordinates; they have been transcribed as written, separated by '/'. 4. The 'STREAM WIDTH / MAX DEPTH' field contains two numbers; they have been transcribed as written, separated by '/'. The form is a 'NCSM Aquatic/Marine Field Data Sheet'.",
+  "page_1": {
+    "DATE": "9 AUG 2013",
+    "TIME": "0830-1000",
+    "FIELD#": "WCS-12068",
+    "REGIONAL DATA": {
+      "FRESH WATER": {
+        "DRAINAGE": "Neuse River basin",
+        "TOWNSHIP": "Buck Horn",
+        "STREAM": "Moccasin Creek"
+      },
+      "MARINE": {
+        "OCEAN REGION": "",
+        "COUNTRY": "USA",
+        "STATE": "NC",
+        "COUNTY": "Lenoir"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "Site 1. Approximately 200 m upstream of SR 1226 (Bryan Rd.), 0.5 m downstream of pipe inlet.",
+      "LAT/LONG": "35.24792 / -77.67270",
+      "METHOD CAPTURE": "3'x6'x5' minnow trap",
+      "STREAM WIDTH / MAX DEPTH": "2 / 0.7",
+      "CURRENT": "moderate",
+      "SALINITY": "None",
+      "WATER TEMP": "24.5",
+      "WATER COLOR": "moderate stain"
+    },
+    "ECOLOGICAL DATA": {
+      "SUBSTRATE": "Sandy with large woody debris",
+      "VEGETATION": "Cattails, other shoreline emergent plants",
+      "ENVIRONS": "Roadside/agricultural ditch, 1-1.5 m deep banks.",
+      "HABITAT": "Ditch"
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC.": "3 traps set on 7 Aug 2013 and retrieved 9 Aug 2013."
+  }
+}

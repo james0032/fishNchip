@@ -1,0 +1,110 @@
+{
+  "page_1": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll.#": "1193",
+      "Drainage/System": "Mobile / Ala. / Coosa / Potatal (Conasauga?)",
+      "ST. Co.": "St 7 Co. Bradley",
+      "Locality": "Conasauga R. at TN 74, 13 air mi SSE",
+      "Ctr.": "Sleve Cord.",
+      "Date": "19 Apr 1980",
+      "Time": "1430-1700",
+      "Coll'rs": "W.C.S., J.B. Wojnowski",
+      "Method": "12' seine",
+      "H2O Temp": "58°F",
+      "Current": "fast",
+      "Width": "50'",
+      "Depth": "1-1.5'",
+      "Substrate": "gravel, sand",
+      "Veget.": "",
+      "Color": "clear",
+      "Environs": "shore * fields * woods",
+      "Comments": "Recent element on N bark / (over)",
+      "Coordinates": "34.9804 / 84.7753 (species list attached)"
+    }
+  },
+  "page_2": {
+    "text": "P. antesella - fast gravel riffle near in rapid sand.\nE. stigmani - mod. over gravel area slightly beyond spawning peak ??\nP. cf. codenani - Extremely scarlet, on bank - perhaps approaching spawning core."
+  },
+  "page_3": {
+    "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES": "",
+    "AQUATIC/MARINE FIELD DATA SHEET": "",
+    "DATE": "19 Apr 1980",
+    "TIME": "1430-1700",
+    "FIELD#": "WCS-1193",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Amer",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Mobile / Ala.",
+          "RIVER SUBBASINS": "Coosa / Conasauga"
+        },
+        "COUNTRY": "USA",
+        "ST./PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Bradley",
+      "MAP SHEET": "",
+      "LOCALITY": "Conasauga R. at TN 74, ca. 13 air mi SSE (TH Sleveland)",
+      "LAT": "34.9804",
+      "LONG": "84.7753",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, L.B. Starnes, J. Wojnowski",
+      "METHOD CAPTURE": "12' seine",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "W.C. Starnes Collections card",
+      "uncertainties": [
+        "Drainage system third line unclear, interpreted as 'Potatal (Conasauga?)'",
+        "Environs field has '*', text inferred as 'shore * fields * woods'",
+        "Comments partially over page boundary",
+        "Coordinates '34.9804 / 84.7753' noted as separate"
+      ]
+    },
+    "page_2": {
+      "form_type": "Free-form notes",
+      "legibility_issues": [
+        "Some species names hard to decipher, e.g. 'P. cf. codenani' may be misspelled or abbreviated",
+        "Question marks indicate uncertainty in notes"
+      ]
+    },
+    "page_3": {
+      "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+      "uncertainties": [
+        "Time overwritten but interpreted as '1430-1700'",
+        "Locality second line includes '(TH Sleveland)' unclear meaning",
+        "Collectors include 'W.C. Starnes, L.B. Starnes, J. Wojnowski' - one name partially obscured"
+      ]
+    }
+  }
+}

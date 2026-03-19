@@ -1,0 +1,58 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet; some text is partially illegible, especially in the locality and ecological data sections. Handwriting is overall clear but has some abbreviations and symbols that might lead to confusion. Page 2 contains species observations with some clearly noted and some unclear entries. Overall, a few entries may have differing interpretations due to handwriting styles.",
+  "page_1": {
+    "DATE": "7 July 2000",
+    "TIME": "0945-1015",
+    "FIELD#": "WCS-2724",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "tábor",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "Puerto Rico",
+        "ST.PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "WCS-2724",
+        "COUNTRY (if coastal collection)": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Muncipio Ponce",
+      "MAP SHEET": "",
+      "LOCALITY": "Río Inabón at 14 on NE side of Cato Channel 62 m near NE st. Ponce",
+      "LAT": "18.04900",
+      "LONG": "66.54910",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Some or 2720",
+      "METHOD CAPTURE": "2 dp",
+      "DEPTH CAPTURE": "0.5 m",
+      "PRESERVATIVE": "",
+      "ECOLOGICAL DATA": {
+        "GENERAL HABITAT": "Small lowland creek with riffles/pools (small/large stream, upland/lowland, swamp, beach, etc.)",
+        "ELEV.": "",
+        "STREAM WIDTH": "10-15",
+        "MAX DEPTH": "2 m",
+        "CURRENT": "fast",
+        "COLOR": "clear",
+        "TEMP": "",
+        "SALINITY": "",
+        "TIDE": "",
+        "BOTTOM TYPE": "cobbly, gravel, mud clay",
+        "VEGETATION": "",
+        "SHORE TYPE": "sand",
+        "ACC.#": "12344",
+        "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+      }
+    }
+  },
+  "page_2": {
+    "text": "Vid/Tag #5\nD-66-77 - Sicydium -\nB-78 - Blue Plentature\nB-79 - slight blue\nB-80-81 - Sicydium\nC-01-23 - \nC-24 - Awaos\nC-25-27 - Sicydium -\nC-28 - Gobomorris\nPhotos\nSicydium sp. - 4312 - 4426 - tag C-01\nBlush - 4277 - 4444 - tag C-06\nAwaos -\nSicydium - Small Blue (not purplatinum?) - C-27\nGobomorris - C-28"
+  }
+}

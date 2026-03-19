@@ -1,0 +1,69 @@
+{
+  "page_1": {
+    "STATION": "DEEP RUN",
+    "CREEK": "DRAIN",
+    "DATE": "20 NOV 1998",
+    "TIME": "1130-1300",
+    "FIELD#": "WCS-1419",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "WATERSHED / RIVER SYSTEM": "",
+        "DRAINAGE / STREAM": "TRENT RIVER"
+      },
+      "MARINE": {
+        "OCEAN / MAJOR BAY": "",
+        "MINOR BAY / ESTUARY / ISLAND": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTRY": "U.S.A.",
+      "STATE": "N. CAROLINA",
+      "COUNTY": "CRAVEN",
+      "LOCALITY": "Deep Run Drain approx 1.0 km above confluence with Trent River.",
+      "LATITUDE/LONGITUDE": "35.08000 / -77.00667",
+      "METHOD OF CAPTURE": "100 ft. seine",
+      "STREAM WIDTH (m)": "10",
+      "MAX DEPTH (m)": "1.2",
+      "CURRENT": "SLOW",
+      "SALINITY": "",
+      "HABITAT NOTES": ""
+    },
+    "ECOLOGICAL DATA": {
+      "WATER": {
+        "TEMP C": "18",
+        "CLARITY": "",
+        "COLOR": ""
+      },
+      "SUBSTRATE": "muck, mud",
+      "AQUATIC VEGETATION": "",
+      "RIPARIAN VEGETATION": "cypress, swamp",
+      "GENERAL HABITAT DESCRIPTION": "small blackwater stream"
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC. (on back)": ""
+  },
+  "page_2": {
+    "Coll. Act. #": "WCS-1419",
+    "Continent": "N. AMERICA",
+    "Country": "U.S.A.",
+    "Drainage/System/Subsyst.": "TRENT RIVER / DEEP RUN",
+    "Ocean-Region/Const.": "",
+    "ST": "NC",
+    "Co": "CRAVEN",
+    "Locality": "Deep Run Drain, ca. 1.0 km above confluence with Trent River.",
+    "Date": "20 NOV 1998",
+    "Time": "1130-1300",
+    "Coll'rs": "W. C. Starnes, J. D. McPhail",
+    "Method": "100 ft. seine",
+    "H2O Temp": "18",
+    "Current": "slow",
+    "Width": "10",
+    "Depth": "1.2",
+    "Color": "black",
+    "Substrate": "mud",
+    "Veget.": "cypress, swamp",
+    "Environs": "small blackwater stream",
+    "Comments": ""
+  },
+  "TRANSCRIPTION NOTES": "Page 1 identified as an NCSM Aquatic/Marine Field Data Sheet. Page 2 identified as a W.C. Starnes Collections card. Both pages are legible with clear handwriting. All data is transcribed as written. No ambiguous text or unassociated notes observed."
+}

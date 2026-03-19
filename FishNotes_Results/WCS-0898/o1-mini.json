@@ -1,0 +1,96 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: 'Collectors' entry illegible; LAT/LONG minus sign unclear (no negative sign written); County name 'S. shore' abbreviated; blank freshwater fields left empty by respondent. Page 2: 'Co.' abbreviation 'Am. Samoa' assumed; 'St.' left blank. Page 3: free‐form notes are faint and species names uncertain: 'Abidine diadema (black dorsal)', 'A. tiere?', 'Flammeo somumma' may be misspelled. Page 4: species list entries 'Adierx diadema' and 'A. tiere?' uncertain spelling. Legibility issues on pages 1 and 3 around scribbles. Form types identified: page_1 NCSM Aquatic/Marine Field Data Sheet; page_2 W.C. Starnes Collections card; page_3 Free-form notes; page_4 Species list card.",
+  "page_1": {
+    "FORM TYPE": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "7 Jun 1978",
+    "TIME": "1900-2000",
+    "FIELD#": "WCS-0898",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "",
+          "RIVER SUBBASINS": ""
+        },
+        "COUNTRY": "",
+        "ST/PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Amer. Samoa",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "S. shore",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I. Pago Pago Harbor at Utulei (behind Rainmaker Hotel)",
+      "LAT": "14.23495",
+      "LONG": "170.8090",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "",
+      "METHOD CAPTURE": "angling",
+      "DEPTH CAPTURE": "to 5m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "(small/large stream, upland/lowland, swamp; beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP.": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "FORM TYPE": "W.C. Starnes Collections card",
+    "Collector": "W.C. Starnes",
+    "Field#": "0898",
+    "Project": "WTP/sm-2",
+    "Drainage/System": "Pacific",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "Tutuila I. Pago Pago bay at Utulei behind Rainmaker Hotel",
+    "Date": "6/7/78",
+    "Time": "19-2000",
+    "Coll'rs": "W.C.S.",
+    "Method": "angling",
+    "H2O Temp": "85°",
+    "Current": "tidal",
+    "Width": "",
+    "Depth": "1-15 ft",
+    "Substrate": "rocky",
+    "Veget.": "",
+    "Shore": "back & rocky",
+    "Comments": ""
+  },
+  "page_3": {
+    "FORM TYPE": "Free-form notes",
+    "text": "Cheilodipterus macrodon\nCaranx sexfaciatus\nAbidine diadema (black dorsal)\nA. tiere?\nFlammeo somumma"
+  },
+  "page_4": {
+    "FORM TYPE": "Species list card",
+    "List ID": "0898 x",
+    "Species": [
+      { "name": "Cheilodipterus macrodon" },
+      { "name": "Caranx sexfasciatus" },
+      { "name": "Adierx diadema" },
+      { "name": "A. tiere?" },
+      { "name": "Flammeo sammara" }
+    ]
+  }
+}

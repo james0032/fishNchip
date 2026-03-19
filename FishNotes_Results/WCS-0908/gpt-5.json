@@ -1,0 +1,81 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "11 Jun 1978",
+    "TIME": "1130-1400",
+    "FIELD#": "WCS-6908",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I., east end at Cape Matatula",
+      "LAT": "14.2358 S",
+      "LONG": "170.5476 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "See 089?",
+      "COLLECTORS": "W.C. & C.B. Starnes, P. Batty",
+      "METHOD CAPTURE": "angling",
+      "DEPTH CAPTURE TO": "11'",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2126",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll. #": "6908",
+    "Continent": "",
+    "Country": "",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "Pacific",
+    "ST": "",
+    "Co": "Am. Samoa",
+    "Locality": "Tutuila I., Matatula point",
+    "Date": "11 Jun 1978",
+    "Time": "1130-1400",
+    "Coll'rs": "W.C. Starnes; P. Batty",
+    "Method": "angling",
+    "H2O Temp": "~85",
+    "Current": "tidal",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "reef rock",
+    "Veget.": "",
+    "Environs": "shore steep cliffs",
+    "Comments": "* 2 sharks seen [illegible]"
+  },
+  "TRANSCRIPTION NOTES": "Page 1 is the NCSM Aquatic/Marine Field Data Sheet. Several fields were unfilled on the original and are left as empty strings. Field# read as WCS-6908. Date and time appear as 11 Jun 1978 and 1130-1400. For marine data, 'Pacific' and 'Am. Samoa' were clearly written. Locality read as 'Tutuila I., east end at Cape Matatula' (handwriting for 'Matatula' was somewhat cramped but matched common place name). Latitude/Longitude were faint; interpreted as '14.2358 S' and '170.5476 W'—decimal places and some digits were difficult to distinguish. Permit looked like 'See 089?'—final digit unclear. Collectors looked like 'W.C. & C.B. Starnes, P. Batty'. Depth capture read 'to 11''. ACC.# appeared to be '2126' but the middle digit(s) were light; uncertainty noted.\nPage 2 is a W.C. Starnes Collections card photographed sideways; many entries were faint. 'Co: Am. Samoa', 'Locality: Tutuila I., Matatula point', 'Method: angling', 'H2O Temp: ~85', 'Current: tidal', 'Environs: shore steep cliffs', and 'Substrate: reef rock' were legible. Time matched page 1. The comments area contained notes that were largely illegible; only '* 2 sharks seen' could be read confidently—remaining words are marked '[illegible]'. Some fields (e.g., Width, Depth, Color, Veget.) were blank or too unclear to transcribe."
+}

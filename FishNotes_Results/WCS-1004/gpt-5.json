@@ -1,0 +1,50 @@
+{
+  "page_1": {
+    "Header": "GREAT LAKES/L SUPERIOR?",
+    "Coll#": "1004",
+    "Locality": "Spruce Lake (T61 R12 S18/19), St. Louis Co., Minn.",
+    "Date": "30 June 1964.",
+    "Coll'rs": "Mn. Dept. Consv.",
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Notropis heterolepis",
+        "count": "15",
+        "notes": "2 cleared & stain"
+      }
+    ],
+    "Det": "Det WCS 4/81"
+  },
+  "page_2": {
+    "W. C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "1004",
+      "Continent": "N. Am.",
+      "Country": "USA.",
+      "Drainage/System/Subsyst.": "Great Lakes / L. Superior?",
+      "Ocean-Region/Const.": "",
+      "ST": "Minn.",
+      "Co": "St. Louis",
+      "Locality": "Spruce Lake (T61 R12 S18/19)",
+      "Date": "30 June 1964",
+      "Time": "",
+      "Coll'rs": "Mn. Dept. Consv.",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Color": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Environs": "",
+      "Comments": "Aq'd - 1978 - U.T. (orig. U. Minn. 1974?) / 15- Notropis heterolepis (2 Cleared)"
+    }
+  },
+  "TRANSCRIPTION NOTES": [
+    "Page 1 appears to be a typed species list card; page 2 is a W. C. Starnes Collections card.",
+    "Uncertainty in handwritten comments on page 2: 'Aq'd' could be read as 'Aj'd'; the year in '(orig. U. Minn. 1974?)' is hard to read and might be 1977. I transcribed it as '1974?' with a question mark.",
+    "On page 1 the note reads '2 cleared & stain' (singular). This could possibly be 'stained' but the 'ed' is not visible; transcribed as written.",
+    "Abbreviations preserved as written: 'Mn. Dept. Consv.', 'N. Am.', 'USA.'.",
+    "All fields left blank on the W. C. Starnes card (Method, H2O Temp, Current, Width, Depth, Color, Substrate, Veget., Environs, Time, Ocean-Region/Const.) are recorded as empty strings."
+  ]
+}

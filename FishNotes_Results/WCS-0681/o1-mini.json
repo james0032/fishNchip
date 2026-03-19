@@ -1,0 +1,49 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1: W.C. Starnes Collections card",
+    "Collector names on page 1 were partially illegible; transcribed as 'WCS, Etnier, Brumbaugh, Davis' based on best reading",
+    "Depth value on page 1 '5-1' could represent '5.1' feet",
+    "Page 2: free-form map with handwritten annotations; layout and all text transcribed into a single string",
+    "Page 3: species list card"
+  ],
+  "page_1": {
+    "Coll. Act.#": "681",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Mobile/Ala./Coosa",
+    "Ocean-Region/Const.": "",
+    "ST.": "Ala.",
+    "Co.": "Calhoun",
+    "Locality": "Coldwater Spring, 6.3 mi W US-78 - Ala. 21 jct.; 1/4 mi N US 78 on Rt 109",
+    "Date": "6 Nov 1976",
+    "Time": "1000 / 2000",
+    "Coll'rs": "WCS, Etnier, Brumbaugh, Davis",
+    "Method": "seine",
+    "H2O Temp": "59°",
+    "Current & Width": "15'",
+    "Depth": "5-1",
+    "Color": "Clear",
+    "Substrate": "fine gravel-sand",
+    "Veget.": "Nasturtium, moss etc.",
+    "Environs": "grass",
+    "Comments": "Cottus pygmaeus - 100+ 3 observed - 1000 hrs.\nEtheostoma ditrema 3\nC. pygmaeus - 14 collected (8-U.T.W.) 2000 hrs."
+  },
+  "page_2": {
+    "text": "North arrow labeled 'N↑'.\nHorizontal line labeled 'US 78' with '6.3 mi' beneath it.\nVertical line intersecting US 78 on the right labeled 'Anniston'.\nBelow 'Anniston' the word 'outside'.\nBelow and to the right are slanted parallel lines labeled 'I-20' and a vertical 'Al. 21'.\nOn the left side of US 78 a vertical path labeled 'trail to water falls' leading to a small tree symbol with an arrow pointing at it."
+  },
+  "page_3": {
+    "Region": "MOBILE/ALABAMA/COOSA",
+    "Coll#": "681",
+    "Locality": "Coldwater Spring 6.3 m W US 78-Ala. 21 juct., 1/4 mi N US 78 on Rt 109, Calhoun Co., Ala.",
+    "Date": "6 Nov 1976",
+    "Collectors": "W Starnes, D. Etnier",
+    "Species List": [
+      {
+        "Number": "01",
+        "Species": "Cottus pygmaeus",
+        "Count": "6"
+      }
+    ],
+    "Det": "WCS 1976"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "15 May 1990",
+    "TIME": "",
+    "FIELD#": "WCS-0082",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "0101-163",
+        "BASIN (entering sea)": "Miss.",
+        "RIVER SUBBASINS": "Ohio/Tenn/ Little",
+        "COUNTRY": "USA",
+        "ST/PROV": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Blount",
+      "MAP SHEET": "",
+      "LOCALITY": "Little R. at US 411, 5.1 air mi ENE of Maryville",
+      "LAT": "35.7866 N",
+      "LONG": "83.8839 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, D.A. Etnier, R.A. Kuehne",
+      "METHOD CAPTURE": "Seine",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland river",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll#": "0082",
+    "Drainage/System": "Tenn./Little. STn. Co Blount",
+    "Locality": "Little R. at US 411",
+    "Date": "15 May 1990",
+    "Time": "",
+    "Coll'rs": "WCS, Etnier, R. Kuehne",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "P. [illegible] - 1 (species list attached)"
+  },
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet; page 2 is a W.C. Starnes Collections card. Several handwritten elements were difficult to read. Principal drainage code on page 1 interpreted as '0101-163' (uncertain digits). Basin written as 'Miss.'; river subbasins appear as 'Ohio/Tenn/' with 'Little' written below—recorded together as 'Ohio/Tenn/ Little'. Latitude on page 1 read as 35.7866 N but some digits were unclear; longitude read as 83.8839 W. Collector third name read as 'R.A. Kuehne' (handwriting ambiguous; could be misread). Locality includes '5.1 air mi ENE of Maryville' as written. On page 2, the 'Drainage/System' line appears to also include state/county information; transcribed verbatim as written. The 'Comments' entry contains a species abbreviation that was not legible; recorded as 'P. [illegible] - 1'. A verification/date mark ('v 2/8/01') appears near the top of page 1 and was not assigned to any field."
+}

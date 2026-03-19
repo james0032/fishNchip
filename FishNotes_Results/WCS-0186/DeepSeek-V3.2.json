@@ -1,0 +1,121 @@
+```json
+{
+    "TRANSCRIPTION NOTES": "Page 1 appears to be the front of a structured field data sheet. The handwriting is generally clear. 'TIME' field contains two separate time intervals, transcribed as such. 'FIELD#' is clearly WCS-10025. 'LOCALITY' text spans two printed lines. 'METHOD CAPTURE' contains text above and below the line; 'seine', '2.5 m', 'electrofishing boat', and 'backpack' are transcribed. 'WIDTH (M)' and 'MAX DEPTH (M)' values are written above the lines. 'TIDAL CYCLE' has 'mid rising' written, but it's partially on the printed line for 'METHOD CAPTURE'; it has been associated correctly. 'ACC. #' is blank and not transcribed. The lower portion of the page contains a species list in a table format, transcribed as an array of objects. Some species counts are crossed out; only the final, non-crossed numbers are transcribed. Notes column contains checkmarks, counts, and other annotations; transcribed as seen. 'Etheostoma rupestre' and 'Lepomis humilis' are written on the same line but separate rows in the table; treated as separate entries. Page 2 appears to be the back of the same form with 'ADD. NOTES / SPECIES LISTS ETC.' section. Contains freeform notes in list format, transcribed as a single text string.",
+    "page_1": {
+        "DATE": "9 OCT 2014",
+        "TIME": "1130-1430 / 1445-1615",
+        "FIELD#": "WCS-10025",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "DRAINAGE": "Lake Mattamuskeet Drainage",
+                "SYSTEM": "Mill Creek",
+                "SUBSYSTEM": ""
+            },
+            "MARINE": {
+                "OCEAN/REGION": "",
+                "CONSTITUENT": ""
+            }
+        },
+        "LOCALE DATA / COLLECTING INFORMATION": {
+            "CONTINENT": "",
+            "COUNTRY": "USA",
+            "ST": "NC",
+            "COUNTY": "Hyde",
+            "LOCALITY": "Mill Creek, at end of Mill Creek Rd., off SR 1332 (Fairfield Rd.). ca. 4 mi. W. Fairfield. / Mouth at Mattamuskeet Lake ca. 3 mi. W. Fairfield.",
+            "LAT/LONG": "35.55444 N, -76.29472 W / 35.55500 N, -76.29639 W"
+        },
+        "ECOLOGICAL DATA": {
+            "METHOD CAPTURE": "seine (2.5 m) / electrofishing boat (D/C) / backpack",
+            "H2O TEMP (°C)": "25.5",
+            "TIDAL CYCLE": "mid rising",
+            "SALINITY (PPT)": "",
+            "STREAM WIDTH (M)": "6-7",
+            "MAX DEPTH (M)": "1.5",
+            "CURRENT": "slow",
+            "SUBSTRATE": "muddy",
+            "COVER": "veg., snags",
+            "VEGETATION": "Hydrilla, Potamogeton, milfoil",
+            "ENVIRONS": "cypress, ag.",
+            "COLLECTORS": "E. Pendleton, B. Tracy, M. DeMarco, J. McCord",
+            "ACC. #": ""
+        },
+        "species_list": [
+            {
+                "number": "1",
+                "name": "Etheostoma rupestre",
+                "count": "3",
+                "notes": "✔"
+            },
+            {
+                "number": "2",
+                "name": "Lepomis humilis",
+                "count": "2",
+                "notes": "✔"
+            },
+            {
+                "number": "3",
+                "name": "Lepomis macrochirus",
+                "count": "18",
+                "notes": "✔"
+            },
+            {
+                "number": "4",
+                "name": "Lepomis gulosus",
+                "count": "5",
+                "notes": ""
+            },
+            {
+                "number": "5",
+                "name": "Lepomis microlophus",
+                "count": "6",
+                "notes": ""
+            },
+            {
+                "number": "6",
+                "name": "Pomoxis nigromaculatus",
+                "count": "1",
+                "notes": ""
+            },
+            {
+                "number": "7",
+                "name": "Ameiurus natalis",
+                "count": "2",
+                "notes": ""
+            },
+            {
+                "number": "8",
+                "name": "Notemigonus crysoleucas",
+                "count": "3",
+                "notes": ""
+            },
+            {
+                "number": "9",
+                "name": "Notropis petersoni",
+                "count": "11",
+                "notes": ""
+            },
+            {
+                "number": "10",
+                "name": "Erimyzon sucetta",
+                "count": "1",
+                "notes": ""
+            },
+            {
+                "number": "11",
+                "name": "Lepomis auritus",
+                "count": "4",
+                "notes": "2"
+            },
+            {
+                "number": "12",
+                "name": "Lepomis punctatus",
+                "count": "13",
+                "notes": "2"
+            }
+        ]
+    },
+    "page_2": {
+        "text": "ADD. NOTES / SPECIES LISTS ETC.:\n• All fish released after processing.\n• 2 seines in mouth of Mill Cr. at Lake Mattamuskeet, plus 1 seine 100 m upstream (site 1).\n• Backpack electrofishing for 20 min in mouth of Mill Cr.\n• Boat electrofishing for ca. 1 hr in Lake Mattamuskeet from mouth of Mill Cr. south ca. 200 m along shoreline.\n• Water clarity poor due to wind.\n• Many Hydrilla rafts floating in lake."
+    }
+}
+```

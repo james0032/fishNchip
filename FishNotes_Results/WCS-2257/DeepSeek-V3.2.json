@@ -1,0 +1,89 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a structured NCSM Aquatic/Marine Field Data Sheet. The handwriting is mostly legible, but the ink is faded in places. 'SPECIES LISTS ETC.' field contains a handwritten species list which has been structured as an array of objects. Page 2 appears to be a continuation of free-form notes from the 'SPECIES LISTS ETC.' section on page 1, so it is represented as a 'text' field under page_2. The handwriting on page 2 is very small and cramped; some words are uncertain. The phrase 'seined shallow...' at the bottom of page 2 may be a continuation of notes or a separate observation, but is included in the main text block as no distinct field labels are present.",
+  "page_1": {
+    "NCSM AQUATIC / MARINE FIELD DATA SHEET": {
+      "DATE": "25 APR 1979",
+      "TIME": "0900-1100",
+      "FIELD#": "WCS-1460",
+      "REGIONAL DATA": {
+        "FRESHWATER": {
+          "CONTINENT": "N. AMER.",
+          "COUNTRY": "U.S.A.",
+          "STATE": "NC",
+          "COUNTY": "Carteret",
+          "DRAINAGE / SYSTEM": "W/Little R."
+        },
+        "MARINE": {
+          "CONTINENT": "",
+          "COUNTRY": "",
+          "STATE": "",
+          "COUNTY": "",
+          "REGION": "",
+          "CONSTITUENT": ""
+        }
+      },
+      "LOCALE DATA / COLLECTING INFORMATION": {
+        "LOCALITY": "White Oak R. at Hwy 24 bridge, approx. 0.5 mi. S. of intersection with Hwy 70.",
+        "COORDINATES": {
+          "LAT. (N)": "34.72335",
+          "LONG. (W)": "76.95220"
+        },
+        "METHOD CAPTURE": "seine 6', 10' 6\" x 6' D bag, also 4'",
+        "ECO. STREAM / TIDAL DATA": {
+          "STREAM WIDTH / MAX DEPTH": "45 m",
+          "CURRENT": "sluggish",
+          "SALINITY": "slight",
+          "BOTTOM TYPE / SUBSTRATE": "silt, sand, some shells"
+        }
+      },
+      "ACC.#": "",
+      "ADD. NOTES / SPECIES LISTS ETC.": [
+        {
+          "number": "1",
+          "name": "Fundulus heteroclitus",
+          "count": "25",
+          "notes": "Marsh minnows, 5-7 cm S.L."
+        },
+        {
+          "number": "2",
+          "name": "Gambusia affinis",
+          "count": "20",
+          "notes": "females & juv."
+        },
+        {
+          "number": "3",
+          "name": "Mugil cephalus",
+          "count": "10",
+          "notes": "Striped mullet, 10-12 cm S.L."
+        },
+        {
+          "number": "4",
+          "name": "Menidia beryllina",
+          "count": "20",
+          "notes": "Tidewater silversides"
+        },
+        {
+          "number": "5",
+          "name": "Poecilia latipinna",
+          "count": "4",
+          "notes": "Sailfin molly, 3-5 cm"
+        },
+        {
+          "number": "6",
+          "name": "Lagodon rhomboides",
+          "count": "4",
+          "notes": "pinfish, 3-4 cm"
+        },
+        {
+          "number": "7",
+          "name": "Leiostomus xanthurus",
+          "count": "2",
+          "notes": "spot, 3-4 cm"
+        }
+      ]
+    }
+  },
+  "page_2": {
+    "text": "Continued from back of page 1 (WCS-1460) All fishes collected at bridge or just downstream on S side in shallow marginal vegetation; also present but not collected: several Fundulus majalis (striped killifish) observed but not taken, too fast. Water clear, shallow (0.2-0.5 m), very slight current, no salinity measured but slight brackish taste. Vegetation: widgeon grass (Ruppia), some Myriophyllum, and filamentous algae on pilings. seined shallow mud flat on north side of bridge as well, only F. heteroclitus present there."
+  }
+}

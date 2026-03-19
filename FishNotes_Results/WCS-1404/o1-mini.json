@@ -1,0 +1,75 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1 form identified as a species list card with typed and handwritten entries.",
+    "Page 2 form identified as a W.C. Starnes Collections card.",
+    "Substrate field on page 2 reads 'cobble-gravel, vold.' – 'vold.' is uncertain.",
+    "Veget. field on page 2 reads 'algae, submersed veget.' – exact spelling uncertain ('submergent' vs 'submersed').",
+    "Abbreviation 'rip.' in Environs interpreted as 'riparian'."
+  ],
+  "page_1": {
+    "form_type": "Species list card",
+    "Region": "COLUMBIA/YAKIMA",
+    "Coll#": "1404",
+    "Locality": "Ahtanum Cr. at S 16th Ave 3-4 mi W Yakima, Yakima Co., Wa.",
+    "Date": "30 June 1981",
+    "Collectors": "W & L Starnes",
+    "SpeciesList": [
+      {
+        "No": "01",
+        "Species": "Acrocheilus alutaceus",
+        "Count": "92",
+        "Notes": "10-UT, 3-WCD, 3-REJ, 5-U Fla"
+      },
+      {
+        "No": "02",
+        "Species": "Ptychocheilus oregonensis",
+        "Count": "10",
+        "Notes": ""
+      },
+      {
+        "No": "04",
+        "Species": "Rhinichthys osculus",
+        "Count": "6",
+        "Notes": ""
+      },
+      {
+        "No": "05",
+        "Species": "Catostomus columbianus",
+        "Count": "20",
+        "Notes": ""
+      },
+      {
+        "No": "06",
+        "Species": "Cottus rhotheus",
+        "Count": "8",
+        "Notes": ""
+      }
+    ],
+    "Det": "WCS",
+    "Det Date": "8/81"
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll. Act.#": "1404",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Columbia - Yakima",
+    "Ocean-Region/Const.": "",
+    "ST": "Wash.",
+    "Co": "Yakima",
+    "Locality": "Ahtanum C. - S 16th Ave 3-4 mi W Yakima",
+    "Date": "30 June 1981",
+    "Time": "16-1700",
+    "Coll'rs": "W & L S.",
+    "Method": "12' seine",
+    "H2O Temp": "~70°",
+    "Current": "mod.",
+    "Width": "3-15'",
+    "Depth": "0.5-3'",
+    "Color": "Clear",
+    "Substrate": "cobble-gravel, vold.",
+    "Veget.": "algae, submersed veget.",
+    "Environs": "rip. bushes, fields",
+    "Comments": "Acrocheilus very abundant in some deep pools w/ mod. current"
+  }
+}

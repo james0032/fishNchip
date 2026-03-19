@@ -1,0 +1,52 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: The word 'N. Am' under Continent and 'W. Cen ATL' under Ocean-Region/Const. may be abbreviations for 'North America' and 'Western Central Atlantic' but were transcribed exactly as written. Handwriting for 'Gymnothorax moringa' may be difficult to interpret, but is clear here. Page 2: 'Atlantic O.' under Drainage/System could be read as 'Atlantic Ocean.' Handwriting is consistent for locality and collector fields on both pages. The species name 'moringa' looks clear but could be interpreted as 'morin ga'; transcribed as written. The field 'Method' on page 2 is filled with a question mark.",
+  "page_1": {
+    "Coll. Act.#": "543",
+    "Continent": "N. Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "W. Cen ATL",
+    "ST": "FL",
+    "Co": "Monroe",
+    "Locality": "Ohio Key",
+    "Date": "2/28/76",
+    "Time": "",
+    "Coll'rs": "G. Tolbert",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "1 Gymnothorax moringa"
+  },
+  "page_2": {
+    "Drainage/System": "Atlantic O.",
+    "W.C. STARNES": "",
+    "Coll#": "543 Wm/FL-18",
+    "Co.": "Monroe",
+    "St.": "Fla.",
+    "Locality": "Ohio Key",
+    "Date": "2/28/76",
+    "Time": "",
+    "Coll'rs": "G. Tolbert",
+    "Method": "?",
+    "H2O Temp.": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Shore": "",
+    "Comments": "",
+    "Species list": [
+      {
+        "No. Spns.": "1",
+        "Species": "Gymnothorax moringa"
+      }
+    ]
+  }
+}

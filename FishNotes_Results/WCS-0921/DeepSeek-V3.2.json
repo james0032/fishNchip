@@ -1,0 +1,130 @@
+```json
+{
+    "TRANSCRIPTION NOTES": {
+        "page_1": "Form type: W.C. Starnes Collections card. Most text is legible. Field 'Current' is written over by a checkmark and appears to be 'none'. The 'Comments' field entry is crossed out and is not transcribed. The card has handwritten numbers '10', '12', and possibly '13' near the top; these are not associated with labeled fields and are not transcribed as they appear to be external annotations or filing numbers. 'Depth' value is partially obscured but appears to be '0-0.5'. 'Coll'rs' is abbreviated.",
+        "page_2": "Form type: Species list card. The card is a numbered list with columns for Species Name, #, and Notes. The numbers are pre-printed and handwritten in the '#' column. The 'Notes' column contains various symbols and abbreviations which are transcribed as written. Entry #12 is fully scribbled out and is omitted. The back of the card is blank, so no 'page_3' is created.",
+        "general": "Following instructions: crossed-out text ignored, continuation lines included in same field."
+    },
+    "page_1": {
+        "Coll. Act.#": "WCS-1499",
+        "Continent": "N. Amer.",
+        "Country": "USA",
+        "Drainage/System/Subsyst.": "Savannah R.",
+        "Ocean-Region/Const.": "",
+        "ST": "GA",
+        "Co": "Richmond",
+        "Locality": "Savannah River at Savannah R. Bluff Lock & Dam. Upper side of dam.",
+        "Date": "5/6/76",
+        "Time": "1300-1400",
+        "Coll'rs": "W. C. Starnes, J. L. Beadles",
+        "Method": "Seine 30'",
+        "H2O Temp": "23°C",
+        "Current": "none",
+        "Width": "150-200 m",
+        "Depth": "0-0.5 m",
+        "Color": "clear",
+        "Substrate": "rock, sand, silt",
+        "Veget.": "",
+        "Environs": "",
+        "Comments": ""
+    },
+    "page_2": [
+        {
+            "number": "1",
+            "species_name": "Lepisosteus osseus",
+            "count": "2",
+            "notes": "J"
+        },
+        {
+            "number": "2",
+            "species_name": "Dorosoma cepedianum",
+            "count": "10",
+            "notes": ""
+        },
+        {
+            "number": "3",
+            "species_name": "Dorosoma petenense",
+            "count": "6",
+            "notes": ""
+        },
+        {
+            "number": "4",
+            "species_name": "Notemigonus crysoleucas",
+            "count": "4",
+            "notes": ""
+        },
+        {
+            "number": "5",
+            "species_name": "Notropis hudsonius",
+            "count": "30",
+            "notes": "A"
+        },
+        {
+            "number": "6",
+            "species_name": "Notropis lutipinnis",
+            "count": "1",
+            "notes": ""
+        },
+        {
+            "number": "7",
+            "species_name": "Pimephales vigilax",
+            "count": "4",
+            "notes": ""
+        },
+        {
+            "number": "8",
+            "species_name": "Carpiodes cyprinus",
+            "count": "3",
+            "notes": ""
+        },
+        {
+            "number": "9",
+            "species_name": "Ictiobus bubalus",
+            "count": "1",
+            "notes": ""
+        },
+        {
+            "number": "10",
+            "species_name": "Ameiurus catus",
+            "count": "5",
+            "notes": ""
+        },
+        {
+            "number": "11",
+            "species_name": "Ameiurus natalis",
+            "count": "11",
+            "notes": ""
+        },
+        {
+            "number": "13",
+            "species_name": "Lepomis gulosus",
+            "count": "2",
+            "notes": ""
+        },
+        {
+            "number": "14",
+            "species_name": "Lepomis macrochirus",
+            "count": "4",
+            "notes": ""
+        },
+        {
+            "number": "15",
+            "species_name": "Lepomis microlophus",
+            "count": "1",
+            "notes": ""
+        },
+        {
+            "number": "16",
+            "species_name": "Micropterus salmoides",
+            "count": "2",
+            "notes": ""
+        },
+        {
+            "number": "17",
+            "species_name": "Pomoxis nigromaculatus",
+            "count": "3",
+            "notes": ""
+        }
+    ]
+}
+```

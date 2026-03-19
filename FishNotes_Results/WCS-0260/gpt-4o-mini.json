@@ -1,0 +1,64 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Identified as W.C. Starnes Collections card. Some text is hard to read due to handwriting quality, especially in 'Comments' and 'Environs'.",
+    "page_2": "Identified as field notes. Some species names and counts might be misread due to crossed-out entries."
+  },
+  "page_1": {
+    "Coll. Act.#": "0260",
+    "Continent": "N. AM",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "Medi/Is/Res/",
+    "ST": "TN",
+    "Co": "Polk/Bradley",
+    "Locality": "Conasauga R (2 locations) Isle above",
+    "Date": "6/9/74",
+    "Time": "",
+    "Coll'rs": "WCS Pattinson, Roberts B.K. Dickinson",
+    "Method": "Snorkel",
+    "H2O Temp": "",
+    "Current": "swift",
+    "Width": "30-40",
+    "Depth": "1-4",
+    "Color": "",
+    "Substrate": "Rock, Sand",
+    "Veget.": "",
+    "Environs": "Brusit",
+    "Comments": "E* Acanthobotus - 1 E* Stigmatulum - 18 P. Anticetilatus - 2 P. Charoides Carbonarium - 1 AT TN 74 ISLG"
+  },
+  "page_2": {
+    "STREAM LOCALITY": "Conasauga R below RR bridge & at TN 74.",
+    "COLLECTION NO.": "CWT 3",
+    "COUNTY": "Polk County",
+    "DATE": "6/9/74",
+    "NOTES": "DEPTH 1-4\" WIDTH 30-40\" CURRENT \"\" SUBSTRATE rock sand",
+    "SHORE": "rock",
+    "MISC": "small collection",
+    "SPECIES COLLECTED": [
+      {
+        "Species": "Hypsilurus and carolinus",
+        "Count": "1"
+      },
+      {
+        "Species": "P. capricolaarium",
+        "Count": "2"
+      },
+      {
+        "Species": "Stigmatorhynchus",
+        "Count": "1"
+      },
+      {
+        "Species": "Lepomis auritus",
+        "Count": "m.s.-2"
+      },
+      {
+        "Species": "P. capricolaarium",
+        "Count": "1"
+      },
+      {
+        "Species": "P. ",
+        "Count": "1"
+      }
+    ]
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "TRANSCRIPTION NOTES": "The date was somewhat unclear due to a smudge; the time format was consistent but illegible after 1800 for both pages. Some species names on the second page were difficult to read. The form identified is NCSM Aquatic/Marine Field Data Sheet.",
+  "page_1": {
+    "DATE": "9 Nov 2011",
+    "TIME": "1730-1800",
+    "FIELD#": "WCS-2969",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "Mise/phil, Tern/lith",
+        "RIVER SUBBASINS": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": ""
+      },
+      "COUNTRY": "USA",
+      "ST.PROV": "TN"
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Blount",
+      "MAP SHEET": "",
+      "LOCALITY": "L. the R. shore area 50-150 m below",
+      "LAT": "35.7865",
+      "LONG": "-83.8932",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "TWA 1189",
+      "COLLECTORS": "See 2967",
+      "METHOD CAPTURE": "bp seining",
+      "DEPTH CAPTURE": "to 1 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland river",
+      "ELEV": "25-50",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "2 ft",
+      "CURRENT": "Vary",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "Small rubble/cobble",
+      "VEGETATION": "",
+      "SHORE TYPE": "Hipp. sand",
+      "ACC.#": "126472",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": "up in 1 ft."
+    }
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "name": "Largemouth bass",
+        "count": 1,
+        "notes": ""
+      },
+      {
+        "name": "Compost",
+        "count": "Common",
+        "notes": "few"
+      },
+      {
+        "name": "Hy. audrips",
+        "count": "",
+        "notes": "few"
+      },
+      {
+        "name": "Notropis leuciscus",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "N. telascoops",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Hypentelium nigricans",
+        "count": "",
+        "notes": "few"
+      },
+      {
+        "name": "Not- alburnus",
+        "count": 2,
+        "notes": ""
+      },
+      {
+        "name": "Cat. catostomum",
+        "count": "",
+        "notes": "few"
+      },
+      {
+        "name": "Etheostoma jesse",
+        "count": "",
+        "notes": "few"
+      },
+      {
+        "name": "Etheostoma ruf.",
+        "count": "",
+        "notes": "common"
+      },
+      {
+        "name": "Etheostoma smartee",
+        "count": "",
+        "notes": "few"
+      }
+    ],
+    "text": "Collecting specimen directly."
+  }
+}

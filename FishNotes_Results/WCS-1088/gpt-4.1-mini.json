@@ -1,0 +1,106 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: Species list card. All text is legible. 'tub. males' assumed to mean tuberculated males.",
+    "page_2": "Form type: Species list card continuation. 'Det WCS 12/79' likely refers to determination by WCS in December 1979.",
+    "page_3": "Form type: W.C. Starnes Collections card. Handwritten text legible but some abbreviations require interpretation (e.g. 'mod.' for moderate, 'opp tubb' for opp tuberculated?, 'expan etc'). Some text uncertain: 'deds atid 0 tain' unclear and possibly misspelled or shorthand. Date '6 July 1979' inferred (last digit of year is ambiguous but likely 9)."
+  },
+  "page_1": {
+    "Location": "CAPE FEAR/BLACK/SOUTH R.",
+    "Coll#": "1088",
+    "Locality": "South R. - US 701, @ 16 mi S Clinton, Sampson Co., N.C. 6 July 1979. W. & L. Starnes",
+    "SpeciesList": [
+      {
+        "No.": "01",
+        "Name": "Esox americanus",
+        "Count": "1"
+      },
+      {
+        "No.": "02",
+        "Name": "E. niger",
+        "Count": "1"
+      },
+      {
+        "No.": "03",
+        "Name": "Anguilla rostrata",
+        "Count": "1"
+      },
+      {
+        "No.": "04",
+        "Name": "Hybopsis sp.",
+        "Count": "2",
+        "Notes": "tub. males"
+      },
+      {
+        "No.": "05",
+        "Name": "Notropis cummingsae",
+        "Count": "58"
+      },
+      {
+        "No.": "06",
+        "Name": "Erimyzon oblongus",
+        "Count": "1",
+        "Notes": "y-o-y"
+      },
+      {
+        "No.": "07",
+        "Name": "Noturus insignis",
+        "Count": "3",
+        "Notes": "1 y-o-y"
+      },
+      {
+        "No.": "08",
+        "Name": "Enneacanthus chaetodon",
+        "Count": "1"
+      }
+    ]
+  },
+  "page_2": {
+    "Location": "CAPE FEAR/BLACK/SOUTH R.",
+    "Coll#": "1088 (cont'd)",
+    "SpeciesList": [
+      {
+        "No.": "09",
+        "Name": "Lepomis auritus",
+        "Count": "1"
+      },
+      {
+        "No.": "10",
+        "Name": "Etheostoma elmstedi",
+        "Count": "8"
+      },
+      {
+        "No.": "11",
+        "Name": "E. serriferum",
+        "Count": "2"
+      },
+      {
+        "No.": "12",
+        "Name": "Percina crassa",
+        "Count": "7"
+      }
+    ],
+    "DeterminedBy": "WCS 12/79"
+  },
+  "page_3": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "1088",
+      "Drainage/System": "Cape Fear/Black/South",
+      "ST": "N.C.",
+      "Co.": "Sampson",
+      "Locality": "South R. US 701 16 mi S Clinton",
+      "Date": "6 July 1979",
+      "Time": "1930",
+      "Coll'rs": "W. & L. S.",
+      "Method": "seine",
+      "H2O Temp": "75°",
+      "Current": "mod.",
+      "Width": "30-40",
+      "Depth": "1-3 ft",
+      "Substrate": "sand w/ fine gravel",
+      "Veget.": "opp tubb",
+      "Color": "deds atid 0 tain",
+      "Shore": "expan etc",
+      "Comments": "Hybopsis + gravel run"
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1 form identified as NCSM Aquatic/Marine Field Data Sheet.",
+    "DATE '11 Jun 1978' is handwritten; the year '1978' was faintly written above the line.",
+    "FIELD# entered as 'WCS-6908' by combining printed 'WCS' with handwritten '6908'.",
+    "COLLECTORS read as 'WC & CB Starnes, P. Butty'; the surname 'Butty' (or 'Butts') is unclear.",
+    "LATITUDE '14.23535' and LONGITUDE '170.5476 W' are written in decimals instead of degrees/minutes.",
+    "PERMIT read as 'see 0857'.",
+    "ACC.# appears as '2726', but the first digit could be a '2' or a '7'; assumed '2726'.",
+    "Page 2 form identified as W.C. Starnes Collections Card.",
+    "Coll. Act.# taken as '6908' from top-right scribble adjacent to 'W.C. STARNES'.",
+    "DATE on page 2 shows '/Jun/78' with missing day number; transcribed exactly as written.",
+    "H2O Temp noted as '>85'; the '>' symbol is faint and could be an overwriting.",
+    "DEPTH on card reads '100'.",
+    "Current entered as 'tidal'.",
+    "Substrate 'rock/pavement' is handwritten after 'Substrate'.",
+    "Bottom-left free-form notes are very faint and partially illegible; transcription is approximate."
+  ],
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "11 Jun 1978",
+    "TIME": "1130-1400",
+    "FIELD#": "WCS-6908",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I, east end at Cape Matatula",
+      "LAT": "14.23535",
+      "LONG": "170.5476 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "see 0857",
+      "COLLECTORS": "WC & CB Starnes, P. Butty",
+      "METHOD CAPTURE": "angling",
+      "DEPTH CAPTURE": "to 16'",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2726",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections Card",
+    "Coll. Act.#": "6908",
+    "Continent": "",
+    "Country": "",
+    "Drainage/System/Subsyst.": "Am. Samoa",
+    "Co.": "",
+    "Locality": "Tutuila I, E end Matatula Point",
+    "Date": "/Jun/78",
+    "Time": "1130-1400",
+    "Coll'rs": "W.C. Starnes, P. Butts",
+    "Method": "",
+    "H2O Temp": ">85",
+    "Current": "tidal",
+    "Width": "",
+    "Depth": "100",
+    "Color": "",
+    "Substrate": "rock/pavement",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "",
+    "No. spns": "",
+    "Species": "",
+    "text": "* 2 marks seen - 1 family\n4-5 C. melapterus then large no\n7 - poorly group up\n-1 large jack - 8 mm cont\nL. semicrinitus fam"
+  }
+}

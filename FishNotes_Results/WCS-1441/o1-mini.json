@@ -1,0 +1,52 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 form interpreted as a Species List Card from the NCSM collection; spelling of 'estuarary' retained as written. Page 2 form identified as W.C. Starnes Collections card. In the Comments field on page 2, the parenthetical abbreviation '(DAE)' and the count '4' were difficult to read and may be uncertain. 'Bradley Cr. estuary' abbreviated as 'Cr.' on page 2; depth unit (71') presumed feet. Several fields on page 2 were left blank on the original.",
+  "page_1": {
+    "Form Type": "Species List Card",
+    "Region": "ATLANTIC/W NOR/Nor. Carolina",
+    "Collection Number": "1441",
+    "Locality": "Bradley Creek estuarary at Wrightsville Ave., New Hanover Co., NC.",
+    "Date": "9 Oct 1981",
+    "Collectors": [
+      "D. Etnier",
+      "P. Shute",
+      "A. Haines"
+    ],
+    "Species List": [
+      {
+        "Number": "01",
+        "Species": "Fundulus luciae",
+        "Count": "4"
+      }
+    ],
+    "Determined by": "Etnier",
+    "Determination Date": "10/81"
+  },
+  "page_2": {
+    "Form Type": "W.C. Starnes Collections Card",
+    "Coll. Act.#": "1441",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Atlantic / W Nor",
+    "Ocean-Region/Const.": "",
+    "ST": "N.C.",
+    "Co": "New Hanover",
+    "Locality": "Bradley Cr. estuary - Wrightsville Ave",
+    "Date": "9 Oct 1981",
+    "Time": "",
+    "Coll'rs": [
+      "D. Etnier",
+      "P. Shute",
+      "A. Haines"
+    ],
+    "Method": "seine",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "71'",
+    "Color": "",
+    "Substrate": "mud",
+    "Veget.": "Spartina",
+    "Environs": "Marsh",
+    "Comments": "salinity - 1-5 ppt; Aged - 11/81 (DAE) - 4 - Fundulus luciae"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Page identified as a species list card. Some minor uncertainty about the initials and names - 'D. Etnier, P. Shute, A, Haines'.",
+    "page_2": "Page identified as a W.C. Starnes Collections card. Some handwritten text partially unclear, especially the word after 'salinity' and a few names are written with initials only making full certainty difficult. The 'Method' field was handwritten over with some text; interpreted as 'seine'. 'Drainage/System/Subsyst.' value has 'Atlantic / W Nor'. 'Environs' handwritten as 'Marsh'. Several abbreviations and unclear text in the 'Comments' including '1-5 ppt' and a date '11/81' which appears to be a post-collection annotation."
+  },
+  "page_1": {
+    "Collection": {
+      "Region": "ATLANTIC / W NOR / Nor. Carolina",
+      "Collection Number": "1441",
+      "Locality": "Bradley Creek estuary at Wrightsville Ave., New Hanover Co., NC.",
+      "Date": "9 Oct 1981",
+      "Collectors": "D. Etnier, P. Shute, A, Haines"
+    },
+    "Species_List": [
+      {
+        "Number": "01",
+        "Species": "Fundulus luciae",
+        "Count": "4"
+      }
+    ],
+    "Determined_By": "Etnier 10/81"
+  },
+  "page_2": {
+    "W.C. Starnes Collections": {
+      "Coll. Act.#": "1441",
+      "Continent": "N. Am.",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "Atlantic / W Nor",
+      "Ocean-Region/Const.": "",
+      "ST": "N.C.",
+      "Co": "New Hanover",
+      "Locality": "Bradley Cr. estuary - Wrightsville Ave",
+      "Date": "9 Oct 1981",
+      "Time": "",
+      "Coll'rs": "D. Etnier, P. Shute, A. Haines",
+      "Method": "seine",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "puddler 71'",
+      "Color": "",
+      "Substrate": "mud",
+      "Veget.": "Spartina",
+      "Environs": "Marsh",
+      "Comments": "salinity - 1-5 ppt 4 Aged - 11/81 (DAE) - 3 Fundulus luciae"
+    }
+  }
+}

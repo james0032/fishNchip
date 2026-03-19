@@ -1,0 +1,134 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+      "notes": [
+        "The 'ADDITIONAL NOTES' section contains a series of numbered lines with species names and counts, which has been transcribed as a species list. All handwriting is clear and easily associated with fields.",
+        "The 'LOCALITY' field text appears to be a continuation onto a second line, both included.",
+        "No legibility issues. All text was transcribed with high confidence."
+      ]
+    },
+    "page_2": {
+      "form_type": "Species List Card",
+      "notes": [
+        "This appears to be a dedicated species list card, separate from the main data sheet. It is formatted as a simple list with a 'REMARKS' section at the bottom.",
+        "Handwriting is clear. All text was transcribed with high confidence."
+      ]
+    },
+    "page_3": {
+      "form_type": "W.C. Starnes Collections Card",
+      "notes": [
+        "This is a summary collections card with handwritten entries for multiple fields.",
+        "The 'DATE' field includes a 'S' prefix before the date, which has been transcribed exactly as written.",
+        "The 'LAT/LONG' field entries for multiple stops have been transcribed as a single string, as they appear on the same line. A '?' mark after the latitude value has been included.",
+        "Handwriting is generally clear. All text was transcribed with high confidence."
+      ]
+    }
+  },
+  "page_1": {
+    "DATE": "13 May 1997",
+    "TIME": "1100-1300",
+    "FIELD#": "WCS-10856",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "OCEAN": "South Atlantic",
+        "OCEAN REGION": "",
+        "STATE": "SC",
+        "COUNTY": "Charleston"
+      },
+      "MARINE": {
+        "OCEAN": "",
+        "OCEAN REGION": "",
+        "STATE": "",
+        "COUNTY": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "Big Bay Creek and unnamed tributary at boat ramp, N of McCellanville.",
+      "LAT/LONG": "33.09948 / 79.46338",
+      "METHOD CAPTURE": "Seine (15ft.) / Diving",
+      "WATER": {
+        "SALINITY": "Fresh",
+        "TEMP (C)": "21",
+        "TURBIDITY": "clear"
+      },
+      "STREAM": {
+        "WIDTH": "10-15 m",
+        "MAX DEPTH": "1 m",
+        "CURRENT": "Sluggish",
+        "SUBSTRATE": "Silt/Clay",
+        "SHORE VEGETATION": "Cypress/Gum"
+      }
+    },
+    "ECOLOGICAL DATA": {
+      "DESCRIPTION": "Cypress/Gum swamp, open water in creek.",
+      "ASSOCIATED SPECIES/COMMUNITY": "L. macrochirus, E. serrula, L. auritus, F. olivaceus"
+    },
+    "ACC.#": "",
+    "ADDITIONAL NOTES": {
+      "species_list": [
+        {
+          "number": "1",
+          "species": "Notropis cummingsae",
+          "count": "9"
+        },
+        {
+          "number": "2",
+          "species": "Elassoma zonatum",
+          "count": "2"
+        },
+        {
+          "number": "3",
+          "species": "Lucania goodei",
+          "count": "25"
+        },
+        {
+          "number": "4",
+          "species": "Erismatopterus harveyi",
+          "count": "3"
+        },
+        {
+          "number": "5",
+          "species": "Etheostoma serrula",
+          "count": "1"
+        },
+        {
+          "number": "6",
+          "species": "Lepomis macrochirus",
+          "count": "5"
+        },
+        {
+          "number": "7",
+          "species": "Lepomis auritus",
+          "count": "2"
+        }
+      ]
+    }
+  },
+  "page_2": {
+    "text": "1. Notropis cummingsae 9\n2. Elassoma zonatum 2\n3. Lucania goodei 25\n4. Erismatopterus harveyi 3\n5. Etheostoma serrula 1\n6. Lepomis macrochirus 5\n7. Lepomis auritus 2\n8. Fundulus olivaceus 15\nREMARKS: Several F. olivaceus too fast for seine."
+  },
+  "page_3": {
+    "Coll. Act. #": "10856",
+    "Continent": "N. Amer.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Santee R.",
+    "Ocean-Region/Const.": "",
+    "ST": "SC",
+    "Co": "Charleston",
+    "Locality": "Big Bay Creek and trib., McClellanville",
+    "Date": "S 13 May 1997",
+    "Time": "1100-1300",
+    "Coll'rs": "WCS, WPS",
+    "Method": "Seine/diving",
+    "H2O Temp": "21C",
+    "Current": "Slow",
+    "Width": "10-15m",
+    "Depth": "1m",
+    "Color": "Clear",
+    "Substrate": "Mud",
+    "Veget.": "Cypress/Gum",
+    "Environs": "Swamp",
+    "Comments": "N 33°05.969? / W 79°27.803 N 33°05.981 / W 79°27.801"
+  }
+}

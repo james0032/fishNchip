@@ -1,0 +1,107 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "7 Sept 1968",
+    "TIME": "",
+    "FIELD#": "WCS-0021",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Narragansett Bay",
+        "RIVER SUBBASINS (entering sea)": "Providence / Pawtuxet / Blackstone",
+        "COUNTRY": "USA",
+        "ST/PROV.": "MA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Worchester",
+      "MAP SHEET": "",
+      "LOCALITY": "Jordan Pond near junc. / MA 140 + Williams St. in West Upton",
+      "LAT": "42.1774 N",
+      "LONG": "71.6378 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "R.W. Bouchard"
+    },
+    "METHOD CAPTURE": "",
+    "DEPTH CAPTURE": "",
+    "PRESERVATIVE": "",
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "9176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "2 - L. gibbosus rec'd from Bouchard 12/69",
+    "text": "Unlabeled note near REGIONAL DATA: '0036-010'."
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll. Act.#": "C02 104?",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Narranset ?",
+    "Ocean-Region/Const.": "",
+    "ST": "Mass.",
+    "Co": "Worcester",
+    "Locality": "Jordan Pond",
+    "Date": "",
+    "Time": "",
+    "Coll'rs": "R. Bouchard",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "2 - Lepomis gibbosus / 12/69"
+  },
+  "page_3": {
+    "form_type": "Species list card",
+    "card_header": "MERRIMACK ?   Coll# 021",
+    "locality_line": "Jordan Pond, Worchester Co., Mass.   R. Bouchard 1969.",
+    "species": [
+      {
+        "number": "01",
+        "name": "Lepomis gibbosus",
+        "count": "2",
+        "notes": "Det WCS 1981"
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": [
+    "Overall legibility was mixed; several handwritten entries were faint or overwritten.",
+    "Page 1 (NCSM Aquatic/Marine Field Data Sheet): DATE clearly reads '7 Sept 1968'. FIELD# reads 'WCS-0021'.",
+    "Principal drainage appears to read 'Narragansett Bay', though handwriting is not perfectly clear; original may omit some letters.",
+    "RIVER SUBBASINS line shows three names separated by slashes with a bracket; best reading is 'Providence / Pawtuxet / Blackstone'.",
+    "County on page 1 looks like 'Worchester' (sic).",
+    "Coordinates had earlier values crossed out; only the final values '42.1774 N' and '71.6378 W' were transcribed.",
+    "ACC.# looked like '9176', but the last digit is somewhat unclear.",
+    "Unlabeled number '0036-010' appears near the REGIONAL DATA area; captured as free text.",
+    "Page 2 (W.C. Starnes Collections): 'Coll. Act.#' handwriting uncertain; rendered as 'C02 104?'. Drainage/System/Subsyst. reads 'Narranset ?' with a question mark.",
+    "Page 2 comments show '2 - Lepomis gibbosus' and a date '12/69'; an additional short mark before the date was illegible.",
+    "Page 3 (species list card): Header reads 'MERRIMACK ?'; location line and species entry are typed and clear.",
+    "There is a discrepancy in year between page 1 (1968) and pages 2–3 (1969); both were transcribed as written without reconciliation."
+  ]
+}

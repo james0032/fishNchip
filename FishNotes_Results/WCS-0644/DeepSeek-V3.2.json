@@ -1,0 +1,60 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: Form identified as NCSM Aquatic/Marine Field Data Sheet. Handwriting is generally clear but some field labels and values are very faint or smudged. Several printed field labels (e.g., 'OTHER') have been written over or have no associated data. The text under 'ADD. NOTES/SPECIES LISTS ETC.' is minimal and is a simple count; it has been transcribed as 'text' within that object. The printed lines for some fields (e.g., 'TOPO MAP', 'MILES') were left blank.",
+  "page_1": {
+    "DATE": "26 MAR 1993",
+    "TIME": "1100-1200",
+    "FIELD#": "WCS-1417",
+    "REGIONAL DATA": {
+      "freshwater": {
+        "DRAINAGE": "Roanoke",
+        "RIVER": "Roanoke",
+        "TOWN": "",
+        "ST": "VA",
+        "COUNTY": "Halifax"
+      },
+      "marine": {
+        "MAJOR BAY/ESTUARY": "",
+        "MINOR BAY/CREEK": "",
+        "OCEAN": "",
+        "NEAREST LANDMARK": "",
+        "STATE": "",
+        "OCEAN REGION": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "Roanoke River (main channel), at old US 360 bridge, about 0.5 mi upstream from confluence with Dan R.",
+      "LOCATION": "",
+      "LOCATION (cont.)": "",
+      "LAT/LONG": "36° 40.60' N / 077° 38.46' W",
+      "METHOD CAPTURE": "Seine 20'x4' 1/8\"",
+      "METHOD CAPTURE (cont.)": "",
+      "STREAM WIDTH": "40 m",
+      "MAX DEPTH": "1 m",
+      "CURRENT": "slow",
+      "COLOR": "clear",
+      "SUBSTRATE": "sand",
+      "VEGETATION": "none",
+      "SALINITY": "",
+      "OTHER": ""
+    },
+    "ECOLOGICAL DATA": {
+      "ENVIRONS": "river channel",
+      "HABITAT": "",
+      "ASSOCIATED FAUNA": "",
+      "ASSOCIATED FAUNA (cont.)": "",
+      "WEATHER": "cloudy",
+      "AIR TEMP": "",
+      "WATER TEMP": "",
+      "pH": "",
+      "D.O.": "",
+      "SALINITY": "",
+      "TOPO MAP": "",
+      "QUAD": "Palmyra",
+      "MILES": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC.": {
+      "text": "2 species"
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "NCSM Aquatic/Marine Field Data Sheet; handwritten text mostly legible but some overwritten latitude values were ignored as per instructions.",
+    "page_2": "W.C. Starnes Collections Card; some abbreviations and smudging; 'substrate' handwritten value interpreted as 'sick rubble'.",
+    "page_3": "Species list card with three species names; faint text partially legible; some handwritten species names only.",
+    "page_4": "Handwritten species list on lined paper; legible."
+  },
+  "page_1": {
+    "DATE": "13 Jun 1978",
+    "TIME": "1900-2000",
+    "FIELD#": "WCS-0912",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "",
+          "RIVER SUBBASINS": ""
+        },
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": "Am. Samoa"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I, south shore, Pago Pago harbor in Pago Pago",
+      "LAT": "14.2350",
+      "LONG": "170.86880",
+      "OTHER COORDS": "",
+      "VESSEL": "S2",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "See 0897",
+      "COLLECTORS": "W.C. & L.B Starnes, P. Battey",
+      "METHOD CAPTURE": "angling",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Drainage/System": "Pacfic O",
+    "W.C. STARNES": "",
+    "912": "",
+    "Coll#": "176",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "Tutuila I. S. shore. Pago Pago",
+    "Date": "6/13/78",
+    "Time": "19-2000",
+    "Coll'rs": "W.C.S. P. Battey",
+    "Method": "angling",
+    "H2O Temp": "75",
+    "Current": "",
+    "Width": "",
+    "Depth": "1-1.5",
+    "Substrate": "sick rubble",
+    "Veget.": "none",
+    "Shore": "rock",
+    "Comments": "",
+    "Species List": [
+      {
+        "No.": "1",
+        "Spns.": "",
+        "Species": "Therapon jarbua - lg. spn. cont."
+      }
+    ]
+  },
+  "page_3": {
+    "Species List": [
+      {"Species": "Apogon kallopterus"},
+      {"Species": "Lutjanus fulvous"},
+      {"Species": "Therapon"}
+    ]
+  },
+  "page_4": {
+    "Species List": [
+      {"Species": "Apogon kallopterus"},
+      {"Species": "Lutjanus fulvous"},
+      {"Species": "Therapon"}
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "TRANSCRIPTION NOTES": "All pages are W.C. Starnes Collections cards. Some fields were hard to read due to varying handwriting styles. Most entries were clear, but a few numerical values were difficult to decipher.",
+  "page_1": {
+    "CUMBERLAND (upper)": "",
+    "Call#": "644",
+    "Archers Cr. at Cumb. Falls Rd. 3.9 mi W Rt 204, Whitley Co., Ky. 6 Sept 1976. W & L Starnes.": "",
+    "species_list": [
+      {
+        "No": "01",
+        "Species": "Phoxinus cumberlandensis",
+        "Count": "6 (types-Tulane)"
+      },
+      {
+        "No": "02",
+        "Species": "P. erythrogaster",
+        "Count": "8"
+      },
+      {
+        "No": "03",
+        "Species": "Semotilus atromaculatus",
+        "Count": "1 d/c"
+      },
+      {
+        "No": "04",
+        "Species": "Etheostoma kennicotti",
+        "Count": "1"
+      }
+    ],
+    "Det": "WCS 1976"
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": "",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "ST": "KY",
+    "Co": "Whitley",
+    "Locality": "Archers CR AT CUMBERLAND FALLS RD 3.5 mi W KY 204 JCT",
+    "Date": "6/9/76",
+    "Time": "1900",
+    "Coll'rs": "Wels",
+    "Method": "seine",
+    "H2O Temp": "64",
+    "Current": "slug",
+    "Width": "10-12",
+    "Depth": "<1",
+    "Color": "",
+    "Substrate": "BEDROCK, SILT",
+    "Veget.": "",
+    "Environs": "WOOD",
+    "Comments": "6 Phoxinus cumberlandensis - (32.0-39.SL) Paratypes Tulane\n8 P. erythrogaster - (1) cleared & stained\n1 Semotilus atromaculatus\n1 Etheostoma kennicotti"
+  },
+  "page_3": {
+    "System": "",
+    "Co": "Whitley",
+    "St": "KY",
+    "W.C. STARNES": "",
+    "Date": "9/6/76",
+    "Time": "1900",
+    "Coll#": "644",
+    "Locality": "Archers Cr. at Cumberland Falls Rd. 3.5 mi W KY 204 JCT.",
+    "H2O Temp": "64",
+    "Current": "slug",
+    "Width": "10-12",
+    "Depth": "",
+    "Substrate": "BEDROCK, SILT",
+    "Veget.": "WOOD",
+    "Species list": [
+      {
+        "No": "6",
+        "Species": "Phoxinus cumberlandensis",
+        "Cat#": "Paratype Tulane (32.0-39.5 mm SL)"
+      },
+      {
+        "No": "8",
+        "Species": "P. erythrogaster",
+        "Cat#": "F��brolot (1 cleaned/stained)"
+      },
+      {
+        "No": "1",
+        "Species": "Semotilus atromaculatus",
+        "Cat#": "N/R"
+      },
+      {
+        "No": "1",
+        "Species": "Etheostoma kennicotti",
+        "Cat#": "N/R"
+      }
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: The locality, lat/long, and some method capture notes were overwritten and partially smeared, making some characters difficult to read. The FIELD# has strikethrough text. Some segments of the locality and collectors' names have ambiguous characters due to handwriting. Page 2: This is a W.C. Starnes Collections card. The handwriting (especially for locality and comments) is difficult to decipher, especially 'Algae', 'coral', and 'coarse sand'. The species names/numbers on this page were not present, only two values at the page's bottom. Form types: Page 1 is NCSM Aquatic/Marine Field Data Sheet, Page 2 is W.C. Starnes Collections card.",
+  "page_1": {
+    "DATE": "8 Jan 1984",
+    "TIME": "1230 - 1630",
+    "FIELD#": "WCS-____   0900 2/14/84",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I., 5 shore W of Pago Pago,\nReef area at Algae",
+      "LAT": "14.2680 / 14.2680",
+      "LONG": "-170.6800 / -170.6800",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "See 0887",
+      "COLLECTORS": "WC & LB Starnes",
+      "METHOD CAPTURE": "angling, to handnet",
+      "DEPTH CAPTURE": "5m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "(small/ large stream, upland/lowland, swamp; beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Coll. Act.#": "",
+    "Continent": "",
+    "Country": "Am. Samoa",
+    "Drainage/System/Subsyst.": "Reef, frng. b.",
+    "Ocean-Region/Const.": "",
+    "ST": "",
+    "Co": "",
+    "Locality": "Tutuila I., 5 shore W of Pago Pago, at Algae (among stones)",
+    "Date": "8/Jan/84",
+    "Time": "0900",
+    "Coll'rs": "W.C. STARNES",
+    "Method": "angling, handnet",
+    "H2O Temp": "28°C",
+    "Current": "slight",
+    "Width": "",
+    "Depth": "1-5'",
+    "Color": "",
+    "Substrate": "coral, pink & coarse sand",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "",
+    "No. Spns.": "14, 28t/c",
+    "Species": "1 T.C. 501"
+  }
+}

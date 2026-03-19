@@ -1,0 +1,75 @@
+{
+  "page_1": {
+    "form_type": "Species list card",
+    "header": "PACIFIC/E NOR/Oregon",
+    "Coll#": "1397",
+    "Locality": "Yaquina Head @ 3 mi N Newport, Lincoln Co., Ore.",
+    "Date": "26 June 1981",
+    "Collectors": "W & L. Starnes, C. Gilbert, G. Burgess",
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Sebastes paucispinis",
+        "count": "1",
+        "notes": "d/c"
+      },
+      {
+        "number": "02",
+        "name": "Clinocottus embryum",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "03",
+        "name": "C. globiceps",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "04",
+        "name": "Oligocottus maculosus",
+        "count": "11",
+        "notes": ""
+      },
+      {
+        "number": "05",
+        "name": "O. snyderi",
+        "count": "1",
+        "notes": ""
+      }
+    ],
+    "Determination": "Det WCS 8/81"
+  },
+  "page_2": {
+    "form_type": "W. C. STARNES COLLECTIONS card",
+    "Coll. Act.#": "1397",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Pacific/",
+    "Ocean-Region/Const.": "E North",
+    "ST": "Ore.",
+    "Co": "Lincoln",
+    "Locality": "Yaquina Point @ 3 mi N Newport Head",
+    "Date": "26 June 1981",
+    "Time": "",
+    "Coll'rs": "W. + L. S., C. Gilbert, G. Burgess",
+    "Method": "dip net",
+    "H2O Temp": "~60+",
+    "Current": "wavey",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "rock",
+    "Veget.": "kelp, plant, algae, in. anem.",
+    "Environs": "tide pools - rocky shore",
+    "Comments": "many sea lions present"
+  },
+  "TRANSCRIPTION NOTES": [
+    "Page 1 is a typed species list card; page 2 is a W. C. Starnes Collections card.",
+    "Page 2 Locality line originally reads 'Yaquina Point @ 3 mi N Newport' with 'Head' written above; page 1 clearly has 'Yaquina Head'. I included both words on page 2 as written.",
+    "Collectors on page 2 appear split between the Coll'rs line and near the locality; all names included together.",
+    "H2O Temp on page 2 looks like an approximate value; transcribed as '~60+'.",
+    "Current on page 2 is handwritten and could read 'wavy'/'wavey'; transcribed as 'wavey'.",
+    "Veget. field second term is difficult to read; transcribed as 'plant' but may be another word (possibly a genus); remainder reads 'algae, in. anem.'"
+  ]
+}

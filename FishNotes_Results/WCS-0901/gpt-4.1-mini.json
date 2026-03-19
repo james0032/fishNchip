@@ -1,0 +1,98 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "8 Jun 1976",
+    "TIME": "~1600",
+    "FIELD#": "WCS-0961",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "Oceania I. - Pacific",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "Amer. Samoa",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "South Shore, Freshwater",
+      "LOCALITY": "Tutuila I., 1st stream entering sea at Alego ^ of Pago Pago",
+      "LAT": "14.27005 S",
+      "LONG": "170.68000 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "SEC-0547",
+      "COLLECTORS": "W.C. & L.B. Starnes",
+      "METHOD CAPTURE": "12' Seine",
+      "DEPTH CAPTURE": "to 2'",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC.": "on back →"
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Drainage/System": "Pacific",
+    "W.C. STARNES": "-0901",
+    "Coll#": "-5",
+    "Co.": "Am. Samoa",
+    "St": "",
+    "Locality": "Tutuila I. Stream entering ocean at Alego (south side) (freshwater)",
+    "Date": "6/8/76",
+    "Time": "~1600",
+    "Coll'rs": "W.C. & L.C.S.",
+    "Method": "Seine",
+    "H2O Temp": "~75°",
+    "Current": "mod.",
+    "Width": "6-10'",
+    "Depth": "5-2'",
+    "Substrate": "Cobble",
+    "Veget.": "",
+    "Shore": "jungle",
+    "Comments": "no aquatic insects seen",
+    "No. Spns.": "",
+    "Species": "",
+    "Additional notes": "Some gobies seen",
+    "Coordinates": {
+      "LAT": "14.28775 S",
+      "LONG": "170.6531 W"
+    }
+  },
+  "page_3": {
+    "form_type": "species list card or freeform note",
+    "text": "Kuhlia salelea"
+  },
+  "page_4": {
+    "form_type": "species list card or freeform note",
+    "text": "0901x\nKuhlia salelea"
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Handwritten text mostly legible; some continuation indicated by a caret (^) merged into same fields.",
+    "page_2": "Some handwritten abbreviations and shorthand terms (e.g. Coll'rs = Collectors, Spns. = Specimens). Coordinates corrected to final non-crossed-out values.",
+    "page_3": "Single handwritten species name; no counts or other data.",
+    "page_4": "Single species number and name; no other details."
+  }
+}

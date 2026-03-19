@@ -1,0 +1,131 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1: Form identified as 'NCSM Aquatic/Marine Field Data Sheet'. The sheet includes both typed/handwritten text and checkboxes.",
+    "Page 1: Uncertain readings: 'REGIONAL DATA' section has a faint 'X' in a checkbox for 'Freshwater' which has been transcribed as such. The typed text 'MISSION CREEK' under 'LOCALITY' and hand-drawn brackets are included verbatim. The 'SALINITY' field has a typed 'slight' and '3-4 ppt' on the line and above it, which are transcribed together. The 'ENVIRONMENTAL DATA' section has checkboxes and handwritten values; values are transcribed as written.",
+    "Page 1: Some handwriting appears between printed sections (e.g., near 'ACC.#') but is associated with specific fields and transcribed as such.",
+    "Page 2: Form identified as 'NCSM Aquatic/Marine Field Data Sheet' (continued species list on reverse). Appears to be a typed species list on a pre-printed back side. This is represented as a structured array with columns for number, species, count, and notes.",
+    "Page 2: 'ACC.#' field is partially typed (number 'S-1253' and a description). The handwritten '12-15mm' at the bottom is associated with the last entry and added to its notes field."
+  ],
+  "page_1": {
+    "DATE": "12 MAY 2004",
+    "TIME": "1315-1530",
+    "FIELD#": "WCS-1244",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "Drainage/System": "TRIB to CATAWBA",
+        "County": "CATAWBA",
+        "State": "NC",
+        "Continent/Country": "USA"
+      },
+      "MARINE": {
+        "X": "",
+        "Ocean/Region": "",
+        "State/Country": ""
+      }
+    },
+    "LOCALE DATA / COLLECTING INFORMATION": {
+      "LOCALITY": "MISSION CREEK (headwater stream) [MISSION CREEK]",
+      "LAT./LONG. (N/W)": "35.66315 / -81.16935",
+      "ELEV.": "",
+      "METHOD CAPTURE": "SEINE",
+      "REMARKS": ""
+    },
+    "ECOLOGICAL DATA": {
+      "SALINITY": "slight / 3-4 ppt",
+      "H20 TEMP": "24°C",
+      "CURRENT": "",
+      "WIDTH": "",
+      "MAX DEPTH": "",
+      "CLARITY": "",
+      "COLOR": "",
+      "SUBSTRATE": "",
+      "VEGETATION": "",
+      "OTHER": ""
+    },
+    "ENVIRONMENTAL DATA": {
+      "Skies (X)": {
+        "Sun": "X",
+        "Cloudy": "",
+        "Rain": ""
+      },
+      "Wind (X)": {
+        "Calm": "X",
+        "Light": "",
+        "Brisk": ""
+      },
+      "Water (X)": {
+        "Normal": "X",
+        "High": "",
+        "Low": ""
+      }
+    },
+    "ACC.#": "",
+    "COLL'RS": "",
+    "ADD. NOTES / SPECIES LISTS ETC.": ""
+  },
+  "page_2": {
+    "SPECIES LIST": [
+      {
+        "number": "1",
+        "species": "Etheostoma olmstedi",
+        "count": "1",
+        "notes": "?"
+      },
+      {
+        "number": "2",
+        "species": "Notropis chalybaeus",
+        "count": "4",
+        "notes": "?"
+      },
+      {
+        "number": "3",
+        "species": "Notropis hudsonius",
+        "count": "8",
+        "notes": "?"
+      },
+      {
+        "number": "4",
+        "species": "Micropterus dolomieu",
+        "count": "1",
+        "notes": "?"
+      },
+      {
+        "number": "5",
+        "species": "Lepomis auritus",
+        "count": "12",
+        "notes": "?"
+      },
+      {
+        "number": "6",
+        "species": "Culaea inconstans",
+        "count": "17",
+        "notes": "?"
+      },
+      {
+        "number": "7",
+        "species": "Etheostoma jordani",
+        "count": "2",
+        "notes": "?"
+      },
+      {
+        "number": "8",
+        "species": "Semotilus atromaculatus",
+        "count": "8",
+        "notes": "?"
+      },
+      {
+        "number": "9",
+        "species": "Lepomis megalotis",
+        "count": "5",
+        "notes": ""
+      },
+      {
+        "number": "10",
+        "species": "Lepomis macrochirus",
+        "count": "12",
+        "notes": "12-15mm"
+      }
+    ],
+    "ACC.#": "S-1253; Collection of Catawba River System, North Carolina"
+  }
+}

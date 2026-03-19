@@ -1,0 +1,102 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: NCSM Aquatic/Marine Field Data Sheet. Some handwritten text is cursive and faint but legible. Locational coordinates partly overwritten but readable. Some abbreviations and slashes interpreted as continuation.",
+    "page_2": "Form type: W.C. Starnes Collections card. Some values are abbreviated and handwritten without printed field labels for all (e.g. 'most cond. dead' in comments). Handwritten text aligns with printed prompts but some words are abbreviated or unclear (e.g. 'mod. tidal').",
+    "page_3": "Form type: Free form notes. Text is faint and cursive with multiple species names and question marks indicating uncertainty.",
+    "page_4": "Form type: Species list card. Handwriting is clear and legible."
+  },
+  "page_1": {
+    "DATE": "7 Jun 1978",
+    "TIME": "1600-1600",
+    "FIELD#": "WCS-0897",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "American Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutu'ila Island, S shore W of Pago Pago, Pago Pago beach & reef area",
+      "LAT": "14.27.3335 N",
+      "LONG": "170.6800 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Samoa OFF. Mar. Res #: 15",
+      "COLLECTORS": "W.C. Starnes, C.B. Starnes",
+      "METHOD CAPTURE": "handnet open to 2 m"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Drainage/System": "Pacific Ocean",
+    "W.C. STARNES": "",
+    "Coll.#": "UTP/SM-1",
+    "Co.": "Am. Samoa",
+    "St.": "Tutuila I.",
+    "Locality": "Pago. Olea beach - rocky reef area",
+    "Date": "6/7/78",
+    "Time": "11-1600",
+    "Coll'rs": "W.C.S",
+    "Method": "hand net/open",
+    "H2O Temp": "85°",
+    "Current": "mod. tidal",
+    "Width": "",
+    "Depth": "1-30",
+    "Substrate": "Coral reef, Coral rubble",
+    "Veget": "",
+    "Shore": "coral rubble",
+    "Comments": "most cond. dead..."
+  },
+  "page_3": {
+    "text": "Synodus sp. (Schultz)\n- Scorp?\nAdiox diadema\nCorythoichthys intestinalis\nChelidipterus gunguelineata\nParupeneus??\nHeniochus permutatus\nChaetodon citrinellus\nSalarias fasciatus\nEupomacentrus albifasciatus\n\nDascyllus aruanus\nGobiodon (2 sp.)\n2 G\nArothron nigropunctatus - puffer\nAsterropteryx semipunctatus? smaller eleotrid goby\nEviota sp. - 1\n\nChelolipterus quingelineata Parupeneus??\nHeniochus permutatus\nChaetodon citrinellus\nEntomacclos? Salaries fasciatus\nEupomacris albifascists Paraythes aruanus\nGobiodon (2 sp) = 2 Gobiodon?\nArothron nigropunctatus puffer\nAsteropterix semipunctatus Eviota sp.\nsmall eleotrid goby"
+  },
+  "page_4": {
+    "species_list": [
+      {"No.": "0897x", "Species": "Synodus sp. (Schultz)"},
+      {"No.": "", "Species": "Scorpaenid"},
+      {"No.": "", "Species": "Adiorx diadema"},
+      {"No.": "", "Species": "Corythoichthys intestinalis"},
+      {"No.": "", "Species": "Cheilodipterus gunguelineata"},
+      {"No.": "", "Species": "Parupeneus??"},
+      {"No.": "", "Species": "Heniochus permutatus"},
+      {"No.": "", "Species": "Chaetodon citrinellus"},
+      {"No.": "", "Species": "Salarias fasciatus"},
+      {"No.": "", "Species": "Eupomacentrus albifasciatus"},
+      {"No.": "", "Species": "Dascyllus aruanus"},
+      {"No.": "", "Species": "Gobiodon (2 sp.)"},
+      {"No.": "", "Species": "2 G"},
+      {"No.": "", "Species": "Arothron nigropunctatus - puffer"},
+      {"No.": "", "Species": "Asterropteryx semipunctatus? smaller eleotrid goby"},
+      {"No.": "", "Species": "Eviota sp. - 1"}
+    ]
+  }
+}

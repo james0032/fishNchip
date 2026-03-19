@@ -1,0 +1,121 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "27 May 1999",
+    "TIME": "1430-1620",
+    "FIELD#": "WCS 2111",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "0101-162",
+        "BASIN (entering sea)": "Miss.",
+        "RIVER SUBBASINS": "Ohio/Tenn./Little Tenn / Cullasaga",
+        "COUNTRY": "USA",
+        "ST/PROV.": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Macon",
+      "MAP SHEET": "Fulton",
+      "LOCALITY": "Cullasaja R. by road on S side of ca. 0.5 mi off US 64 3.8 mi E Franklin",
+      "LAT": "35.1650 N",
+      "LONG": "83.3280 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "same as 2107",
+      "METHOD CAPTURE": "BP shocker / seine",
+      "DEPTH CAPTURE": "to 1 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland river",
+      "ELEV.": "",
+      "STREAM WIDTH": "15 m at bridge",
+      "MAX DEPTH": "1 m +",
+      "CURRENT": "fast/mod.",
+      "COLOR": "slight murk",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "boulder, sand, bedrock",
+      "VEGETATION": "filamentous algae",
+      "SHORE TYPE": "fields, woods"
+    },
+    "ACC.#": "99-10-3",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "heavy sand dredging just upstream - long sand bar in river"
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "species": "Ichthyomyzon greeleyi",
+        "count": "",
+        "notes": "?"
+      },
+      {
+        "species": "Noc. micrognathus",
+        "count": "several",
+        "notes": ""
+      },
+      {
+        "species": "N. lutipinnis m?",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "species": "Lux. coccogen",
+        "count": "50+",
+        "notes": "some over Noc. nest"
+      },
+      {
+        "species": "Not. leuciodus",
+        "count": "100+",
+        "notes": ""
+      },
+      {
+        "species": "cyp. galactura",
+        "count": "15+",
+        "notes": ""
+      },
+      {
+        "species": "Hyp. nigricans",
+        "count": "5-6",
+        "notes": "w/"
+      },
+      {
+        "species": "E. chlorobranchium",
+        "count": "20+",
+        "notes": ""
+      },
+      {
+        "species": "Et. gutselli",
+        "count": "5-6",
+        "notes": ""
+      },
+      {
+        "species": "E. vulneratum",
+        "count": "1 & ?",
+        "notes": ""
+      },
+      {
+        "species": "P. evides",
+        "count": "50+",
+        "notes": ""
+      },
+      {
+        "species": "P. flavescens",
+        "count": "1",
+        "notes": ""
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": "Form type on page_1 identified as NCSM Aquatic/Marine Field Data Sheet. Several handwritten entries were difficult to read. Date and time were challenging; interpreted as '27 May 1999' and '1430-1620' based on legibility; may be approximate. 'PRINCIPAL DRAINAGE' appears to read '0101-162' but the numerals are uncertain. 'RIVER SUBBASINS' shows 'Ohio/Tenn./Little Tenn / Cullasaga'; river name may be 'Cullasaja'; spelling on sheet appears closer to 'Cullasaga'. 'MAP SHEET' appears to read 'Fulton' but handwriting is uncertain. 'LOCALITY' contained additional illegible words (e.g., the specific road name) that could not be confidently read; retained readable portions. Color field 'slight murk' uncertain. Species abbreviations on page_2 preserved as written; some names may be shorthand (e.g., 'Lux. coccogen' for Luxilus coccogenis, 'cyp. galactura' for Cyprinella galactura). Counts with '+' are recorded exactly as written. Notes such as 'some over Noc. nest' included with the associated species entry (likely referring to Luxilus coccogenis)."
+}

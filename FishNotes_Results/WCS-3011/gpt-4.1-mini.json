@@ -1,0 +1,63 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: NCSM Aquatic/Marine Field Data Sheet. Some handwriting was difficult to fully decipher (e.g., exact county name, some locality notes); readings are best interpretations without guessing beyond legible characters.",
+    "page_2": "Free-form notes; some abbreviations and shorthand used. Not all species/terms fully expanded."
+  },
+  "page_1": {
+    "DATE": "3 Sep 2013",
+    "TIME": "1600 / 1700",
+    "FIELD#": "WCS-3011",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Chesapeake Bay",
+          "RIVER SUBBASINS": "Potomac"
+        },
+        "COUNTRY": "USA",
+        "ST./PROV.": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Stafford",
+      "MAP SHEET": "",
+      "LOCALITY": "Accokeek Creek, lower tidal reach, 6.3 - 8.4 / 9 - 2 + air mi ENE of Fredericksburg",
+      "LAT": "38.37134 / 38.36554",
+      "LONG": "77.33578 / 77.32788",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "VBGIF",
+      "COLLECTORS": "See WCS-3610",
+      "METHOD CAPTURE": "EF boat",
+      "DEPTH CAPTURE": "2 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large tidal creek w/ heavy SAV etc.",
+      "ELEV.": "",
+      "STREAM WIDTH": "3 m + ?",
+      "MAX DEPTH": "",
+      "CURRENT": "slug.",
+      "COLORS": "slight turbid",
+      "TEMP": "",
+      "SALINITY": "low",
+      "TIDE": "high",
+      "BOTTOM TYPE": "mud, sand, etc.",
+      "VEGETATION": "hydrilla & other",
+      "SHORE TYPE": "wooded"
+    },
+    "ACC.#": "12926",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "text": "Some as 3010 except: No Hydrilla, Erimyzon, M. sax., plus - Cat. commersonii - 1 rest'd"
+  }
+}

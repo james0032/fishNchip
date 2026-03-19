@@ -1,0 +1,76 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "The field 'ST/PROV' on page 1 has no value filled in. 'AC.' is abbreviated and the number '2176' appears below it. The 'MAP SHEET' field is left blank.",
+    "page_2": "The field 'Coll.#' is abbreviated. The fields 'Date' and 'Time' are blank. There are a few blank fields on this page."
+  },
+  "page_1": {
+    "DATE": "21 Feb 1976",
+    "TIME": "",
+    "FIELD#": "WCS-0038",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Potomac Bay",
+        "BASIN (entering sea)": "Chesapeake Bay",
+        "RIVER SUBBASINS": "Potomac"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Carroll",
+      "LOCALITY": "Little Morgan Run at Flea Mill Rd.",
+      "LAT": "39.4382 N",
+      "LONG": "76.9926 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland stream",
+      "ELEV": "10-12",
+      "STREAM WIDTH": "3'",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "Clear",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC.": "Some sp. part. to Broadlands. %"
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll.#": "0038",
+      "Drainage/System": "Potomac",
+      "St": "Md",
+      "Co": "Carroll",
+      "Locality": "Little Morgan Run at Flea Mill Rd.",
+      "Date": "21 Feb 1976",
+      "Time": "",
+      "Coll'rs": "W.C. Starnes",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Color": "",
+      "Shore": "",
+      "Comments": "*10 (species list attached)"
+    }
+  }
+}

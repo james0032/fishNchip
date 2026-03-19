@@ -1,0 +1,172 @@
+{
+  "TRANSCRIPTION NOTES": "Some portions are difficult to read due to handwriting style and overlapping/scrawled text (e.g., collector names). The 'Snake Creek Canal' localities are somewhat compressed. The list of species includes several abbreviated or species names that were a challenge to decipher (e.g. Ctenopharyngodon, Monopterus, Lucania, etc.). A few tally marks or checkmarks may have been used as presence/absence or abundance; these are kept as is, e.g. 'N/p', 'usgs'. Page 1 is an 'NCSM Aquatic/Marine Field Data Sheet'; Page 2 is a handwritten species list typical of this collection. Several field values (e.g., elevation, some notes) contain shorthand or abbreviated words that were transcribed as written.",
+  "page_1": {
+    "Form Type": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "28 Jan 2000",
+    "TIME": "0900-1736",
+    "FIELD#": "UCS-2175",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am",
+        "PRINCIPAL DRAINAGE": "S. Fka. Ca.",
+        "BASIN (entering sea)": "Ft. Minor Canal", 
+        "RIVER SUBBASINS": "Biscayne Bay", 
+        "COUNTRY": "USA",
+        "ST/PROV.": "FL"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Miami-Dade",
+      "MAP SHEET": "immediately",
+      "LOCALITY": "Snake Creek Canal, 1 km reach, W of US 441 ca. 1 mi S Broward Co. line",
+      "LAT": "25.964 N", 
+      "LONG": "80.2093 W", 
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "W/ USGS",
+      "COLLECTORS": "W.C. Starnes, G.M. Hogue, T.L. Edllbright, A.D. Fittarpovich, NE Daley, J.D. Williams",
+      "METHOD CAPTURE": "Shock boat",
+      "DEPTH CAPTURE": "1-4",
+      "PRESERVATIVE": "f. etol."
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large canal w/ sloughed banks etc.",
+      "(small/ large stream, upland/lowland, swamp, beach, etc.)": "",
+      "ELEV.": "A slight",
+      "STREAM WIDTH": "55m",
+      "MAX DEPTH": "15+",
+      "CURRENT": "0",
+      "COLOR": "dark stain",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "mainly sediment, sand, detritus",
+      "VEGETATION": "Abund. Submerged",
+      "SHORE TYPE": "grassy canal banks, some cane etc",
+      "ACC.#": "UCS 6731",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": "rice nets & 1 large C. managuense in bucket w/ prior collection"
+    }
+  },
+  "page_2": {
+    "Species List": [
+      {
+        "name": "Ctenopharyngodon",
+        "count": "1",
+        "notes": "N/p"
+      },
+      {
+        "name": "F. chrysotus",
+        "count": "",
+        "notes": "✓"
+      },
+      {
+        "name": "F. seminolis",
+        "count": "",
+        "notes": "✓"
+      },
+      {
+        "name": "Gambusia",
+        "count": "",
+        "notes": "- USGS ✓"
+      },
+      {
+        "name": "Lucania",
+        "count": "",
+        "notes": "✓✓"
+      },
+      {
+        "name": "Heterandria",
+        "count": "",
+        "notes": "✓✓"
+      },
+      {
+        "name": "Poecilia",
+        "count": "",
+        "notes": "✓✓"
+      },
+      {
+        "name": "Belonesox",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "Monopterus",
+        "count": "",
+        "notes": "✓"
+      },
+      {
+        "name": "Centropomus undecimalis",
+        "count": "1",
+        "notes": "N/p 14/15 N/p"
+      },
+      {
+        "name": "Chaenobryttus",
+        "count": "",
+        "notes": "→ USGS ✓"
+      },
+      {
+        "name": "L. macrochirus",
+        "count": "",
+        "notes": "N/p many"
+      },
+      {
+        "name": "L. microlophus",
+        "count": "",
+        "notes": "N/p many"
+      },
+      {
+        "name": "M. salmoides",
+        "count": "",
+        "notes": "N/p few"
+      },
+      {
+        "name": "L. puncti",
+        "count": "",
+        "notes": "→ USGS ✓"
+      },
+      {
+        "name": "P. nigrom.",
+        "count": "1",
+        "notes": "N/p"
+      },
+      {
+        "name": "L. marginatus",
+        "count": "",
+        "notes": "few"
+      },
+      {
+        "name": "E. gloriosus",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Hemichromis letourneuri",
+        "count": "1",
+        "notes": "abund."
+      },
+      {
+        "name": "Cichl. bimaculatus",
+        "count": "",
+        "notes": "abund."
+      },
+      {
+        "name": "Tilapia mariae",
+        "count": "n",
+        "notes": "(USGS) ✓"
+      },
+      {
+        "name": "Cichl. managuense",
+        "count": "10-12",
+        "notes": ""
+      }
+    ]
+  }
+}

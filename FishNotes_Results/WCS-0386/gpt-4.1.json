@@ -1,0 +1,125 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: Form type is 'W.C. Starnes Collections card.' Handwriting is mostly clear, but some fields (Locality, some comments) are slightly messy. Page 2: Appears to be a species list form mixed with site description notes. Some species names are hard to read due to cursive and crossings-out; best interpretations are given. The word under 'Shore' may be 'cleared/wood,' though it is hard to decipher. Species list: Probable readings rendered; one entry for 'Eurynzon' was crossed out and replaced with 'alleni.' The use of caret or continuation marks followed instructions. Field 'Released' has scribbled and ambiguous entries, copied as well as possible. Some ambiguous short hand and abbreviations left as written.",
+  "page_1": {
+    "Coll. Act.#": "386",
+    "Continent": "NAM",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "NEUSE",
+    "ST": "N.C.",
+    "Co": "PITT",
+    "Locality": "SWIFT CR AT CO. RD. 1126",
+    "Date": "6/27/75",
+    "Time": "",
+    "Coll'rs": "STARNES, BETSON",
+    "Method": "SEINE",
+    "H2O Temp": "",
+    "Current": "0",
+    "Width": "5-20",
+    "Depth": "2'",
+    "Color": "",
+    "Substrate": "MUD",
+    "Veget.": "",
+    "Environs": "OLD CHANNEL / WOODS",
+    "Comments": "LIST\nFLOW 0; ISOLATED POOLS, FISH CONCENTRATED"
+  },
+  "page_2": {
+    "System": "Neuse",
+    "Date": "6/27/75",
+    "Collection #": "NU1",
+    "Locality": "Swift Cr. at Co. Rd. 1126",
+    "Co.": "Pitt",
+    "St.": "N.C.",
+    "Depth": "2'",
+    "Width": "5-20'",
+    "Current": "0",
+    "Shore": "cleared/wood",
+    "Temp": "",
+    "Substrate": "mud",
+    "Collectors": "Starnes, Betson",
+    "Notes": "flow 0, isolated pools, fish concentrated",
+    "Species List": [
+      {
+        "No.": "1",
+        "Species": "Esox americanus americanus",
+        "No. coll'd.": "3",
+        "Cat. #": ""
+      },
+      {
+        "No.": "2",
+        "Species": "Notemigonus crysoleucas",
+        "No. coll'd.": "10",
+        "Cat. #": ""
+      },
+      {
+        "No.": "3",
+        "Species": "Erythrinzon alleni",
+        "No. coll'd.": "6",
+        "Cat. #": ""
+      },
+      {
+        "No.": "4",
+        "Species": "Ictalurus natalis",
+        "No. coll'd.": "7",
+        "Cat. #": ""
+      },
+      {
+        "No.": "5",
+        "Species": "I. nebulosus",
+        "No. coll'd.": "1",
+        "Cat. #": ""
+      },
+      {
+        "No.": "6",
+        "Species": "Gambusia affinis",
+        "No. coll'd.": "18",
+        "Cat. #": ""
+      },
+      {
+        "No.": "7",
+        "Species": "Aphredoderus sayanus",
+        "No. coll'd.": "1",
+        "Cat. #": ""
+      },
+      {
+        "No.": "8",
+        "Species": "(Lepomis) macrochirus",
+        "No. coll'd.": "1",
+        "Cat. #": ""
+      },
+      {
+        "No.": "9",
+        "Species": "Enneacanthus gloriosus",
+        "No. coll'd.": "3",
+        "Cat. #": ""
+      },
+      {
+        "No.": "10",
+        "Species": "Lepomis auritus",
+        "No. coll'd.": "5",
+        "Cat. #": ""
+      },
+      {
+        "No.": "11",
+        "Species": "L. gibbosus",
+        "No. coll'd.": "8",
+        "Cat. #": ""
+      },
+      {
+        "No.": "12",
+        "Species": "L. galcus",
+        "No. coll'd.": "3",
+        "Cat. #": ""
+      },
+      {
+        "No.": "13",
+        "Species": "L. microlophus",
+        "No. coll'd.": "4",
+        "Cat. #": ""
+      }
+    ],
+    "Released": "",
+    "Additional Notes": "12\" Ictalurus\n5-6 Esox, many Lepomis, Gambusia\nNotemigonus\n2/6/83",
+    "Det. WCS": "7/27/75"
+  }
+}

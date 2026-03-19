@@ -1,0 +1,32 @@
+{
+  "page_1": {
+    "Coll#": "692",
+    "Drainage/System": "Great Lakes / L. Mich. / Platte R",
+    "St": "Mi",
+    "Co": "Benzie",
+    "Locality": "Platte R",
+    "Date": "10 Sept 1968",
+    "Time": "",
+    "Coll'rs": "Wayne Inc.",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "Ayl 1976 3 - Omocynchus bicatch",
+    "species list attached": true
+  },
+  "TRANSCRIPTION NOTES": {
+    "form_type": "W.C. Starnes Collections card",
+    "notes": [
+      "Handwritten text 'Ayl 1976 3 - Omocynchus bicatch' in Comments field is partially unclear; 'Omocynchus' spelling uncertain.",
+      "'Wayne Inc.' in Coll'rs field may be organization rather than a person.",
+      "No values for Time, Method, H2O Temp, Current, Width, Depth, Substrate, Veget., Color, Shore fields.",
+      "'species list attached' noted at bottom, indicating related data not included here."
+    ]
+  }
+}

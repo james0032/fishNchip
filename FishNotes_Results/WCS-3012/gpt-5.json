@@ -1,0 +1,98 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "4 Sept 2013",
+    "TIME": "0730-1130",
+    "FIELD#": "WCS-3012",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Chesapeake By",
+        "RIVER SUBBASINS": "Potomac",
+        "COUNTRY": "USA",
+        "ST./PROV.": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Fairfax - Prince William",
+      "MAP SHEET": "",
+      "LOCALITY": "Powell Cr lower tidal portions; Occoquan R. and Belmont Bay area; mi ESE; etc. Woodbridge",
+      "LAT": "38.64800 - 38.63827",
+      "LONG": "77.12547 - 77.22778",
+      "OTHER COORDS": "etc. Woodbridge",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "VDGIF",
+      "COLLECTORS": "See: 3010",
+      "METHOD CAPTURE": "EF boat",
+      "DEPTH CAPTURE TO": "2 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "tidal creek + adjacent embayment",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "2-3 m",
+      "CURRENT": "slg.",
+      "COLOR": "Very clear",
+      "TEMP": "",
+      "SALINITY": "low",
+      "TIDE": "",
+      "BOTTOM TYPE": "silt/sand",
+      "VEGETATION": "subm. hydr./algae; some coontail + other",
+      "SHORE TYPE": "Wooded"
+    },
+    "ACC.#": "12926",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "→",
+    "text": "photos - 14-33; waypoints - 24-27"
+  },
+  "page_2": {
+    "notes": "Same as 3010. Except: No Hybogn., Erimyzon, M. sft; but plus:",
+    "species_list": [
+      {
+        "species": "L. macro.",
+        "notes": "common"
+      },
+      {
+        "species": "L. gibbosus",
+        "notes": "common"
+      },
+      {
+        "species": "L. microloph.",
+        "notes": "few"
+      },
+      {
+        "species": "M. salmoides",
+        "notes": "abundant"
+      },
+      {
+        "species": "Channa",
+        "notes": "a 2"
+      },
+      {
+        "species": "F. diaph.",
+        "notes": "abund."
+      },
+      {
+        "species": "Pomi. nigro.",
+        "notes": "common"
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": [
+    "- Page 1 is the NCSM Aquatic/Marine Field Data Sheet; page 2 is a free‑form species notes page.",
+    "- Several handwritten items were difficult to read. Locality line contains multiple fragments; only clearly legible parts were transcribed (e.g., “Powell Cr lower tidal portions; Occoquan R. and Belmont Bay area; … Woodbridge”).",
+    "- LAT/LONG were written with start–end pairs; some digits were hard to confirm. They were transcribed as best as legible; treat with caution.",
+    "- Vegetation line partly unclear; rendered as “subm. hydr./algae; some coontail + other.”",
+    "- A stray “10/22/13” appears near the title on page 1 without an associated field; not captured in structured fields.",
+    "- Abbreviations and species names on page 2 were kept exactly as written (e.g., L. macro., F. diaph.). The second line was interpreted as “L. gibbosus”; handwriting ambiguous.",
+    "- Notes at top of page 2 (“Same as 3010. Except: No Hybogn., Erimyzon, M. sft; but plus:”) were transcribed as free text."
+  ]
+}

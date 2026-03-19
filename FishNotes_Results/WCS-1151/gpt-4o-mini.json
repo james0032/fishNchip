@@ -1,0 +1,79 @@
+{
+  "TRANSCRIPTION NOTES": "Form type identified as NCSM Aquatic/Marine Field Data Sheet and W.C. Starnes Collections card. Handwritten text includes some unclear or ambiguous characters due to legibility issues. Fields like MAX DEPTH, DEPTH CAPTURE, and others contain questionable readings.",
+  "page_1": {
+    "DATE": "20 Oct 1929",
+    "TIME": "",
+    "FIELD#": "WCS-1151",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "R. F. Chick",
+        "BASIN (entering sea)": "Hiss.",
+        "RIVER SUBBASINS": "N/A",
+        "COUNTRY": "USA",
+        "ST/PROV": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Scott",
+      "MAP SHEET": "",
+      "LOCALITY": "Copper Co. by Rt 627. 3.0 mi E of 665 ft.",
+      "LAT": "36.6693",
+      "LONG": "89.5482",
+      "OTHER COORDS": ""
+    },
+    "Vessel": "",
+    "CRUISE": "",
+    "STA#": "",
+    "PERMIT": "",
+    "COLLECTORS": "W.C. & L.B. Starnes, A.E. Bryan",
+    "METHOD CAPTURE": "",
+    "DEPTH CAPTURE": "",
+    "PRESERVATIVE": "",
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small/large stream, upland/lowland, swamp; beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "Data rev. 9/10/29"
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll.#": "1151",
+      "Drainage/System": "From R. F. Chick, St. Va. Scott",
+      "Locality": "Copper Co. by Rt 627. 3.0 mi above (E) of Rt 665 ft. 0.25 mi NNW Gate City.",
+      "Date": "20 Oct 1929",
+      "Time": "1900-2100",
+      "Collectors": "W.C. Starnes, A.E. Bryan",
+      "Method": "12 inch seine",
+      "H2O Temp": "",
+      "Current": "fast",
+      "Width": "30 ft.",
+      "Depth": "1.3 ft.",
+      "Substrate": "gravel, sand, silt",
+      "Veget.": "",
+      "Color": "",
+      "Shore": "reddish-brown, decaying wood",
+      "Comments": "1 adult stream minnow. 2-3 lbs. little shad."
+    }
+  },
+  "page_3": {
+    "text": ""
+  }
+}

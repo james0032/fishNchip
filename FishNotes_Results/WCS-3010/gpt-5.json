@@ -1,0 +1,160 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "3 Sep 2013",
+    "TIME": "0460-1530",
+    "FIELD#": "WCS-3010",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Chesapeake Bay",
+          "RIVER SUBBASINS": "Potomac"
+        },
+        "COUNTRY": "USA",
+        "ST/PROV.": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Stafford",
+      "MAP SHEET": "6.9",
+      "LOCALITY": "Potomac Creek lower tidal reach; mi ENE City of Fredericksburg",
+      "LAT": "38.84777 / 38.34866 N",
+      "LONG": "72 35 87 W / 72 38 82 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NBGF",
+      "COLLECTORS": "WC Starnes, GM Hogue, MG Gattens, J. Odenkirk",
+      "METHOD CAPTURE": "EFB",
+      "DEPTH CAPTURE": "to 2 m",
+      "PRESERVATIVE": "forma 24 h"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large tidal creek",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "3 m",
+      "CURRENT": "tidal",
+      "COLOR": "turbid/clear",
+      "TEMP": "",
+      "SALINITY": "slight",
+      "TIDE": "",
+      "BOTTOM TYPE": "sand & silt",
+      "VEGETATION": "heavy Hydrilla; some milfoil",
+      "SHORE TYPE": "forests, flats, residential"
+    },
+    "ACC.#": "12926",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "Photos 1-5; waypoint 20 & 21"
+  },
+  "page_2": {
+    "form_type": "Species list (handwritten)",
+    "species_list": [
+      {
+        "taxon": "Anguilla",
+        "abundance": "common",
+        "notes": ""
+      },
+      {
+        "taxon": "Dor. ceped.",
+        "abundance": "common",
+        "notes": ""
+      },
+      {
+        "taxon": "C. campo",
+        "abundance": "common",
+        "notes": ""
+      },
+      {
+        "taxon": "Car. auratus",
+        "abundance": "common",
+        "notes": ""
+      },
+      {
+        "taxon": "Hybog. regis",
+        "abundance": "few",
+        "notes": ""
+      },
+      {
+        "taxon": "Notemigonis",
+        "abundance": "common",
+        "notes": ""
+      },
+      {
+        "taxon": "Notr. hudsonius",
+        "abundance": "few",
+        "notes": ""
+      },
+      {
+        "taxon": "E. oblongus ?",
+        "abundance": "few",
+        "notes": "obsvd?"
+      },
+      {
+        "taxon": "Ameiurus catus",
+        "abundance": "common",
+        "notes": ""
+      },
+      {
+        "taxon": "A. nebulosus",
+        "abundance": "common",
+        "notes": ""
+      },
+      {
+        "taxon": "Ict. punctatus",
+        "abundance": "common",
+        "notes": ""
+      },
+      {
+        "taxon": "M. beryllina",
+        "abundance": "abund.",
+        "notes": ""
+      },
+      {
+        "taxon": "M. americana",
+        "abundance": "abund.",
+        "notes": "small juvs"
+      },
+      {
+        "taxon": "M. sax.",
+        "abundance": "few",
+        "notes": "juvs"
+      },
+      {
+        "taxon": "L. macro.",
+        "abundance": "",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "taxon": "M. salmona (?)",
+        "abundance": "common",
+        "notes": ""
+      },
+      {
+        "taxon": "E. olmstedi",
+        "abundance": "",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "taxon": "P. flavescens",
+        "abundance": "common",
+        "notes": ""
+      },
+      {
+        "taxon": "Channa argus",
+        "abundance": "few",
+        "notes": ""
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": "Form type on page 1 is the NCSM Aquatic/Marine Field Data Sheet; page 2 is a handwritten species list. Many fields were lightly written or abbreviated. Time appears as '0460-1530' on the sheet; retained as written though '0460' is unusual. Permit code read as 'NBGF' but may be another letter. Map sheet noted as '6.9'—uncertain. Locality line includes 'mi ENE City of Fredericksburg' with no legible number; the exact mileage was not clear. Coordinates were difficult to read; both start/end values were transcribed as seen, including spacing and order; some digits may be off. Preservative appears as 'forma 24 h' (likely formalin for 24h). Color read as 'turbid/clear' with uncertainty. Vegetation line read as 'heavy Hydrilla; some milfoil'. On page 2, many genus/species names are abbreviated; they were retained as written. Some names are uncertain: 'C. campo' (likely C. carpio), 'Hybog. regis' (likely Hybognathus regius), 'M. salmona (?)' (likely Micropterus salmoides). A question mark and 'obsvd?' appears next to 'E. oblongus'. Ditto marks in the list were interpreted as the same abundance as the previous line (e.g., 'common' or 'abund.'); this was expanded to text in the JSON. Crossed-out text on the species list was ignored per instructions."
+}

@@ -1,0 +1,138 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet. The COLOR field was difficult to read and transcribed as “murky”. Shore Type was read as “riparian bottom forest” though handwriting is abbreviated and could be interpreted differently. Page 2 is a free‐form species list with many abbreviations. Entry 4 (the species name and notes to the right of Luxilus cornutus) is illegible; rendered here as seen. Entries 8, 12, 13, and 14 use letter abbreviations for genus and are transcribed exactly. The count for Not. insignis is followed by a question mark in the original.",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "1 Jun 2010",
+    "TIME": "1415-1610",
+    "FIELD#": "WCS-2794",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Chesapeake Bay",
+          "RIVER SUBBASINS": "Potomac"
+        },
+        "COUNTRY": "USA",
+        "ST/PROV": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Fairfax",
+      "MAP SHEET": "",
+      "LOCALITY": "Little Difficult Run by Stuart Mill Rd., ~1.4 rd. mi E off Fox Mill Rd, 4.2 air mi W of ctr Vienna",
+      "LAT": "38.9121 N",
+      "LONG": "77.3293 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "VDGIF 038577",
+      "COLLECTORS": "WC Starnes, ME Raley, EM Hogue, MG Gatens, JS Odenkirk",
+      "METHOD CAPTURE": "60' seine",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland stream",
+      "ELEV.": "",
+      "STREAM WIDTH": "1-4 m",
+      "MAX DEPTH": "1 m",
+      "CURRENT": "mod.",
+      "COLOR": "murky",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "gravel & silt",
+      "VEGETATION": "",
+      "SHORE TYPE": "riparian bottom forest"
+    },
+    "ACC.#": "12537",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_2": {
+    "form_type": "Species List",
+    "entries": [
+      {
+        "species": "Anguilla",
+        "abundance": "5+",
+        "notes": "observed ✓"
+      },
+      {
+        "species": "Clinostomum fundulorum",
+        "abundance": "abundant",
+        "notes": ""
+      },
+      {
+        "species": "Luxilus cornutus",
+        "abundance": "common",
+        "notes": ""
+      },
+      {
+        "species": "Copadistomum anomolum",
+        "abundance": "3 annulus",
+        "notes": ""
+      },
+      {
+        "species": "Exoglossum max.",
+        "abundance": "few",
+        "notes": ""
+      },
+      {
+        "species": "R. atratulus",
+        "abundance": "abundant",
+        "notes": ""
+      },
+      {
+        "species": "R. cataractae",
+        "abundance": "few",
+        "notes": "some large!"
+      },
+      {
+        "species": "Semotilus atrom.",
+        "abundance": "''",
+        "notes": ""
+      },
+      {
+        "species": "Notropis procne",
+        "abundance": "2-3",
+        "notes": ""
+      },
+      {
+        "species": "Catostomus commersonii",
+        "abundance": "common",
+        "notes": ""
+      },
+      {
+        "species": "Not. insignis",
+        "abundance": "1",
+        "notes": "?"
+      },
+      {
+        "species": "Lep. macroch.",
+        "abundance": "few",
+        "notes": ""
+      },
+      {
+        "species": "L. microlph.",
+        "abundance": "''",
+        "notes": ""
+      },
+      {
+        "species": "L. auritus",
+        "abundance": "''",
+        "notes": ""
+      },
+      {
+        "species": "Eth. olmstedi",
+        "abundance": "common",
+        "notes": ""
+      }
+    ]
+  }
+}

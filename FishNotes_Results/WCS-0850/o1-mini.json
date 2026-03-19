@@ -1,0 +1,163 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 form identified as NCSM Aquatic/Marine Field Data Sheet. YEAR (1981) inferred from other pages; TIME field left blank on form. FIELD# reading 'WCS0850' uncertain due to handwriting. Page 2 is a preliminary Starnes species‐card layout with heavy overwriting; Method 'seine, back.' Vegetation 'm' and Shore 'wood' uncertain. Coll# reading '850' from top right. Page 3 is W.C. Starnes Collections card, Coll. Act.# clearly '856', other printed fields blank if not filled. Page 4 species list: notes for species 02 are \"\" (same as above), species 08 original count '15' crossed out but retained; species 09 handwritten as 'S. zonale' count '1 d/c' with det. note. Some genus abbreviations (N., E., S.) preserved as written.",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "22 Oct 1981",
+    "TIME": "",
+    "FIELD#": "WCS0850",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "Basin (entering sea)": "Miss.",
+          "River Subbasins": "Ohio / Green"
+        },
+        "COUNTRY": "USA",
+        "ST./PROV.": "KY"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Casey",
+      "MAP SHEET": "",
+      "LOCALITY": "Green R. at Rt 1640, 0.5 mi N of US 127 & Dunnville, 2.1 mi SSW Liberty",
+      "LAT": "37.2061°N",
+      "LONG": "85.0068°W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. & L.B. Starnes",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2724",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes species card (draft)",
+    "System": "Ohio/Green Co. Casey, St. Ky.",
+    "W.C. STARNES": "",
+    "Date": "10/22/81",
+    "Time": "14:50",
+    "Coll#": "850",
+    "Locality": "Green R. at Rt 1640 ½ mi N of US 127 & Dunnville",
+    "Coll'rs": "W.C. & L.B. Starnes",
+    "Method": "seine, back.",
+    "H2O Temp": "55°",
+    "Current": "strong-mod",
+    "Width": "75'",
+    "Depth": "1-3'",
+    "Substrate": "chert gravel",
+    "Veget.": "m",
+    "Shore": "wood",
+    "Species": []
+  },
+  "page_3": {
+    "form_type": "W.C. STARNES COLLECTIONS card",
+    "Coll. Act.#": "856",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "",
+    "ST": "KY",
+    "Co.": "CASEY",
+    "Locality": "GREEN RIVER AT KY 1640 ½ mi N of US 127 and Dunnville",
+    "Date": "10/22/81",
+    "Time": "14-1500",
+    "Coll'rs": "W.C. & L.B. Starnes",
+    "Method": "seine - strong-mod",
+    "H2O Temp": "55",
+    "Current": "",
+    "Width": "75'",
+    "Depth": "1-3'",
+    "Color": "",
+    "Substrate": "CHERT GRAVEL",
+    "Veget.": "",
+    "Environs": "BRUSH - WOODS",
+    "Comments": ""
+  },
+  "page_4": {
+    "form_type": "Species list card",
+    "Region": "OHIO/GREEN",
+    "Coll#": "850",
+    "Locality": "Green R. at KY Rt 1640 ½ mi N of US 27 & Dunnville, Casey Co., Ky. 22 Oct 1981. W. & L. Starnes",
+    "Species List": [
+      {
+        "No": "01",
+        "Species": "Campostoma anomalum",
+        "Count": "9",
+        "Notes": "d/c"
+      },
+      {
+        "No": "02",
+        "Species": "Notropis cornutus",
+        "Count": "2",
+        "Notes": "\""
+      },
+      {
+        "No": "03",
+        "Species": "N. spilopterus",
+        "Count": "7",
+        "Notes": ""
+      },
+      {
+        "No": "04",
+        "Species": "Hypentelium nigricans",
+        "Count": "1",
+        "Notes": "d/c"
+      },
+      {
+        "No": "05",
+        "Species": "Noturus elegans",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "No": "06",
+        "Species": "Etheostoma bellum",
+        "Count": "13",
+        "Notes": ""
+      },
+      {
+        "No": "07",
+        "Species": "E. caeruleum",
+        "Count": "14",
+        "Notes": ""
+      },
+      {
+        "No": "08",
+        "Species": "E. zonale fibellum",
+        "Count": "15",
+        "Notes": ""
+      },
+      {
+        "No": "09",
+        "Species": "S. zonale",
+        "Count": "1",
+        "Notes": "d/c Det WCS 6/81"
+      }
+    ]
+  }
+}

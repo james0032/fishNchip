@@ -1,0 +1,14 @@
+{
+  "TRANSCRIPTION NOTES": "The provided PDF content was not attached, so no actual transcription could be performed. This placeholder JSON structure illustrates the expected output format based on the instructions. The keys and nested structure would be populated with transcribed data from the specific pages of the scanned document, including keys like 'DATE', 'FIELD#', 'LOCALITY', etc., based on the printed form labels encountered. An array of species objects or a 'text' key for notes would be used as appropriate. Each page's content would be under a key like 'page_1'.",
+  "page_1": {
+    "form_type": "To be determined from page content",
+    "structured_fields": {
+      "SECTION_HEADER": {
+        "FIELD_LABEL_1": "",
+        "FIELD_LABEL_2": ""
+      }
+    },
+    "species_list": [],
+    "text": ""
+  }
+}

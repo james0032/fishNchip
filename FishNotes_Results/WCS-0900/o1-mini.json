@@ -1,0 +1,75 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet. The FIELD# is illegible (appears as WCS-??). There are additional time/date scribbles at top right that could not be confidently assigned. The LAT/LONG fields include illegible scribbles and have been left blank. Page 2 is a W.C. Starnes Collection Card. The Coll'rs entry (\"WCS & WDS Starnes\"), the substrate (\"coralline coral\"), and the shore type (\"surf\") are read with low confidence. No clear Time was recorded. Two scribbled numbers on the species table (\"14.28%\" and \"16.581\") could not be assigned to any field and are noted here.",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "8 Jan 1982",
+    "TIME": "230-1630",
+    "FIELD#": "WCS-??",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I., 5 shore W of Pago Pago; reef area at Alego",
+      "LAT": "",
+      "LONG": "",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "See 0897",
+      "COLLECTORS": "WC & WB Starnes",
+      "METHOD CAPTURE": "angling to handnet",
+      "DEPTH CAPTURE": "5 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collection Card",
+    "Drainage/System": "Pacific",
+    "Co.": "Am. Samoa",
+    "St.": "Tutuila",
+    "Locality": "reef area at Alego (marine)",
+    "Date": "8/1/82",
+    "Time": "",
+    "Coll'rs": "WCS & WDS Starnes",
+    "H2O Temp": "85°",
+    "Current": "tide",
+    "Width": "",
+    "Depth": "1.5",
+    "Substrate": "coralline coral",
+    "Veget.": "",
+    "Shore type": "surf",
+    "species_list": []
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "W.C. Starnes Collections species list card. Species names and counts were mostly legible. Not certain on abbreviations 'd/c' and 'juv d/c' which seem to refer to specimen condition or age. No major legibility issues.",
+    "page_2": "Continuation of species list. Minor smudging on entry 13 but readable. Contains a typographic correction on 'Percina' crossed out and rewritten. No major legibility issues.",
+    "page_3": "W.C. Starnes Collections handwritten field data sheet card. Multiple overwritten fields were resolved to final text. Handwritten notes were associated with certain species. Minor difficulty interpreting some crossed-out text but final values clear.",
+    "page_4": "W.C. Starnes Collections typed and handwritten field data form. Some underlined and overwritten text integrated sensibly. Minor legibility challenge in portions but interpretation confident. Comments field includes multi-line concatenated handwritten notes about species habitat and substrate."
+  },
+  "page_1": {
+    "Site": "OHIO/GREEN/BARREN",
+    "Coll#": "671",
+    "Locality": "Trammel Fork at Ky 240 1 mi W Allen Springs, Allen Co., Ky.",
+    "Date": "3 Oct 1976",
+    "Collectors": "W. & L. Starnes",
+    "Species": [
+      {"No": "01", "Name": "Esox americanus", "Count": "1"},
+      {"No": "02", "Name": "Campostoma anomalum", "Count": "4", "Notes": "d/c"},
+      {"No": "03", "Name": "Notropis ardens", "Count": "4", "Notes": "\""},
+      {"No": "05", "Name": "N. cornutus", "Count": "33"},
+      {"No": "06", "Name": "N. leuciodus", "Count": "4"},
+      {"No": "07", "Name": "N. photogenis", "Count": "19"},
+      {"No": "08", "Name": "Semotilus atromaculatus", "Count": "1", "Notes": "d/c"},
+      {"No": "09", "Name": "Hypentelium nigricans", "Count": "6"},
+      {"No": "10", "Name": "Fundulus catenatus", "Count": "1", "Notes": "juv d/c"}
+    ]
+  },
+  "page_2": {
+    "Coll#": "671 (cont'd)",
+    "Species": [
+      {"No": "11", "Name": "Cottus carolinae", "Count": "10"},
+      {"No": "12", "Name": "Ambloplites rupestris", "Count": "1", "Notes": "juv d/c"},
+      {"No": "13", "Name": "Lepomis megalotis", "Count": "5"},
+      {"No": "14", "Name": "Etheostoma bellum", "Count": "21"},
+      {"No": "15", "Name": "E. blennioides", "Count": "3"},
+      {"No": "16", "Name": "E. caeruleum", "Count": "30"},
+      {"No": "17", "Name": "E. (Ulocentra) sp.", "Count": "8"},
+      {"No": "18", "Name": "E. zonale", "Count": "10"},
+      {"No": "19", "Name": "Percina (Odontophilus) sp.", "Count": "5"},
+      {"No": "20", "Name": "P. macrocephala", "Count": "1"}
+    ],
+    "DeterminedBy": "Det WCS 6/81"
+  },
+  "page_3": {
+    "System": "Ohio/Green/Barren",
+    "County": "Allen",
+    "State": "Ky.",
+    "Collector": "W.C. Starnes",
+    "Date": "10/3/76",
+    "Time": "1300",
+    "Coll#": "671",
+    "Locality": "Trammel Fk. at Ky. 240, 1 mi W. of Allen Springs",
+    "Collectors": "W. L. S.",
+    "Method": "Seine",
+    "H2O Temp": "60's",
+    "Current": "slug. fast",
+    "Width": "20-50",
+    "Depth": "1-3",
+    "Substrate": "rubble, gravel, silt",
+    "Vegetation": "Justicia",
+    "Shore": "",
+    "NoSpeciesCat#Notes": "",
+    "Text": "P. (Odontophilus) sp. from along banks w/ root cover and from Justicia beds, slug. current\nP. macrocephala - midchannel 25, silty gravel bottom, mod current."
+  },
+  "page_4": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "671"
+    },
+    "Continent": "N. Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "Ohio/Green/Barren",
+    "ST": "KY",
+    "Co": "Allen",
+    "Locality": "Trammel Fk at Ky 240, 1 mi W of Allen Springs",
+    "Date": "10/3/76",
+    "Time": "1300",
+    "Coll'rs": "W & L S",
+    "Method": "Seine",
+    "H2O Temp": "60's",
+    "Current": "Slug-fast",
+    "Width": "20-50",
+    "Depth": "1-3",
+    "Color": "",
+    "Substrate": "Rubble, Gravel, Silt, Detritus",
+    "Veget.": "Justicia",
+    "Environs": "Brush",
+    "Comments": "P. (Odontophilus) sp from along banks w/ root cover and from Justicia beds, slug current. P. macrocephala - midchannel 25, silty gravel bottom, mod current."
+  }
+}

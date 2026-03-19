@@ -1,0 +1,70 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Fields and values were clear. Locality and latitude/longitude readings consist of multiple lines.",
+    "page_2": "Some values are partially obscured; particularly the locality and drainage/system."
+  },
+  "page_1": {
+    "DATE": "30 Jan 1997",
+    "TIME": "",
+    "FIELD#": "WCS-0062",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Savannah",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Aiken",
+      "MAP SHEET": "",
+      "LOCALITY": "Tributary to Savannah R. near Murray Rd.",
+      "LAT": "33.5500",
+      "LONG": "81.7206",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "H. Stirewalt",
+      "METHOD CAPTURE": "Seine",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small/large stream, upland/lowland, swamp, beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": ""
+    },
+    "ACC.#": "276",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "0062",
+      "Drainage/System": "St. Co.",
+      "Locality": "Tributary to Savannah R.",
+      "Date": "",
+      "Time": "",
+      "Coll'rs": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Color": "",
+      "Shore": "",
+      "Comments": "(species list attached)"
+    }
+  }
+}

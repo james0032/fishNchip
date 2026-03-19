@@ -1,0 +1,76 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "NCSM Aquatic/Marine Field Data Sheet; handwriting legible with minor difficulty on Method Capture and Locality extensions; 'Am. Samoa' country for marine; depth unit unclear 'to 1.5 m'; PRESERVATIVE field blank; ACC.# written as '2176'.",
+    "page_2": "W.C. Starnes Collections card; sideways text orientation; handwriting mostly legible; 'Tutu'is Is.', Pala Lagoon collection site; depth 1.4 m; substrate 'mud and boulders'; Method 'gill net'; time '17:03 & collrs W. C. Starnes, P. Batty'; ecological data fields mostly empty or repeated; some labeling overlaps and abbreviations.",
+    "page_3": "Free-form species list notes; legibility variable; some species partially illegible or abbreviated; unclear markings '?' in several places; notes includes genera/species names and annotations possibly taxonomic or catch notes; no structured tabular data."
+  },
+  "page_1": {
+    "DATE": "11-12 Jun 1998",
+    "TIME": "",
+    "FIELD#": "WCS-0909",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific O.",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila Is., S shore, about 3.5 air mi SW of Pago Pago, Palu Lagoon (w bank)",
+      "LAT": "14.3333 S",
+      "LONG": "170.7050 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "See 0887",
+      "COLLECTORS": "WC & LB Starnes, P. Batty",
+      "METHOD CAPTURE": "gill net (angling seine)",
+      "DEPTH CAPTURE": "to 1.5 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "25°"
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Dralned/System": "N. O.",
+    "W.C. STARNES": "",
+    "Coll#": "909",
+    "Co": "13",
+    "Continent": "Am. Samoa",
+    "St": "",
+    "Locality": "Tutuila Is. S shore, Palu lagoon (w bank) (w mot)",
+    "Date": "6/12/98",
+    "Time/Coll'rs": "17:03 & collrs W. C. Starnes, P. Batty",
+    "Method": "gill net",
+    "H2O Temp": "87°",
+    "Current": "0",
+    "Width": "",
+    "Depth": "1.4 m",
+    "Color": "",
+    "Substrate": "mud and boulders",
+    "Veget.": "oftenal/mostly grass; shore mostly mud-sand",
+    "No. spns.": "",
+    "Species": "",
+    "Comments": "",
+    "No. spns. (repeat)": "",
+    "Species (repeat)": ""
+  },
+  "page_3": {
+    "text": "Siganus spinus ? Rhacochirus ? Scarus guamensis ? Ephippus can all coexist in different zones?\nEel ?\nMugil sp. W. Pacific (milk eel)\nFlammand rems(?) A long lateral\nVT ? (Rest board)\nUsed to be quiter gurnaders\nF. holocentridae (Coast)\nSiganus (pyrops) blue pelagic extensive reef (paucity)\nEngraulis spp."
+  }
+}

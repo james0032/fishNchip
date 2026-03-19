@@ -1,0 +1,159 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "ca. 1974-1977",
+    "TIME": "",
+    "FIELD#": "WCS 6924",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "same data as 6923",
+      "LAT": "",
+      "LONG": "",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "",
+      "METHOD CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes collections card (with species list)",
+    "fields": {
+      "Coll. #": "6924",
+      "Drainage/System/Subsyst.": "Pacific O. (uncertain)",
+      "ST": "",
+      "Co.": "",
+      "Locality": "",
+      "Date": "8/8/78",
+      "Time": "",
+      "Coll'rs": "",
+      "Method": "",
+      "H2O Temp.": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Color": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Shore": "",
+      "Environs": "",
+      "Comments": "* Gift 8/8/78",
+      "No. spms": "",
+      "Species (header note)": ""
+    },
+    "species_list": [
+      {
+        "species": "Antennarius nummifer",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "species": "Atherina villosa ?",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "species": "[illegible]",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "Belone platyura",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "Ambassis [illegible]",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "[illegible]",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "[illegible]",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "[illegible]",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "Alticus saliens",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "species": "Aspidontus taeniatus",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "species": "Entamacrodus striatus",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "Acanthurus [illegible]",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "A. [illegible]",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "Ctenochaetus binotatus",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "C. striatus",
+        "count": "",
+        "notes": ""
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": "Page 1: NCSM Aquatic/Marine Field Data Sheet. The DATE line appears to read 'ca. 1974-1977'. An annotation '2/15/82' is written near the top margin but is not tied to a labeled field and was not captured as a field value. FIELD# is clearly 'WCS 6924'. LOCALITY line reads 'same data as 6923'. Most other lines are blank or contain scribbles/strikeouts. Page 2: W.C. Starnes collections card with a species list; image is rotated and several handwritten entries are faint. 'Coll. #' reads '6924'. 'Date' appears to be '8/8/78'. 'Drainage/System' looks like 'Pacific O.' but is uncertain. A comment '* Gift 8/8/78' is legible. Many species names are only partly legible; those indicated as '[illegible]' could not be resolved. Counts were only included where a number could be read with reasonable certainty."
+}

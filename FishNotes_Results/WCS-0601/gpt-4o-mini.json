@@ -1,0 +1,36 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Legibility issues with some handwriting; sections clearly defined.",
+    "page_2": "Species list format consistent but some handwriting difficult to read. Assumed some content from context."
+  },
+  "page_1": {
+    "Coll. Act.#": "601",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "Pascagoula River",
+    "ST": "MS",
+    "Co": "Perry",
+    "Locality": "2.5 mi N Richton",
+    "Date": "27 May 1972",
+    "Time": "",
+    "Coll'rs": "W.C. Starnes",
+    "Method": "Electrofishing",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "5 ft",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "SGr 5%",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "SPP. LIST > 5% FIL."
+  },
+  "page_2": {
+    "No.": ["1", "2", "3", "4", "5", "6", "7", "8"],
+    "Species": ["Exoheristernus", "Meledontis silvulus", "Notropis roseipinnis", "N. texanus", "C. speciosus", "E. swaini", "Percina nigrofascidata", "Gambusia affinis"],
+    "Count": ["", "", "", "", "", "", "", ""],
+    "Notes": ["", "", "", "", "", "", "", ""],
+    "text": "Most spots in U.T. will coll. (selected sp. not by WCS)"
+  }
+}

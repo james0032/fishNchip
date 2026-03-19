@@ -1,0 +1,125 @@
+{
+  "TRANSCRIPTION NOTES": "- Page 1: Locality description ambiguous in handwriting; distances and directions transcribed as best fit.\n- Page 2: Vegetation field \"mile n cane\" uncertain (possibly \"maiden cane\").\n- Page 2: Comments text \"Broadtail mottens from beer can – 1/4 mi E of dam\" uncertain in spelling and meaning.\n- Page 3: First species note \"in\" is ambiguous. Third species notes represented as `\" \"` from handwritten quotes.\n- General: Some crossed-out scribbles (especially around FIELD#) were ignored.",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "6 Jul 1979",
+    "TIME": "",
+    "FIELD#": "WCS-1085",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "PeeDee",
+        "RIVER SUBBASINS": "Waccamaw",
+        "COUNTRY": "USA",
+        "ST./PROV.": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Columbus",
+      "MAP SHEET": "",
+      "LOCALITY": "Lake Waccamaw, S shore 0.2-0.5 mi & spillway dam ca 1/2 mi ESE Whitesville",
+      "LAT": "34.2594° N",
+      "LONG": "78.5138° W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. & L.B. Starnes, J.R. & P. Shute, D. Lindquist",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll.#": "1085",
+    "Drainage/System/Subsyst.": "Peedee/Waccamaw",
+    "ST": "NC",
+    "Co": "Columbus",
+    "Locality": "Lake Waccamaw, S shore c. 1/2 mi E. of dam",
+    "Date": "7/6/79",
+    "Time": "1430-1630",
+    "Coll'rs": "W.C. & L.B. Starnes, R. & P. Shute, Lindquist",
+    "Method": "seine",
+    "H2O Temp": "86°",
+    "Current": "0",
+    "Width": "3.75 m",
+    "Depth": "1-2",
+    "Substrate": "sand",
+    "Veget.": "mile n cane",
+    "Shore": "pine-cypress",
+    "Color": "acid tan",
+    "Comments": "Broadtail mottens from beer can – 1/4 mi E of dam (species list attached)"
+  },
+  "page_3": {
+    "form_type": "Species list card",
+    "system": "PEEDEE/WACCAMAW R.",
+    "Coll#": "1085",
+    "Locality": "Lake Waccamaw –S shore, ¼ to ½ mi E of dam, Columbus Co., N.C.",
+    "Date": "6 July 1979",
+    "Collectors": "W. & L. Starnes, R. & P. Shute, D. Lindquist",
+    "species": [
+      {
+        "number": "01",
+        "name": "Notropis petersoni",
+        "count": "6",
+        "notes": "in"
+      },
+      {
+        "number": "02",
+        "name": "Noturus gyrinus",
+        "count": "3",
+        "notes": "beer cans"
+      },
+      {
+        "number": "03",
+        "name": "Noturus sp. (broadtail)",
+        "count": "1",
+        "notes": "\" \""
+      },
+      {
+        "number": "04",
+        "name": "Fundulus waccamensis",
+        "count": "6",
+        "notes": ""
+      },
+      {
+        "number": "05",
+        "name": "Menidia extensa",
+        "count": "51",
+        "notes": "10 - UT"
+      },
+      {
+        "number": "06",
+        "name": "Etheostoma perlongum",
+        "count": "1",
+        "notes": "LLS=54, A=II-10, nape part naked"
+      }
+    ],
+    "Det": "WCS 12/79"
+  }
+}

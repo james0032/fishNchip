@@ -1,0 +1,54 @@
+{
+    "TRANSCRIPTION NOTES": {
+        "overall_legibility": "Good overall legibility with clear handwriting. Some fields have abbreviations or uncertain readings.",
+        "page_1": "Form identified as 'NCSM Aquatic/Marine Field Data Sheet'. All printed field labels are clear. Handwriting is generally legible. Uncertain reading for the first digit in Field# (looks like '8' or possibly '9' but context suggests 1996, making '9' likely). Value for 'SALINITY' under REGIONAL DATA is unclear but appears to be a dash or blank. Under ECOLOGICAL DATA, 'WIDTH' and 'MAX DEPTH' values are written above the line. 'CURRENT' value is 'sluggish'. 'METHOD CAPTURE' includes 'seine' written on the line and '35 ft' written above it.",
+        "page_2": "Form identified as a species list/notes page (free-form). Handwritten notes are mostly legible. Some words are ambiguous: 'NCSM' is clear. 'Aquatic Ecology Survey' is clear. 'Dr. Frank' is clear. 'Fish of' is clear. The following locality lines contain some uncertain characters. 'Briery Creek' is likely but the word before it is unclear (possibly 'on' or 'in'). 'Mottled Sculpins' is clear. The remaining notes appear to list 'Briery Creek' again and 'Mud Creek'. The date '16-17 June 1996' is clear."
+    },
+    "page_1": {
+        "DATE": "16-17 June 1996",
+        "TIME": "0830-1100 / 0900-1100",
+        "FIELD#": "WCS-9634",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "DRAINAGE": "New River",
+                "STREAM/LAKE": "",
+                "LOCALITY": "Grayson Co. Virginia\nBriery Creek on US 58, 1.7 mi. W Mouth",
+                "LAT/LONG": "36.67088, -81.24510 / 36.67212, -81.24930",
+                "ELEVATION": ""
+            },
+            "MARINE": {
+                "OCEAN/REGION": "",
+                "NEAREST LAND": "",
+                "LAT/LONG": "",
+                "DEPTH": ""
+            },
+            "SALINITY": ""
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "METHOD CAPTURE": "35 ft seine",
+            "NO. OF SPECIMENS": "3",
+            "ACC.#": "",
+            "ADD. NOTES/SPECIES LISTS ETC. on back": "Mottled Sculpin"
+        },
+        "ECOLOGICAL DATA": {
+            "WATER TEMP": "16-18°C",
+            "AIR TEMP": "16°C",
+            "STREAM WIDTH": "5.5 m",
+            "MAX DEPTH": "0.8 m",
+            "CURRENT": "sluggish",
+            "COLOR": "",
+            "pH": "",
+            "TURBIDITY": "",
+            "O2": "",
+            "SALINITY": "",
+            "TIDAL STATE": "",
+            "SUBSTRATE": "",
+            "VEGETATION": "",
+            "ENVIRONS": "",
+            "COMMENTS": ""
+        }
+    },
+    "page_2": {
+        "text": "NCSM\nAquatic Ecology Survey\nDr. Frank\nFish of\non? Briery Creek\nMottled Sculpins\nBriery Creek\nMud Creek\n16-17 June 1996"
+    }
+}

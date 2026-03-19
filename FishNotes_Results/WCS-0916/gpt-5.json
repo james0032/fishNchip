@@ -1,0 +1,234 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "8-19 Jun 1978",
+    "TIME": "",
+    "FIELD#": "WCS-0916",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific O.",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I., S shore, Pago Pago, Utulei, beach",
+      "LAT": "14.2700' S",
+      "LONG": "170.6750' W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Sc 0829",
+      "COLLECTORS": "WC & LJS Starnes",
+      "METHOD CAPTURE": "snorkel-chase; angling",
+      "DEPTH CAPTURE": "to 5 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP.": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2 76",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Drainage/System": "Pacific O.",
+    "Coll.#": "20",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "Tutuila, I., S. shore, Utulei, Beach",
+    "Date": "6/18/78",
+    "Time": "",
+    "Coll'rs": "W. & L.S.",
+    "Method": "snorkel-chase",
+    "H2O Temp.": "85°",
+    "Current": "tidal",
+    "Width": "",
+    "Depth": "2-15'",
+    "Color": "",
+    "Substrate": "Coral & rubble; soft coral",
+    "Veget.": "",
+    "Shore": "rocky beach",
+    "Comments": "",
+    "species_list": [
+      {
+        "No. Spns.": "",
+        "Species": "Eviota afelei",
+        "Count": "1",
+        "Notes": "(USNM 8/80) Det. S. Jewett"
+      }
+    ],
+    "text": "14.2821 170.6794"
+  },
+  "page_3": {
+    "form_type": "Species list (handwritten)",
+    "species_list": [
+      {
+        "name": "Epinephelus microdon or fuscoguttatus",
+        "notes": ""
+      },
+      {
+        "name": "Corythoichthys haemotropus",
+        "notes": "- intestinalis"
+      },
+      {
+        "name": "Salarias fasciatus",
+        "notes": ""
+      },
+      {
+        "name": "Eviota sp.",
+        "notes": ""
+      },
+      {
+        "name": "Tripterygion (Enneapterygius) sp.",
+        "notes": ""
+      },
+      {
+        "name": "Chaetodon pelewensis",
+        "notes": "2 species"
+      },
+      {
+        "name": "Glyphidodontops cyaneus",
+        "notes": "get Allen's Damselfish book"
+      },
+      {
+        "name": "Amphiprion melanopus",
+        "notes": ""
+      },
+      {
+        "name": "Dascyllus aruanus",
+        "notes": ""
+      },
+      {
+        "name": "Eupomacentrus nigricans",
+        "notes": ""
+      },
+      {
+        "name": "Pomacentrus vaiuli",
+        "notes": ""
+      },
+      {
+        "name": "Scorpaenodes guamensis?",
+        "notes": ""
+      },
+      {
+        "name": "Arothron nigropunctatus",
+        "notes": "puffer"
+      },
+      {
+        "name": "Rhinecanthus aculeatus",
+        "notes": ""
+      },
+      {
+        "name": "Callelogobius sclateri",
+        "notes": "big P's + saddles"
+      },
+      {
+        "name": "Asterropteryx semipunctatus",
+        "notes": "(2)"
+      },
+      {
+        "name": "Bothus pantherinus",
+        "notes": ""
+      }
+    ]
+  },
+  "page_4": {
+    "form_type": "Species list (handwritten, clean copy)",
+    "text": "0916x",
+    "species_list": [
+      {
+        "name": "Epinephelus microdon or fuscoguttatus",
+        "notes": ""
+      },
+      {
+        "name": "Corythoichthys haematopterus - intestinalis",
+        "notes": ""
+      },
+      {
+        "name": "Salarias fasciatus",
+        "notes": ""
+      },
+      {
+        "name": "Eviota sp.",
+        "notes": ""
+      },
+      {
+        "name": "Tripterygiion (Enneapterygius) Sp.",
+        "notes": ""
+      },
+      {
+        "name": "Chaetodon pelewensis",
+        "notes": "(2 species)"
+      },
+      {
+        "name": "Glyphidodontops cyaneus",
+        "notes": "get Allen's Damselfish book"
+      },
+      {
+        "name": "Amphiprion melanopis",
+        "notes": ""
+      },
+      {
+        "name": "Dascyllus aruanus",
+        "notes": ""
+      },
+      {
+        "name": "Eupomacentrus nigricans",
+        "notes": ""
+      },
+      {
+        "name": "Pomacentrus vaiuli",
+        "notes": ""
+      },
+      {
+        "name": "Scorpaenodes guamensis?",
+        "notes": ""
+      },
+      {
+        "name": "Arothron nigropunctatus",
+        "notes": "puffer"
+      },
+      {
+        "name": "Rhinecanthus aculeatus",
+        "notes": ""
+      },
+      {
+        "name": "Callegobius scatt eri",
+        "notes": "big PLS r saddles"
+      },
+      {
+        "name": "Asterropteryx semipunctatus",
+        "notes": "(2)"
+      },
+      {
+        "name": "Bothus pantherinus",
+        "notes": ""
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": "General: Four pages — Page 1 is the NCSM Aquatic/Marine Field Data Sheet, Page 2 is a W.C. Starnes collections card, Pages 3–4 are species lists (page 4 appears to be a cleaner recopy of page 3). Page 1 DATE likely reads “8–19 Jun 1978”; the year was faint. FIELD# clearly “WCS-0916”. Marine section OCEAN reads “Pacific O.”; COUNTRY reads “Am. Samoa”. Locality lines had overwritten text; interpreted as “Tutuila I., S shore, Pago Pago, Utulei, beach.” LAT/LONG on page 1 read as 14.2700' S and 170.6750' W; handwriting hard to parse; page 2 lists decimals 14.2821 and 170.6794 — both sets are transcribed on their respective pages. Permit interpreted as “Sc 0829” (handwriting uncertain between Sc/Se). Collectors read as “WC & LJS Starnes”; other names near this field were unclear or crossed and omitted. METHOD CAPTURE on page 1 had two phrases; interpreted as “snorkel-chase; angling.” ACC.# looked like “2 76”; number formation was ambiguous. Page 2 card: several field labels are compact; used common Starnes-card labels. Date read as “6/18/78” (additional marks may indicate a range; unclear). Method interpreted as “snorkel-chase.” Substrate line read as “Coral & rubble; soft coral” (word 'soft' uncertain). Shore read “rocky beach.” Bottom of page 2 has a small species note: “Eviota afelei 1 (USNM 8/80) Det. S. Jewett.” Pages 3–4 species names were handwritten; some spellings are uncertain or inconsistent between the two pages (e.g., Corythoichthys haemotropus/haematopterus; Amphiprion melanopus/melanopis; Callogobius/Callelogobius with species epithet unclear; Tripterygion/Tripterygiion). Question marks and notes (e.g., ‘puffer’, counts, parenthetical numbers) were preserved as written. Where characters were ambiguous, the most legible rendering was used and differences between page 3 and page 4 were both recorded."
+}

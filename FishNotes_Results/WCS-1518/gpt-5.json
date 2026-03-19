@@ -1,0 +1,38 @@
+{
+  "page_1": {
+    "form_type": "FIELD DATA RECORD — Smithsonian Oceanographic Sorting Center (SI-806a Rev. 1-24-78)",
+    "form": {
+      "DATE": "16–18 Feb 1985",
+      "FIELD NO.": "WCS #15-18",
+      "TIME": "",
+      "STA. NO.": "",
+      "COLL. BY": "W. Starnes, M. Stiassny, J. Martinez, P. Burchard",
+      "LAT.": "8°00' N",
+      "LONG.": "77°32'.1 W",
+      "CHART": "",
+      "LOCALITY": "Panamá: Darién Prov., Río Pucuro, just above conf. w/ Río Tuira (Pacific)",
+      "ECOL. HABITAT": "small upland river; 7–12 m wide @ 90+ m alt.",
+      "VEGETATION": "riparian, grasses, etc.",
+      "BOTTOM": "boulder, bedrock, sand, small cobble, riffles",
+      "TYPE SHORE": "forest",
+      "DIST. SHORE": "",
+      "AREA SAMPLED": "",
+      "WATER TEMP.": "@ 18.5",
+      "SALINITY": "",
+      "TURBIDITY": "Clear",
+      "CURRENT": "mod., fast",
+      "TIDE": "",
+      "DEPTH WATER": "0–2 m",
+      "DEPTH CAPTURE": "",
+      "METHOD CAPTURE": "seining, gillnetting, angling",
+      "PRESERVATIVE": "formol",
+      "PHOTOGRAPHS": "habitat",
+      "GENERAL NOTES": "12 tiny cichlids\nC. tuyraae ? 3\nCalomere x2 (±10 small?) +2\nAe. coe: lbo punctatus x2 (+10 juveniles) +5\nMLJ # 85-4\n* collected nite Feb 16 + 17\nDay Feb 18\nEigenmannia +27 (3 JAM)\nGephyrocharax x25+\nCurimata magdelena? x3\nHeminychar? x2\nCreagrutin x3 +50 (4 JAM) [head/caudal spot notes]\nTetragonictus? x (B JAM) [with spot]\nRhoadsia x17\nClei(o)don x25\nBrycon x18\nHoplias x4\nCreagrutin …\nAstyanax sp1 x3 / Astyanax sp2 x12 / Astyanax sp? x1\n5 small characins\n+48? (5–9 cm)"
+    }
+  },
+  "page_2": {
+    "form_type": "FIELD DATA RECORD — back (notes/species tallies)",
+    "text": "Loricariidae x3 — 3–4 species\nSygnathidae x1\nCtenolucius x1\nGobiidae — Awaous x3\nCichlasoma x1\nAriarius x8\nRhamdia x2\nPimelodus? x1\nPimelodella 13\nSturisoma 5 (JAM/spec)\nOther loricariids – 28 (3+ sp.) (JAM 6)"
+  },
+  "TRANSCRIPTION NOTES": "- Form type identified as Smithsonian Oceanographic Sorting Center Field Data Record (SI-806a).\n- Several handwritten entries were faint/ambiguous. TIME entry on page 1 was not legible; left blank.\n- FIELD NO appears to read “WCS #15-18”; the hash mark and hyphenation were hard to discern.\n- COLLECTORS: final surname reads as “P. Burchard”; handwriting could be a different spelling.\n- LONGITUDE reads as “77°32’.1 W” (minutes with decimal); original placement of decimal and tick marks was cramped.\n- WATER TEMP line shows “@ 18.5”; degree units not specified.\n- Species names and counts in GENERAL NOTES (page 1) and on page 2 are free‑form and often abbreviated; many names uncertain. Examples: “C. tuyraae”, “Calomere”, “Ae. coe: lbo punctatus”, “Curimata magdelena?”, “Heminychar?”, “Creagrutin”, “Tetragonictus?”, “Clei(o)don”, “Ariarius”. Transcribed as written without standardization.\n- Some marginal annotations such as “(JAM)” appear to denote collector initials; preserved verbatim.\n- Layout: Page 2 is the back of the form with only free‑form species notes; represented as a single text block."
+}

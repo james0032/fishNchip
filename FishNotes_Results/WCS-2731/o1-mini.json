@@ -1,0 +1,92 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet. Illegible or uncertain readings include the exact spelling of the method capture entry (appears as 'Snorkel / hand net / 30' seine bag'), the CURRENT field (blank or overwritten), the SALINITY reading ('full sea' is a best guess), and the ADD. NOTES text ending '(cardinal?)'. Page 2 is a mix of free‐form notes and a vial/tag species tally. Species names marked with '?' were uncertain (e.g. '? hallacarous?', 'Stegastis?', 'Sparisoma?').",
+  "page_1": {
+    "FORM TYPE": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "8 July 2009",
+    "TIME": "1415-1615",
+    "FIELD#": "WCS-2731",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "Puerto Rico",
+        "ST/PROV": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Atlantic",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": "Puerto Rico"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Mun: Luquillo",
+      "MAP SHEET": "",
+      "LOCALITY": "Northeast coast area, N side of Luquillo at Playa Azul (by Calle Luquillo Blvd)",
+      "LAT": "18.3866° N",
+      "LONG": "65.1193° W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Same as 2720",
+      "METHOD CAPTURE": "Snorkel / hand net / 30' seine bag",
+      "DEPTH CAPTURE": "to 1 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Beach area w/ open sand scale, grass bed and old & fringe reef ~60 m off shore",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "1.5 m",
+      "CURRENT": "",
+      "COLOR": "Cloudy",
+      "TEMP": "",
+      "SALINITY": "full sea",
+      "TIDE": "rising",
+      "BOTTOM TYPE": "sand, coral, cobble; some coral",
+      "VEGETATION": "",
+      "SHORE TYPE": "Beach w/ rip-on-swell"
+    },
+    "ACC.#": "12344",
+    "ADD. NOTES/SPECIES LISTS ETC.": "Test for coral largely dead. Grass bed severely degraded. #1 Seine haul yielded a single small juv. (cardinal?)"
+  },
+  "page_2": {
+    "FORM TYPE": "Free-form notes and species list",
+    "NOTES": "2-3 juv. wrasses & parrotfish plus below ->",
+    "SPECIES LIST": [
+      {
+        "Vial/Tag #": "55-56",
+        "Species": "Acanthurus",
+        "Count": "2"
+      },
+      {
+        "Vial/Tag #": "57-58",
+        "Species": "? hallacarous?",
+        "Count": "2"
+      },
+      {
+        "Vial/Tag #": "59",
+        "Species": "Stegastis?",
+        "Notes": "blue/yellow juv"
+      },
+      {
+        "Vial/Tag #": "60",
+        "Species": "Sparisoma?",
+        "Notes": "juv"
+      },
+      {
+        "Vial/Tag #": "61-63",
+        "Species": "Stegastus?"
+      },
+      {
+        "Vial/Tag #": "64-67",
+        "Species": "H. bivittatus",
+        "Count": "4"
+      }
+    ]
+  }
+}

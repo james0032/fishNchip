@@ -1,0 +1,86 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is the 'NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET' (form). There was some ambiguity in the crossing/caret under LOCALE DATA, as well as minor handwriting ambiguity in collector's names, but 'Starnes' and 'Bouchard' were legible. The handwritten general habitat/ecological notes include carets and some overwriting in field crosses, which was interpreted as written. Page 2 is a W.C. Starnes Collections card form. The collector's names in script are a little unclear; the initials used match the other form. The comment field at bottom contains somewhat ambiguous handwriting — it was read as 'D. c. vouch' (possibly shorthand for a species or voucher specimen).",
+  "page_1": {
+    "HEADER": {
+      "Institution": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES",
+      "Form type": "AQUATIC/MARINE FIELD DATA SHEET"
+    },
+    "DATE": "2 Jan 1970",
+    "TIME": "",
+    "FIELD#": "WCS-0047",
+    "Annotated Date": "2/8/01",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Chesapeake Bay",
+        "BASIN (entering sea)": "James",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "USA",
+        "ST/PROV": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Craig",
+      "MAP SHEET": "",
+      "LOCALITY": "Craig Co. at RT 614, 4.9 mi air NE New Castle",
+      "LAT": "37.535° N",
+      "LONG": "80.003° W",
+      "OTHER COORDS": "",
+      "Vessel": "",
+      "Cruise": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, R.W. Bouchard",
+      "METHOD CAPTURE": "fod. cyanid",  // Possibly an abbreviation/misspelling for "food cyanide" or an abbreviation, but transcribed as written
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ACCESSION NUMBER": "2176",
+    "LOCALE CODE": "0652-029",
+    "LOCALE DATA/COLLECTING INFORMATION NOTES": "lot vouch 70/60",  // This was handwritten near the locale code, included as notes.
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "There are 3 crossings of Craig Cr. by Rt 614; not sure what one collecting occurred at",
+      "General habitat (type)": "",
+      "ELEVATION": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "0047",
+      "Drainage/System": "James",
+      "St.": "VA",
+      "Co.": "Craig",
+      "Locality": "Craig Co. at Rt. 614",
+      "Date": "2 Jan 1970",
+      "Time": "",
+      "Coll'rs": "W.C.S. & R. Bouchard",
+      "Method": "",
+      "H2O Temp.": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Colors": "",
+      "Shore": "",
+      "Comments": "D. c. vouch (species list attached)"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "TRANSCRIPTION NOTES": "Both pages are W.C. Starnes Collection forms; page 1 is a typed species list card, and page 2 is a W.C. Starnes Collections card filled in by hand. All handwritten text was legible. No ambiguous characters or smeared text. On page 1, the symbol next to 'Thomas Cr.' looks like a fish, possibly indicating a stream or fish survey site—transcribed as-is. No crossed-out text. Page 2 has clearly written cursive with some abbreviations ('Oue.' for Oregon, 'mod.' for 'moderate').",
+  "page_1": {
+    "Coll#": "1390",
+    "Drainage/System/Subsyst.": "Sacramento/PIT",
+    "Locality": "Thomas Cr. @ 8 mi NW Lakeview, Lake Co., Ore.",
+    "Date": "20 June 1981",
+    "Collectors": "W & L Starnes",
+    "Species List": [
+      {
+        "number": "01",
+        "name": "Rhinichthys osculus",
+        "count": "7",
+        "notes": ""
+      },
+      {
+        "number": "02",
+        "name": "Catostomus occidentalis",
+        "count": "7",
+        "notes": "(1 UT)"
+      }
+    ],
+    "Determination": "Det. WCS 12/81"
+  },
+  "page_2": {
+    "W. C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "1390",
+      "Continent": "NiAm.",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "Sacramento",
+      "Ocean-Region/Const.": "Pit",
+      "ST": "Ore.",
+      "Co": "Lake",
+      "Locality": "Thomas Cr. @ 8 mi NW Lakeview",
+      "Date": "20 June 1981",
+      "Time": "",
+      "Coll'rs": "W. & L. S.",
+      "Method": "seine 12'",
+      "H2O Temp": "70°",
+      "Current": "mod.",
+      "Width": "12'",
+      "Depth": "2'",
+      "Color": "Clear",
+      "Substrate": "sand-silt rocks",
+      "Veget.": "thick submergent",
+      "Environs": "conif. forest, meadow",
+      "Comments": ""
+    }
+  }
+}

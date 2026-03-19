@@ -1,0 +1,79 @@
+{
+  "page_1": {
+    "form_type": "W.C. STARNES COLLECTIONS card",
+    "Coll#": "1191",
+    "drainage/System": "Tenn./Little",
+    "St.": "TN",
+    "Co.": "Blount",
+    "locality": "Little R. - US 411, 5± mi E. Maryville",
+    "Date": "11 Apr 1980",
+    "Time": "2100-2230",
+    "coll'rs": "W.C.S., J. Harris, A.E. Bogan",
+    "Method": "12' seine",
+    "H2O Temp": "59°",
+    "Current": "fast",
+    "Wid'th": "",
+    "Depth": "1-2'",
+    "substrate": "cobble, gravel",
+    "Veget.": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "Males seemingly more abundant after 2130 - H. insignis in very shallow (3\") riffle (species list attached) (over)"
+  },
+  "page_2": {
+    "text": "is apparent pre-spawning aggregation\n1 ♀ taken in deeper riffle near midstream\n- N. photogenis - in 1 riffle area\n• Nuptial E. fessiae still in gravel-sand run - below riffle\n+ A. ? pair picked up in seine sample midstream riffle"
+  },
+  "page_3": {
+    "form_type": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES - AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "11 Apr 1980",
+    "TIME": "2100-2230",
+    "FIELD#": "WCS-1191",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Miss.",
+        "RIVER SUBBASINS": "Ohio Tenn / Little"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Blount",
+      "MAP SHEET": "",
+      "LOCALITY": "Little R. at US411 5 air mi E Maryville",
+      "LAT": "35.7856 N",
+      "LONG": "83.8829 W",
+      "OTHER COORDS": "",
+      "LO": {
+        "VESSEL": "",
+        "CRUISE": "",
+        "STA#": "",
+        "PERMIT": ""
+      },
+      "COLLECTORS": "WC Starnes, L.B. Starnes, J.L. Harris, A.E. Bogan, C. Bogan",
+      "METHOD CAPTURE": "12' seine",
+      "DEPTH CAPTURE": "to 2'",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland river (small/ large stream, upland/lowland, swamp; beach, etc.)",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "morning sampling for N. cl..."
+  },
+  "TRANSCRIPTION NOTES": "Form types: page_1 is a W.C. Starnes Collections card; page_3 is an NCSM Aquatic/Marine Field Data Sheet; page_2 contains free-form notes. Several handwritten items were difficult to read due to light writing and cursive. Page_1: 'drainage/System' read as 'Tenn./Little' (uncertain first word), substrate interpreted as 'cobble, gravel'; vegetation, color and shore fields were present but too faint/unclear to transcribe. Comments include 'H. insignis' and '3\" riffle'—species name inferred from handwriting and may be uncertain. Page_2: many species names and some words are uncertain; transcribed best-guess with (?) implied by context (e.g., 'N. photogenis', 'E. fessiae'); punctuation and bullets retained; meaning may be approximate. Page_3: 'RIVER SUBBASINS' read as 'Ohio Tenn / Little' (stacked on two lines). Coordinates read as LAT 35.7856 N and LONG 83.8829 W. Additional marginal marks such as a check mark and date verification were not assigned to fields. The 'ADD. NOTES' line is mostly illegible; only the beginning 'morning sampling for N. cl...' was legible."
+}

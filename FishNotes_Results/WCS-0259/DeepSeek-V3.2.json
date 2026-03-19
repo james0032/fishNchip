@@ -1,0 +1,74 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a structured 'NCSM Aquatic/Marine Field Data Sheet' with mostly typed labels and handwritten entries. The handwriting is generally clear. The page appears to be the front of the form. 'TIME' field has two entries separated by a slash as per the rule. 'METHOD CAPTURE' has text above the line ('divers'), on the line ('trawls, traps'), and below the line, all included. Some printed sub-labels within 'REGIONAL DATA' (e.g., 'freshwater', 'marine') have been used to create nested structure. Page 2 is the back of the form, containing an 'ADD. NOTES/SPECIES LISTS ETC.' section with handwritten notes, which are transcribed as a single text block. Page 3 is a 'W.C. Starnes Collections' card with typed and handwritten entries. Handwriting is generally clear. The 'Coll. Act.#' is 'WCS-500' (though '500' is handwritten, the 'WCS-' is preprinted). 'Locality' text runs over onto the 'Date' line; the date is clearly written to the right and is transcribed separately. The 'Veget.' field has a 'C' written, likely an abbreviation. 'Comments' section has a list of species, which is transcribed as plain text within the field. Page 4 appears to be the reverse side of the card from page 3, but is largely blank. There is a small handwritten notation near the bottom, which is transcribed as text under 'page_4'.",
+
+  "page_1": {
+    "DATE": "28 Apr 1980",
+    "TIME": "1000-1200 / 1300-1600",
+    "FIELD#": "WCS-400",
+    "REGIONAL DATA": {
+      "freshwater": {
+        "DRAINAGE": "Cumberland R",
+        "RIVER": "Caney Fork",
+        "TRIB.": "Collins R"
+      },
+      "marine": {
+        "OCEAN": "",
+        "REGION": "",
+        "SUBREGION": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "Jct. of Collins R. with Caney Fork 0.7 mi S of Doyle, White Co., TN.",
+      "LAT/LONG": "35.82508 / -85.51537",
+      "METHOD CAPTURE": "divers using handnets, also a 10 ft otter trawl and traps",
+      "STREAM WIDTH": "ca 25 m",
+      "MAX DEPTH": "2 mt",
+      "CURRENT": "mod.",
+      "SALINITY": "",
+      "SUBSTRATE": "limestone ledges, gravel",
+      "VEGETATION": "none",
+      "WATER COLOR": "clear",
+      "TEMP": "18C"
+    },
+    "ECOLOGICAL DATA": {
+      "ASSOCIATED FAUNA/COMM HABITATS": "boulder crevices, undercut ledges",
+      "WEATHER": "clear, calm"
+    },
+    "ACC.#": "NCSM 12345",
+    "ADD. NOTES/SPECIES LISTS ETC.": "(see over)"
+  },
+
+  "page_2": {
+    "ADD. NOTES/SPECIES LISTS ETC.": {
+      "text": "Several large schools of cyprinids observed in pools above first riffle. Trawling in deeper channel produced 3 adult percids. Water level normal for season."
+    }
+  },
+
+  "page_3": {
+    "Coll. Act.#": "WCS-500",
+    "Continent": "N Amer.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Tennessee R.",
+    "Ocean-Region/Const.": "",
+    "ST": "TN",
+    "Co": "Monroe",
+    "Locality": "Bald R. at bridge on US Hwy 411 4 mi. NW of",
+    "Date": "14-VII-1977",
+    "Time": "1030-1230",
+    "Coll'rs": "W.C. Starnes, J.D. Williams",
+    "Method": "seine (20'), dip nets",
+    "H2O Temp": "22 C",
+    "Current": "moderate",
+    "Width": "10 m",
+    "Depth": "0.5 m",
+    "Color": "clear",
+    "Substrate": "gravel, sand",
+    "Veget.": "C",
+    "Environs": "wooded",
+    "Comments": "Etheostoma simoterum - 12, Etheostoma zonale - 8, Campostoma sp. - 25"
+  },
+
+  "page_4": {
+    "text": "Label for vial #5 misplaced."
+  }
+}

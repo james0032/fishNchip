@@ -1,0 +1,77 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 and 2 both contain some challenging handwritten portions, especially with collector names and the locality line. Some shorthand or abbreviations were hard to fully decipher (e.g., 'Stanch?' or 'Stanch' vs. 'Starnes'). Parenthetical collector affiliations (e.g., 'TWRA') were transcribed as is but may involve deciphering errors. The numbers for the field number and local accession are somewhat ambiguous due to handwriting style (WCS-0008). The top left of page 1 contains a faint, crossed-out date and a more legible checked date in the upper right corner. Page 2 is a W.C. Starnes Collection card, and some of the handwritten text is densely packed; collector names, in particular, are written small and at an angle, leading to possible uncertainty in transcription. Some fields on both forms (e.g., color, stream width, depth, etc.) are left blank.",
+  "page_1": {
+    "Form type": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "11 Apr 1969",
+    "TIME": "",
+    "FIELD#": "WCS-0008",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Miss.",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "Ohio/Tenn/",
+        "COUNTRY": "USA",
+        "ST/PROV": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Polk",
+      "MAP SHEET": "",
+      "LOCALITY": "Hiwassee R. below Appalachia Powerhouse\nCa. 10.8 mi SE Etowah",
+      "LAT": "35.1835 N",
+      "LONG": "84.4937 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, D.A. Stanc, W. Seawell, P. Wilkins (TWRA)",
+      "METHOD CAPTURE": "Rotenone",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "med. upland river (small/large stream, upland/lowland, swamp, beach, etc.)",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Form type": "W.C. STARNES COLLECTIONS card",
+    "Coll.#": "0008",
+    "Drainage/System": "Tenn/Hiwassee St TN Co. Polk",
+    "Locality": "Hiwassee R. below Appalachia powerhouse.",
+    "Date": "11/Apr/1969",
+    "Time": "",
+    "Coll'rs": "WCS, D. Stanc, W. Seawell, P. Wilkins (TWRA)",
+    "Method": "rotenone",
+    "H2O Temp.": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Color": "",
+    "Veget.": "",
+    "Shore": "",
+    "Comments": "Several spp.",
+    "species list": "(species list attached)"
+  }
+}

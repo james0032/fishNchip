@@ -1,0 +1,52 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1 is a typed species list card with a header and species tally. Form type identified as \"Species list card\".",
+    "Header fields on page 1 were reconstructed from the single header line; no separate printed labels for Drainage/System or Locality were present, but content was clear.",
+    "The abbreviation \"Det WCS 12/79\" was treated as a separate header field.",
+    "Page 2 is a W.C. Starnes Collections card with preprinted labels and handwritten entries. Form type identified as \"W.C. Starnes Collections card\".",
+    "Handwritten entry for H2O Temp includes a tilde (~); transcribed as \"~75°\".",
+    "Current was written as \"fast med.\"; transcribed exactly.",
+    "Width appears as \"80-50'\"; may be reversed or ambiguous, but transcribed as shown.",
+    "Depth was written \"1-3 ft.\"; unit added as ft based on handwritten '1-3 t.'",
+    "Collectors on page 2 abbreviated as \"W & L S.\""
+  ],
+  "page_1": {
+    "form_type": "Species list card",
+    "Drainage/System": "PEEDEE/YADKIN",
+    "Coll#": "1097",
+    "Locality": "Roaring R.-confluence W & Middle prongs, rt 1002-1745 jct., 13 air mi NNE Wilkesboro, Wilkes Co., N.C.",
+    "Date": "8 July 1979",
+    "Collectors": "W. & L. Starnes",
+    "Det WCS": "12/79",
+    "Species List": [
+      { "No.": "01", "Species": "Clinostomus funduloides", "Count": "13" },
+      { "No.": "02", "Species": "Hyopsis hypsinotus", "Count": "4" },
+      { "No.": "03", "Species": "H. labrosa", "Count": "10" },
+      { "No.": "04", "Species": "Nocomis leptocephalus", "Count": "4" },
+      { "No.": "05", "Species": "Notropis chilitrus", "Count": "45" },
+      { "No.": "06", "Species": "N. scepticus", "Count": "11" },
+      { "No.": "07", "Species": "Moxostoma robustum", "Count": "3" },
+      { "No.": "08", "Species": "Percina crassa", "Count": "1" }
+    ]
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll. Act.#": "1097",
+    "Drainage/System": "Pee Dee/Yadkin",
+    "ST": "N.C.",
+    "Co": "Wilkes",
+    "Locality": "Roaring R. - confl. W & Mid. Prongs. Rts. 1002 - 1745 jct. 13 air mi NNE Wilkesboro",
+    "Date": "8 July 1979",
+    "Time": "1830-1930",
+    "Coll'rs": "W & L S.",
+    "Method": "12' seine",
+    "H2O Temp.": "~75°",
+    "Current": "fast med.",
+    "Width": "80-50'",
+    "Depth": "1-3 ft.",
+    "Substrate": "rubble, gravel, boulders",
+    "Veget.": "clear",
+    "Shore": "bush",
+    "Comments": "mystified H. labrosa from shallow gravel runs (species list attached)"
+  }
+}

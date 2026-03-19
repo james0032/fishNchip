@@ -1,0 +1,62 @@
+{
+  "TRANSCRIPTION NOTES": "Both pages are W.C. Starnes forms. All handwritten text was legible, but some species names on page 1 are not standard (e.g. 'larval anchovie'); these were transcribed as written. A caret was present by 'I. furcatus' on both cards connecting the annotation to the Comments or Species List section. Crossed-out text in 'Locality' on page 1 was ignored as instructed. The handwriting in general was clear, and all data fields could be associated with a specific printed label.",
+  "page_1": {
+    "System": "Miss. R. Co. Plaquemines St. La.",
+    "W.C. STARNES": "",
+    "Date": "4/23/72",
+    "Time": "1900",
+    "Coll#": "",
+    "Locality": "Mississippi R. at Riverside Ranch Lab.",
+    "Coll'rs": "W. L. S. J. Loos",
+    "Method": "Seine",
+    "H2O Temp": "",
+    "Current": "mod.",
+    "Width": "600'",
+    "Depth": "1.5'",
+    "Substrate": "sand/sold",
+    "Veget": "",
+    "Shore": "shore",
+    "Species List": [
+      {
+        "No.": "1",
+        "Species": "larval anchovie",
+        "Cat#": "N/R"
+      },
+      {
+        "No.": "",
+        "Species": "I. furcatus - 1",
+        "Cat#": ""
+      },
+      {
+        "No.": "4",
+        "Species": "Gambusia",
+        "Cat#": "N/R."
+      }
+    ]
+  },
+  "page_2": {
+    "- W.C. STARNES COLLECTIONS-": "",
+    "Coll. Act.#": "577",
+    "Continent": "N. Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Miss. R.",
+    "Ocean-Region/Const.": "",
+    "ST": "LA",
+    "Co": "Plaquemines",
+    "Locality": "Mississippi R. by Riverside",
+    "Res. lab": "Belle Chasse",
+    "Date": "23 Apr 1972",
+    "Time": "",
+    "Coll'rs": "Wes, L. Starnes, J. Loos",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "I. furcatus - 1\nSee 578"
+  }
+}

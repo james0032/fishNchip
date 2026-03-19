@@ -1,0 +1,207 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is an 'NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET.' Some handwritten text in section LOCALITY was overwritten and edited, but I have excluded crossed-out and overwritten portions per instructions. One section in LAT/LONG is a bit unclear (the decimal in the longitude appears to be 170.6606). The collector's name appears to be 'Comm. Fishemann,' but this is difficult to read; 'Fishemann' is especially unclear. The second page is a W.C. Starnes Collection card (handwritten), where some values are ambiguous due to handwriting and crossing out (e.g., 'Comments' field—'purchased/frozen' is semi-legible). Page 3 is a single line in very faint handwriting. It says 'Canthodermis maculatus - 1 (Black trigger)', which I have transcribed to the best of my ability. Page 4 is a handwritten species list, with a few species names and matching notes that were hard to decipher and are marked with '(cant read)' or similar bracketed notes.",
+  "page_1": {
+    "form_type": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "12 Jan 1978",
+    "TIME": "night",
+    "FIELD#": "WCS - 0910",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "5",
+      "LOCALITY": "Tutuila I., off Taema Bank some km S of island (no further details - purchased at Pago Pago fish market)",
+      "LAT": "14.35° S",
+      "LONG": "170.6606",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Comm. Fishemann",
+      "METHOD CAPTURE": "hand line (night)",
+      "DEPTH CAPTURE": "60-90m / 2-300m",
+      "PRESERVATIVE": "",
+      "ECOLOGICAL DATA": "1- Neoscombrops pacificus -> USNM 1- trigger fish Assigned by W. Starnes 6/12/78",
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": "",
+      "ACC.#": "216"
+    },
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collection card",
+    "Drainage/System": "Pacific O.",
+    "W.C. STARNES": "",
+    "Coll.#": "0910",
+    "Coll'r": "",
+    "Co.": "",
+    "St.": "",
+    "Locality": "Tutuila I. Fish Market - Pago Pago",
+    "Date": "6/12/78",
+    "Time": "",
+    "Coll'rs": "",
+    "Method": "Angling",
+    "H2O Temp.": "",
+    "Current": "<",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Shore": "",
+    "Environs": "",
+    "Comments": "purchased/frozen",
+    "species_notes": [
+      {
+        "No. Spns.": "",
+        "Species": "Reported caught off Taema banks 5+ km S of Tutuila"
+      },
+      {
+        "No. Spns.": "",
+        "Species": "Sage cardinalfish-like spm. from 3-400' depth"
+      },
+      {
+        "No. Spns.": "",
+        "Species": "= Neoscombrops pacificus Pub. by Starnes & Marchani 1982"
+      }
+    ]
+  },
+  "page_3": {
+    "species_list": [
+      {
+        "Species": "Canthodermis maculatus",
+        "Count": "1",
+        "Notes": "(black trigger)"
+      }
+    ]
+  },
+  "page_4": {
+    "species_list": [
+      {
+        "number": "",
+        "name": "Eel",
+        "count": "?"
+      },
+      {
+        "number": "",
+        "name": "Mugil vaigiensis",
+        "count": ""
+      },
+      {
+        "number": "",
+        "name": "M. seheh (small scales)",
+        "count": ""
+      },
+      {
+        "number": "",
+        "name": "Flammeo sammara",
+        "count": ""
+      },
+      {
+        "number": "",
+        "name": "Apogon laterata",
+        "count": ""
+      },
+      {
+        "number": "",
+        "name": "A. sp? (4) (vert. bars)",
+        "count": ""
+      },
+      {
+        "number": "",
+        "name": "Cheilodipterus quinquelineatus",
+        "count": ""
+      },
+      {
+        "number": "",
+        "name": "Lutjanus monostigmus",
+        "count": ""
+      },
+      {
+        "number": "",
+        "name": "L. fulvius",
+        "count": ""
+      },
+      {
+        "number": "",
+        "name": "Siganus spinus?",
+        "count": ""
+      },
+      {
+        "number": "",
+        "name": "Caranx ignobilis?",
+        "count": ""
+      },
+      {
+        "number": "",
+        "name": "Scomberoides lysan",
+        "count": "1"
+      },
+      {
+        "number": "",
+        "name": "Eupomacentrus albifasciatus",
+        "count": ""
+      },
+      {
+        "number": "",
+        "name": "Goby",
+        "count": ""
+      },
+      {
+        "number": "",
+        "name": "Mulloidichthys flavolineatus",
+        "count": ""
+      },
+      {
+        "number": "",
+        "name": "P? b? (cant read)",
+        "count": ""
+      },
+      {
+        "number": "",
+        "name": "Gerres oyena",
+        "count": ""
+      },
+      {
+        "number": "",
+        "name": "Bothus pantherinus (count)",
+        "count": ""
+      },
+      {
+        "number": "",
+        "name": "Surgeon?",
+        "count": ""
+      },
+      {
+        "number": "",
+        "name": "blenning - Petroscirtes mitratus (1-?)",
+        "count": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form identified as NCSM Aquatic/Marine Field Data Sheet. Some handwritten text was hard to decipher, such as 'large upland creek'. Legibility issues exist with the method capture and ecological data sections."
+  },
+  "page_1": {
+    "DATE": "5 June 2000",
+    "TIME": "13-14:00",
+    "FIELD#": "-2195",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "0161-130",
+        "BASIN (entering sea)": "Tenn. Miss.",
+        "RIVER SUBBASINS": "Ohio / TN / Duck",
+        "COUNTRY": "USA",
+        "ST/PROV": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Bedford",
+      "MAP SHEET": "",
+      "LOCALITY": "Garrision Fork @ Halogood Rd. 6.6 mi E Shelbyville (0.6 mi above Duck 12)",
+      "LAT": "35.4863",
+      "LONG": "-86.3352",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "San 2184",
+      "COLLECTORS": "Sue 2689",
+      "METHOD CAPTURE": "12' Seine",
+      "DEPTH CAPTURE": "to 2.5'",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large upland creek",
+      "ELEV": "40-50'",
+      "STREAM WIDTH": "4'",
+      "MAX DEPTH": "7'",
+      "CURRENT": "mod.",
+      "COLOR": "mud",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "bedrock, rubble, silt, sand",
+      "VEGETATION": "algae",
+      "SHORE TYPE": "field/bush"
+    },
+    "ACC.#": "6437",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {}
+}

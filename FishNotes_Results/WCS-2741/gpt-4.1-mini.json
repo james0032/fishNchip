@@ -1,0 +1,76 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: NCSM Aquatic/Marine Field Data Sheet. Some handwritten text was partially difficult to read especially in the LOCALITY field due to crossing out and overwriting. LAT/LONG coordinates have two values separated by a slash; air miles abbreviation and multiple crossed out numeric notes. Handwritten bars and caret used to indicate continuation. Method capture includes both text above and below the line. Elevation and stream width have additional handwritten values above the printed fields. Current field has 'mod' crossed out and replaced by handwritten 'clear', which was transcribed under COLOR. Color field originally blank but overwritten with 'clear'. Bottom type and Shore type are handwritten. Some minor ambiguity in species names and vial note text on page 2.",
+    "page_2": "Form type: Freeform notes and vial numbers. Species names mostly readable but uncertain in spelling and identification. Possible Sicydesina punctatom? and Sicydesina sp?. Vial #s have some shorthand and unclear symbols. Handwriting legibility varies."
+  },
+  "page_1": {
+    "DATE": "25 Jul 2009",
+    "TIME": "1020-1045",
+    "FIELD#": "WCS-2791",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "Puerto Rico",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Mon: Patillas",
+      "MAP SHEET": "",
+      "LOCALITY": "Tils to Rio Jacabea (from mouth to 75 m upstream) ^ ~100 m above (N of) Rt 7755 (off Rt 758) 3.2 air mi ESE Patillas",
+      "LAT": "17.98919 / 65.9661",
+      "LONG": "3.2 air mi ESE Patillas",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Same as 2770",
+      "METHOD CAPTURE": "2 bp ^ shallow",
+      "DEPTH CAPTURE": "0.1 m",
+      "PRESERVATIVE": "ethanol tank"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Very small upland creek",
+      "ELEV.": "~2 +",
+      "STREAM WIDTH": "~2 +",
+      "MAX DEPTH": "0.3 m",
+      "CURRENT": "mod",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "small cobble, gravel, sand",
+      "VEGETATION": "",
+      "SHORE TYPE": "small settlement"
+    },
+    "ACC.#": "12344",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "species_list": [
+      { "name": "Aguetta", "notes": "few" },
+      { "name": "Aguetstomos", "notes": "common" },
+      { "name": "Electris", "notes": "''" },
+      { "name": "Gbiomonin", "notes": "few" },
+      { "name": "Asoous", "notes": "''" },
+      { "name": "Sicydesin punctatom ?", "notes": "very common" },
+      { "name": "Sicydesin sp. ?", "notes": "few" }
+    ],
+    "vial_nos": [
+      { "vial_no": "G-66-79" },
+      { "vial_no": "G80-81" },
+      { "vial_no": "H11-H18", "notes": "Sicydesin sp.?" },
+      { "notes": "Sicydesin punctatom ? (mostly blue males)" }
+    ]
+  }
+}

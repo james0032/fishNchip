@@ -1,0 +1,63 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: NCSM Aquatic/Marine Field Data Sheet. Some handwriting was difficult to interpret clearly, especially ecological data notes and bottom type/vegetation. Some minor overwriting corrected as per instructions.",
+    "page_2": "Form type: NCSM Aquatic/Marine Field Data Sheet - free form notes on back. Handwriting partially ambiguous, especially species names; best interpretation given."
+  },
+  "page_1": {
+    "DATE": "4 Sep 2013",
+    "TIME": "1315-1345 / 1415-1515",
+    "FIELD#": "WCS-3014",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Chesapeake Bay",
+          "RIVER SUBBASINS": "Potomac"
+        },
+        "COUNTRY": "USA",
+        "ST./PROV.": "VA - MD"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Prince William - Charles",
+      "MAP SHEET": "",
+      "LOCALITY": "Potomac R., W shore photos 46-52 waypoints 30 + 31\nnear Powellsine Crossing 3.1 air mi ESE Dumfries *\n38.55101 → 38.54803 N; 77.27222 → 77.22518 W",
+      "LAT": "",
+      "LONG": "",
+      "OTHER COORDS": ""
+    },
+    "VESSEL": "",
+    "CRUISE": "",
+    "STA#": "",
+    "PERMIT": "VDGIF",
+    "COLLECTORS": "Sue 3010",
+    "METHOD CAPTURE": "EF Boat / 12' seine",
+    "DEPTH CAPTURE": "to 2 m",
+    "PRESERVATIVE": "",
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Very large tidal river",
+      "ELEV.": "1.8 mi",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "?",
+      "CURRENT": "sl/s",
+      "COLOR": "turbid",
+      "TEMP": "",
+      "SALINITY": "slight",
+      "TIDE": "",
+      "BOTTOM TYPE": "sand - silt",
+      "VEGETATION": "mix of horny SAV predominantly hydrilla (some s.)",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "12926",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "* Area of SAV beds 214 - 215 in report of Hunter et al 2009 USGS"
+  },
+  "page_2": {
+    "text": "Some on 3016\nExcept:\nNo Channa, Hygrog, Erimyzon\n\u2295 M. sax, E. olmstedii\nPlus\n- F. diaphanus - absent. \u2713"
+  }
+}

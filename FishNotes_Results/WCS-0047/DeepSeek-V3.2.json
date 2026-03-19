@@ -1,0 +1,60 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a partially completed NCSM Aquatic/Marine Field Data Sheet with handwritten entries. Legibility is mostly good, but some sections are left blank or contain very abbreviated entries. The form type is identified by the header. Some field values are written slightly offset from their printed labels. The 'ACC.#' section appears to be a multi-part entry where the 'Add. Notes/Species Lists etc.' field is used, but the handwriting is minimal and may be shorthand. The writing at the bottom of the page under 'Add. Notes/Species Lists etc.' appears to be 'Saw few fish, low wate r.' followed by a scribble. The word 'water' is split ('wate r'), and 'saw few fish' is the intended reading.",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "sections": {
+      "DATE": "10 Oct 2014",
+      "TIME": "1400-1600",
+      "FIELD#": "",
+      "REGIONAL DATA": {
+        "FRESHWATER": {
+          "COUNTRY": "USA",
+          "ST": "NC",
+          "COUNTY": "",
+          "WATER": "Upper Creek",
+          "LOCALITY": "USFS Road 197, upstream from",
+          "LOCALITY_Cont": "Bishop Branch confluence"
+        },
+        "MARINE": {
+          "OCEAN": "",
+          "REGION": "",
+          "CONST": ""
+        }
+      },
+      "LOCALE DATA/COLLECTING INFORMATION": {
+        "LAT/LONG": "35.89688 / 81.86510",
+        "LAT/LONG_Cont": "35.89693 / 81.86510",
+        "METHOD CAPTURE": "kick seine",
+        "METHOD CAPTURE_Notes": "5 m",
+        "STREAM WIDTH": "5.0 m",
+        "MAX DEPTH": "0.3 m",
+        "CURRENT": "fast",
+        "SALINITY": "",
+        "GEAR": "",
+        "BOTTOM": "boulders, gravel",
+        "TEMP. WATER": "15",
+        "TEMP. AIR": "",
+        "pH": "",
+        "COND.": "",
+        "SPECIES": ""
+      },
+      "ECOLOGICAL DATA": {
+        "EMBEDDENESS": "",
+        "POOL": "",
+        "RIFFLE": "",
+        "SILT": "",
+        "COVER": "",
+        "UNDERCUT": "",
+        "VEGETATION": ""
+      },
+      "ACC.#": {
+        "ACC. #": "2015-0084",
+        "Add. Notes/Species Lists etc.": "Saw few fish, low wate r."
+      }
+    }
+  },
+  "page_2": {
+    "form_type": "No structured form identified; appears to be a continuation or separate notes page.",
+    "text": "No structured form content present. The page contains only a light grid/background with no handwritten or printed content to transcribe."
+  }
+}

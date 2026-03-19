@@ -1,0 +1,122 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: NCSM Aquatic/Marine Field Data Sheet. Latitude and longitude values were heavily overwritten and partially illegible; vessel and cruise numbers ambiguous. Page 2: W.C. Starnes Collections card. Current value difficult to read – interpreted as 'ebb'. Depth units inferred as meters. No species entries recorded in the table. Page 3: Free‐form species notes; some species names and annotations were scribbled. Page 4: Typed species list card matching page 3 notes.",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "12 Jan 1978",
+    "TIME": "1500-1730",
+    "FIELD#": "WCS-6911",
+    "REGIONAL_DATA": {
+      "FOR_FRESHWATER_ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR_MARINE_ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "near",
+      "LOCALITY": "Tutuila I., south shore, Pago, Faga Nea Nea",
+      "LAT": "14°25'S",
+      "LONG": "170°36'W",
+      "OTHER COORDS": "",
+      "VESSEL": "52",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "see 0887",
+      "COLLECTORS": "W.C. & L.B. Starnes",
+      "METHOD CAPTURE": "angling",
+      "DEPTH CAPTURE": "to 12 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Drainage/System": "Pacific Ocean",
+    "W.C. STARNES": "",
+    "Coll.#": "6911-14",
+    "Continent": "Am. Samoa",
+    "ST": "",
+    "Co": "",
+    "Locality": "Tutuila I., south shore, Faga Nea Nea",
+    "Date": "6/2/78",
+    "Time": "15-17:30",
+    "Coll'rs": "W.C.S.",
+    "Method": "angling",
+    "H2O Temp": "85°",
+    "Current": "ebb",
+    "Width": "",
+    "Depth": "3-4 m",
+    "Substrate": "coarse coral rock",
+    "Veget.": "",
+    "Shore": "not rubble beach",
+    "Comments": "",
+    "Species_entries": []
+  },
+  "page_3": {
+    "form_type": "Free-form notes",
+    "species_handwritten": [
+      "Kyphosus vaigiensis",
+      "grot - Scolopsis trilineata",
+      "Epinephelus merra -1",
+      "E. sp.??",
+      "Parapercis clathratus"
+    ],
+    "text": "(1: Kyphosus eg. spm. cont.)"
+  },
+  "page_4": {
+    "form_type": "Species list card",
+    "accession_number": "0911x",
+    "species_list": [
+      {
+        "scientific_name": "Kyphosus vaigiensis",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "scientific_name": "Scolopsis trilineata",
+        "count": "",
+        "notes": "gret -"
+      },
+      {
+        "scientific_name": "Epinephelus merra",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "scientific_name": "E. sp.",
+        "count": "",
+        "notes": "??"
+      },
+      {
+        "scientific_name": "Parapercis clathrata",
+        "count": "",
+        "notes": ""
+      }
+    ]
+  }
+}

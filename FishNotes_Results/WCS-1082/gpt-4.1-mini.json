@@ -1,0 +1,113 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Species list card with typed species names and counts. No legibility issues.",
+    "page_2": "Continued species list card. Slight smudge on 'Chologaster cornuta' but legible. Form type: Species list card.",
+    "page_3": "Handwritten W.C. Starnes Collections card. Some handwriting hard to decipher but transcribed to best interpretation. Form type: W.C. Starnes Collections card."
+  },
+  "page_1": {
+    "PEEDEE/LUMBER R.": {
+      "Coll#": "1082",
+      "Location": "Lumber R. - by Wagram-Maxton Hy @ 5 mi SSE Wagram, Scotland Co., N.C.",
+      "Date": "5 July 1979",
+      "Collectors": "W. & L. Starnes",
+      "Species": [
+        {
+          "No": "01",
+          "Name": "Esox americanus",
+          "Count": "3"
+        },
+        {
+          "No": "02",
+          "Name": "E. niger",
+          "Count": "1",
+          "Notes": "(juv)"
+        },
+        {
+          "No": "03",
+          "Name": "Hybopsis sp.",
+          "Count": "12",
+          "Notes": "(25-77 mm SL incl tub. male)"
+        },
+        {
+          "No": "04",
+          "Name": "Minytrema melanops",
+          "Count": "29",
+          "Notes": "(y-o-y)"
+        },
+        {
+          "No": "05",
+          "Name": "Noturus gyrinus",
+          "Count": "3"
+        },
+        {
+          "No": "06",
+          "Name": "N. insignis",
+          "Count": "13"
+        }
+      ],
+      "Continuation": "(cont'd)"
+    }
+  },
+  "page_2": {
+    "PEEDEE/LUMBER R.": {
+      "Coll#": "1082 (cont'd)",
+      "Species": [
+        {
+          "No": "07",
+          "Name": "Aphredoderus sayanus",
+          "Count": "8"
+        },
+        {
+          "No": "08",
+          "Name": "Chologaster cornuta",
+          "Count": "17"
+        },
+        {
+          "No": "09",
+          "Name": "Elassoma zonatum",
+          "Count": "4"
+        },
+        {
+          "No": "10",
+          "Name": "Etheostoma olmstedi",
+          "Count": "8",
+          "Notes": "(7 y-o-y)"
+        },
+        {
+          "No": "11",
+          "Name": "E. serriferum",
+          "Count": "11"
+        },
+        {
+          "No": "12",
+          "Name": "Percina crassa",
+          "Count": "1",
+          "Notes": "(juv)"
+        }
+      ],
+      "Determined by": "Det WCS 12/79"
+    }
+  },
+  "page_3": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "1082",
+      "Drainage/System": "Peedee/Lumber",
+      "ST": "NC",
+      "Co": "Hoke - Scotland",
+      "Locality": "Lumber R. 05 mi SSE Wagram by Wagram-Maxton Hy",
+      "Date": "5 July 1979",
+      "Time": "",
+      "Coll'rs": "W. & L. S.",
+      "Method": "25 y, 12' seine",
+      "H2O Temp": "",
+      "Current": "mod.",
+      "Width": "40'",
+      "Depth": "1-6 ft",
+      "Substrate": "sand-slate pine gravel acid stain",
+      "Veget.": "shrubline",
+      "Color": "",
+      "Shore": "acid bottom",
+      "Comments": "Hybopsis from sand shale w/fine gravel (species list attached)"
+    }
+  }
+}

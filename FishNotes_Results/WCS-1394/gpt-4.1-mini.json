@@ -1,0 +1,80 @@
+{
+  "page_1": {
+    "Collection Number": "1394",
+    "Location": {
+      "Stream": "Spencer Cr.",
+      "Description": "@ 4 mi above Klamath R. @ 15 air mi W Klamath Falls, Klamath Co., Ore."
+    },
+    "Date": "21 June 1981",
+    "Collectors": "W & L Starnes",
+    "Species List": [
+      {
+        "Number": "01",
+        "Name": "Lampetra lethophaga?",
+        "Count": "1",
+        "Notes": "185 mm TL, teeth mod. well-dev., gut non-func.(?), but buccal 14% of TL (?!)(found dead)"
+      },
+      {
+        "Number": "02",
+        "Name": "Salmo gairdneri",
+        "Count": "2",
+        "Notes": ""
+      },
+      {
+        "Number": "03",
+        "Name": "Rhinichthys osculus",
+        "Count": "33",
+        "Notes": ""
+      },
+      {
+        "Number": "04",
+        "Name": "Catostomus rimiculus",
+        "Count": "1",
+        "Notes": "Det WCS 8/81"
+      },
+      {
+        "Number": "05",
+        "Name": "Gasterosteus aculeatus",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "Number": "06",
+        "Name": "Cottus klamathensis?",
+        "Count": "1",
+        "Notes": ""
+      }
+    ]
+  },
+  "page_2": {
+    "Coll. Act.#": "1394",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Klamath",
+    "Ocean-Region/Const.": "Klamath",
+    "ST": "Ore.",
+    "Co": "Klamath",
+    "Locality": "Spencer Cr. - 4 mi above confl. w/ Klamath R. @ 15 air mi W Klamath Falls",
+    "Date": "21 June 1981",
+    "Time": "",
+    "Coll'rs": "W. & L.S.",
+    "Method": "seine",
+    "H2O Temp": "60°",
+    "Current": "mod.",
+    "Width": "12-15'",
+    "Depth": "1-4'",
+    "Color": "clear",
+    "Substrate": "silt, sand, debris",
+    "Veget.": "thick marginal, mats",
+    "Environs": "rip. bush, meadow, conf. just.",
+    "Comments": ""
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Some abbreviations/notations such as 'TL' (total length) and 'mod.' (moderate) assumed standard biological shorthand. Question mark after species names included to reflect uncertainty. 'Det WCS 8/81' assumes determination by W.C. Starnes in August 1981.",
+    "page_2": "Handwritten text mostly legible; 'conf.' interpreted as 'confluence'; temperature degree symbol present; some abbreviations like 'rip.' for riparian, 'mod.' for moderate, 'thick marginal, mats' indicating vegetation type."
+  },
+  "form types": {
+    "page_1": "Species list card with typed species list and notes",
+    "page_2": "W.C. Starnes Collections card"
+  }
+}

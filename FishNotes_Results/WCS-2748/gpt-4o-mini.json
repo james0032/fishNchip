@@ -1,0 +1,131 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is the NCSM Aquatic/Marine Field Data Sheet. Some handwriting is difficult to read, particularly in the 'LOCALITY' and 'METHOD CAPTURE' fields. Page 2 is a species list with various notes. The species names and counts may not be entirely clear due to handwriting.",
+  "page_1": {
+    "DATE": "28 Aug 2009",
+    "TIME": "1730-1830",
+    "FIELD#": "WCS-2748",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Miss R.",
+        "BASIN (entering sea)": "Miss R.",
+        "RIVER SUBBASINS": "Fr. Broad",
+        "COUNTRY": "USA",
+        "ST/PROV": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Madison",
+      "MAP SHEET": "",
+      "LOCALITY": "Shuttin' Cr., lower 125 m from just above RC crossing to mouth by Lower Juston Rd., 3.0 air mi NW Hot Springs",
+      "LAT": "35.91868 N",
+      "LONG": "82.97804 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NC 1062",
+      "COLLECTORS": "W.C. Starnes, B.H. Tracy",
+      "METHOD CAPTURE": "seine",
+      "DEPTH CAPTURE": "0.5 m",
+      "PRESERVATIVE": "eth",
+      "ECOLOGICAL DATA": {
+        "GENERAL HABITAT": "small upland a.",
+        "ELEV": "3-4 m",
+        "STREAM WIDTH": "0.3 m",
+        "MAX DEPTH": "0.3 m",
+        "CURRENT": "fast",
+        "COLOR": "clear",
+        "TEMP": "",
+        "SALINITY": "",
+        "TIDE": "",
+        "BOTTOM TYPE": "cobble, gravel, sand, silt, riparian",
+        "VEGETATION": "",
+        "SHORE TYPE": "wooded"
+      },
+      "ACC.#": "12344",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "name": "Corgostoma",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "name": "Gp. gibbosa",
+        "count": "11",
+        "notes": ""
+      },
+      {
+        "name": "Catostomus anodynus",
+        "count": "11",
+        "notes": ""
+      },
+      {
+        "name": "Noc. macropogon",
+        "count": "11",
+        "notes": ""
+      },
+      {
+        "name": "Not. lux. Cayuga",
+        "count": "11",
+        "notes": ""
+      },
+      {
+        "name": "Not. platyrhynchos",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "name": "Not. leuciscus",
+        "count": "2 - 1-2",
+        "notes": ""
+      },
+      {
+        "name": "Hoplosternum nigricans",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "Moxostoma duquesnei",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "Catostomus carolinus",
+        "count": "common",
+        "notes": "varieties NC occurs"
+      },
+      {
+        "name": "E. ruf.",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "name": "E. chlamydatus",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "E. tennesseeensis",
+        "count": "2",
+        "notes": "first document NC"
+      },
+      {
+        "name": "E. blennioides",
+        "count": "few",
+        "notes": ""
+      }
+    ],
+    "text": ""
+  }
+}

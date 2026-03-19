@@ -1,0 +1,44 @@
+{
+  "page_1": {
+    "TENNESSEE.": "(upper)",
+    "Coll#": "1343",
+    "Locality": "Taylor Br. at Middle Settlements, Blount Co., Tn.",
+    "Date": "1 Apr. 1978",
+    "Coll'rs": "R. Bryant, M. Ryon",
+    "Species": [
+      {
+        "Number": "01",
+        "Name": "Lampetra appendix",
+        "Count": "3"
+      }
+    ],
+    "Det": "WCS 4/81"
+  },
+  "page_2": {
+    "Coll. Act.#": "1343",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Tenn. R. (upper)",
+    "Ocean-Region/Const.": "",
+    "ST": "Tn.",
+    "Co": "Blount",
+    "Locality": "Taylor Br. - Middle Settlemts",
+    "Date": "1 Apr 1978",
+    "Time": "",
+    "Coll'rs": "R. Bryant, M. Ryon",
+    "Method": "seine",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "3 - Lampetra appendix\nAg 1d - 4/14/81"
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: Species list card with locality and collection details. No significant legibility issues.",
+    "page_2": "Form type: W.C. Starnes Collections card. Handwritten text was legible except 'Middle Settlemts' was abbreviated. 'Ag 1d' in Comments unclear but transcribed as is."
+  }
+}

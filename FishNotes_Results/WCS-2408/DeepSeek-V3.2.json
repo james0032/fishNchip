@@ -1,0 +1,39 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: Form identified as 'NCSM Aquatic/Marine Field Data Sheet'. All printed field labels and most handwritten entries are clear. Some ambiguity: The 'DEPTH' in the ECOLOGICAL DATA section may be '1-1.5 m', but the notation could be a dash or hyphen; transcribed as written. 'SALINITY' value is 'slight'; appears to be written clearly. The word in the 'MISCELLANEOUS HABITAT NOTES' box is 'good'. A stray checkmark is present near 'Current'. Page 2: Appears to be a separate page of field notes. The structure is less formal; transcribed as a 'text' block, preserving line breaks. Some smearing/light writing on the right side; only clearly legible words transcribed.",
+  "page_1": {
+    "DATE": "29 JUN 1979",
+    "TIME": "1200-1500",
+    "FIELD#": "WCS-1105",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "DRAINAGE": "Cape Fear River"
+      },
+      "MARINE": {
+        "OCEAN-REGION": "",
+        "ISLAND(S)": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "CONTINENT": "",
+      "COUNTRY": "USA",
+      "ST": "NC",
+      "CO": "Bladen",
+      "LOCALITY": "Cape Fear River at SR 53 (Tar Heel Ferry Road)\nbridge 3 miles S of Tar Heel",
+      "LAT/LONG": "34.68889 / -78.77667",
+      "METHOD CAPTURE": "seine 30' & 8'"
+    },
+    "ECOLOGICAL DATA": {
+      "STREAM WIDTH": "30 m",
+      "MAX DEPTH": "3 m",
+      "DEPTH": "1-1.5 m",
+      "CURRENT": "mod-fast",
+      "SALINITY": "slight",
+      "MISCELLANEOUS HABITAT NOTES": "good"
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_2": {
+    "text": "Station #1 Cape Fear River at SR 53 bridge\n3 miles south of Tar Heel, Bladen Co., NC\n29 June 1979 1200-1500 hrs.\nW.C. Starnes, R.E. Jenkins\nSeine, 30' and 8', 3mm mesh, moderate current\nDepth 3 m, 30 m wide\n1 - Lepisosteus osseus\n2 - Dorosoma cepedianum\n3 - Notemigonus crysoleucas\n4 - Notropis chalybaeus (30+)\n5 - Notropis petersoni (20+)\n6 - Notropis sp.\n7 - Pimephales notatus\n8 - Etheostoma fusiforme (30+)\n9 - Etheostoma olmstedi\n10 - Aphredoderus sayanus"
+  }
+}

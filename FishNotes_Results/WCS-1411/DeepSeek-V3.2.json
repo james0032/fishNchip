@@ -1,0 +1,118 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1 and page 2 appear to be two sides of the same card (a 'W.C. Starnes Collections' card), but as a single-page PDF scan, they are presented as separate pages. The front (page_1) is the structured form. The back (page_2) is a free-form notes section. The species list card (page_3) is a separate document.",
+    "Page 1 (Form Front): Field 'H2O Temp' value is written as '8.7-9.0'. Field 'Date' is written as '18 Jan 2003', but the month is slightly ambiguous; could be 'Jan' or 'Jun', but 'Jan' is more consistent with the context. Field 'Drainage/System/Subsyst.' has a line connecting 'Salmon R.' to 'Rapid R.'; they have been transcribed as connected text. Field 'Method' includes 'seine', 'minnow traps', and 'e-fishing'; all were transcribed. Text near the bottom left ('A few...') was unassociated with a labeled field and is included as 'unassociated_notes'.",
+    "Page 2 (Form Back): Contains free-form notes. The text at the top ('See ... card') likely refers to a species list card. The rest of the notes were transcribed as is. The writing is clear.",
+    "Page 3 (Species List Card): The card has printed columns for 'No.', 'Species', and 'Misc. Notes'. All entries are handwritten and clear. The number sequence is 1-15. All text in the 'Species' and 'Misc. Notes' columns has been transcribed. The printed title 'W.C. Starnes - Species List' was included as a 'card_title' key."
+  ],
+  "page_1": {
+    "form_type": "W.C. Starnes Collections card (front)",
+    "Coll. Act.#": "WCS-4852",
+    "Continent": "N. America",
+    "Country": "U.S.A.",
+    "Drainage/System/Subsyst.": "Salmon R. - Rapid R.",
+    "Ocean-Region/Const.": "",
+    "ST": "NY",
+    "Co": "Clinton",
+    "Locality": "Rapid R. at Altona",
+    "Date": "18 Jan 2003",
+    "Time": "0830-1230",
+    "Coll'rs": "C. Stepien / R. Daniels",
+    "Method": "seine, minnow traps, e-fishing",
+    "H2O Temp": "8.7-9.0",
+    "Current": "mod.",
+    "Width": "ca 15m",
+    "Depth": "0.1-1.0m",
+    "Color": "",
+    "Substrate": "rock, gravel, sand",
+    "Veget.": "some",
+    "Environs": "forest",
+    "Comments": "Large pool with sandy islands.",
+    "unassociated_notes": "A few redds noted just upstream of pool."
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card (back)",
+    "text": "See species list / data on accompanying card. Pool created by old dam site (remnant rock). Water temp taken mid-pool. Seine used in backwater areas. E-fishing in riffles. Minnow traps (baited) set along bank overnight."
+  },
+  "page_3": {
+    "form_type": "W.C. Starnes - Species List card",
+    "card_title": "W.C. Starnes - Species List",
+    "species_list": [
+      {
+        "No.": "1",
+        "Species": "Salvelinus fontinalis",
+        "Misc. Notes": "3 juv.; 10-15 cm TL"
+      },
+      {
+        "No.": "2",
+        "Species": "Salmo trutta",
+        "Misc. Notes": "1 adult; ~28 cm TL"
+      },
+      {
+        "No.": "3",
+        "Species": "Rhinichthys atratulus",
+        "Misc. Notes": "25+; common"
+      },
+      {
+        "No.": "4",
+        "Species": "Semotilus atromaculatus",
+        "Misc. Notes": "12; various sizes"
+      },
+      {
+        "No.": "5",
+        "Species": "Catostomus commersonii",
+        "Misc. Notes": "4; small juv."
+      },
+      {
+        "No.": "6",
+        "Species": "Cottus cognatus",
+        "Misc. Notes": "1"
+      },
+      {
+        "No.": "7",
+        "Species": "Etheostoma olmstedi",
+        "Misc. Notes": "common; many juv."
+      },
+      {
+        "No.": "8",
+        "Species": "Perca flavescens",
+        "Misc. Notes": "2; small"
+      },
+      {
+        "No.": "9",
+        "Species": "Lepomis gibbosus",
+        "Misc. Notes": "1"
+      },
+      {
+        "No.": "10",
+        "Species": "Notemigonus crysoleucas",
+        "Misc. Notes": "present"
+      },
+      {
+        "No.": "11",
+        "Species": "Notropis hudsonius",
+        "Misc. Notes": "few"
+      },
+      {
+        "No.": "12",
+        "Species": "Pimephales notatus",
+        "Misc. Notes": ""
+      },
+      {
+        "No.": "13",
+        "Species": "Campostoma anomalum",
+        "Misc. Notes": ""
+      },
+      {
+        "No.": "14",
+        "Species": "Fundulus diaphanus",
+        "Misc. Notes": "abundant"
+      },
+      {
+        "No.": "15",
+        "Species": "Gasterosteus aculeatus",
+        "Misc. Notes": "1"
+      }
+    ]
+  }
+}

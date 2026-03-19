@@ -1,0 +1,73 @@
+{
+  "page_1": {
+    "header": {
+      "Drainage/System": "PEEDEE/LUMBER",
+      "Coll#": "1080",
+      "Locality": "Stream - 0.5 mi N Pine Bluff on US 1, Moore Co., N.C.",
+      "Date": "5 July 1979.",
+      "Collectors": "W. & L. Starnes"
+    },
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Esox americanus",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "02",
+        "name": "Notemigonus crysoleucas",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "03",
+        "name": "Notropis cummingsae",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "04",
+        "name": "Erimyzon succetta",
+        "count": "4",
+        "notes": ""
+      },
+      {
+        "number": "05",
+        "name": "Enneacanthus gloriosus",
+        "count": "4",
+        "notes": ""
+      },
+      {
+        "number": "06",
+        "name": "Etheostoma fusiforme",
+        "count": "4",
+        "notes": ""
+      }
+    ],
+    "Det": "WCS 12/79"
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "1080",
+      "Drainage/System": "PeeDee/Lumber",
+      "ST": "NC",
+      "Co": "Moore",
+      "Locality": "Stream, 0.5 mi N Pine Bluff - US 1",
+      "Date": "5/July 1979",
+      "Time": "1400",
+      "Coll'rs": "W & L S.",
+      "Method": "seine",
+      "H2O Temp": "",
+      "Current": "sluggish",
+      "Width": "4-10'",
+      "Depth": "1-3'",
+      "Color": "clear",
+      "Substrate": "vegt. - muck",
+      "Veget.": "",
+      "Shore": "brush",
+      "Comments": "appears to have received heavy sedimentation (species list attached)"
+    }
+  },
+  "TRANSCRIPTION NOTES": "Form types: page_1 is a typed species list card; page_2 is a W.C. Starnes Collections field card. Some handwritten elements were difficult to read. Uncertainties: species spellings copied as seen—'Erimyzon succetta' appears with double 'c' (common usage is 'sucetta'); 'Notemigonus crysoleucas' letters were somewhat fuzzy; method may read 'seine' or 'seines'—transcribed as 'seine'. Time reads '1400'. 'Current' interpreted as 'sluggish'. 'Shore' appears to be 'brush'. H2O Temp and Veget. were left blank as no values were legible."
+}

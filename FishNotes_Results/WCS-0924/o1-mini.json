@@ -1,0 +1,106 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1: The handwritten date was read as 'ca 1974-1977'; a check mark with '2/15/02' appears at top right but is not part of a labeled field.",
+    "Page 2: Many of the printed field labels are faint or partially obscured. 'Neuse R.' under Drainage/System, 'Pam.' under Co. and 'R. class strital' under Locality are uncertain readings. The Collection number 'WCSM-28' was inferred from 'W.C.Sm-28'.",
+    "Species list on page 2: spellings of 'Acanthemurus ineolatus' and 'Ambassis ruscus' (third entry) are uncertain and were transcribed literally from the scan."
+  ],
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "ca 1974-1977",
+    "TIME": "",
+    "FIELD#": "WCS-8924",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "same data as 6923",
+      "LAT": "",
+      "LONG": "",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "",
+      "METHOD CAPTURE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll. Act.#": "024",
+    "Coll. #": "WCSM-28",
+    "Continent": "",
+    "Country": "",
+    "Drainage/System": "Neuse R.",
+    "Ocean-Region/Const.": "",
+    "ST": "",
+    "Co.": "Pam.",
+    "Locality": "R. class strital",
+    "Date": "Q 1974",
+    "Time": "",
+    "Coll'rs": "",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "",
+    "species_list": [
+      {
+        "count": "1",
+        "species": "Entomacrodus striatus"
+      },
+      {
+        "count": "1",
+        "species": "Acanthemurus ineolatus"
+      },
+      {
+        "count": "2",
+        "species": "Ambassis ruscus"
+      },
+      {
+        "count": "1",
+        "species": "Ctenochaetus binotatus"
+      },
+      {
+        "count": "1",
+        "species": "C. striatus"
+      }
+    ]
+  }
+}

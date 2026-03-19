@@ -1,0 +1,171 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Some fields were difficult to read due to handwriting, particularly in the REGIONAL DATA section. The LOCALITY entry has notes that could not be fully deciphered. The structure was consistent with the NCSM Aquatic/Marine Field Data Sheet format.",
+    "page_2": "The species list was mostly legible, but some counts and names had unclear handwriting, especially for species under 'Mox.' Inconsistent spacing affected clarity."
+  },
+  "page_1": {
+    "DATE": "29 Aug 2009",
+    "TIME": "0900-0950",
+    "FIELD#": "WCS-2751",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Miss.",
+        "BASIN (entering sea)": "Miss.",
+        "RIVER SUBBASINS": "Pr. B. Rd.",
+        "COUNTRY": "USA",
+        "ST/PROV": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Madison",
+      "MAP SHEET": "",
+      "LOCALITY": "Spring Cr. from spring  to 100 m below in Hot Springs",
+      "LAT": "35.8932 N",
+      "LONG": "82.6274 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NC 1062",
+      "COLLECTORS": "W.C. Starnes, B.H. Tracy",
+      "METHOD CAPTURE": "seine",
+      "DEPTH CAPTURE": "to 1m",
+      "PRESERVATIVE": "eth.",
+      "ECOLOGICAL DATA": {
+        "GENERAL HABITAT": "(small/large stream, upland/lowland, swamp, beach, etc.)",
+        "ELEV": "12-44 m",
+        "STREAM WIDTH": "",
+        "MAX DEPTH": "to 2 m",
+        "CURRENT": "fast",
+        "COLOR": "turbid",
+        "SALINITY": "",
+        "TIDE": "",
+        "BOTTOM TYPE": "boulder/cobble/silty sand",
+        "VEGETATION": "",
+        "SHORE TYPE": ""
+      },
+      "ACC.#": "12374",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  },
+  "page_2": {
+    "Species List": [
+      {
+        "number": "1",
+        "name": "Lamprey ammocoetes",
+        "count": "3",
+        "notes": "(few sandbank)"
+      },
+      {
+        "number": "2",
+        "name": "Cypr. gibbosus",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "number": "3",
+        "name": "Carpiodes",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "number": "4",
+        "name": "Nocomis micropogon",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "number": "5",
+        "name": "Lux. coccogen",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "number": "6",
+        "name": "Notri. kaccidum",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "number": "7",
+        "name": "R. obtusus",
+        "count": "?",
+        "notes": ""
+      },
+      {
+        "number": "8",
+        "name": "Hyb. nigricans",
+        "count": "2",
+        "notes": "(red)"
+      },
+      {
+        "number": "9",
+        "name": "Mox. dorycaus",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "number": "10",
+        "name": "Mox. erythrinus",
+        "count": "2 large",
+        "notes": "(?R)"
+      },
+      {
+        "number": "11",
+        "name": "Pyloditis",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "12",
+        "name": "Lep. acinutes",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "13",
+        "name": "Ambloplites rupestris",
+        "count": "7-8",
+        "notes": ""
+      },
+      {
+        "number": "14",
+        "name": "Microp. dolomieu",
+        "count": "3",
+        "notes": "(1 ret.?)"
+      },
+      {
+        "number": "15",
+        "name": "Ethe. blennioides",
+        "count": "7-8",
+        "notes": ""
+      },
+      {
+        "number": "16",
+        "name": "E. rufilineatus",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "number": "17",
+        "name": "E. zende",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "18",
+        "name": "E. chlorobrachia",
+        "count": "1",
+        "notes": ""
+      }
+    ],
+    "text": ""
+  }
+}

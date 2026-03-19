@@ -1,0 +1,137 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "12 Nov 2008",
+    "TIME": "1440-1735",
+    "FIELD#": "WCS-2706",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am-",
+        "PRINCIPAL DRAINAGE": "Miss.",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASIN(S)": "Ohio/Tenn; Sequatchie",
+        "COUNTRY": "USA",
+        "ST./PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Sequatchie Co.",
+      "MAP SHEET": "",
+      "LOCALITY": "Sequatchie R., shoal area ~300 m above TN 111 (RM 49?); 0.8 mi NE Dunlap",
+      "LAT": "35.3949 N",
+      "LONG": "85.3578 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, M.C. Raley, B.L. Tracy",
+      "METHOD CAPTURE": "BP shock / 12' sein",
+      "DEPTH CAPTURE TO": "0.7 m",
+      "PRESERVATIVE": "forml + eth."
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland river",
+      "ELEV.": "",
+      "STREAM WIDTH": "20-30",
+      "MAX DEPTH": "1 m +",
+      "CURRENT": "fast/slg",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "gravel, rubble, bedrock",
+      "VEGETATION": "",
+      "SHORE TYPE": "rip - wds"
+    },
+    "ACC.#": "12302",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "* accessed from cleared end of Hayden Wilson Rd (or Welch Ln?), from E side of river (Delorme software + GoogleEarth disagree w/ Delorme Gazetteer on road name)."
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "name": "L. chrysocephle ?",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Lux. coccogen-",
+        "count": "",
+        "notes": "abund."
+      },
+      {
+        "name": "L. liris?",
+        "count": "",
+        "notes": "few"
+      },
+      {
+        "name": "Noc. micropogon",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Notr. sp. \"santin\" ?",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Hyp. nigricans",
+        "count": "",
+        "notes": "few"
+      },
+      {
+        "name": "Lab. siccetus",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "Cot. carolinae",
+        "count": "",
+        "notes": "few"
+      },
+      {
+        "name": "L. auritus",
+        "count": "",
+        "notes": "few"
+      },
+      {
+        "name": "E. blenniodes",
+        "count": "",
+        "notes": "common"
+      },
+      {
+        "name": "E. stigmaeum?",
+        "count": "",
+        "notes": "few"
+      },
+      {
+        "name": "E. tennesseense",
+        "count": "",
+        "notes": "''"
+      },
+      {
+        "name": "E. newmani",
+        "count": "",
+        "notes": "''"
+      },
+      {
+        "name": "E. flabellare",
+        "count": "",
+        "notes": "abund."
+      },
+      {
+        "name": "E. zonale",
+        "count": "",
+        "notes": "few"
+      }
+    ],
+    "text": "- crayfis?; snails"
+  },
+  "TRANSCRIPTION NOTES": "Form type: NCSM Aquatic/Marine Field Data Sheet (page 1) with species list on back (page 2). Several handwritten items were difficult to read due to abbreviations and handwriting. Time interpreted as 1440-1735. Locality line had some crossed-out/overwritten words; only legible, uncrossed portions were transcribed. Coordinates read as 35.3949 N, 85.3578 W. Method capture written as 'BP shock' and '12' sein' (left as written). Bottom type beyond 'gravel, rubble, bedrock' was unclear. Shore type appears to read 'rip - wds' (likely 'rip-rap; woods'), but transcribed verbatim. Species names are abbreviated as written by the collector; some are uncertain and followed by question marks in the original (e.g., 'L. chrysocephle ?', 'L. liris?'). For two Etheostoma entries the note ' '' ' was written, apparently meaning same as above; this was preserved literally. Additional marginal marks such as a check mark and small marginal notations were not associated with specific fields. A small note near the locality about access was transcribed under 'ADD. NOTES/SPECIES LISTS ETC. on back'."
+}

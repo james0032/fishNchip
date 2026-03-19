@@ -1,0 +1,63 @@
+{
+  "TRANSCRIPTION NOTES": "Page 2: The handwritten field 'Depth' is written as '1-4+' but the '+' symbol is not fully clear; transcribed as written. Handwriting for 'grassy saddle, rip-rap.' and environs is somewhat stylized. Page 3: The word 'Oemott' is hard to decipher; it looks crossed out so it is omitted per instructions. The handwritten forms use the W.C. Starnes Collections card format; page 1 is a typed species list card.",
+  "page_1": {
+    "header": {
+      "Region": "PUGET SOUND/L. WASHINGTON",
+      "Coll#": "1413"
+    },
+    "Location": "Lake Washington at Sandy Point & Swamp Creek, King Co., Wash.",
+    "Date": "3 July 1981",
+    "Collectors": "W & L Starnes",
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Oncorhynchus kisutch",
+        "count": "1"
+      },
+      {
+        "number": "02",
+        "name": "O. tshawytscha",
+        "count": "1"
+      },
+      {
+        "number": "03",
+        "name": "Gasterosteus aculeatus",
+        "count": "1"
+      },
+      {
+        "number": "04",
+        "name": "Cottus asper",
+        "count": "22"
+      }
+    ],
+    "Determined by": "WCS 8/81",
+    "Footer": "Puget"
+  },
+  "page_2": {
+    "Coll. Act.#": "1413",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Puget Sound /",
+    "Ocean-Region/Const.": "L. Wash.",
+    "ST": "Wa.",
+    "Co": "King",
+    "Locality": "Lake Washington - Sandy Pt. + Swamp C.",
+    "Date": "3 July 1981",
+    "Time": "1800 / 2000",
+    "Coll'rs": "W.O. + L.S.",
+    "Method": "seine 25'",
+    "H2O Temp": "65°",
+    "Current": "",
+    "Width": "",
+    "Depth": "1-4+",
+    "Color": "clear",
+    "Substrate": "grassy saddle, rip-rap.",
+    "Veget.": "some algae",
+    "Environs": "grass, shore, riprap, bush.",
+    "Comments": "seining very difficult due to rubble & clarity. Nite seining got no better results. (over)",
+    "Collection Lists Filed Separately by": "Drainage/System, Ocean-Region/Const., or Continent/Country/ST. (Territorials.)"
+  },
+  "page_3": {
+    "text": "Myloleilas - apparently in deeper water ??\n\nAlso seined trib. to Swamp C.:\n\nSalmon smolts + Salmo sp. - N/R"
+  }
+}

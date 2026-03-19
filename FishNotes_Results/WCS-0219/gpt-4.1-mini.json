@@ -1,0 +1,34 @@
+{
+  "page_1": {
+    "Coll. Act.#": "",
+    "Continent": "",
+    "Country": "",
+    "Drainage/System": "Lumber",
+    "Ocean-Region/Const.": "",
+    "ST": "NC",
+    "Co": "Robeson",
+    "Locality": "Lumber R. NC 711",
+    "Date": "9-16-72",
+    "Time": "",
+    "Coll'rs": "Menhenick",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "Apr - 1973 (species list attached)"
+  },
+  "TRANSCRIPTION NOTES": {
+    "form_type": "W.C. Starnes Collections card",
+    "uncertainties": [
+      "Method field left blank;",
+      "Water temperature, current, width, depth, substrate, vegetation, color, and shore fields were left blank",
+      "Comments include date 'Apr - 1973' and note '(species list attached)'",
+      "Some handwritten text such as 'Lumber' for Drainage/System and 'Lumber R. NC 711' for Locality"
+    ]
+  }
+}

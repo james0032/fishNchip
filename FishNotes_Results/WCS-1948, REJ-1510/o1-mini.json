@@ -1,0 +1,36 @@
+{
+  "TRANSCRIPTION NOTES": "Form type: NCSM FIELD DATA RECORD (SI-806a Rev.1-24-78). Many handwritten entries are difficult to read or partially overwritten. Coordinates (LONG/LAT) orientation is ambiguous. Collector names uncertain (e.g., L. Tullberjicht?). Locality line ends with unclear numbers \"0101-155\". GENERAL_NOTES/species identifications and counts are approximate due to smearing and abbreviations. PHOTOGRAPHS field text partly illegible.",
+  "page_1": {
+    "FORM_ID": "SI-806a",
+    "REVISION": "1-24-78",
+    "AGENCY": "NCSM",
+    "FORM_NAME": "FIELD DATA RECORD",
+    "DATE": "20 Mar 1997",
+    "FIELD_NO": "WCS 1948",
+    "STA_NO": "",
+    "COLL_BY": "W.C. Starnes, R.E. Jenkins, K. Fitzpatrick, L. Tullberjicht, J.S. Fraley, TURBA crew",
+    "LONG": "35.5456 ~",
+    "LAT": "84.0581 W",
+    "CHART": "",
+    "LOCALITY": "TN, Blount-Monroe cos., Little Tennessee R., head of Tellico Res., ca. Cochran Cr. (Tenn./N. Term. div.) 10.7 mi ESE Vonore 0101-155",
+    "ECOL_HABITAT": "flowing head of reservoir",
+    "VEGETATION": "",
+    "BOTTOM": "rocks +",
+    "TYPE SHORE": "",
+    "DIST. SHORE": "",
+    "AREA SAMPLED": "",
+    "WATER TEMP": "",
+    "SALINITY": "",
+    "TURBIDITY": "",
+    "CURRENT": "mod.",
+    "TIDE": "",
+    "DEPTH WATER": "",
+    "METHOD CAPTURE": "electroshock boots",
+    "PRESERVATIVE": "formalin",
+    "PHOTOGRAPHS": "Yes - see Rev",
+    "GENERAL_NOTES": "Lampropteryx approximata (mesn x?) RDEI-1510. Cyprinids copi + sev. h/w. Notropis (ret)? Ictiobus bubalus many h/w. I. niger. Nius anisurum large & messy. Mox carinatum 3-4 -> RES. Mox. disquema many RES & wess?. M. erythrorum sev. N/R. M. breviceps 1 RES. Carpiodes cyprinus 4 NCSM AOT. Stizo canadense 3 NCSM. S. vitreum 7-8 -> NCSM rest -> TURBA. Perca flavescens 4 -> NCSM."
+  },
+  "page_2": {
+    "text": "Photos Carpiodes cyprinus - 1 280 mm SL ?50\n\n280 C. cyprinus ♂♂"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "TRANSCRIPTION NOTES": "The form type is 'NCSM Aquatic/Marine Field Data Sheet'. All handwriting is clear and legible. All text can be confidently associated with its corresponding printed field labels. No ambiguous or uncertain readings.",
+  "page_1": {
+    "DATE": "20 APR 1983",
+    "TIME": "1000-1200",
+    "FIELD#": "WCS-83-3",
+    "REGIONAL DATA": {
+      "Freshwater": {
+        "DRAINAGE": "NEUSE R."
+      },
+      "Marine": {
+        "OCEAN": ""
+      }
+    },
+    "LOCALE DATA / COLLECTING INFORMATION": {
+      "LOCALITY": "N side of SR 1549 at jct with 1411, ca. 3.4 mi. W of Bailey, 2.2 mi. SE of Spring Hope, Wake Co., NC",
+      "LAT": "",
+      "LONG": "",
+      "METHOD CAPTURE": "seine, 20' bag",
+      "STREAM WIDTH": "3 m",
+      "MAX DEPTH": "0.2 m",
+      "CURRENT": "mod.",
+      "SALINITY": ""
+    },
+    "ECOLOGICAL DATA": {
+      "SUBSTRATE": "clay & silt, detritus",
+      "VEGETATION": "water willow",
+      "WATER CLARITY": "",
+      "pH": "",
+      "ENVIRONS": "",
+      "ADD'L NOTES": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC. (on back)": ""
+  },
+  "page_2": {
+    "TRANSCRIBED TEXT": "SPECIES LIST\n1 Notropis volucellus\n2 Pimephales notatus\n3 Notropis procne\n4 Etheostoma fusiforme\n5 Etheostoma olmstedi"
+  }
+}

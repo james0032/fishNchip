@@ -1,0 +1,96 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 (NCSM Aquatic/Marine Field Data Sheet): Some handwritten entries were difficult to interpret due to cursive style, especially collector names and scientific names; best efforts were made for accuracy. The scientific name (Decapterus macrosoma) appeared to continue into page 2 but may be slightly ambiguous due to light handwriting. Some individual letters in handwritten notes (e.g., 'market' and 'Com. Fishermen') are uncertain but contextually supported. Page 2 (W.C. Starnes Collections card): Light, faded pencil handwriting made reading the species name difficult; interpreted as 'Decapterus macrosoma?' with some uncertainty over the ending letters. Page 3: Handwriting is relatively clear.",
+  "page_1": {
+    "form_type": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "8 Jun 1979",
+    "TIME": "",
+    "FIELD#": "WCS-0903 / 26462",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila Island area (purchased at market in Pago Pago)",
+      "LAT": "-14.39335",
+      "LONG": "-170.62660",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "N/A",
+      "COLLECTORS": "WC Starnes & Comm. Fishermen",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "1 - Decapterus": "",
+      "GENERAL HABITAT": "",
+      "(small/ large stream, upland/lowland, swamp, beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "Purchased by WC Starnes 6/8/79"
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Drainage/System": "Pacific / Tutuila",
+    "W.C.": "STARNES",
+    "Coll.#": "0903",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "purchased at market - Pago Pago",
+    "Date": "6/8/79",
+    "Time": "",
+    "Coll'rs": "",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Color": "",
+    "Veget.": "",
+    "Shore": "",
+    "Comments": "",
+    "No. Spns.": "",
+    "Species": [
+      {
+        "No. Spns.": "",
+        "Species": "Decapterus macrosoma ?"
+      }
+    ]
+  },
+  "page_3": {
+    "form_type": "Species list card",
+    "entries": [
+      {
+        "0903x": "Decapterus macrosoma"
+      }
+    ]
+  }
+}

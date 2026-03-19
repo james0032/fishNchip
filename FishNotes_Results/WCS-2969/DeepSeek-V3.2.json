@@ -1,0 +1,147 @@
+{
+    "page_1": {
+        "form_type": "NCSM Aquatic/Marine Field Data Sheet (Freshwater/Marine)",
+        "DATE": "5 Jun 2002",
+        "TIME": "1000-1400",
+        "FIELD#": "WCS-1999",
+        "REGIONAL DATA": {
+            "freshwater": {
+                "CONTINENT": "N. Amer.",
+                "COUNTRY": "USA",
+                "STATE": "NC",
+                "COUNTY": "Brunswick",
+                "SUBREGION": "L.R.",
+                "RIVER/LAKE BASIN": "Cape Fear",
+                "DRAINAGE": "Waccamaw",
+                "RIVER/SYSTEM": "Waccamaw",
+                "STREAM/TRIB": "Big Creek",
+                "OCEAN": "",
+                "BAY/GULF": "",
+                "COASTAL REGION": ""
+            },
+            "marine": {
+                "OCEAN": "",
+                "BAY/GULF": "",
+                "COASTAL REGION": "",
+                "ISLAND GROUP": "",
+                "ISLAND": "",
+                "REEF": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "E side of SR 1301 about 0.5 mi. S of junction with SR 1300 and 1.0 mi. S of SR 1303;",
+            "LAT/LONG": "34.05210, -78.42440 / 34.05270, -78.42390",
+            "METHOD CAPTURE": "backpack electrofisher  (Smith Root)",
+            "WATER TEMP": "25C",
+            "AIR TEMP": "",
+            "pH": "",
+            "O2 ppm": "",
+            "O2% sat": "",
+            "CONDUCTANCE": "",
+            "TURBIDITY": "",
+            "OTHER": ""
+        },
+        "ECOLOGICAL DATA": {
+            "STREAM WIDTH": "5-8m",
+            "MAX DEPTH": "0.5m",
+            "CURRENT": "moderate",
+            "CLARITY": "clear",
+            "SUBSTRATE": "sand/silt",
+            "SALINITY": "",
+            "VEGETATION": "",
+            "AQUATIC": "some",
+            "EMERGENT": "",
+            "ENVIRONS": "wooded swamp w/ cedar",
+            "OTHER": ""
+        },
+        "ACC.#": "NCSM 37604",
+        "ADD. NOTES/SPECIES LISTS ETC. on back": "(see page_2)"
+    },
+    "page_2": {
+        "form_type": "NCSM Aquatic/Marine Field Data Sheet (Reverse - Species List)",
+        "SPECIES LIST": [
+            {
+                "NUMBER": "1",
+                "SPECIES": "Esox americanus",
+                "COUNT": "10",
+                "NOTES": ""
+            },
+            {
+                "NUMBER": "2",
+                "SPECIES": "Erinyzon sucetta",
+                "COUNT": "15",
+                "NOTES": ""
+            },
+            {
+                "NUMBER": "3",
+                "SPECIES": "Noturus insignis",
+                "COUNT": "2",
+                "NOTES": ""
+            },
+            {
+                "NUMBER": "4",
+                "SPECIES": "Lepomis auritus",
+                "COUNT": "4",
+                "NOTES": ""
+            },
+            {
+                "NUMBER": "5",
+                "SPECIES": "Lepomis gulosus",
+                "COUNT": "3",
+                "NOTES": ""
+            },
+            {
+                "NUMBER": "6",
+                "SPECIES": "Ameiurus natalis",
+                "COUNT": "1",
+                "NOTES": ""
+            },
+            {
+                "NUMBER": "7",
+                "SPECIES": "Enneacanthus gloriosus",
+                "COUNT": "2",
+                "NOTES": ""
+            },
+            {
+                "NUMBER": "8",
+                "SPECIES": "Pomoxis nigromaculatus",
+                "COUNT": "1",
+                "NOTES": ""
+            },
+            {
+                "NUMBER": "9",
+                "SPECIES": "Notropis petersoni",
+                "COUNT": "1",
+                "NOTES": ""
+            },
+            {
+                "NUMBER": "10",
+                "SPECIES": "Aphredoderus sayanus",
+                "COUNT": "1",
+                "NOTES": ""
+            },
+            {
+                "NUMBER": "11",
+                "SPECIES": "Lepomis macrochirus",
+                "COUNT": "1",
+                "NOTES": ""
+            },
+            {
+                "NUMBER": "12",
+                "SPECIES": "Umbra pygmaea",
+                "COUNT": "2",
+                "NOTES": ""
+            }
+        ],
+        "ADDITIONAL NOTES": ""
+    },
+    "TRANSCRIPTION NOTES": [
+        "Page 1, LAT/LONG: Values appear to be a start and end coordinate pair; transcribed as provided with comma separating lat/long within each pair, and a forward slash separating the two pairs.",
+        "Page 1, METHOD CAPTURE: Handwritten clearly as 'backpack electrofisher  (Smith Root)'.",
+        "Page 1, STREAM WIDTH: Written as '5-8m'.",
+        "Page 1, MAX DEPTH: Written as '0.5m'.",
+        "Page 1, ENVIRONS: Text reads 'wooded swamp w/ cedar'.",
+        "Page 2, SPECIES LIST: All entries legible. The list is numbered and includes a count column. 'Notropis petersoni' (entry 9) is clearly written.",
+        "General: All fields not listed above were left blank on the form. No crossed-out text observed."
+    ]
+}

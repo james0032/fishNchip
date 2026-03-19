@@ -1,0 +1,84 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: Form is the NCSM Aquatic/Marine Field Data Sheet. Handwriting is generally legible, but some species names and collector names have idiosyncratic handwriting (e.g. 'W.C. Starnes', 'Elassoma zonatum', 'Charybdothys gulosus'), best interpretations provided. Page 2 species list includes both fish and invertebrates; some species names are abbreviated or use older taxonomy conventions. Strikethroughs were omitted as instructed. Notes were included as seen.",
+  "page_1": {
+    "Form Type": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "1 Nov 1997",
+    "TIME": "16-1730",
+    "FIELD#": "WCS 2011",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": "0071-033",
+      "FOR MARINE ONLY": "",
+      "CONTINENT": "N. Am.",
+      "OCEAN": "",
+      "PRINCIPAL DRAINAGE": {
+        "BASIN (entering sea)": "Waccasasso",
+        "RIVER SUBBASINS": ""
+      },
+      "OCEAN SUBBASIN": "",
+      "COUNTRY (if coastal collection)": "",
+      "COUNTRY": "USA",
+      "ST/PROV.": "FL",
+      "ST/PROV_coastal": ""
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Levy",
+      "MAP SHEET": "Delorme Gaz. - FL",
+      "LOCALITY": "Otter Cr. at FL 24, 1.0 mi. SW of US 98-19 jct. & Otter Creek (town)",
+      "LAT": "29° 19' 10\" N",
+      "LONG": "82° 47' 30\" W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "w/ USGS BRD",
+      "COLLECTORS": "W.C. Starnes, K.D. Fitzpatrick, J.D. Williams",
+      "METHOD CAPTURE": "10' seine",
+      "DEPTH CAPTURE": "to 4'",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "roadside ditches & main channel of lowland marsh fl. area",
+      "ELEV.": "",
+      "STREAM WIDTH": "to 30'",
+      "MAX DEPTH": "to 6'",
+      "CURRENT": "sluggish",
+      "COLOR": "dark acid stain",
+      "TEMP": "24°C",
+      "SALINITY": "-",
+      "TIDE": "",
+      "BOTTOM TYPE": "silty sand, duff",
+      "VEGETATION": "varied",
+      "SHORE TYPE": "marshy, scattered forest"
+    },
+    "ACC.#": "97-11-3",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "gar feeding at jct./creek (none caught)"
+  },
+  "page_2": {
+    "species_list": [
+      {"name": "Notemigonus", "count": "1", "notes": ""},
+      {"name": "Notropis petersoni", "count": "1", "notes": ""},
+      {"name": "Elassoma zonatum", "count": "6", "notes": ""},
+      {"name": "Centrarchus mac.", "count": "1", "notes": ""},
+      {"name": "Charybdothys gulosus", "count": "7", "notes": ""},
+      {"name": "Lepomis amilis", "count": "4", "notes": ""},
+      {"name": "L. marginatus", "count": "4", "notes": ""},
+      {"name": "L. macrochirus", "count": "1", "notes": ""},
+      {"name": "Poecilia latipinna", "count": "17", "notes": ""},
+      {"name": "Gambusia holbrooki", "count": "24", "notes": ""},
+      {"name": "Heterandria formosa", "count": "28", "notes": ""},
+      {"name": "Jordanella floridae", "count": "27", "notes": ""}
+    ],
+    "invertebrates": [
+      {
+        "name": "Crayfish - Procam. paeninsulanus",
+        "count": "1 ♂, 1 ♀, 1 juv",
+        "notes": ""
+      },
+      {
+        "name": "Shrimp - Palaem. paludosus",
+        "count": "19",
+        "notes": "(Det. Cooper 11/97)"
+      }
+    ]
+  }
+}

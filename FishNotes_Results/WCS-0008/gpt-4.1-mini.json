@@ -1,0 +1,89 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+      "notes": "- The FIELD# is handwritten with letter/number format WCS-0008.\n- Some handwriting was slightly difficult to read, e.g. \"Appalachia\" and some abbreviations.\n- The METHOD CAPTURE was handwritten as \"rotorone\" (may be a misspelling or shorthand for Rotenone, a fish toxicant).\n- LOCATE DATA/COLLECTING INFORMATION contained some unclear abbreviations and shorthand for locality description and collectors, clarified as best as possible.\n- LAT/LONG had precise decimal degrees with 5 decimal places.\n- Crossed-out text ignored."
+    },
+    "page_2": {
+      "form_type": "W.C. Starnes Collections card",
+      "notes": "- Some handwritten text includes abbreviations and shorthand (e.g. \"Ten./Hiwassee\" for Drainage/System).\n- Coll'rs field includes initials and names separated by commas and parentheses.\n- Comments contains \"Several spp.\" written.\n- Time field is left blank on this page but provided on the first page.\n- Content largely duplicates page 1 data but in different form."
+    }
+  },
+  "page_1": {
+    "DATE": "11 Apr 1969",
+    "TIME": "",
+    "FIELD#": "WCS-0008",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Miss.",
+          "RIVER SUBBASINS": "Ohio / Tenn / Hiwassee"
+        },
+        "COUNTRY": "USA",
+        "ST./PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Polk",
+      "MAP SHEET": "",
+      "LOCALITY": "Hiwassee R. below Appalachia Powerhouse / Ca. 10.8 air mi SE Etawah",
+      "LAT": "35.1835° N",
+      "LONG": "84.4377° W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, D.A. Steiner, W. Sequell, P. Wilkins (TWRA)",
+      "METHOD CAPTURE": "rotorone",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "med. upland river",
+      "(small/large stream, upland/lowland, swamp; beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "0008",
+      "Drainage/System": "Tenn./Hiwassee",
+      "ST": "TN",
+      "Co": "Polk",
+      "Locality": "Hiwassee R. below Appalachia powerhouse",
+      "Date": "11 Apr 1969",
+      "Time": "",
+      "Coll'rs": "W.C.S., D. Steiner, W. Sequell, P. Wilkins (TWRA)",
+      "Method": "rotorone",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Color": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Comments": "Several spp."
+    },
+    "species list attached": ""
+  }
+}

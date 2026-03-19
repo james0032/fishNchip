@@ -1,0 +1,63 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: NCSM Aquatic/Marine Field Data Sheet. Some handwritten text is difficult to decipher with certainty (e.g., exact locality details and some short words). Crossed-out text ignored as instructed.",
+    "page_2": "Form type: W.C. Starnes Collections card or similar species tally with notes. Scientific names mostly abbreviated, some shorthand terms like 'obs.' for observed. Numeric values sometimes followed by shorthand; context suggests weight or length measures. Some species names abbreviated heavily, possible misspellings or idiosyncratic shorthand. 'PIT' tags mentioned with unclear full context."
+  },
+  "page_1": {
+    "DATE": "11 May 2005",
+    "TIME": "1130-1345",
+    "FIELD#": "WCS-2518",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Pee Dee",
+        "BASIN (entering sea)": "Pee Dee",
+        "RIVER SUBBASINS": "Little",
+        "COUNTRY": "USA",
+        "ST./PROV": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Montgomery",
+      "MAP SHEET": "",
+      "LOCALITY": "Little R. immediate (Troy) below biolow Smitherman Dam + just above Candler Rd, 2.5 mi ESE of Troy",
+      "LAT": "35.3438",
+      "LONG": "79.8537",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NC 1062",
+      "COLLECTORS": "W.C. Starnes, J.P. Ferranti, B.H. Tracey (P.E. Jenkins, W.H. Dixon?)",
+      "METHOD CAPTURE": "boat shock",
+      "DEPTH CAPTURE": "1-2'",
+      "PRESERVATIVE": "formale"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small Piedmont river",
+      "small/ large stream, upland/lowland, swamp, beach, etc.": "Pied. 40-60' 4-5' fast - slog (?) mod. *",
+      "ELEV.": "178 C",
+      "STREAM WIDTH": "45'",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "turbid",
+      "TEMP": "17-18 C",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "gravel - silt, bedrock",
+      "VEGETATION": "",
+      "SHORE TYPE": "ripr. trees etc."
+    },
+    "ACC.#": "11769",
+    "ADD. NOTES/SPECIES LISTS ETC.": "* rain note before"
+  },
+  "page_2": {
+    "text": "L. cossleus 4-5 obs.\nMox. collapse common n/12\nMox. sp. 'Carolina' 9 (1 ret'd 879)\nPIT tags = Bob.\n8 PIT - tagged + ret'd & tin-clipped 879\n2518-1 - preserved (not clipped) (# not used) 470 FL 378 SL 1190 gr\n2518-2 4509808143 516 415 1510 *\n2518-3 454 850 269 427 1560 $\n2518-4 454 988 277 C 473 387 1300 $\n2518-5 454 82C122F 515 417 1210 $\n2518-6 454 936 5D4B 520 444 1540 $\n2518-7 454 9776 Y44 524 421 1920 $\n2518-8 454 B544 93 A 528 4 19 1760 $\n2518-9 454 949 301B 481 387 1440 ?\nScan't sp. - abundant 1 inv. ret'd\nCatostom - 1 ret'd (prob. sev. present?)\nEryngon odlarg rods - 1 ret'd\nGambusia holbr. 1 obs.\nL. acutes several obs.\nL. cyanellus ''\nL. macroch ''\nL. microlops ''\nM. Salmonica few"
+  }
+}

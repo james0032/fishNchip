@@ -1,0 +1,77 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a NCSM Aquatic/Marine Field Data Sheet. Page 2 is a W.C. Starnes Collections card. 'RIVER SUBBASINS' on page 1 reads 'Ohio/Cumb. Big S. Fk' but the separation is ambiguous. On page 2 the collection number 'Coll.#' handwritten '0017... VI' is uncertain (possibly 'V1' or 'VI'). No times or many ecological fields were filled in. The small scribble 'recd 9/14/69' on page 1 was ignored as an overwritten note.",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "2 Aug 1969",
+    "TIME": "",
+    "FIELD#": "WCS-0017",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE BASIN": "Miss.",
+        "RIVER SUBBASINS": "Ohio/Cumb. Big S. Fk",
+        "COUNTRY": "USA",
+        "ST./PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Pickett",
+      "MAP SHEET": "",
+      "LOCALITY": "Rock Cr. at TN 154 ca 13 air mi NE Jamestown",
+      "LAT": "36.5785 N",
+      "LONG": "84.7956 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, R.W. Bouchard",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2726",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll.#": "0017... VI",
+    "Drainage/System": "Cumb'l",
+    "ST": "TN",
+    "Co": "Pickett",
+    "Locality": "Rock Cr. at TN 154",
+    "Date": "7 Aug 1969",
+    "Time": "",
+    "Coll'rs": "W.C.S., Bouchard",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "6 (species list attached)"
+  }
+}

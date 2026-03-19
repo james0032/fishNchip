@@ -1,0 +1,193 @@
+{
+  "TRANSCRIPTION NOTES": "Form type: NCSM Aquatic/Marine Field Data Sheet. Some handwritten text was difficult to read, particularly in the species list and various notes sections. The exact date in the notes may be ambiguous due to handwriting. Legibility of some field names was affected by crossouts or unclear writing.",
+  "page_1": {
+    "DATE": "28 Jan 2000",
+    "TIME": "0900-1730",
+    "FIELD#": "WCS-2175",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Sutke ca.",
+        "BASIN (entering sea)": "El. Mine Canal",
+        "RIVER SUBBASINS": "Biscayne Bay",
+        "COUNTRY": "USA",
+        "ST/PROV": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Miami-Dade",
+      "MAP SHEET": "immediately",
+      "LOCALITY": "Snake Creek Canal, 1 km reach, W of US 441 Ca and S Broward Co. line",
+      "LAT": "25.9644 N",
+      "LONG": "80.20983 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "w/ USGS",
+      "COLLECTORS": "W.C. Starnes, G.M. Hayes, T.E. Ellbright, A.G. Fitzgerald, me, D. Williams",
+      "METHOD CAPTURE": "seine",
+      "DEPTH CAPTURE": "1-4",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large pond w/ sloughed banks etc.",
+      "ELEV.": "55 mm",
+      "STREAM WIDTH": "15",
+      "MAX DEPTH": "15",
+      "CURRENT": "0",
+      "COLOR": "dark stain",
+      "TEMP": "",
+      "SALINITY": "slight",
+      "TIDE": "",
+      "BOTTOM TYPE": "sandy",
+      "VEGETATION": "mud, submerged",
+      "SHORE TYPE": "sparse, cabarass",
+      "ACC.#": "67831",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": "rice nets & 1 large C. mangrove in bucket w/ prior collection"
+    }
+  },
+  "page_2": {
+    "text": "",
+    "species": [
+      {
+        "No": "",
+        "Name": "Ctenopharyngodon",
+        "Count": "1",
+        "Notes": "N/R"
+      },
+      {
+        "No": "",
+        "Name": "F. chrysotis",
+        "Count": "",
+        "Notes": ""
+      },
+      {
+        "No": "",
+        "Name": "F. seminis",
+        "Count": "",
+        "Notes": ""
+      },
+      {
+        "No": "",
+        "Name": "gambusia",
+        "Count": "",
+        "Notes": "- USGS"
+      },
+      {
+        "No": "",
+        "Name": "Lucania",
+        "Count": "",
+        "Notes": ""
+      },
+      {
+        "No": "",
+        "Name": "H. latavundeni",
+        "Count": "",
+        "Notes": ""
+      },
+      {
+        "No": "",
+        "Name": "pocillia",
+        "Count": "",
+        "Notes": ""
+      },
+      {
+        "No": "",
+        "Name": "Belonesox",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "No": "",
+        "Name": "Monopterus",
+        "Count": "",
+        "Notes": ""
+      },
+      {
+        "No": "",
+        "Name": "Centroprymus undecimalis",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "No": "",
+        "Name": "Chanaubrythus",
+        "Count": "",
+        "Notes": "- USGS"
+      },
+      {
+        "No": "",
+        "Name": "L. macrochirus",
+        "Count": "",
+        "Notes": "- N/R many"
+      },
+      {
+        "No": "",
+        "Name": "L. microlepis",
+        "Count": "",
+        "Notes": "- N/R many"
+      },
+      {
+        "No": "",
+        "Name": "M. salmoides",
+        "Count": "",
+        "Notes": "- N/R few"
+      },
+      {
+        "No": "",
+        "Name": "P. punctatus",
+        "Count": "",
+        "Notes": "- USGS"
+      },
+      {
+        "No": "",
+        "Name": "P. nigromaculatus",
+        "Count": "1",
+        "Notes": "- N/R"
+      },
+      {
+        "No": "",
+        "Name": "J. marquetis",
+        "Count": "",
+        "Notes": "- few"
+      },
+      {
+        "No": "",
+        "Name": "E. gibrosus",
+        "Count": "",
+        "Notes": ""
+      },
+      {
+        "No": "",
+        "Name": "Hemichromis",
+        "Count": "",
+        "Notes": "- letourneuxi"
+      },
+      {
+        "No": "",
+        "Name": "Cichlids",
+        "Count": "",
+        "Notes": "- bimaculatus"
+      },
+      {
+        "No": "",
+        "Name": "Tilapia mariae",
+        "Count": "",
+        "Notes": ""
+      },
+      {
+        "No": "",
+        "Name": "Cichlids",
+        "Count": "",
+        "Notes": "- managuense"
+      }
+    ]
+  }
+}

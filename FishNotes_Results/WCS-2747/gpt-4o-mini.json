@@ -1,0 +1,175 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Identified as NCSM Aquatic/Marine Field Data Sheet. Some letters and numbers were difficult to read, especially in the locality and ecological data sections.",
+    "page_2": "Species list with numerous notations; most text was legible, but some lines appeared faded."
+  },
+  "page_1": {
+    "DATE": "28 Aug 2009",
+    "TIME": "1305-1440",
+    "FIELD#": "WCS-2747",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Miss. R.",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "French Broad/Swananoa",
+        "COUNTRY": "USA",
+        "ST/PROV": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Buncombe",
+      "MAP SHEET": "Gade's G. / Harlan 1925",
+      "LOCALITY": "Swananoa R. below Abingdon at Gade's Gap. Off NC 8 / Side of road, 36 air mi E of Asheville",
+      "LAT": "35.58194",
+      "LONG": "-92.49383",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NC 1062",
+      "COLLECTORS": "C. Starnes, B.H. Tracy, E.M. Williams, G.L. Davidson",
+      "METHOD CAPTURE": "6p Stander Depth Capture to 1m",
+      "PRESERVATIVE": "",
+      "12' Seine": "",
+      "ECOLOGICAL DATA": {
+        "GENERAL HABITAT": "small upland river (small/ large stream, upland/lowland, swamp, beach, etc.)",
+        "ELEV": "",
+        "STREAM WIDTH": "10-15 m",
+        "MAX DEPTH": "2 m",
+        "CURRENT": "fast",
+        "COLOR": "murky",
+        "TEMP": "22.6 C",
+        "SALINITY": "",
+        "TIDE": "",
+        "BOTTOM TYPE": "large rubble, silty sand",
+        "VEGETATION": "padstraw, fuschia",
+        "SHORE TYPE": "grass/leafy wood",
+        "ACC.#": "12354",
+        "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+      }
+    }
+  },
+  "page_2": [
+    {
+      "number": "",
+      "name": "Hydrop. amblops",
+      "count": "Few",
+      "notes": "(below dam only)"
+    },
+    {
+      "number": "",
+      "name": "Cyp. garrettiana",
+      "count": "common",
+      "notes": ""
+    },
+    {
+      "number": "",
+      "name": "Carpoche",
+      "count": "common",
+      "notes": ""
+    },
+    {
+      "number": "",
+      "name": "Not. minnow",
+      "count": "common",
+      "notes": ""
+    },
+    {
+      "number": "",
+      "name": "Lux. cosegus",
+      "count": "common",
+      "notes": ""
+    },
+    {
+      "number": "",
+      "name": "Not. leucoides",
+      "count": "absent",
+      "notes": "(below dam only)"
+    },
+    {
+      "number": "",
+      "name": "Not. rubericarius",
+      "count": "e.t. common",
+      "notes": "(above dam only)"
+    },
+    {
+      "number": "",
+      "name": "N. spectrums",
+      "count": "Few",
+      "notes": "below dam"
+    },
+    {
+      "number": "",
+      "name": "Rh. catomantra",
+      "count": "2",
+      "notes": ""
+    },
+    {
+      "number": "",
+      "name": "H. mugglians",
+      "count": "common",
+      "notes": ""
+    },
+    {
+      "number": "",
+      "name": "Lux. diagorsii",
+      "count": "3",
+      "notes": ""
+    },
+    {
+      "number": "",
+      "name": "A. platigophalis",
+      "count": "3",
+      "notes": ""
+    },
+    {
+      "number": "",
+      "name": "Ambl. rupestris",
+      "count": "1",
+      "notes": ""
+    },
+    {
+      "number": "",
+      "name": "L. ametricis",
+      "count": "common",
+      "notes": ""
+    },
+    {
+      "number": "",
+      "name": "M. dolomiae",
+      "count": "3-4 yo",
+      "notes": ""
+    },
+    {
+      "number": "",
+      "name": "E. humidica",
+      "count": "3",
+      "notes": "below dam only"
+    },
+    {
+      "number": "",
+      "name": "E. rufilineatus",
+      "count": "absent",
+      "notes": ""
+    },
+    {
+      "number": "",
+      "name": "E. cf flavi",
+      "count": "<1",
+      "notes": "below dam"
+    },
+    {
+      "number": "",
+      "name": "P. revus",
+      "count": "Few",
+      "notes": "below"
+    }
+  ]
+}

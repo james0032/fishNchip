@@ -1,0 +1,45 @@
+{
+  "TRANSCRIPTION NOTES": "The forms were mostly legible, but some handwritten text was difficult to read, particularly regarding the names and initials of the collectors. There was some overlapping of text in the headers and instructions. The forms are identified as W.C. Starnes Collections cards.",
+  "page_1": {
+    "Drainage/System": "Pee Dee/Waccamaw R.",
+    "Locality": "Lake Waccamaw - N shore at public beach, Columbus Co., N.C.",
+    "Date": "6 July 1979",
+    "Time": "",
+    "Coll'rs": "Karen Tipton et al.",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "",
+    "Species list": [
+      {
+        "Number": "01",
+        "Name": "Menidia extensa",
+        "Count": "16",
+        "Notes": ""
+      }
+    ]
+  },
+  "page_2": {
+    "Drainage/System": "Pee Dee/Waccamaw R.",
+    "Locality": "Lake Waccamaw - N shore - Public beach",
+    "Date": "6 July 1979",
+    "Time": "1660",
+    "Coll'rs": "KST et al. Karen Tipton",
+    "Method": "k 24 seine",
+    "H2O Temp": "80",
+    "Current": "0",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "sand, acid stain",
+    "Veget.": "",
+    "Color": "",
+    "Shore": "beach",
+    "Comments": "(species list attached)"
+  }
+}

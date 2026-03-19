@@ -1,0 +1,277 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "7 Jun 1978",
+    "TIME": "1100-1600",
+    "FIELD#": "WCS-0897",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": [
+          "",
+          ""
+        ],
+        "COUNTRY": "",
+        "ST/PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "American Samoa",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila Island, S shore W of Pago Pago; Faga'alu beach reef area",
+      "LAT": "14° 16' 33\" S",
+      "LONG": "170.680 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Samoa Off. Mar. Res.: 5",
+      "COLLECTORS": "W C Starnes, C B Starnes",
+      "METHOD CAPTURE": "handnets spear",
+      "DEPTH CAPTURE": "to 2 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "->"
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll.#": "6899",
+    "Continent": "",
+    "Country": "Am. Samoa",
+    "Drainage/System/Subsyst.": "Pacific O.",
+    "Ocean-Region/Const.": "Tutuila I.",
+    "ST": "",
+    "Co": "",
+    "Locality": "Pago Pago beach, rocks near sewer",
+    "Date": "6/7/78",
+    "Time": "11-1600",
+    "Coll'rs": "W. C. S.",
+    "Method": "handnet/spear",
+    "H2O Temp": "85°",
+    "Current": "mod. tidal",
+    "Width": "",
+    "Depth": "1-3'",
+    "Color": "",
+    "Substrate": "coral - coral rock - coral rubble",
+    "Veget.": "",
+    "Environs/Shore": "coral rubble",
+    "Comments": "most coral dead. 50+ species observed but not collected.",
+    "species_list": [
+      {
+        "Species": "Eviota distigma",
+        "Count": "2",
+        "Notes": "USNM 8/8/81 det S. Jewett"
+      },
+      {
+        "Species": "E. keni",
+        "Count": "1",
+        "Notes": "USNM 8/8/81 S. Jewett"
+      }
+    ]
+  },
+  "page_3": {
+    "form_type": "Handwritten species notes",
+    "species_list": [
+      {
+        "name": "Synodus sp. (Schltz)",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Scorpaenid ?",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Adioryx diadema",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Corythoichthys intestinal",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Cheilodipterus quinguelineata",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Parupeneus ??",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Heniochus permutatus",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Chaetodon citrinellus",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Salarias fasciatus",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Eupomacentrus albifasciatus",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Dascyllus aruanus",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Gobiodon (2 sp.)",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "2 G",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Arothron nigropunctatus - puffer",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Asterropteryx semipunctatus?",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "smaller eleotrid goby",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Eviota sp.",
+        "count": "",
+        "notes": ""
+      }
+    ]
+  },
+  "page_4": {
+    "form_type": "Species list card",
+    "header": "0897x",
+    "species_list": [
+      {
+        "name": "Synodus sp. (Schultz)",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Scorpaenid",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Adioryx diadema",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Corythoichthys intestinalis",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Cheilodipterus qunguelineata",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Pariupeneus ??",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Heniochus permutatus",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Chaetodon citrinellus",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Salarias faciat​us",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Eupomacentrus albifasciatus",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Dascyllus aruanus",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Gobiodon (2 sp.)",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "2 G",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Arothron nigropunctatus - puffer",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Asterropteryx semipunctatus?",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "smaller eleotrid goby",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Eviota sp.",
+        "count": "1",
+        "notes": ""
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": "Overall: Four pages — Page 1 is an NCSM Aquatic/Marine Field Data Sheet; Page 2 is a W.C. Starnes collections card; Pages 3–4 are species lists/notes (page 3 handwritten in pencil; page 4 a neater transcription). Page 1 uncertainties: LAT/LONG were difficult to read; LAT interpreted as “14° 16' 33\" S” and LONG as “170.680 W”. The permit line was hard to decipher; recorded as “Samoa Off. Mar. Res.: 5”. ACC.# looked like 2176; could be 2196. Page 2: some header text near “W.C. STARNES 6899 Coll.# …” was unclear (possibly ‘NTP/SM-1’); only the readable Coll.# was captured. Depth read as “1-3'”. Current noted as “mod. tidal”. Comments included a note: “50+ species observed but not collected.” The two Eviota identifications include USNM and determination notes; punctuation and initials are as legible. Pages 3–4: Many scientific names are misspelled or abbreviated in the original notes; they were transcribed as written (e.g., Cheilodipterus qunguelineata; Pariupeneus/Parupeneus ??; Salarias faciat​us on p.4). On page 3 the parenthetical after Synodus is unclear — looks like “Schltz”; page 4 spells out “Schultz”. Item “2 G” appears exactly as written and likely refers to two gobies; retained verbatim. Some words were faint or overwritten; best readings were provided without correction."
+}

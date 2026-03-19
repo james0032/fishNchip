@@ -1,0 +1,44 @@
+```json
+{
+    "TRANSCRIPTION NOTES": [
+        "Page 1 is a pre-printed form titled 'NCSM Aquatic/Marine Field Data Sheet' filled in with handwritten text. Some handwritten text is located outside the designated boxes or fields and has been associated with the nearest logical label.",
+        "Date field includes 'May' written above the line and is transcribed as written. LAT/LONG field contains a single value. METHOD CAPTURE includes handwritten text both above and below the printed line. STREAM WIDTH and MAX DEPTH values are written above the line. Handwritten text next to 'Current:' is transcribed, but abbreviations may be uncertain.",
+        "Page 2 appears to be a continuation of a species list or notes section on the reverse of the form. It contains handwritten text structured as a list of species names with numbers and additional notes. The text 'see also card for 2003' is likely a separate note.",
+        "All transcribed text has been placed into the logical sections of the form as keys, with free-form notes on page 2 under a 'text' key."
+    ],
+    "page_1": {
+        "DATE": "16 May 1995",
+        "TIME": "1000-1300",
+        "FIELD#": "WCS-1012",
+        "REGIONAL DATA": {
+            "STATE": "AZ",
+            "DRAINAGE": "Colorado River Basin, Lake Powell",
+            "NEAREST TOWN": "Wahweap Marina (Page)"
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "Wahweap Bay, Lake Powell, just SW of\\nWahweap Marina",
+            "LAT/LONG": "36 59.50' N, 111 30.00' W",
+            "METHOD CAPTURE": "seine / electrofishing boat (20 ft)\\/trawling",
+            "H2O TEMP": "",
+            "AIR TEMP": "",
+            "pH": ""
+        },
+        "ECOLOGICAL DATA": {
+            "STREAM WIDTH": "large bay",
+            "MAX DEPTH": "2 mt",
+            "CURRENT": "sluggish",
+            "SALINITY": "",
+            "TURBIDITY": "",
+            "COLOR": "",
+            "SUBSTRATE": "sand/mud",
+            "VEGET": "Sparse (algae)",
+            "ENVIRONS": "Open reservoir, rocky-sandy shoreline"
+        },
+        "ACC.#": "",
+        "ADD. NOTES/SPECIES LISTS ETC.": ""
+    },
+    "page_2": {
+        "text": "1. Cyprinella lutrensis - 8 (young) (seine)\\n2. Ictalurus punctatus - 1 300mm (trawl)\\n3. Lepomis cyanellus - 3 (seine, small)\\n4. Lepomis macrochirus - 2 (seine, small)\\n5. Micropterus salmoides - 2 (trawl, 1 small, 1 large)\\n6. Micropterus dolomieu - 1 (trawl)\\n7. Pomoxis annularis - 1 (trawl)\\n8. Pomoxis nigromaculatus - 2 (trawl)\\n9. Morone saxatilis - 1 (trawl, 400mm)\\n10. Cyprinus carpio - 1 (trawl, 420mm)\\n\\nsee also card for 2003"
+    }
+}
+```

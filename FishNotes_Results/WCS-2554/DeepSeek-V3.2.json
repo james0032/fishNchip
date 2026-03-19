@@ -1,0 +1,89 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a standard 'NCSM Aquatic/Marine Field Data Sheet' form. Field # is 'WCS-190', confirming it's a Starnes collection. 'LOCALITY' field text is split across two printed lines. 'LAT./LONG.' values appear as two sets of coordinates, separated by a slash as per instructions. The 'TIME' field contains two separate time intervals, separated by a slash. The 'DATE' field uses a DD-MMM-YYYY format. The 'METHOD CAPTURE' field has text above and below the printed line, all transcribed. The 'SALINITY' entry is handwritten as 'none'. Some handwritten text in the 'ADD. NOTES / SPECIES LIST / ETC.' section is not associated with a clear printed label and is included as 'OTHER_NOTES'. The 'VOUCHER?', 'ACC.#', and 'SPEC.' checkboxes are blank (not checked). The form appears to be continued on the back (page 2). Page 2 is the reverse of the NCSM Aquatic/Marine Field Data Sheet, used for notes and species lists. It contains two distinct sections: handwritten free-form notes at the top, and a structured species list below a printed header. The notes are transcribed as a single string under the 'text' key. The species list is transcribed as an array of objects. Each species entry has a 'No.' (number), 'Species', 'Count', and 'Notes' field. The 'No.' field for the final entry ('Aphredoderus sayanus') is unclear; it could be '1' or a checkmark, but is transcribed as '1' based on context. The 'Count' column often contains abbreviations like 'F' for female, 'M' for male, 'A' for adult, 'J' for juvenile, and length measurements. These are transcribed exactly as written, separated by slashes where multiple items are listed.",
+  "page_1": {
+    "DATE": "14-APR-1978",
+    "TIME": "0900-1030 / 1200-1300",
+    "FIELD#": "WCS-190",
+    "REGIONAL_DATA": {
+      "OCEAN_REGION/CONST.": "",
+      "CONTINENT": "N. Amer.",
+      "COUNTRY": "U.S.A.",
+      "STATE": "NC",
+      "COUNTY": "Wake",
+      "DRAINAGE/SYSTEM/SUBST.": "Neuse"
+    },
+    "LOCALE_DATA/COLLECTING_INFORMATION": {
+      "LOCALITY": "Crabtree Cr. at US 70, 2 mi. E. Cary, Wake Co.",
+      "LAT./LONG.": "35.80130N / 35.80180N / 078.73090W / 078.73200W",
+      "METHOD CAPTURE": "Seine (12' and 4' common) + back-pack electroshocker",
+      "STREAM WIDTH / MAX DEPTH": "10m / 1.1m",
+      "CURRENT": "mod.",
+      "SUBSTRATE": "snd, silt",
+      "TEMP (air/water)": "17/14",
+      "COLOR": "clear"
+    },
+    "ECOLOGICAL_DATA": {
+      "FRESHWATER": {
+        "SALINITY": "none"
+      },
+      "MARINE": {
+        "ZONE": "",
+        "SUBZONE": "",
+        "SALINITY PPT.": "",
+        "TIDE HEIGHT": ""
+      }
+    },
+    "VOUCHER?": "",
+    "ACC.#": "",
+    "SPEC.": "",
+    "ADD._NOTES_/_SPECIES_LIST_/_ETC.": "Water very turbid after rains previous day, clearing.",
+    "OTHER_NOTES": ""
+  },
+  "page_2": {
+    "text": "Many Lepomis macrochirus 80-150 mm TL; No large fish. Water level just above normal. Weather clear, cool. 1st time period: upper 100m of site, 2nd: lower 100 m.",
+    "SPECIES_LIST": [
+      {
+        "No.": "1",
+        "Species": "Erimyzon oblongus",
+        "Count": "F 1 / J 1 / 90mm",
+        "Notes": "Creek chubsucker"
+      },
+      {
+        "No.": "2",
+        "Species": "Notropis procne",
+        "Count": "4",
+        "Notes": ""
+      },
+      {
+        "No.": "3",
+        "Species": "Semotilus atromaculatus",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "No.": "4",
+        "Species": "Lepomis cyanellus",
+        "Count": "3 (2F,1M)",
+        "Notes": ""
+      },
+      {
+        "No.": "5",
+        "Species": "Lepomis macrochirus",
+        "Count": "M 6 / F 9 / A 40 / J 14",
+        "Notes": ""
+      },
+      {
+        "No.": "6",
+        "Species": "Etheostoma olmstedi",
+        "Count": "M 2 / F 1 / A 5",
+        "Notes": ""
+      },
+      {
+        "No.": "1",
+        "Species": "Aphredoderus sayanus",
+        "Count": "F 1 / 68mm",
+        "Notes": ""
+      }
+    ]
+  }
+}

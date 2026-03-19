@@ -1,0 +1,77 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1: NCSM Aquatic/Marine Field Data Sheet. All fields were legible and values were clearly associated with fields. The printed title 'NCSM AQUATIC/MARINE FIELD DATA SHEET' appears at the top. The handwritten date format includes a comma after the day (e.g., 25, October 2003). The field number 'WCS-2003-0257' is slightly smudged but legible. The time field is '1530-1630'. 'LOCALITY' text spans two lines as expected. 'Lat/Long (Start/End)' contains two coordinates, which are separated with ' / '. The 'Water Temp' field uses the degree symbol. The 'Method Capture' field includes text above and below the line, which is transcribed as a single string.",
+    "Page 2: W.C. Starnes Collections card (blue pre-printed card). All fields were legible. The 'Coll. Act.#' is recorded as '2003-0257'. The 'Locality' text is the same as on page 1 but split across lines; it is transcribed as a single string. The 'Time' field uses a 24-hour format '1530-1630'. The 'Method' field includes 'backpack electrofisher' followed by what looks like '5 min' for time, which is transcribed as a single string. The 'H2O Temp' and 'Depth' values are the same as on page 1. The 'Comments' field contains a species list. The bottom of the card has a printed 'WCS-' which is part of the card and not a field value.",
+    "Page 3: Free-form notes. This page contains only handwritten text, with no clear association to a structured form. Some words are unclear; 'pools, ??' indicates uncertainty in reading the final word. A small amount of text appears in the top right corner but is scribbled out and therefore ignored."
+  ],
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "25, October 2003",
+    "TIME": "1530-1630",
+    "FIELD#": "WCS-2003-0257",
+    "REGIONAL DATA": {
+      "freshwater": {
+        "DRAINAGE": "French Broad"
+      },
+      "marine": {
+        "OCEAN-REGION": ""
+      }
+    },
+    "LOCALE DATA": {
+      "LOCALITY": "Trib. to Davidson River along Forest Service Rd 475, about 1.9 mi. from Hwy. 280",
+      "LAT/LONG (START/END)": "35.28287 -082.77047 / 35.28347 -082.77072",
+      "METHOD CAPTURE": "backpack electrofisher (5 min. effort)",
+      "SITE DESCRIPTION": "Rocky runs and pools",
+      "WATER CHEMISTRY": {
+        "WATER TEMP (C)": "15°",
+        "pH": "",
+        "O2 (MG/L)": "",
+        "O2 (% SAT.)": "",
+        "COND. (UMHOS)": "",
+        "TURBIDITY (NTU)": ""
+      },
+      "STREAM MORPHOMETRICS": {
+        "STREAM WIDTH (M)": "3.0",
+        "MAX DEPTH (M)": "0.20",
+        "CURRENT": "moderate",
+        "SALINITY": ""
+      }
+    },
+    "ECOLOGICAL DATA": {
+      "SUBSTRATE": "",
+      "DOM. VEGETATION": "",
+      "ENVIRONS": "",
+      "REMARKS": "See WCS card for species list"
+    },
+    "ACC. #": "",
+    "ADD. NOTES/SPECIES LISTS ETC. (ON BACK)": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll. Act.#": "2003-0257",
+    "Continent": "North America",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "French Broad",
+    "Ocean-Region/Const.": "",
+    "ST": "NC",
+    "Co": "Transylvania",
+    "Locality": "Trib. to Davidson River along Forest Service Rd 475, about 1.9 mi. from Hwy. 280",
+    "Date": "25 Oct 2003",
+    "Time": "1530-1630",
+    "Coll'rs": "Rohde",
+    "Method": "backpack electrofisher 5 min",
+    "H2O Temp": "15°",
+    "Current": "mod.",
+    "Width": "3.0 m",
+    "Depth": "0.20 m",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "Rhinichthys atratulus (1); Etheostoma olmstedi (1); Cottus cognatus (1); Salvelinus fontinalis (1)"
+  },
+  "page_3": {
+    "form_type": "Free-form notes",
+    "text": "Only a few fish captured in pools, ??"
+  }
+}

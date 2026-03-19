@@ -1,0 +1,70 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+      "notes": "Handwriting legible but some cursive words are challenging to fully discern, such as species notes in ECOLOGICAL DATA and localities. Some lines are somewhat cramped but contextually inferred. No text clearly disassociated from fields except a few short handwritten notes under LOCALE DATA and ECOLOGICAL DATA. Depth and stream width units given as '2m +' and 'low med. high' respectively with some shorthand not fully certain.",
+      "ambiguities": "Exact meaning of 'EF boat' in METHOD CAPTURE assumed as electrofishing boat; 'slug.' current interpreted as sluggish; salinity ranks low/medium/high uncertain but listed as low med. high in a line below; 'woody', 'turtle', 'silt, sand etc.' bottom and vegetation types written in short phrases."
+    },
+    "page_2": {
+      "form_type": "NCSM Aquatic/Marine Field Data Sheet - Additional Notes",
+      "notes": "Short free-form notes referencing 'Same as 3010 except no Hyboggs, Efimyn, M. Soxs', with handwritten species mentions and counts in shorthand. Words 'caught' and 'rest' somewhat unclear but inferred. Some crossing-out present but ignored. Overall legible though brief and abbreviated."
+    }
+  },
+  "page_1": {
+    "DATE": "Sept. 2013",
+    "TIME": "1215 - 1300",
+    "FIELD#": "WCS-3013",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Chesapeake Bay",
+          "RIVER SUBBASINS": "Potomac"
+        },
+        "COUNTRY": "USA",
+        "ST./PROV.": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Prince William",
+      "MAP SHEET": "W + E",
+      "LOCALITY": "Powells G., lower tidal reach of CSX RR bridge, 36-3 ft ^ one mi ENE Dumfries",
+      "LAT": "38.58435 - 38.58145 N",
+      "LONG": "77.26885 - 77.2647",
+      "OTHER COORDS": "G.P.S.",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "VDGIF",
+      "COLLECTORS": "See 3010",
+      "METHOD CAPTURE": "EF boat",
+      "DEPTH CAPTURE": "to 2m",
+      "PRESERVATIVE": "eth."
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large tidal creek embayment",
+      "ELEV.": "",
+      "STREAM WIDTH": "2 m +",
+      "MAX DEPTH": "",
+      "CURRENT": "slug.",
+      "COLOR": "wood, turbid",
+      "TEMP": "",
+      "SALINITY": "low med. high",
+      "TIDE": "",
+      "BOTTOM TYPE": "silt sand etc",
+      "VEGETATION": "shrub and SAV",
+      "SHORE-TYPE": "wooded",
+      "ACC.#": "12926",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": "by detrit, some carpstrophy, mud, foil etc."
+    }
+  },
+  "page_2": {
+    "text": "Same as 3010 except: No Hyboggs, Efimyn, M. Soxs. ✓\n\nplus\nChanna - 3 (1 caught)\nE. olmstedi - 3 rest ± othr.\nFund. diaphan - absent."
+  }
+}

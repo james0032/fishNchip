@@ -1,0 +1,130 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: Species list card. Handwriting legible, no uncertainty in species names or counts. Notes about size and 'y-o-y' (likely young-of-year) present.",
+    "page_2": "Form type: Species list card continuation. Contains species and counts with 'y-o-y' notes and herpetological record. Legible, no uncertainties.",
+    "page_3": "Form type: W.C. Starnes Collections card. Mixed typed and handwritten data. Some handwritten text had minor overwriting but legible. The date is somewhat ambiguous with a overwritten 'July' and a final reading of '7 July 1979'. The time is '14-1600'. Some handwritten notes on substrate, vegetation, and color had line breaks and scribbles but transcription reflects all content except crossed-out words."
+  },
+  "page_1": {
+    "species_list": [
+      {
+        "number": "01",
+        "species": "Nocomis leptocephalus",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "02",
+        "species": "N. raneyi",
+        "count": "8",
+        "notes": "(3 y-o-y)"
+      },
+      {
+        "number": "03",
+        "species": "Notropis albeolus",
+        "count": "30",
+        "notes": ""
+      },
+      {
+        "number": "04",
+        "species": "N. analostanus",
+        "count": "29",
+        "notes": "(27 y-o-y)"
+      },
+      {
+        "number": "05",
+        "species": "N. ardens",
+        "count": "7",
+        "notes": ""
+      },
+      {
+        "number": "06",
+        "species": "N. procne",
+        "count": "18",
+        "notes": ""
+      },
+      {
+        "number": "07",
+        "species": "Moxostoma cervinum",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "08",
+        "species": "Ambloplites cavifrons",
+        "count": "1",
+        "notes": "(y-o-y 19 mm SL)"
+      }
+    ],
+    "header": {
+      "Collector Number": "1091",
+      "Location": "Eno R. - Rt 1401 (Cole Mill Rd) N of Durham, Durham Co., N.C.",
+      "Date": "7 July 1979",
+      "Collectors": "W. & L. Starnes"
+    }
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "number": "09",
+        "species": "Lepomis auritus",
+        "count": "5",
+        "notes": ""
+      },
+      {
+        "number": "10",
+        "species": "Micropterus salmoides",
+        "count": "1",
+        "notes": "(y-o-y)"
+      },
+      {
+        "number": "11",
+        "species": "Etheostoma flabellare",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "12",
+        "species": "E. nigrum",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "13",
+        "species": "Percina peltata",
+        "count": "3",
+        "notes": ""
+      },
+      {
+        "number": "14",
+        "species": "P. roanoka",
+        "count": "14",
+        "notes": ""
+      }
+    ],
+    "herp": "1 Stenotherus odaratus",
+    "det": "Det. WCS 12/79"
+  },
+  "page_3": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "1091",
+      "Drainage/System": "Neuse",
+      "ST": "NC",
+      "Co": "Durham",
+      "Locality": "Eno R. - Rt 1401 (Cole Mill Rd.) N side of Durham 6:25 airmi NW ctr-Durham (det. WMP 12/2000)",
+      "Date": "7 July 1979",
+      "Time": "14-1600",
+      "Coll'rs": "W. & L. S.",
+      "Method": "Alnus",
+      "H2O Temp": "75",
+      "Current": "fast mod. silty",
+      "Width": "40-50",
+      "Depth": "1-3+",
+      "Substrate": "boulder rubble patch (rubble)",
+      "Veget.": "Justinn",
+      "Color": "natural",
+      "Shore": "decid. woods - Pine",
+      "Comments": "herp: Stenotherus odoratus juvenile NcSM 61706",
+      "species_list_attached": ""
+    }
+  }
+}

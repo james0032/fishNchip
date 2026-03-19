@@ -1,0 +1,123 @@
+{
+  "page_1": {
+    "form_type": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES — AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "5 Sept 2013",
+    "TIME": "1200 - 1330",
+    "FIELD#": "WCS:3015",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Chesapeake Bay",
+          "RIVER SUBBASINS": "James / Appomattox"
+        },
+        "COUNTRY": "USA",
+        "ST./PROV.": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Chesterfield",
+      "MAP SHEET": "on n side",
+      "LOCALITY": "Backwater area of Appomattox R. (\"The Swamp Field\") Rd one mi NW of Sutherland",
+      "LAT": "",
+      "LONG": "",
+      "OTHER COORDS": "37.29767 - 37.30108 N; 77.65388 - 77.65777 W",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "VDGIF",
+      "COLLECTORS": "WC Starnes, GM Hogue, MG Gotoms, L.A. Weaver",
+      "METHOD CAPTURE": "EF boat (L. Allan Weaver)",
+      "DEPTH CAPTURE": "to 1m",
+      "PRESERVATIVE": "form + eth."
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "shallow; large flood backwater area",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "1 m",
+      "CURRENT": "0",
+      "COLOR": "turbid",
+      "TEMP": "",
+      "SALINITY": "abundant SAV",
+      "TIDE": "",
+      "BOTTOM TYPE": "silt",
+      "VEGETATION": "",
+      "SHORE TYPE": "wooded"
+    },
+    "ACC.#": "12926",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "backed up from L. Chesdin; photos 53-60; waypoints 32 + 33"
+  },
+  "page_2": {
+    "form_type": "Species list",
+    "species": [
+      {
+        "species": "D. cepedianum",
+        "notes": "abundant"
+      },
+      {
+        "species": "C. carpio",
+        "notes": "common"
+      },
+      {
+        "species": "Not. crysoleucas",
+        "notes": "\""
+      },
+      {
+        "species": "A. catus",
+        "notes": "few; 2 ret'd (D. Neely photo)"
+      },
+      {
+        "species": "A. nebulosus",
+        "notes": "\""
+      },
+      {
+        "species": "Esox niger",
+        "notes": "common"
+      },
+      {
+        "species": "Gambusia holbrooki",
+        "notes": "1"
+      },
+      {
+        "species": "Morone americanus",
+        "notes": "abund"
+      },
+      {
+        "species": "L. gulosus",
+        "notes": "2 obs'd"
+      },
+      {
+        "species": "L. macro",
+        "notes": "abund"
+      },
+      {
+        "species": "L. microlophus",
+        "notes": "1"
+      },
+      {
+        "species": "Perca flavescens",
+        "notes": "few"
+      },
+      {
+        "species": "E. fusiform",
+        "notes": "1 (ret'd)"
+      },
+      {
+        "species": "M. salmoides",
+        "notes": "abund"
+      },
+      {
+        "species": "P. nigrom",
+        "notes": "few"
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet. Several handwritten items were difficult to decipher. Principal drainage subbasins read as \"James / Appomattox\"; locality line beyond the named river appears to read “Rd one mi NW of Sutherland,” but handwriting was faint. Coordinates were written only under OTHER COORDS and some digits were difficult to distinguish; they were transcribed as seen. Permit appears to be “VDGIF.” Collector list contained an uncertain surname for “MG Gotoms” (spelling unclear). Method capture written as “EF boat” with “(L. Allan Weaver)” below the line. Preservative looks like “form + eth.” The note “shallow” was written in the ECOLOGICAL DATA area and included with GENERAL HABITAT. The word “abundant SAV” was written on the SALINITY line although that likely describes vegetation; it was transcribed where written. Additional notes at top right (“photos 53-60; waypoints 32 + 33”) were placed in the ADD. NOTES field along with “backed up from L. Chesdin.”\nPage 2 is a handwritten species list. Ditto marks (\" ) were used to indicate the same abundance as the preceding line; they are transcribed literally as \"\\\"\" without interpretation. Some abbreviated species names were kept exactly as written (e.g., \"L. macro\", \"P. nigrom\"). Notes beside A. catus include “few; 2 ret’d (D. Neely photo)”—exact punctuation unclear. One line originally had an arrow/check mark; no interpretation was made."
+}

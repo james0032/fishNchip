@@ -1,0 +1,88 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1 form identified as NCSM Aquatic/Marine Field Data Sheet.",
+    "Collector name handwritten as 'H. Stirwalt'—spelling uncertain.",
+    "Locality line was crossed out and rewritten; 'Murray(?) Rd.' uncertain.",
+    "Small '57' written near coordinates with unclear significance.",
+    "Note '* Postman Pond name unclear on label' appears under ecological data.",
+    "Page 2 form identified as W.C. Starnes Collections card.",
+    "Handwritten 'SC' and 'Aiken' entered for St. and Co.; placement under Drainage/System line.",
+    "Comments 'adj'd 9/1' — date format ambiguous.",
+    "Species list mentioned as attached but not present in scan."
+  ],
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "30 Jan 1971",
+    "TIME": "",
+    "FIELD#": "WCS-0062",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "Savannah",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "USA",
+        "ST./PROV.": "SC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Aiken",
+      "MAP SHEET": "",
+      "LOCALITY": "Tributary to Savannah R.; fetched at Murray(?) Rd. -- no further data",
+      "LAT": "33.5500",
+      "LONG": "81.7206",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "H. Stirwalt",
+      "METHOD CAPTURE": "seine",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "* Postman Pond name unclear on label",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2-76",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "adj'd 9/71"
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections",
+    "Coll.#": "0062",
+    "Drainage/System": "",
+    "St.": "SC",
+    "Co.": "Aiken",
+    "Locality": "Trib. Savannah R.",
+    "Date": "",
+    "Time": "",
+    "Coll'rs": "",
+    "Method": "",
+    "H2O Temp.": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "adj'd 9/1"
+  }
+}

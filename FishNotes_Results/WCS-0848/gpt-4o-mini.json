@@ -1,0 +1,158 @@
+{
+  "TRANSCRIPTION NOTES": "The date on page 1 was partially obscured due to smudging. Some entries in the species list (pages 3 and 4) were partially illegible but were inferred based on the structure. Some counts had 'd/c' noted next to them, indicating 'dead/count' or similar indication of condition.",
+  "page_1": {
+    "DATE": "23 Oct 1977",
+    "TIME": "0900-1000",
+    "FIELD#": "WCS0848",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Miss.",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "Green",
+        "COUNTRY": "USA",
+        "ST/PROV": "KY"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Green",
+      "MAP SHEET": "",
+      "LOCALITY": "Green R. at Ky 88 4.5 mi W Greensburg",
+      "LAT": "37.2583 N",
+      "LONG": "85.5822 W",
+      "OTHER COORDS": ""
+    },
+    "Vessel": "",
+    "CRUISE": "",
+    "STA#": "",
+    "PERMIT": "",
+    "COLLECTORS": "W. C. & L. B. Starnes",
+    "METHOD CAPTURE": "",
+    "DEPTH CAPTURE": "",
+    "PRESERVATIVE": "",
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small/large stream, upland/lowland, swamp, beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2076",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Coll. Act.#": "848",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "ST": "KY",
+    "Co": "Green",
+    "Locality": "Green R. at Ky 88 4 mi W Greensburg",
+    "Date": "23 Oct 1977",
+    "Time": "0900-1000",
+    "Coll'rs": "W. C. & L. Starnes",
+    "Method": "H2O Temp 5°C",
+    "Current": "",
+    "Width": "100 ft",
+    "Depth": "1-3 ft",
+    "Color": "",
+    "Substrate": "sand, gravel, mud",
+    "Veget.": "rip. bush",
+    "Environs": "",
+    "Comments": "* tail water - glutinous 5 ft."
+  },
+  "page_3": [
+    {
+      "number": "01",
+      "name": "Notropis cornutus",
+      "count": "7",
+      "notes": ""
+    },
+    {
+      "number": "02",
+      "name": "N. galacturus",
+      "count": "1",
+      "notes": "spilotropus"
+    },
+    {
+      "number": "03",
+      "name": "N. rubellus",
+      "count": "21",
+      "notes": ""
+    },
+    {
+      "number": "04",
+      "name": "Hypentelium nigricans",
+      "count": "3",
+      "notes": ""
+    },
+    {
+      "number": "05",
+      "name": "Moxostoma erythrum",
+      "count": "1",
+      "notes": "d/c"
+    },
+    {
+      "number": "06",
+      "name": "Labidesthes sicculus",
+      "count": "1",
+      "notes": ""
+    },
+    {
+      "number": "07",
+      "name": "Cottus carolinae",
+      "count": "2",
+      "notes": ""
+    },
+    {
+      "number": "08",
+      "name": "Ambloplites rupestris",
+      "count": "1",
+      "notes": "juv. d/c"
+    }
+  ],
+  "page_4": [
+    {
+      "number": "09",
+      "name": "Etheostoma blennioides",
+      "count": "10",
+      "notes": ""
+    },
+    {
+      "number": "10",
+      "name": "E. caeruleum",
+      "count": "3",
+      "notes": "d/c"
+    },
+    {
+      "number": "11",
+      "name": "E. zonale",
+      "count": "1",
+      "notes": ""
+    },
+    {
+      "number": "12",
+      "name": "Percina evides",
+      "count": "6",
+      "notes": ""
+    },
+    {
+      "number": "13",
+      "name": "P. phoxocephala",
+      "count": "1",
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "page_1": {
+    "form_type": "Species list card",
+    "header": {
+      "Drainage/System": "UMPQUA/S UMPQUA",
+      "Coll#": "1399",
+      "Locality": "Lookingglass Cr. at Ore. 42 0.4 mi E Tenmile, Douglas Co., Ore.",
+      "Date": "27 June 1981",
+      "Collectors": "W & L Starnes, C. Gilbert G. Burgess.",
+      "Determination": "Det WCS 7/81"
+    },
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Oregonichthys crameri",
+        "count": "52",
+        "notes": "(4-REJ, 5-UT)"
+      },
+      {
+        "number": "02",
+        "name": "Ptychocheilus umpquae",
+        "count": "14",
+        "notes": ""
+      },
+      {
+        "number": "03",
+        "name": "Richardsonius balteatus",
+        "count": "54",
+        "notes": "(10-UT)"
+      },
+      {
+        "number": "04",
+        "name": "Catostomus macrocheilus",
+        "count": "22",
+        "notes": ""
+      },
+      {
+        "number": "05",
+        "name": "Gasterosteus aculeatus",
+        "count": "18",
+        "notes": ""
+      },
+      {
+        "number": "06",
+        "name": "Cottus perplexus",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "07",
+        "name": "Lepomis macrochirus",
+        "count": "1",
+        "notes": ""
+      }
+    ]
+  },
+  "page_2": {
+    "form_type": "W. C. Starnes Collections card",
+    "Coll. Act.#": "1399",
+    "Continent": "N. Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Umpqua / S. Umpqua",
+    "Ocean-Region/Const.": "",
+    "ST": "Ore.",
+    "Co": "Douglas",
+    "Locality": "Lookingglass Cr. - Ore 42 0.4 mi E Tenmile",
+    "Date": "27 June 1981",
+    "Time": "12-1400",
+    "Coll'rs": "W. & L. S., C. Gilbert, G. Burgess",
+    "Method": "",
+    "H2O Temp": "65 - 75°",
+    "Current": "mod.",
+    "Width": "40'",
+    "Depth": "1-4'",
+    "Color": "turbid",
+    "Substrate": "large rubble, silt - gravel",
+    "Veget.": "cattail in pools.",
+    "Environs": "decid. brush, rip. trees, fields",
+    "Comments": "*- Oregonichthys from slack water - most from vegetated side pool - Many additional spms vct by CBG."
+  },
+  "TRANSCRIPTION NOTES": [
+    "Page 1 is a typed species list card; page 2 is a W. C. Starnes Collections card.",
+    "On page 2, the 'Locality' line includes a short parenthetical note after 'Lookingglass Cr.' that was not fully legible; it was omitted to avoid guessing.",
+    "A small notation that looks like '25 min' appears near the Method/H2O Temp area on page 2; association to a specific field was unclear, so it was not entered.",
+    "Page 2 'Veget.' read as 'cattail in pools.'; handwriting was somewhat unclear.",
+    "Page 2 'Comments' last phrase 'spms vct by CBG.' was difficult to decipher; 'vct' may be an abbreviation—transcribed as seen.",
+    "Collectors on page 2 include 'C. Gilbert' inserted above the line; all names are included in 'Coll'rs'.",
+    "Species spellings and notes on page 1 transcribed exactly as typed (e.g., 'macrocheilus', 'REJ', 'UT').",
+    "On page 1, the collector string 'W & L Starnes, C. Gilbert G. Burgess.' lacks a comma between 'C. Gilbert' and 'G. Burgess'; preserved as printed."
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "W.C. Starnes Collections card",
+      "notes": [
+        "Some portions of handwritten text were difficult to interpret, especially in Comments and Collector fields.",
+        "Abbreviations and shorthand used in Comments were transcribed literally.",
+        "Some text was written diagonally and connected to other fields with lines, treated as continuations.",
+        "Handwriting style varied in clarity; some names and words may have minor interpretation uncertainties."
+      ]
+    },
+    "page_2": {
+      "form_type": "Species list card",
+      "notes": [
+        "Some species names faint or partially obscured, but transcribed with best guess based on common species naming.",
+        "Handwritten notes and corrections (e.g. 'to 3/5, 10/15', dates) included as found.",
+        "Species counts and names transcribed as found including parentheses and abbreviations.",
+        "Some text smudged but legible enough to transcribe."
+      ]
+    },
+    "page_3": {
+      "form_type": "W.C. Starnes Collections card",
+      "notes": [
+        "Handwritten form mostly legible except 'See SPC' as Substrate and 'Spp lost -> 5 x 8' in Comments which are transcribed as is.",
+        "Collector names abbreviated as 'WCS' which is assumed to be initials."
+      ]
+    }
+  },
+  "page_1": {
+    "W. C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "4800454 8/31/75",
+      "(or Laurel FK?)": "",
+      "Continent": "N. Am",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "",
+      "Ocean-Region/Const.": "Big South Fork",
+      "ST": "TN",
+      "Co.": "Scott",
+      "Locality": "Big South Fork, Cumberland River",
+      "Station": "MN 0451 8-9 mi above Canada",
+      "Coll'rs": "WCS, L. Betson, J. Louton, N. Burkhead",
+      "Date": "10/4/75",
+      "Time": "",
+      "Method": "Strone",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "200",
+      "Depth": "1-2",
+      "Color": "",
+      "Substrate": "Boulder",
+      "Veget.": "None",
+      "Environs": "Wood",
+      "Comments": "Species list E. (Catonotus) from sluggish to slack water along E. bank 15-30 ft from shore, 1-2' depth, large bedrock rubble bottom.",
+      "Collection Lists Filed Separately by Drainage/System, Ocean-Region/Const., or Continent/Country/ST. (Territorials).": "36.5465 W Del. 84.6650 N"
+    }
+  },
+  "page_2": {
+    "W.C. STARNES": {
+      "System": "Big S. FK. Co. Scott Stn 7",
+      "Date": "10/4/75",
+      "Time": "12-6:00",
+      "Coll#": "4800454",
+      "Locality": "Big South Fork, Cumberland R. at Station Camp Cr.",
+      "Coll'rs": "WCS, L.B., Burkhead, Louton",
+      "Method": "Seine, Grrich",
+      "H2O Temp": "",
+      "Current": "Strg",
+      "Width": "200",
+      "Depth": "1-3",
+      "Substrate": "Rubble rubble",
+      "Veget.": "",
+      "Shore": "wood",
+      "Species List": [
+        { "No.": "9", "Species": "Nocoris micropogon", "Cat#": "" },
+        { "No.": "1", "Species": "Notropis galacturus", "Cat#": "" },
+        { "No.": "2", "Species": "N. spilopterus", "Cat#": "" },
+        { "No.": "56", "Species": "N. rubellus", "Cat#": "" },
+        { "No.": "2", "Species": "N. telescopus", "Cat#": "" },
+        { "No.": "1", "Species": "N. stramineus", "Cat#": "" },
+        { "No.": "114", "Species": "Etheostoma camurum", "Cat#": "" },
+        { "No.": "84", "Species": "E. maculatum sanguafluim", "Cat#": "" },
+        { "No.": "10", "Species": "E. caeruleum", "Cat#": "" },
+        { "No.": "7", "Species": "E. tippecanoe", "Cat#": "" },
+        { "No.": "5", "Species": "E. blennioides", "Cat#": "" },
+        { "No.": "24", "Species": "E. zonale", "Cat#": "" },
+        { "No.": "5", "Species": "E. stigmaeum", "Cat#": "" },
+        { "No.": "6", "Species": "E. (Ulocentra) sp.", "Cat#": "" },
+        { "No.": "3", "Species": "E. (Catonotus) sp.", "Cat#": "165-2C-12" },
+        { "No.": "4", "Species": "Percina copelandi", "Cat#": "" },
+        { "No.": "7", "Species": "P. caprodes", "Cat#": "" },
+        { "No.": ".2", "Species": "P. maculata", "Cat#": "" }
+      ],
+      "Notes": "to 3/5, 10/15; Sep 12/17/75; UT-75-32",
+      "Comments": "E. (Catonotus) from sluggish, slack water, 1-2' depth, large bedrock rubble"
+    }
+  },
+  "page_3": {
+    "W. C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "454",
+      "Continent": "N. Am",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "Cumb./BS.FK",
+      "Ocean-Region/Const.": "",
+      "ST": "TN",
+      "Co": "Scott",
+      "Locality": "Big South FK. at Station Camp Cr., pt 2451",
+      "Date": "10/4/75",
+      "Time": "",
+      "Coll'rs": "WCS, L. Betson, J. Louton, N. Burkhead",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Color": "",
+      "Substrate": "See SPC",
+      "Veget.": "",
+      "Environs": "",
+      "Comments": "Spp lost -> 5 x 8"
+    }
+  }
+}

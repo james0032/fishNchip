@@ -1,0 +1,55 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: NCSM Aquatic/Marine Field Data Sheet. Most fields are legible. 'LOCALITY' field text is small and tightly written, but readable. 'METHOD CAPTURE' has several lines of text; all transcribed. 'ECOLOGICAL DATA' values are written above the printed lines.",
+    "page_2": "Form type: NCSM Aquatic/Marine Field Data Sheet (back). Most fields are blank. 'ADD. NOTES/SPECIES LISTS ETC.' contains a few lines of handwritten notes. Text is clear."
+  },
+  "page_1": {
+    "DATE": "16 AUG 2005",
+    "TIME": "1730-1920",
+    "FIELD#": "WCS-13004",
+    "REGIONAL DATA": {
+      "Freshwater": {
+        "CONTINENT": "NORTH AMERICA",
+        "COUNTRY": "U.S.A.",
+        "STATE": "VA",
+        "DRAINAGE": "JAMES RIVER",
+        "SUB-UNIT": "JAMES RIVER"
+      },
+      "Marine": {
+        "OCEAN": "",
+        "REGION": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "ATLANTIC SLOPE DRAINAGE, JAMES RIVER, IN MAURY RIVER AT BUENA VISTA, OFF RT. 608 BRIDGE; N SIDE DOWNSTREAM 300M, AREA UNDER POWER LINES",
+      "LAT/LONG": "37.72889, -79.34219",
+      "METHOD CAPTURE": "SEINE 30' X 8' 3/16\" MESH BACKPACK ELECTROFISHER ANGLING",
+      "BOTTOM": "RUBBLE",
+      "VEGETATION": "ALGAE (SL.)",
+      "WATER CONDITIONS": "CLEAR",
+      "WEATHER": "CLEAR",
+      "AIR TEMP. (°C)": "33",
+      "H2O TEMP. (°C)": "29",
+      "pH": "",
+      "D.O. (mg/l)": "",
+      "TOTAL ALKALINITY": "",
+      "HARDNESS": "",
+      "CONDUCTIVITY": "",
+      "TURBIDITY": "",
+      "TIDAL STAGE": "",
+      "SALINITY": "SLIGHT",
+      "OTHER": ""
+    },
+    "ECOLOGICAL DATA": {
+      "STREAM WIDTH (m)": "25",
+      "MAX DEPTH (m)": "1.2",
+      "CURRENT": "MODERATE"
+    },
+    "ACC.#": ""
+  },
+  "page_2": {
+    "ADD. NOTES/SPECIES LISTS ETC.": {
+      "text": "MALE SUNFISH ON BEDS; MALE DARTERS ON BEDS. NO SPECIES LIST FOR THIS COLLECTION, BUT POSSIBLY MIXED IN WITH STREAM WATCH MATERIAL FROM THIS DAY. LOTS OF SMALL SHINERS, DARTERS, SUNFISH; ONE SMALL BASS."
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "page_1": {
+    "W.C. STARNES COLLECTIONS": "",
+    "Coll#": "229",
+    "Drainage/System": "Dan",
+    "St": "",
+    "Co": "Stkes",
+    "Locality": "Dan R - Danbury",
+    "Date": "6/1/68",
+    "Time": "",
+    "Coll'rs": "Merlencb Bunsde",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "Aq L 1973 (species list attached)"
+  },
+  "TRANSCRIPTION NOTES": {
+    "Page_1": {
+      "form_type": "W.C. Starnes Collections card",
+      "uncertainties": [
+        "The station abbreviation 'Stkes' may be Stokes or similar but is rendered as 'Stkes'.",
+        "Collector names appear handwritten as 'Merlench Bunsde' but are unclear, possibly 'Merlench Bunsde'.",
+        "Some fields such as 'St', 'Time', 'Method', 'H2O Temp', 'Current', 'Width', 'Depth', 'Substrate', 'Veget.', 'Color', and 'Shore' were left blank or the handwriting was not legible enough to transcribe.",
+        "The comment field has handwriting 'Aq L 1973', which might relate to an aquatic list attached."
+      ]
+    }
+  }
+}

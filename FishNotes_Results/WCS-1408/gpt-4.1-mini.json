@@ -1,0 +1,70 @@
+{
+  "page_1": {
+    "header": {
+      "CHEHALIS /BLACK": "",
+      "Coll#": "1408"
+    },
+    "location": "Waddell Cr. 3 mi NW Littlerock, Thurston Co., Wa.",
+    "date": "2 July 1981",
+    "collector": "W & L Starnes",
+    "species_list": [
+      {
+        "number": "01",
+        "species_name": "Salmo clarki clarki",
+        "count": "4"
+      },
+      {
+        "number": "02",
+        "species_name": "S. gairdneri",
+        "count": "2"
+      },
+      {
+        "number": "03",
+        "species_name": "Cottus gulosus",
+        "count": "4"
+      },
+      {
+        "number": "04",
+        "species_name": "C. rhotheus",
+        "count": "5"
+      }
+    ],
+    "Det": "WCS 8/81"
+  },
+  "page_2": {
+    "header": {
+      "W. C. STARNES COLLECTIONS": "",
+      "Coll. Act.#": "1408"
+    },
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Chehalis / Black",
+    "Ocean-Region/Const.": "",
+    "ST": "Wa.",
+    "Co": "Thurston",
+    "Locality": "Waddell Cr. 3 mi NW Littlerock",
+    "Date": "2 July 1981",
+    "Time": "",
+    "Coll'rs": "W. & L. S.",
+    "Method": "angle / seine",
+    "H2O Temp": "65°",
+    "Current": "mod.",
+    "Width": "12-15 foot",
+    "Depth": "1.53'",
+    "Color": "clear",
+    "Substrate": "cobble - gravel - sand",
+    "Veget.": "",
+    "Environs": "conif. forest",
+    "Comments": "several S. gairdneri n/r"
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "Form type": "Species list card with header and species tally",
+      "Notes": "All text was legible and clearly associated with printed field labels."
+    },
+    "page_2": {
+      "Form type": "W.C. Starnes Collections card",
+      "Notes": "Handwritten text was mostly legible though 'angle' and 'seine' both appear in Method with angle written above and seine below. Color given as 'clear'. Depth units in feet symbol '1.53'' indicated with an apostrophe. Ocean-Region/Const. field left blank."
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 appears to be a small typed summary slip with minimal printed labels; the form type is unclear beyond a specimen accession slip. Page 2 is a W.C. Starnes Collections card. On page 2, Ocean-Region/Const. and Time fields were left blank. Comments on page 2 include two handwritten lines which have been preserved with a newline.",
+  "page_1": {
+    "State_Region": "TENNESSEE. (upper)",
+    "Coll#": "1343",
+    "Locality": "Taylor Br. at Middle Settlements, Blount Co., Tn.",
+    "Date": "1 Apr. 1978",
+    "Collectors": "R. Bryant, M. Ryon",
+    "Species_List": [
+      {
+        "No.": "01",
+        "Species": "Lampetra appendix",
+        "Count": "3"
+      }
+    ],
+    "Det": "WCS 4/81"
+  },
+  "page_2": {
+    "Form": "W.C. STARNES COLLECTIONS",
+    "Coll. Act.#": "1343",
+    "Continent": "N. Am.",
+    "Country": "USA.",
+    "Drainage/System/Subsyst.": "Tenn. R. (upper)",
+    "Ocean-Region/Const.": "",
+    "ST": "Tn.",
+    "Co": "Blount",
+    "Locality": "Taylor Br. - Middle Settlement",
+    "Date": "1 Apr 1978",
+    "Time": "",
+    "Coll'rs": "R. Bryant, M. Ryon",
+    "Method": "seine",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "3 - Lampetra appendix\nAg'd - 4/14/81"
+  }
+}

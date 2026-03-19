@@ -1,0 +1,72 @@
+{
+  "TRANSCRIPTION NOTES": "The forms were clearly legible, but there were some uncertainties with species names and minor formatting details.",
+  "page_1": {
+    "Coll#": "1399",
+    "Locality": "Lookingglass Cr. at Ore. 42 6.4 mi E Tenmile, Douglas Co., Ore.",
+    "Date": "27 June 1981",
+    "Coll'rs": "W & L Starnes, C. Gilbert, G. Burgess.",
+    "Species list": [
+      {
+        "number": "01",
+        "name": "Oregonichthys crameri",
+        "count": "52",
+        "notes": "(4-REJ, 5-UT)"
+      },
+      {
+        "number": "02",
+        "name": "Ptychocheilus umpquae",
+        "count": "14",
+        "notes": ""
+      },
+      {
+        "number": "03",
+        "name": "Richardonius balteatus",
+        "count": "54",
+        "notes": "(10-UT)"
+      },
+      {
+        "number": "04",
+        "name": "Catostomus macrocheilus",
+        "count": "22",
+        "notes": ""
+      },
+      {
+        "number": "05",
+        "name": "Gasterosteus aculeatus",
+        "count": "18",
+        "notes": ""
+      },
+      {
+        "number": "06",
+        "name": "Cottus perplexus",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "07",
+        "name": "Lepomis macrochirus",
+        "count": "1",
+        "notes": ""
+      }
+    ]
+  },
+  "page_2": {
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "ST": "Ore",
+    "Co": "Douglas",
+    "Locality": "Lookingglass G.(E-challa?) - Ore 42",
+    "Date": "27 June 1981",
+    "Coll'rs": "W. & L. Starnes, C. Gilbert, G. Burgess.",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "40'",
+    "Depth": "1-4+",
+    "Color": "turbid",
+    "Substrate": "coarse rubble, silt-gravel",
+    "Veget": "control in pose.",
+    "Environs": "acid bog, rip. tree, fields",
+    "Comments": "* - Oregonichthys from slack water - most from vegetated side bog\n- Many additional sp. not by CBG."
+  }
+}

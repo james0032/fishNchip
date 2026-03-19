@@ -1,0 +1,64 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "The form type is 'NCSM Aquatic/Marine Field Data Sheet'. Some fields contain illegible handwriting or crossed-out text. The locality has two lines, and certain fields such as METHOD CAPTURE may contain ambiguous or unclear text.",
+    "page_2": "The form appears to contain species observations, but some species names are unclear and may contain minor legibility issues."
+  },
+  "page_1": {
+    "DATE": "17 Jul 2007",
+    "TIME": "1830 - 1945",
+    "FIELD#": "WCS-2609",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "M. ?",
+        "BASIN (entering sea)": "Miss. ?",
+        "RIVER SUBBASINS": "Black/Crapp",
+        "COUNTRY": "USA",
+        "ST./PROV.": "MO"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Shannon",
+      "MAP SHEET": "(E of)",
+      "LOCALITY": "Sinking Creek above MO 19, 110 air mi",
+      "GPS": {
+        "LAT": "37.30888 N",
+        "LONG": "91.4120 W",
+        "OTHER COORDS": ""
+      },
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "MDC 13574",
+      "COLLECTORS": "WC ? (illegible) & E. Rains",
+      "METHOD CAPTURE": "seine",
+      "DEPTH CAPTURE": "6' - 12'",
+      "PRESERVATIVE": "",
+      "ECOLOGICAL DATA": {
+        "GENERAL HABITAT": "(large upland creek)",
+        "ELEV.": "10 m",
+        "STREAM WIDTH": "2 m",
+        "MAX DEPTH": "",
+        "CURRENT": "fast",
+        "COLOR": "",
+        "TEMP": "",
+        "SALINITY": "",
+        "TIDE": "",
+        "BOTTOM TYPE": "gravel, cobble",
+        "VEGETATION": "",
+        "SHORE TYPE": "",
+        "ACC.#": "12153",
+        "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+      }
+    }
+  },
+  "page_2": {
+    "text": "L. magdalis ? (N/R)\nE. unizarium\nE. unciprium ? = 1 small side"
+  }
+}

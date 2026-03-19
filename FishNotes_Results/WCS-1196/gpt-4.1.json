@@ -1,0 +1,33 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a W.C. Starnes Collections card. Some handwritten fields, particularly locality and methods, were slightly compressed and have loops typical of cursive; some best guesses were made, but all words are clear. Vegetation and Environs fields are mostly blank. Page 2 contains free-form field notes; all text is legible, though some species names are underlined and spacing between words occasionally merges. All species and behaviors are transcribed as written, and line breaks retained in note text for clarity.",
+  
+  "page_1": {
+    "Coll. Act.#": "1196",
+    "Continent": "",
+    "Country": "",
+    "Drainage/System/Subsyst.": "Mobile/Ala. Cosa/Coosa/Canoaga",
+    "Ocean-Region/Const.": "",
+    "ST": "Tn",
+    "Co": "Bradley",
+    "Locality": "Conasauga R. - Tr. 74 S Cleveland.",
+    "Date": "24 Apr. 1980",
+    "Time": "12 - 1530",
+    "Coll'rs": "WCS, R. Bryant",
+    "Method": "snorkel, hand net",
+    "H2O Temp": "c. 60°",
+    "Current": "fast, mod.",
+    "Width": "55'",
+    "Depth": "1 - 6+'",
+    "Color": "clear",
+    "Substrate": "gravel, sand, bedrock",
+    "Veget.": "",
+    "Environs": "",
+    "Shore": "field, moist bottom",
+    "Comments": "(over)",
+    "Species list or tally": "(species list attached)"
+  },
+
+  "page_2": {
+    "text": "P. cf. carbonaria near spawning in deeper gravel runs w/ fast current. large pairs of ♂♂ + ♀♀\nSearched from above bridge to below island 1/4 mi downstream for reticulated Cyprinid - none seen (50 or more carbonaria-type seen).\n\nE. coosae spawning along margins of runs in large gravel ovals - eggs probably deposited between stones. 2 ♂♂ to 1 ♀ on one occasion. Actual egg deposition not seen.\n\nE. stigmaeum appear about through w/ spawning\n\nP. articellus in near spawning cond. - gravel shoals"
+  }
+}

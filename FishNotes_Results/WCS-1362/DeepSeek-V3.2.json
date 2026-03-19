@@ -1,0 +1,69 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a structured form with mostly pre-printed fields filled in by hand. The form type is 'NCSM Aquatic/Marine Field Data Sheet'. Legibility is generally good. The entries for 'LOCALE DATA / COLLECTING INFORMATION' (especially 'Lat./Long.' and 'Method/Capture') span both lines; this has been transcribed accordingly. The text in 'ADD. NOTES/SPECIES LISTS ETC.' was written diagonally along the right margin; it has been transcribed as-is. Page 2 is a structured collection summary card. The form type is 'W.C. Starnes Collections card'. All fields are legible. No crossed-out text was present on either page.",
+  "page_1": {
+    "DATE": "23 MAY 1988",
+    "TIME": "1400-1500",
+    "FIELD#": "WCS-2809",
+    "REGIONAL DATA": {
+      "Freshwater": {
+        "Province": "",
+        "State/Territory": "",
+        "County": "",
+        "Drainage": "Hudson R",
+        "System": "",
+        "Subsystem": "",
+        "Lat./Long.": ""
+      },
+      "Marine": {
+        "Continent": "N.A.",
+        "Country": "USA",
+        "State/Territory": "NC",
+        "County": "",
+        "Ocean/Region": "",
+        "Constituent": "",
+        "Lat./Long.": ""
+      }
+    },
+    "LOCALE DATA / COLLECTING INFORMATION": {
+      "Locale": "Hudson R. above mouth of Indian R. (tributary). About 3.7 mi above Indian R., N.Y., at landing off Rt 9. N. of Glens Falls.",
+      "Lat./Long.": "43.38650 / -73.67250",
+      "Method/Capture": "Seine 15-ft minnow seine (1/4 mesh)."
+    },
+    "ECOLOGICAL DATA": {
+      "Water Temp.": "11",
+      "Salinity": "",
+      "Current": "med",
+      "Width (m)": "20",
+      "Max. Depth (m)": "3",
+      "Substrate": "mud / silt",
+      "Vegetation": "none",
+      "Aquatic Environs": "",
+      "Shore Environs": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC.": "Fish held in oxygenated aquarium; returned alive to river."
+  },
+  "page_2": {
+    "Coll. Act.#": "WCS-2809",
+    "Continent": "NA",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Hudson R.",
+    "Ocean-Region/Const.": "",
+    "ST": "NY",
+    "Co": "Warren",
+    "Locality": "Hudson R., ca. 3.7 mi above Indian R., at landing off Rt 9 N. of Glens Falls.",
+    "Date": "23 May 88",
+    "Time": "1400-1500",
+    "Coll'rs": "W.C. Starnes",
+    "Method": "seine",
+    "H2O Temp": "11C",
+    "Current": "med",
+    "Width": "20 m",
+    "Depth": "3 m",
+    "Color": "",
+    "Substrate": "mud/silt",
+    "Veget.": "none",
+    "Environs": "",
+    "Comments": "Fish held in oxygenated aquarium; returned alive to river."
+  }
+}

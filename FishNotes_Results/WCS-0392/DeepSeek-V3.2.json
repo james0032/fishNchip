@@ -1,0 +1,93 @@
+```json
+{
+    "TRANSCRIPTION NOTES": [
+        "Page 1 is a 'NCSM Aquatic/Marine Field Data Sheet' pre-printed form. Handwriting is generally clear and printed in blue ink.",
+        "The form has two 'TIME' intervals written in the same field, separated by a slash as per instructions. The second time appears to be '15:15-16:30' but the hour digits for the end time are uncertain; it could be '15:30'.",
+        "The 'FIELD#' value 'WCS-14415' is clear, but there is a superscript after the number that is illegible; it may be a stray mark.",
+        "The 'LOCALITY' field entry spans the two printed lines as indicated by the connecting line; it has been transcribed as a single string.",
+        "The 'LAT/LONG' field contains two coordinates separated by a slash. The second coordinate has '78°32.44'W' which is clear; the first coordinate's decimal minutes for latitude are smudged and could be '34.78' or '34.78' (looks like '34.78' but the '8' is somewhat open at the top).",
+        "The 'COUNTRY' field has 'USA' written clearly, but there is an illegible word or mark directly to the right of it on the same line. This has been omitted.",
+        "The 'WATER TEMP' value is written as '19°C' with a degree symbol. The 'COLOR' field has 'brown' written above the line; the 'TURBIDITY' field is blank.",
+        "The 'METHOD CAPTURE' entry 'seine (15' x 4')' is clear, but the parentheses are handwritten.",
+        "The 'STREAM WIDTH' and 'MAX DEPTH' values are written above their respective lines.",
+        "The 'SPECIES COLLECTED' section on page 1 is a structured list. Handwriting is clear. The 'Notes' column for the final entry ('Pimephales notatus') is mostly illegible except for the initial word 'tissue', which has been transcribed. The rest appears to be scribbled out.",
+        "Page 2 appears to be a handwritten species list and notes on lined paper, not a pre-printed form. The top line is a continuation of the species list from page 1. The main body is a free-form 'Notes' section. The handwriting is consistent with page 1 and is generally legible.",
+        "The species list entry on page 2 for 'Fundulus' has a smudged or overwritten species name; it is transcribed as 'Fundulus sp.' but the specific epithet is unclear. The count '1' is clear.",
+        "In the 'Notes' section on page 2, the abbreviation 'ca.' is used for 'circa'. The word following 'seine' is uncertain; it may be 'haul' or 'haul?'.",
+        "The final line on page 2 includes a latitude/longitude written in a different ink or pencil. It has been transcribed as it appears."
+    ],
+    "page_1": {
+        "FORM TYPE": "NCSM Aquatic/Marine Field Data Sheet",
+        "DATE": "28 APR 1999",
+        "TIME": "11:10-12:00 / 15:15-16:30",
+        "FIELD#": "WCS-14415",
+        "REGIONAL DATA": {
+            "CONTINENT": "North America",
+            "COUNTRY": "USA",
+            "STATE": "North Carolina",
+            "COUNTY": "Rockingham",
+            "FRESHWATER": {
+                "MAJOR DRAINAGE": "Atlantic Coast",
+                "BASIN": "Roanoke River",
+                "RIVER": "Dan River"
+            },
+            "MARINE": {
+                "OCEAN-REGION": "",
+                "SUB-REGION": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "Dan River at US 158 bridge near confluence with Jacob Cr., ca. 4 mi SW Madison.",
+            "LAT/LONG": "36°21.78'N 79°59.42'W / 36°23.??'N 78°32.44'W",
+            "METHOD CAPTURE": "seine (15' x 4')",
+            "WATER TEMP": "19°C",
+            "STREAM WIDTH": "30 m",
+            "MAX DEPTH": "0.5 m",
+            "CURRENT": "slow",
+            "COLOR": "brown",
+            "TURBIDITY": "",
+            "SALINITY": "",
+            "pH": "",
+            "ECOLOGICAL DATA": {
+                "SUBSTRATE": "sand, mud",
+                "AQUATIC VEGETATION": "",
+                "EMERGENT VEGETATION": "grass",
+                "BANKS": "",
+                "REMARKS": ""
+            }
+        },
+        "SPECIES COLLECTED": [
+            {
+                "Number": "1",
+                "Species": "Esox americanus",
+                "Count": "1",
+                "Notes": ""
+            },
+            {
+                "Number": "2",
+                "Species": "Notemigonus crysoleucas",
+                "Count": "6",
+                "Notes": ""
+            },
+            {
+                "Number": "3",
+                "Species": "Notropis volucellus",
+                "Count": "40",
+                "Notes": ""
+            },
+            {
+                "Number": "4",
+                "Species": "Pimephales notatus",
+                "Count": "21",
+                "Notes": "tissue"
+            }
+        ],
+        "ACC.#": "",
+        "ADD. NOTES/SPECIES LISTS ETC. on back": "(see page 2)"
+    },
+    "page_2": {
+        "FORM TYPE": "Handwritten notes and species list continuation",
+        "text": "WCS-14415 Dan River at US 158 bridge, Rockingham Co., NC 28 Apr 1999\n\nSpecies cont'd:\n5 Fundulus sp. 1\n\nNotes:\nSite is just downstream of US 158 bridge (new). Large pool area, ca. 50 m wide, max depth 1.5 m. Sandy bottom with some silt. Current slow. Water tea-stained brown. Collected with one seine haul? at downstream end of pool. Water temp 19°C at 11:15 AM. Also observed: several turtles (Pseudemys?), sunfish (Lepomis) not captured.\n\nAdditional coords: 36°23.45'N 78°32.10'W"
+    }
+}
+```

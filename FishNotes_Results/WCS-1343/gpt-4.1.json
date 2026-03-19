@@ -1,0 +1,43 @@
+{
+  "TRANSCRIPTION NOTES": "All content was clear and legible. No fields were ambiguous, overwritten, or left uncertain. Page 1 is a species list card with typewritten content; page 2 is a W.C. Starnes Collections card (preprinted form, handwritten entries). No issues associating content to fields.",
+  "page_1": {
+    "Region": "TENNESSEE (upper)",
+    "Coll#": "1343",
+    "Locality": "Taylor Br. at Middle Settlements, Blount Co., Tn.",
+    "Date": "1 Apr. 1978",
+    "Coll'rs": "R. Bryant, M. Ryon",
+    "Species List": [
+      {
+        "number": "01",
+        "species": "Lampetra appendix",
+        "count": "3"
+      }
+    ],
+    "Determiner/Date": "Det WCS 4/81"
+  },
+  "page_2": {
+    "W. C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "1343",
+      "Continent": "N. Am.",
+      "Country": "USA",
+      "Drainage/System/Subyst.": "Tenn. R.",
+      "Ocean-Region/Const.": "(upper)",
+      "ST": "Tn.",
+      "Co": "Blount",
+      "Locality": "Taylor Br. - Middle Settlement\n1 Apr",
+      "Date": "1978",
+      "Time": "",
+      "Coll'rs": "R. Bryant, M. Ryon",
+      "Method": "seine",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Color": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Environs": "",
+      "Comments": "3- Lampetra appendix\nAjd - 4/14/81"
+    }
+  }
+}

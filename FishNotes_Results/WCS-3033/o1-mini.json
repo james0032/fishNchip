@@ -1,0 +1,174 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1 form identified as NCSM Aquatic/Marine Field Data Sheet.",
+    "Uncertain reading of MAP SHEET: handwritten 'Lower' is tentative.",
+    "Collector names partly illegible: transcribed as 'Sonny + S. Harraman + M. Blommel' with uncertainty.",
+    "METHOD CAPTURE 'EFB' reading uncertain.",
+    "DEPTH CAPTURE/m field blank except for slash; unclear if measurement omitted.",
+    "Vegetation entry 'Nelumbo' uncertain spelling.",
+    "Page 2 is free-form species list; many taxa abbreviations and spellings uncertain.",
+    "Species entries 'Amnic?', 'Atossa', 'Ozella', 'f. hadorensis', 'M. salamina', etc., may be mis‐read.",
+    "Line breaks and dashes used to separate species and notes; count/note splitting approximate."
+  ],
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "25 Sept 2013",
+    "TIME": "1015-1215",
+    "FIELD#": "WCS-3033",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Chesapeake",
+          "RIVER SUBBASINS": "Rappahannock"
+        },
+        "COUNTRY": "USA",
+        "ST/PROV": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Richmond",
+      "MAP SHEET": "Lower",
+      "LOCALITY": "Cat Point Cr. tidal reeds, swamp - 6.5 air mi NNE Tappahannock",
+      "GPS": {
+        "LAT/LONG": "38.01474 N / 76.8157 W",
+        "OTHER COORDS": "38.01160 N / 76.8139 W"
+      },
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Sonny + S. Harraman + M. Blommel",
+      "METHOD CAPTURE": "EFB",
+      "DEPTH CAPTURE/m": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large tidal creek",
+      "ELEV.": "",
+      "STREAM WIDTH": "200 mt",
+      "MAX DEPTH": "1-3 m",
+      "CURRENT": "tidal",
+      "COLOR": "murky",
+      "TEMP": "66°",
+      "SALINITY": "1.0",
+      "TIDE": "",
+      "BOTTOM TYPE": "silt, sand",
+      "VEGETATION": "Hydrilla? & Nelumbo",
+      "SHORE TYPE": "forested"
+    },
+    "ACC.#": "12926",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_2": {
+    "form_type": "Free-form species list",
+    "species_list": [
+      {
+        "species": "Amnic?",
+        "count": "",
+        "notes": "Common"
+      },
+      {
+        "species": "L. gosselosi",
+        "count": "few",
+        "notes": "2 rated"
+      },
+      {
+        "species": "Channa #1 - D. ceped.",
+        "count": "2",
+        "notes": "n/p; SDATL 1034 gr. (clipped?); Emonais fr S. Herman"
+      },
+      {
+        "species": "Atossa",
+        "count": "1",
+        "notes": "ref'd"
+      },
+      {
+        "species": "Ozella",
+        "count": "absent",
+        "notes": "n/p"
+      },
+      {
+        "species": "f. hadorensis",
+        "count": "",
+        "notes": "common"
+      },
+      {
+        "species": "Hydra regius?",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "species": "E. oblongus",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "species": "A. nebulosus",
+        "count": "few",
+        "notes": "1-2 rated"
+      },
+      {
+        "species": "E. americanum",
+        "count": "2",
+        "notes": "1 rated"
+      },
+      {
+        "species": "E. niger",
+        "count": "1",
+        "notes": "large n/p"
+      },
+      {
+        "species": "Gambusia",
+        "count": "common",
+        "notes": "n/p"
+      },
+      {
+        "species": "M. americanus",
+        "count": "absent",
+        "notes": ""
+      },
+      {
+        "species": "L. acutus",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "species": "L. gibosis",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "species": "L. macr",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "species": "M. salmonina",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "species": "P. flavescens",
+        "count": "abundant",
+        "notes": ""
+      },
+      {
+        "species": "E. olivata",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "species": "Leucostoma xanthum?",
+        "count": "2",
+        "notes": "1 rated"
+      }
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "W.C. Starnes Collections species list card. Legible, no uncertainty.",
+    "page_2": "W.C. Starnes Collections form. Some handwriting has mild smudging but all text is legible. 'McDowell' county name partly overwritten but readable. Date handwritten on two lines.",
+    "form_types": {
+      "page_1": "Species list card from W.C. Starnes Collections",
+      "page_2": "W.C. Starnes Collections fish collection summary card"
+    }
+  },
+  "page_1": {
+    "SANTEE/WATEREE/CATAWBA": {
+      "Coll.#": "1351",
+      "Locality": "Catawba R. S Old Fort, McDowell Co., N.C.",
+      "Date": "21 May 1979",
+      "Collector": "R. Bryant",
+      "Species List": [
+        {
+          "No.": "01",
+          "Name": "Moxostoma rupiscartes",
+          "Count": "5"
+        }
+      ],
+      "Det": "WCS 4/81"
+    }
+  },
+  "page_2": {
+    "W. C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "1351",
+      "Drainage/System/Subsyst.": "Santee/ Wateree/Catawba",
+      "Continent": "N. Am.",
+      "Country": "USA",
+      "Ocean-Region/Const.": "",
+      "ST": "N.C.",
+      "Co": "McDowell",
+      "Locality": "Catawba R. - S Old Fort",
+      "Date": "21 May 1979",
+      "Time": "",
+      "Coll'rs": "R. Bryant",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Color": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Environs": "",
+      "Comments": "Acqd 4/28/81 5 - Moxostoma rupiscartes"
+    }
+  }
+}

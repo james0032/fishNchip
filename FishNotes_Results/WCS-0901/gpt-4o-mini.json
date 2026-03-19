@@ -1,0 +1,81 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a NCSM Aquatic/Marine Field Data Sheet. Fields such as COUNTY and ST/PROV may have been difficult to decipher completely; localities may not be entirely legible. Page 2 is a W.C. Starnes Collections card with some unclear handwriting. Page 3 is another section of the W.C. Starnes Collections card with unclear handwriting for notes. Page 4 is an informal record.",
+  "page_1": {
+    "DATE": "8 Jun 1978",
+    "TIME": "1600",
+    "FIELD#": "WCS-0961",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "Asia",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "Am. Samoa",
+        "ST/PROV": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "South Shore, Fremantle",
+      "LOCALITY": "Tutuila I, Stream entering sea at Algae (south shore)",
+      "LAT": "14.2870 S",
+      "LONG": "170.6300 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Sec. 0847",
+      "COLLECTORS": "WC & CB Starnes",
+      "METHOD CAPTURE": "Seine",
+      "DEPTH CAPTURE": "2'",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small/ large stream, upland/ lowland, swamp; beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "6.1 m",
+      "MAX DEPTH": "2'",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "75°",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Drainage/System": "Pacific Q.",
+    "Coll.#": "-0901",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "Stream entering ocean at algae (south shore) (preservative)",
+    "DATE": "8 Jun 78",
+    "TIME": "1600",
+    "Coll'rs": "WC & C.B. Starnes",
+    "H2O Temp": "75°",
+    "Current": "",
+    "Width": "6.1",
+    "Depth": "2'",
+    "Substrate": "Cobble",
+    "Veget.": "",
+    "Shore": "Jungle",
+    "Comments": "Some species seen",
+    "text": ""
+  },
+  "page_3": {
+    "text": ""
+  },
+  "page_4": {
+    "text": "0901x Kuhlia salelea"
+  }
+}

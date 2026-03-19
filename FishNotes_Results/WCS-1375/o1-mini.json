@@ -1,0 +1,42 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 identified as a Species List card. Header “GREAT BASIN/LAHONTAN/WALKER”. Locality line handwritten typography partly ambiguous (spacing around “@ 2 mi E Cal. 108 jct.”). Page 2 is a W.C. Starnes Collections card. Locality field had crossed-out text and overwriting; combined both handwritten versions. Ocean-Region/Const. handwriting overlaps Drainage field. No time or comments recorded.",
+  "page_1": {
+    "FormType": "Species List Card",
+    "GREAT BASIN/LAHONTAN/WALKER": "",
+    "Coll#": "1375",
+    "Locality": "Hot Cr. ½ mi below Fales Hot Springs, @ 2 mi E Cal. 108 jct. by US 395, Mono Co., Cal.",
+    "Date": "14 June 1981",
+    "Species List": [
+      {
+        "No": "01",
+        "Species": "Catostomus tahoensis",
+        "Count": "31"
+      }
+    ],
+    "Det": "WCS 8/81"
+  },
+  "page_2": {
+    "FormType": "W.C. Starnes Collections",
+    "Coll. Act.#": "1375",
+    "Continent": "N.Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Great Basin",
+    "Ocean-Region/Const.": "Lahontan/Walker",
+    "ST": "Cal.",
+    "Co": "Mono",
+    "Locality": "Hot Cr. - Fales Hot Springs overflow stream @ ½ mi below by US 395 @ 2 mi E Cal. 108 jct.",
+    "Date": "14 June 1981",
+    "Time": "",
+    "Coll'rs": "W. & C.S.",
+    "Method": "seine",
+    "H2O Temp": "80°",
+    "Current": "mod.",
+    "Width": "3-4'",
+    "Depth": "1'",
+    "Color": "clear",
+    "Substrate": "boulder, sand, silt",
+    "Veget.": "algae",
+    "Environs": "roadside gulley",
+    "Comments": ""
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "1 Nov 1997",
+    "TIME": "16-1730",
+    "FIELD#": "WCS 2011",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "notes": "0071-033",
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Waccasassa",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "USA",
+        "ST./PROV.": "FL"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": "",
+        "notes": "JOW 97-84"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Levy",
+      "MAP SHEET": "Delorme Gaz - FL",
+      "LOCALITY": "Otter Cr. at FL 24 1.0 mi. SW of\nUS 98-19 jct & Otter Creek (town)",
+      "LAT": "29° 19' 10\" N (29.396)",
+      "LONG": "82° 47' 30\" W (82.7870)",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "w/ usgs BRD",
+      "COLLECTORS": "W.C. Starnes, K.D. Fitzpatrick, J.D. Williams",
+      "METHOD CAPTURE": "10' seine",
+      "DEPTH CAPTURE": "to 4'",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "roadside ditches & main channel of lowland marsh area",
+      "ELEV.": "",
+      "STREAM WIDTH": "to 30'",
+      "MAX DEPTH": "to 6'",
+      "CURRENT": "slight, sluggish",
+      "COLOR": "dark acid stain",
+      "TEMP": "24°C",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "silty sand, veg't.",
+      "VEGETATION": "varied",
+      "SHORE TYPE": "grassy, scrub forest"
+    },
+    "ACC.#": "97-11-3",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "gar feeding at just from (more caught)"
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "name": "Notemigonus",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "Notropis petersoni",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "Elassoma zonatum",
+        "count": "6",
+        "notes": ""
+      },
+      {
+        "name": "Centrarchus mac.",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "Chaenobryttus gulosus",
+        "count": "7",
+        "notes": ""
+      },
+      {
+        "name": "Lepomis auritus",
+        "count": "4",
+        "notes": ""
+      },
+      {
+        "name": "Lepomis marginatus",
+        "count": "4",
+        "notes": ""
+      },
+      {
+        "name": "Lepomis macrochirus",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "Poecilia latipinna",
+        "count": "17",
+        "notes": ""
+      },
+      {
+        "name": "Gambusia holbrooki",
+        "count": "24",
+        "notes": ""
+      },
+      {
+        "name": "Heterandria formosa",
+        "count": "28",
+        "notes": ""
+      },
+      {
+        "name": "Jordanella floridae",
+        "count": "27",
+        "notes": ""
+      },
+      {
+        "name": "Crayfish - Procambarus paeninsulanus",
+        "count": "",
+        "notes": "1, ♂, ♀"
+      },
+      {
+        "name": "Shrimp - Palaemonetes paludosus",
+        "count": "19",
+        "notes": "(Det - Cooper 11/97)"
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": [
+    "Form type: Page 1 is an NCSM Aquatic/Marine Field Data Sheet; page 2 is a handwritten species list.",
+    "Times recorded exactly as written: '16-1730'.",
+    "REGIONAL DATA: a code '0071-033' was written beside 'FOR FRESHWATER ONLY'; captured as a note.",
+    "A note 'JOW 97-84' appears near the 'FOR MARINE ONLY' header; captured as a note for that section.",
+    "LAT/LONG include both DMS and decimal notations written above; decimals were read as 29.396 and 82.7870 but the last digit of longitude was hard to read (could be 82.786/82.789).",
+    "PERMIT line appears to read 'w/ usgs BRD' though the letters are somewhat unclear.",
+    "GENERAL HABITAT handwriting partly unclear; interpreted as 'roadside ditches & main channel of lowland marsh area'.",
+    "CURRENT appears to include two descriptors; recorded as 'slight, sluggish'.",
+    "VEGETATION word looked like 'varied' but was not perfectly clear.",
+    "Bottom notes at page bottom read 'gar feeding at just from (more caught)' — the middle words were difficult to decipher.",
+    "Species list: some scientific names use abbreviations (e.g., 'Centrarchus mac.' for macropterus; retained exactly as written).",
+    "Crayfish entry included symbols for sexes; numbers were unclear, so retained as note '1, ♂, ♀'."
+  ]
+}

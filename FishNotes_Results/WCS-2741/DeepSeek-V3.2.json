@@ -1,0 +1,98 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1: NCSM Aquatic/Marine Field Data Sheet. All fields legible. FIELD# 'WCS-112' is crossed out and replaced by 'WCS-113', which is the value transcribed. The text 'Rough fish removed 4/4/88' was written to the side of the 'SALINITY' field but appears to be a continuation of 'ADD. NOTES', so it is placed there.",
+    "Page 2: W.C. Starnes Collection Card. The 'Method' field text appears to cross over the printed lines for 'H2O Temp' and 'Current'. The entire written entry for 'Method' ('seine 50' x 6') and the units for 'H2O Temp' (which appears to be '°C') are transcribed as written. The 'Depth' value '0.2 m' is written above the line. The 'Environs' value is 'marsh / salt' with a line connecting them, indicating continuation. The 'Comments' text is partially written over printed lines but is transcribed in full.",
+    "Page 3: Unlabeled Species List. Column headers were not printed but are inferred from context as 'Number', 'Species', 'Count', and 'Notes'. The text '5 male' and '6 female' are associated with species #2 (*Menidia beryllina*) and transcribed in the 'Notes' column. The entry for species #3 appears to be crossed out (two lines through '3'), and is therefore omitted. The text 'Gambusia affinis' after the main list is unnumbered and written separately; it is transcribed as the final entry."
+  ],
+  "page_1": {
+    "FORM TYPE": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "10 Oct 87",
+    "TIME": "0900-1100",
+    "FIELD#": "WCS-113",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "DRAINAGE": "New",
+        "MAJOR TRIB": "N"
+      },
+      "MARINE": {
+        "OCEAN OR ESTUARINE": "Pamlico Sound",
+        "REGION OR CONSTITUENT": "Hyde Co."
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "Slough and pond adjacent to ferry terminal at west end of Ocracoke Is.",
+      "LAT/LONG": "35.11056 / -75.98611",
+      "ACC.#": "NCSM 1987-100",
+      "METHOD CAPTURE": "seine 50' x 6'"
+    },
+    "ECOLOGICAL DATA": {
+      "STREAM WIDTH": "5-10 m",
+      "MAX DEPTH": "0.5 m",
+      "CURRENT": "none",
+      "TEMPERATURE": "19°C",
+      "SALINITY": "slight",
+      "SUBSTRATE": "silt",
+      "VEGETATION": "Phragmites"
+    },
+    "ADD. NOTES/SPECIES LISTS ETC.": "Rough fish removed 4/4/88"
+  },
+  "page_2": {
+    "FORM TYPE": "W.C. Starnes Collection Card",
+    "Coll. Act.#": "WCS-113",
+    "Continent": "North America",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Pamlico Sound",
+    "Ocean-Region/Const.": "",
+    "ST": "NC",
+    "Co": "Hyde",
+    "Locality": "Slough and pond adjacent to ferry terminal at west end of Ocracoke Is.",
+    "Date": "10 Oct 1987",
+    "Time": "0900-1100",
+    "Coll'rs": "W.C. Starnes",
+    "Method": "seine 50' x 6'",
+    "H2O Temp": "19°C",
+    "Current": "none",
+    "Width": "5-10 m",
+    "Depth": "0.2 m",
+    "Color": "",
+    "Substrate": "silt",
+    "Veget.": "Phragmites",
+    "Environs": "marsh / salt",
+    "Comments": "Rough fish removed 4/4/88. Salinity slight."
+  },
+  "page_3": {
+    "FORM TYPE": "Species List",
+    "species_list": [
+      {
+        "Number": "1",
+        "Species": "Cyprinodon variegatus",
+        "Count": "24",
+        "Notes": ""
+      },
+      {
+        "Number": "2",
+        "Species": "Menidia beryllina",
+        "Count": "11",
+        "Notes": "5 male, 6 female"
+      },
+      {
+        "Number": "4",
+        "Species": "Lucania parva",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "Number": "5",
+        "Species": "Fundulus heteroclitus",
+        "Count": "8",
+        "Notes": ""
+      },
+      {
+        "Number": "",
+        "Species": "Gambusia affinis",
+        "Count": "",
+        "Notes": ""
+      }
+    ]
+  }
+}

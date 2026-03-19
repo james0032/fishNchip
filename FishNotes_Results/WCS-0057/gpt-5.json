@@ -1,0 +1,90 @@
+{
+  "page_1": {
+    "form_type": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES - AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "1 Jul/72",
+    "TIME": "",
+    "FIELD#": "WCS-0057",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Miss.",
+        "BASIN (entering sea)": "Miss.",
+        "RIVER SUBBASINS": "Ohio/Tenn / L. Tenn",
+        "COUNTRY": "USA",
+        "ST/PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Monroe",
+      "MAP SHEET": "",
+      "LOCALITY": "Tellico R. at Millsaps Rd, 9.8 mi NNE Tellico Plains *",
+      "LAT": "35° 50.3' N",
+      "LONG": "84° 26.7' W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, D.A. Etnier, U.Tn. Ich. Class",
+      "METHOD CAPTURE": "Seine",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland river",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "276",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "* Pre-impoundment coll.",
+    "text": "0101-156"
+  },
+  "page_2": {
+    "form_type": "W.C. STARNES COLLECTIONS card",
+    "Coll#": "057",
+    "Drainage/System": "Tenn./Little Tenn.",
+    "ST": "Tn.",
+    "Co.": "Monroe",
+    "Locality": "Tellico R. - 9.8 mi. NE Tellico Plains",
+    "Date": "July / Aug., 1972",
+    "Time": "",
+    "Coll'rs": "WCS, Etnier, UT Tel. Class",
+    "Method": "Seine",
+    "H2O Temp": "",
+    "Current": "",
+    "Wid't": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "9 - E. 3 mi (species list attached) attached from large coll."
+  },
+  "TRANSCRIPTION NOTES": [
+    "Form types: Page 1 is an NCSM Aquatic/Marine Field Data Sheet; Page 2 is a W.C. Starnes Collections card.",
+    "DATE on page 1 reads '1 Jul/72' but handwriting is somewhat cramped; year interpreted as '72'.",
+    "RIVER SUBBASINS on page 1 is difficult to read; transcribed as 'Ohio/Tenn / L. Tenn'. The second part may read 'L. Tenn tribs' or similar.",
+    "BASIN (entering sea) on page 1 appears to repeat 'Miss.'; retained as written.",
+    "LAT/LONG on page 1 read as 35° 50.3' N and 84° 26.7' W; degree and minute symbols are approximated.",
+    "Collectors line includes 'U.Tn. Ich. Class'; exact punctuation may vary.",
+    "Page 1 has marginal annotations near the header/right margin that were not fully legible; only '0101-156' (circled near ST/PROV) could be confidently transcribed and is placed under 'text'.",
+    "Page 2 'Coll#' interpreted as '057' to match field number WCS-0057.",
+    "Page 2 'Date' shows both 'July' and 'Aug., 1972' entries; captured as two values separated by ' / ' per instructions.",
+    "Page 2 'Comments' line partly illegible; reads like '9 - E. 3 mi ... attached from large coll.' and '(species list attached)'; uncertain parts noted."
+  ]
+}

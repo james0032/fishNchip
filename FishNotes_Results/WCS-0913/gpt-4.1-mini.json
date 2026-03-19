@@ -1,0 +1,108 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: NCSM Aquatic/Marine Field Data Sheet. The crossing-out and overwriting of field number made it challenging to be certain of exact field number. The locality line is handwritten and cursive making some letters difficult to fully discern. The latitude and longitude are precise. Method capture has handwritten text above and below the line that is incorporated.",
+    "page_2": "Form type: W.C. Starnes Collections card. Text is mostly typed with some handwritten entries. Some handwritten text is faint but legible. Coordinates are handwritten at bottom center.",
+    "page_3": "Form type: Species list card with free-form notes. Handwritten text is somewhat faint and cursive.",
+    "page_4": "Form type: Freeform notes sheet. Handwritten text with clear scientific names, though some letters (e.g. 'Acanthurus') are written in slightly unclear handwriting."
+  },
+  "page_1": {
+    "DATE": "14 Jan 1976",
+    "TIME": "1100 - 1300",
+    "FIELD#": "WCS - 0913",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "",
+          "RIVER SUBBASINS": ""
+        },
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila Isl, south shore, W of Pago Pago, Fagalu",
+      "LAT": "14.2633",
+      "LONG": "170.6800",
+      "OTHER COORDS": "",
+      "VESSEL": "SV",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "See 0897",
+      "COLLECTORS": "W C & L B Starnes",
+      "METHOD CAPTURE": "angling // handnets",
+      "DEPTH CAPTURE": "1 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Drainage/System": "Pacif. O.",
+    "W.C. STARNES": "",
+    "Field Number": "0913",
+    "Coll. Act.#": "WTP/SM ??",
+    "Co": "Am. Samoa",
+    "St": "",
+    "Locality": "P. Tutuila I. S shore - Fagalu",
+    "Date": "6/14/76",
+    "Time": "11-1300",
+    "Coll'rs": "W. & L.C.S.",
+    "Method": "angle.handnet",
+    "H2O Temp.": "85",
+    "Current": "tidal",
+    "Width": "",
+    "Depth": "1-3",
+    "Substrate": "rocks",
+    "Veget.": "",
+    "Shore": "rock rubble beach",
+    "Comments": "",
+    "Additional Coordinates": {
+      "Latitude": "14.2917",
+      "Longitude": "170.6818"
+    }
+  },
+  "page_3": [
+    {
+      "No. Spns.": "",
+      "Species": "eel - key"
+    },
+    {
+      "No. Spns.": "",
+      "Species": "Acanthurus trilineata"
+    },
+    {
+      "No. Spns.": "",
+      "Species": "Salarias fasciatus"
+    },
+    {
+      "No. Spns.": "",
+      "Species": "Eviota or Trimma sp. - small gobie"
+    }
+  ],
+  "page_4": {
+    "text": "eel - key\nAcanthurus trilineata\nSalarias fasciatus\nEviota or Trimma sp. - small gobie"
+  }
+}

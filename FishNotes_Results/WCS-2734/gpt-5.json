@@ -1,0 +1,84 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "21 July 2009",
+    "TIME": "1055-1110",
+    "FIELD#": "WCS-2734",
+    "top_right_annotation": "8/3/09",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Guanajibo",
+          "RIVER SUBBASINS": ""
+        },
+        "COUNTRY": "Puerto Rico",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "San German",
+      "MAP SHEET": "",
+      "LOCALITY": "Rio Hoconuco at P.R. Rt 358, 2.8 mi NNW San German",
+      "LAT": "18.1180",
+      "LONG": "67.0627",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Same as 2720",
+      "METHOD CAPTURE": "2 bp",
+      "DEPTH CAPTURE": "0.2 m",
+      "PRESERVATIVE": "4%"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland stream",
+      "ELEV.": "",
+      "STREAM WIDTH": "2-3 m",
+      "MAX DEPTH": "0.5 m",
+      "CURRENT": "mod.",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "small rock, gravel",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "1234",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "NCSM s# 35?; be-7 - (Kristin's)"
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "name": "Xiphophorus",
+        "count": "1",
+        "notes": "ret'd"
+      },
+      {
+        "name": "Agonostomus",
+        "count": "common",
+        "notes": "3 ret'd"
+      },
+      {
+        "name": "Gobiomorus",
+        "count": "1",
+        "notes": "ret'd"
+      },
+      {
+        "name": "Sicydium",
+        "count": "40+",
+        "notes": ""
+      }
+    ],
+    "notes": "Vial/Tag #5\nE-05 - Sicydium sp\nE-44\nE-25 - Blue punctatum ?"
+  },
+  "TRANSCRIPTION NOTES": "- Form types: page 1 is the NCSM Aquatic/Marine Field Data Sheet; page 2 is a handwritten species list with additional notes.\n- Some handwriting was difficult to read. Uncertain readings include: the drainage basin (interpreted as \"Guanajibo\"); the locality details (interpreted as \"Rio Hoconuco at P.R. Rt 358, Gr 2.8 mi NNW San German\"); the collectors line (read as \"Same as 2720\"); and the bottom annotation near ACC.# (\"NCSM s# 35?; be-7 - (Kristin's)\").\n- Coordinates read as 18.1180 / 67.0627; the slashes are not on the sheet; values entered separately in the LAT and LONG fields.\n- Method capture written as \"2 bp\" (likely two backpack electrofishers), but abbreviations were transcribed exactly without interpretation.\n- Page 2 species list: the third taxon was hard to read and is transcribed as \"Gobiomorus\" (uncertain). Notes such as \"ret'd\" indicate retained specimens and were copied as written. The note \"E-25 - Blue punctatum ?\" is uncertain; punctuation and trailing \"?\" retained."
+}

@@ -1,0 +1,35 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: Free-form handwritten notes. Uncertainty on 'taravase' or 'taranive' (?); legibility issues on second line (word/phrase unclear).",
+    "page_2": "Form type: W.C. Starnes Collections card. Some crossed-out text ignored as per instructions. Handwritten text occasionally hard to read but transcribed to best ability. 'Temp./L. Temp.' interpreted as drainage/system. 'Tennessee' abbreviated as 'Tenn.'. 'mod.' interpreted as moderate current.",
+    "general": "Both pages contain a mix of handwritten and typed text. Some ink smearing and overwriting present, particularly on page 2."
+  },
+  "page_1": {
+    "myomeres": "54",
+    "taravae / larymie lamina": "weakly bilobed",
+    "cirrus biampillus": "8",
+    "T.L./buccal": "14.0"
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": "",
+    "Coll.#": "2373",
+    "Drainage/System": "Tenn. / L. Tenn.",
+    "St": "",
+    "Co": "Lawson",
+    "Locality": "Little Tennessee R. W. side, Tollen I.",
+    "C.": "9 mi. S. Lawson City",
+    "Date": "8 June 1975",
+    "Time": "",
+    "Coll'rs": "W. & L. S.",
+    "Method": "dip net",
+    "H2O Temp": "",
+    "Current": "mod.",
+    "Width": "300'",
+    "Depth": "1-3'",
+    "Substrate": "gravel - sand",
+    "Veget.": "",
+    "Color": "clear",
+    "Shore": "",
+    "Comments": "Ictthyomyza costanei (over)"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "page_1": {
+    "OHIO/KANAWHA/NEW (N Fk)": "",
+    "Coll#": "1098",
+    "New R. (N Fk) - off NC 88 just below Fig (town), Ashe Co., N.C.": "8 July 1979",
+    "W. & L. Starnes": "",
+    "Species": [
+      {
+        "No": "01",
+        "Name": "Campostoma anomalum",
+        "Count": "9"
+      },
+      {
+        "No": "02",
+        "Name": "Exoglossum laurae",
+        "Count": "7",
+        "Notes": "(juv)"
+      },
+      {
+        "No": "03",
+        "Name": "Nocomis platyrhynchus",
+        "Count": "3",
+        "Notes": "(juv)"
+      },
+      {
+        "No": "04",
+        "Name": "Notropis rubellus",
+        "Count": "15"
+      },
+      {
+        "No": "05",
+        "Name": "N. photogenis",
+        "Count": "2"
+      },
+      {
+        "No": "06",
+        "Name": "N. scabriceps",
+        "Count": "16"
+      },
+      {
+        "No": "07",
+        "Name": "Phenacobius teretulus",
+        "Count": "2"
+      },
+      {
+        "No": "08",
+        "Name": "Phoxinus oreas",
+        "Count": "17"
+      },
+      {
+        "No": "09",
+        "Name": "Rhinichthys atratulus",
+        "Count": "4"
+      },
+      {
+        "No": "10",
+        "Name": "R. cataractae",
+        "Count": "5"
+      }
+    ],
+    "Continuation": "(cont'd)"
+  },
+  "page_2": {
+    "OHIO/KANAWHA/NEW (N Fk)": "",
+    "Coll#": "1098 (cont'd)",
+    "Species": [
+      {
+        "No": "11",
+        "Name": "Semotilus atromaculatus",
+        "Count": "2"
+      },
+      {
+        "No": "12",
+        "Name": "Ambloplites rupestris",
+        "Count": "3",
+        "Notes": "(juv)"
+      },
+      {
+        "No": "13",
+        "Name": "Lepomis gibbosus",
+        "Count": "1*",
+        "Notes": "unusual drainage record"
+      },
+      {
+        "No": "14",
+        "Name": "Etheostoma flabellare",
+        "Count": "11"
+      }
+    ],
+    "Det": "WCS 12/79"
+  },
+  "page_3": {
+    "W.C. STARNES COLLECTIONS": "",
+    "Coll#": "1098",
+    "Drainage/System": "Ohio/Kanawha/New",
+    "ST": "NC",
+    "Co": "Ashe",
+    "Locality": "North Fork New R. off NC 88 below Fig",
+    "Date": "8 July 1979",
+    "Time": "2130 - 2230",
+    "Coll'rs": "W.C.S.",
+    "Method": "Seine",
+    "H2O Temp": "70°",
+    "Current": "fast",
+    "Width": "30'",
+    "Depth": "1-3'",
+    "Substrate": "cobble sand",
+    "Veget.": "clear 2",
+    "Color": "clear",
+    "Shore": "field, bushes",
+    "Comments": "Checked by Game Warden 1 - Salmo W/12 (species list attached)"
+  },
+  "TRANSCRIPTION NOTES": {
+    "Page 1": "Form type: Species list card. Species numbering and counts clearly typed. Parenthetical notes for juveniles (juv) and unusual drainage noted as '*'.",
+    "Page 2": "Continuation of species list. Det WCS 12/79 likely indicates determination date.",
+    "Page 3": "Form type: W.C. Starnes Collections card with handwritten fill-ins. Legible handwriting except for possible uncertainty in 'Locality' line where \"Kanawha\" (region) is inserted above 'Ohio'. Some uncertainty interpreting vegetation field 'Veget.' value '2' next to 'clear'. Time is in 24-hour format. Temperatures and dimensions have units in degrees/f/feet. Comments include a note about a Game Warden check and a species list attached. Symbols and abbreviations like 'Salmo W/12' not inferred further."
+  }
+}

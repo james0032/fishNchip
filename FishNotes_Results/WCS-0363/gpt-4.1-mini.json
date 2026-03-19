@@ -1,0 +1,32 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "W.C. Starnes Collections card",
+      "uncertainties": "Locality has unclear handwritten text 'Naked C: at NC 73 E of Ellerbe' - 'Naked C:' may be 'Naked Cr.' or 'Naked Ct.' but transcribed as written.",
+      "legibility_issues": "Date field overwritten with multiple entries; assumed final as 26 / May / 1975. Some handwritten text has slight smearing but legible."
+    }
+  },
+  "page_1": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "0363",
+      "Drainage/System": "",
+      "St": "NC",
+      "Co": "Richmond",
+      "Locality": "Naked C: at NC 73 E of Ellerbe",
+      "Date": "26 / May / 1975",
+      "Time": "",
+      "Coll'rs": "WCS, UTREC",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Veget": "",
+      "Color": "",
+      "Shore": "",
+      "Comments": "E. marina - 1"
+    },
+    "species_list_attached": "(species list attached)"
+  }
+}

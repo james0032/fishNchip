@@ -1,0 +1,80 @@
+{
+  "TRANSCRIPTION NOTES": "Some handwriting is difficult to read, particularly collector names and certain locality details, but most content is legible with attention. Page 1 is a W.C. Starnes Collections card; page 2 is a NCSM Aquatic/Marine Field Data Sheet. County name on page 2 is 'Polk' but could be confused for similar letters. Handwriting of 'Minnewauga' stream name is not standard; transcribed as written. Some symbols/abbreviations may be unclear but were transcribed as closely as possible. Field 'C. ostroratsi' collector name is unclear—spelling may be off.",
+  "page_1": {
+    "Form": "W. C. STARNES COLLECTIONS",
+    "Coll. Act.#": "1424",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Mobile / Coosa/ Conasauga",
+    "Ocean-Region/Const.": "",
+    "ST": "Tn.",
+    "Co": "Polk",
+    "Locality": "Conasauga R. Minnewauga C.",
+    "Date": "11 May 1981",
+    "Time": "lat. a.m.",
+    "Coll'rs": "W.C.S. & L.B. Starnes, G. Jaswich, C. Ostromski",
+    "Method": "seine",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "40 ft",
+    "Depth": "1-4'",
+    "Color": "clear",
+    "Substrate": "gravel, cobble, & sand",
+    "Veget.": "sparse",
+    "Environs": "",
+    "Comments": "logged w/ joint survey card - B.D."
+  },
+  "page_2": {
+    "Form": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "11 May 1981",
+    "TIME": "",
+    "FIELD#": "WCS-1424",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Mobile",
+        "BASIN (entering sea)": "Mobile",
+        "RIVER SUBBASINS": "Coosa / Conasauga",
+        "COUNTRY": "USA",
+        "ST/PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Polk",
+      "MAP SHEET": "138 NE",
+      "LOCALITY": "Conasauga R. + Minnewauga C, 4 ca. 2.6 mi. E US 411, 11.5 mi. S Benton",
+      "LAT": "35.0042 N",
+      "LONG": "84.6005 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. & L.B. Starnes, G. Jaswich, C. Ostromski",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  }
+}

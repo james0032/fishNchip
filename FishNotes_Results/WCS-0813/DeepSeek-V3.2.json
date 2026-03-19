@@ -1,0 +1,48 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet, heavily handwritten. Several words in the LAT/LONG and ECOLOGICAL DATA sections were difficult to read. 'Slight' under SALINITY is somewhat smudged. Page 2 is a standard Species List card. The specimen numbers (1, 2) appear to correspond to species entries, but are partially obscured by a vertical black line on the card. The number in the 'No.' column for entry 1 is unclear due to overwriting. The species name for entry 2 is difficult to read and may be 'D. auritus' or a similar abbreviation. The notes for entry 2 are heavily abbreviated.",
+  "page_1": {
+    "DATE": "28 MAY 1990",
+    "TIME": "0830-1100",
+    "FIELD#": "WCS-10633",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "DRAINAGE / SYSTEM": "Kissimmee River Drainage",
+        "WATERSHED / STREAM": "S-65C / Kissimmee River"
+      },
+      "MARINE": {
+        "OCEAN / SEA": "",
+        "SUB / MARGIN": "",
+        "LAT / LONG": "27.23472, -81.04778"
+      }
+    },
+    "LOCALE DATA / COLLECTING INFORMATION": {
+      "CONTINENT": "North America",
+      "COUNTRY / STATE": "USA / Florida",
+      "ST / CO": "FL / Okeechobee",
+      "LOCALITY": "S-65C, Kissimmee River, upstream of the spillway, 4.5 ml SW of Okeechobee, 5 mi NW of Port Mayaca."
+    },
+    "ECOLOGICAL DATA": {
+      "METHOD CAPTURE": "Seine, 4.6 m, 3.2 mm mesh. Electrofishing boat.",
+      "STREAM WIDTH / MAX DEPTH": "10 m / 3 m",
+      "CURRENT": "sluggish",
+      "SALINITY": "slight",
+      "ADDITIONAL NOTES": "Water turbid"
+    },
+    "ACC.#": "ACC.#",
+    "ADD. NOTES / SPECIES LISTS ETC.": "Species list attached."
+  },
+  "page_2": {
+    "SPECIES LIST": [
+      {
+        "No.": "2 (?)",
+        "NAME": "Lepomis marginatus",
+        "NOTES": ""
+      },
+      {
+        "No.": "1",
+        "NAME": "D. auritus (?)",
+        "NOTES": "dorsal fins not connected"
+      }
+    ]
+  }
+}

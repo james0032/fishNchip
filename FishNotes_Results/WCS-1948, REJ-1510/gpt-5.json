@@ -1,0 +1,110 @@
+{
+  "page_1": {
+    "form_type": "SI-806a Field Data Record (Smithsonian Oceanographic Sorting Center)",
+    "DATE": "20 Mar 1997",
+    "FIELD NO.": "WCS 1948",
+    "STA. NO.": "X",
+    "COLL. BY": "W.C. Starnes, R.S. Jenkins, R. Fitzpatrick, A. Fulling[ton?]; & S. Fraley + TWRA crew",
+    "CHART": "",
+    "LONG": "35.57? N - 84.05? W",
+    "LOCALITY": "TN., Blount - Monroe cos. Little Tennessee R.; head of Tellico Res., above Cochran Cr. (Tenn. / Little Tenn. R.). ~10.7 km ESE Vonore 010-155",
+    "ECOL. HABITAT": "flowing; head of reservoir",
+    "VEGETATION": "",
+    "BOTTOM": "rocks +",
+    "TYPE SHORE": "",
+    "DIST. SHORE": "",
+    "AREA SAMPLED": "",
+    "WATER TEMP.": "",
+    "SALINITY": "",
+    "TURBIDITY": "mod.",
+    "CURRENT": "mod.",
+    "TIDE": "",
+    "DEPTH WATER": "",
+    "METHOD CAPTURE": "electroshock boats",
+    "PRESERVATIVE": "Formol",
+    "PHOTOGRAPHS": "Yes; see back; copy: see R.E.J.",
+    "GENERAL NOTES": "Notes and species tallies follow; some text difficult to read.",
+    "species_list": [
+      {
+        "taxon": "Lampsilis apiculata (?)",
+        "count": "",
+        "notes": "NCSM? x; REJ -1510 (handwriting unclear)"
+      },
+      {
+        "taxon": "Cyprinus carpio",
+        "count": "sev.",
+        "notes": "n/r"
+      },
+      {
+        "taxon": "Nocomis sp. (handwriting unclear)",
+        "count": "",
+        "notes": "notes unclear; 'ret. n/r' written"
+      },
+      {
+        "taxon": "Ictiobus bubalus",
+        "count": "many",
+        "notes": "n/r"
+      },
+      {
+        "taxon": "Ictiobus nigr- (illegible species ending)",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "taxon": "Moxostoma anisurum",
+        "count": "1",
+        "notes": "large; NCSM"
+      },
+      {
+        "taxon": "Moxostoma carinatum",
+        "count": "34",
+        "notes": "-> REJ"
+      },
+      {
+        "taxon": "Moxostoma duquesnei",
+        "count": "many",
+        "notes": "REJ + WESM (?)"
+      },
+      {
+        "taxon": "Moxostoma erythrurum",
+        "count": "sev.",
+        "notes": "n/r"
+      },
+      {
+        "taxon": "Moxostoma breviceps",
+        "count": "1",
+        "notes": "REJ"
+      },
+      {
+        "taxon": "Carpiodes cyprinus",
+        "count": "4",
+        "notes": "-> NCSM 880 (number uncertain)"
+      },
+      {
+        "taxon": "Stizostedion canadense",
+        "count": "3",
+        "notes": "-> NCSM"
+      },
+      {
+        "taxon": "S. vitreum",
+        "count": "7-8",
+        "notes": "-> NCSM"
+      },
+      {
+        "taxon": "Perca flavescens",
+        "count": "4",
+        "notes": "-> NCSM; rest -> TWRA"
+      },
+      {
+        "taxon": "Notropis (net) alternan- ?",
+        "count": "",
+        "notes": "scribble in margin; uncertain reading"
+      }
+    ]
+  },
+  "page_2": {
+    "form_type": "Free-form notes (back of data sheet)",
+    "text": "Photo: Carpiodes cyprinus - 1; 280 mm SL (final notes partially illegible). At bottom: '280 C. cyprinus ♂♂' (handwriting uncertain)."
+  },
+  "TRANSCRIPTION NOTES": "Overall legibility poor with numerous overwrites and abbreviations. Form identified as SI-806a Field Data Record; 'NCSM' written at top. Possible processing date '1/18/00' appears at top right but not clearly tied to a labeled field, so it was omitted. Collector list difficult: interpreted as 'W.C. Starnes, R.S. Jenkins, R. Fitzpatrick, A. Fulling[ton?]; & S. Fraley + TWRA crew'. Coordinates line shows both lat/long written together on the 'LONG' line; interpreted as '35.57? N - 84.05? W' with question marks preserved. Locality wording interpreted as: 'TN., Blount - Monroe cos.; Little Tennessee R.; head of Tellico Res., above Cochran Cr.; ~10.7 km ESE Vonore'. BOTTOM looks like 'rocks +' (plus sign). Turbidity and current both read as 'mod.'. Method capture read as 'electroshock boats'. Photographs line includes 'Yes; see back; copy: see R.E.J.'. Species list is highly abbreviated and partly illegible; taxa and notes were transcribed as written with question marks indicating uncertainty. Some mussel notes under GENERAL NOTES (e.g., 'Lampsilis apiculata') were included even though not fishes, as they appear on the sheet. Where counts such as 'sev.' or '7-8' were written, they were preserved verbatim. Page 2 contains only a brief photo note; precise letters following '280 mm SL' are unclear; a second note at bottom reads '280 C. cyprinus ♂♂' but may not be exact."
+}

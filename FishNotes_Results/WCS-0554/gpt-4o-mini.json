@@ -1,0 +1,98 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "The location entries and details have been transcribed as closely as possible to their appearance. Some letters and words were difficult to read due to handwriting. The form type identified is a W.C. Starnes Collections card.",
+    "page_2": "The text on the back of the first page contains a species list. Some species names may have unclear or abbreviated elements. The specific form type is a species list card.",
+    "page_3": "The data appears to represent species observations from a collection. Some abbreviations were used. The identified form type is a species list card."
+  },
+  "page_1": {
+    "Coll. Act.#": "554",
+    "Continent": "N. Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "Everglades",
+    "ST": "FL",
+    "Co": "Collier",
+    "Locality": "Tamiami Canal by US41",
+    "Date": "23 Mar 1976",
+    "Time": "",
+    "Coll'rs": "W.C. Starnes",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "See 5 x 8",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "5pp. list -> 5x8"
+  },
+  "page_2": [
+    {
+      "No": 1,
+      "Species": "Jams",
+      "Cat#": ""
+    },
+    {
+      "No": 2,
+      "Species": "Eisto",
+      "Cat#": ""
+    },
+    {
+      "No": 3,
+      "Species": "St. Johns",
+      "Cat#": ""
+    },
+    {
+      "No": 4,
+      "Species": "TAR",
+      "Cat#": ""
+    },
+    {
+      "No": 5,
+      "Species": "Giclee",
+      "Cat#": ""
+    },
+    {
+      "No": 6,
+      "Species": "Mule",
+      "Cat#": ""
+    }
+  ],
+  "page_3": {
+    "System": "Everglades",
+    "Co": "Collier",
+    "St": "FL",
+    "Locality": "Tamiami Canal 2 mi. E. Ochopee along US41",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "20",
+    "Depth": "1.3",
+    "Substrate": "mud",
+    "Veget.": "",
+    "Shore": "",
+    "Species": [
+      {
+        "No": 9,
+        "Species": "Lepisonestes platyincinus",
+        "Cat#": "EV/1-1 (2 to UT)"
+      },
+      {
+        "No": 15,
+        "Species": "Lucania goodei",
+        "Cat#": "-2"
+      },
+      {
+        "No": 4,
+        "Species": "Heterandria formosa",
+        "Cat#": "-3"
+      },
+      {
+        "No": 8,
+        "Species": "Gambusia affinis",
+        "Cat#": "-4"
+      }
+    ],
+    "Det.": "WCS, 4/77"
+  }
+}

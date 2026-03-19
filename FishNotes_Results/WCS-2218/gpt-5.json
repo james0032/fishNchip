@@ -1,0 +1,83 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "8 Aug 2000",
+    "TIME": "0900-1000",
+    "FIELD#": "WCS 2218",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am",
+        "PRINCIPAL DRAINAGE": "0161-155",
+        "BASIN (entering sea)": "Miss.",
+        "RIVER SUBBASINS": "Oh/Tenn / Little Tenn.",
+        "COUNTRY": "USA",
+        "ST./PROV.": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Macon",
+      "MAP SHEET": "",
+      "LOCALITY": "Little Tennessee R. below Porters Bend Dam 3.0 air mi N Franklin",
+      "LAT": "35.2219",
+      "LONG": "83.3725",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NC 0598",
+      "COLLECTORS": "See 2216 + P.S. Jenkins, W. Cantrell",
+      "METHOD CAPTURE": "bp shock",
+      "DEPTH CAPTURE": "1-2'",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "medium gradient river",
+      "ELEV.": "",
+      "STREAM WIDTH": "150",
+      "MAX DEPTH": "3'",
+      "CURRENT": "fast",
+      "COLOR": "muddy",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "boulder, rubble, gravel",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "6431",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "→"
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "name": "C. monacha",
+        "count": "1",
+        "notes": "n/p"
+      },
+      {
+        "name": "Mx. breviceps",
+        "count": "1",
+        "notes": "n/p"
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": [
+    "Form type on page 1 identified as NCSM Aquatic/Marine Field Data Sheet; page 2 is a brief handwritten species list.",
+    "TIME field shows multiple overwrites; '0900-1000' is legible but there may have been additional times scribbled out.",
+    "PRINCIPAL DRAINAGE code '0161-155' and BASIN 'Miss.' read from handwriting; basin likely 'Miss.' but the abbreviation is somewhat unclear.",
+    "RIVER SUBBASINS appears to read 'Oh/Tenn / Little Tenn.'; handwriting ambiguous.",
+    "PERMIT reads 'NC 0598' but last digit could be '4' or '8'.",
+    "COLLECTORS line interpreted as 'See 2216 + P.S. Jenkins, W. Cantrell'; the initial 'See 2216' note is present in the handwriting.",
+    "METHOD CAPTURE interpreted as 'bp shock' (backpack shock); letters are cursive and slightly unclear.",
+    "GENERAL HABITAT interpreted as 'medium gradient river'; handwriting somewhat messy.",
+    "STREAM WIDTH '150', MAX DEPTH '3'', CURRENT 'fast', COLOR 'muddy', and BOTTOM TYPE 'boulder, rubble, gravel' are clear.",
+    "LAT/LONG transcribed as 35.2219 / 83.3725; decimals are legible.",
+    "Page 2 species names are abbreviated; first line could include a leading character before 'C. monacha' that is ambiguous; only the clear portions are transcribed. Any additional note at far right of the first line is illegible and omitted."
+  ]
+}

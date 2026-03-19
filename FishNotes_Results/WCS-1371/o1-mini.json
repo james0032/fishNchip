@@ -1,0 +1,115 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": [
+      "Uncertain reading of Coll'rs field; multiple names separated by slash were interpreted literally.",
+      "Current value marked as '0'; uncertain if indicating no current or abbreviation.",
+      "Veget. entry 'tule' assumed correct.",
+      "Some slashes and abbreviations transcribed literally."
+    ],
+    "page_2": [
+      "Header 'SACREMENTO' appears to be a misspelling or partial strike-through of 'Sacramento'.",
+      "Species number 10 (Morone saxatilis) count is illegible; left as empty string.",
+      "Numbering for species list inferred for Morone (10) and Hysterocarpus (11) based on sequence."
+    ]
+  },
+  "page_1": {
+    "Form Type": "W.C. Starnes Collections card",
+    "Coll. Act.#": "1371",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "Sacramento",
+    "ST": "Cal.",
+    "Co": "Solano",
+    "Locality": "Suisun Marsh S Suisun",
+    "City": "",
+    "Date": "12 June 1981",
+    "Time": "10-1200",
+    "Coll'rs": "W. & L.S. / P. Moyle / P. Hardw.",
+    "Method": "16' metal seine",
+    "H2O Temp": "68°",
+    "Current": "0",
+    "Width": "4'",
+    "Depth": "4.25",
+    "Color": "turbid",
+    "Substrate": "silt sand",
+    "Veget.": "tule",
+    "Environs": "tule marsh",
+    "Comments": "Pogonichthys from mid-channel mostly. 38.1808 -122.2407 Del"
+  },
+  "page_2": {
+    "Form Type": "Species list card",
+    "Header": {
+      "Region": "SACREMENTO",
+      "Coll#": "1371",
+      "Locality": "Suisun Marsh S Suisun City, Solano Co., Cal.",
+      "Date": "12 June 1981",
+      "Collectors": "W. & L. Starnes, P. Moyle"
+    },
+    "SpeciesList": [
+      {
+        "number": "01",
+        "species": "Dorosoma petenense",
+        "count": "3"
+      },
+      {
+        "number": "02",
+        "species": "Hypomesus transpacificus",
+        "count": "2"
+      },
+      {
+        "number": "03",
+        "species": "Pogonichthys macrolepidotus",
+        "count": "22",
+        "notes": "4 UT"
+      },
+      {
+        "number": "04",
+        "species": "Ptychocheilus grandis",
+        "count": "1"
+      },
+      {
+        "number": "05",
+        "species": "Catostomus occidentalis",
+        "count": "8"
+      },
+      {
+        "number": "06",
+        "species": "Menidia beryllina",
+        "count": "12"
+      },
+      {
+        "number": "07",
+        "species": "Gasterosteus aculeatus",
+        "count": "2"
+      },
+      {
+        "number": "08",
+        "species": "Cottus asper",
+        "count": "5"
+      },
+      {
+        "number": "09",
+        "species": "Leptocottus armatus",
+        "count": "1"
+      },
+      {
+        "number": "10",
+        "species": "Morone saxatilis",
+        "count": ""
+      },
+      {
+        "number": "11",
+        "species": "Hysterocarpus traski",
+        "count": "25",
+        "notes": "4 UT"
+      },
+      {
+        "number": "12",
+        "species": "Acanthogobius flavimanus",
+        "count": "21",
+        "notes": "Det WCS 8/81"
+      }
+    ]
+  }
+}

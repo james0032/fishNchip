@@ -1,0 +1,71 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet. Handwriting was mostly clear, though some collector names and certain habitat descriptors had ambiguous characters due to cursive writing. The words 'medium upland river', 'bedrock, rubble, gravel', and the collectors' names could be slightly uncertain. Crossed-out times in TIME field were ignored per instructions. 'Macon' county was a reasonable reading despite ambiguous first letter. Page 2 is a species list—species names are cursive and were somewhat difficult to read; the entry for 'Notropis monacha' and 'Moxostoma breviceps' are my best transcription based on the legibility of the handwritten text.",
+  "page_1": {
+    "DATE": "8 Aug 2000",
+    "TIME": "0900-1000",
+    "FIELD#": "WCS 2218",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am",
+        "PRINCIPAL DRAINAGE": "0601-155",
+        "BASIN (entering sea)": "N l: 155",
+        "RIVER SUBBASINS": "Ohi / Tenn / Little Tenn.",
+        "COUNTRY": "USA",
+        "ST/PROV.": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Macon",
+      "MAP SHEET": "",
+      "LOCALITY": "Little Tennessee R. below Porters Bend Dam 3.0 air mi. N Franklin",
+      "LAT": "35.2219",
+      "LONG": "83.3725",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NC 0594",
+      "COLLECTORS": "Se~ 2216 + P.B. Jenkins, W. Cantrell",
+      "METHOD CAPTURE": "shock",
+      "DEPTH CAPTURE": "1-2",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "mature medium upland river",
+      "(small/ large stream, upland/lowland, swamp, beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "150",
+      "MAX DEPTH": "3\"",
+      "CURRENT": "fast",
+      "COLOR": "muddy",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "bedrock, rubble, gravel",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "6431",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "species": "N. C. monacha",
+        "count": "1",
+        "notes": "m/n 1-individual"
+      },
+      {
+        "species": "Mox. breviceps",
+        "count": "1",
+        "notes": "m/n"
+      }
+    ]
+  }
+}

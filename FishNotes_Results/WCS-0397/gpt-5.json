@@ -1,0 +1,124 @@
+{
+  "page_1": {
+    "form_fields": {
+      "System": "Atlantic",
+      "Co.": "Carteret",
+      "St.": "N.C.",
+      "W.C. STARNES": "",
+      "Date": "6/30/75",
+      "Time": "",
+      "Coll#": "397",
+      "Locality": "west end of Bogue Sound — estuary",
+      "Coll'rs": "W.C.S., L. Retson",
+      "Method": "seine",
+      "H2O Temp": "",
+      "Current": "tide",
+      "Width": "",
+      "Depth": "1-4",
+      "Substrate": "mud/sand, oyster bed",
+      "Veget": "Spartina",
+      "Shore": ""
+    },
+    "species_list": [
+      {
+        "No.": "7",
+        "Species": "Gambusia affinis",
+        "Cat#": "",
+        "notes": ""
+      },
+      {
+        "No.": "2",
+        "Species": "Cyprinodon variegatus",
+        "Cat#": "",
+        "notes": ""
+      },
+      {
+        "No.": "10",
+        "Species": "Mugil curema",
+        "Cat#": "",
+        "notes": ""
+      },
+      {
+        "No.": "1",
+        "Species": "M. cephalus",
+        "Cat#": "",
+        "notes": ""
+      },
+      {
+        "No.": "14",
+        "Species": "Lagodon rhomboides",
+        "Cat#": "",
+        "notes": ""
+      },
+      {
+        "No.": "14",
+        "Species": "Leiotomus xanthurus",
+        "Cat#": "",
+        "notes": ""
+      },
+      {
+        "No.": "2",
+        "Species": "Paralichthys lethostigma",
+        "Cat#": "",
+        "notes": ""
+      },
+      {
+        "No.": "2",
+        "Species": "Strongylura marina",
+        "Cat#": "",
+        "notes": ""
+      },
+      {
+        "No.": "15",
+        "Species": "Menidia menidia",
+        "Cat#": "",
+        "notes": ""
+      },
+      {
+        "No.": "42",
+        "Species": "M. beryllina",
+        "Cat#": "",
+        "notes": ""
+      },
+      {
+        "No.": "2",
+        "Species": "Gobiosoma bosci",
+        "Cat#": "",
+        "notes": ""
+      },
+      {
+        "No.": "6",
+        "Species": "Eucinostomus melanopterus",
+        "Cat#": "",
+        "notes": "recheck??"
+      }
+    ],
+    "text": "Specimens added from second jar 5/78 - recheck id's & recount before cataloging. Specimens flaccid? Det WCS 11/3/75."
+  },
+  "page_2": {
+    "W. C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "397",
+      "Continent": "N. Am.",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "",
+      "Ocean-Region/Const.": "W. Cen Atlantic",
+      "ST": "NC",
+      "Co": "Carteret",
+      "Locality": "Bogue Sound, west end on island side",
+      "Date": "6/30/75",
+      "Time": "",
+      "Coll'rs": "WCS, L. Retson",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Color": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Environs": "",
+      "Comments": "Spms. - slightly flaccid - (orig. prev. defective) ssplist/ old notes not located (10/95)"
+    }
+  },
+  "TRANSCRIPTION NOTES": "Form types: page_1 is a species list card with header fields; page_2 is a W. C. Starnes Collections card. Several handwritten entries were difficult to read. Page_1 uncertainties: the Date '6/30/75' appears lightly on the header; Coll# '397' written near top right; Current reads 'tide' (could be 'tidal'); Depth written as '1-4' (range). Substrate appears to read 'mud/sand, oyster bed' but handwriting was cramped; Vegetation reads 'Spartina'. Locality line on page_1 reads 'west end of Bogue Sound — estuary'; page_2 clarifies 'on island side'. Species name 'Leiotomus xanthurus' is transcribed exactly as typed even though it is likely a misspelling of Leiostomus xanthurus. Note 'recheck??' appears next to Eucinostomus melanopterus. Marginal notes on page_1: 'Specimens added from second jar 5/78 - recheck id's & recount before cataloging. Specimens flaccid?' and 'Det WCS 11/3/75'. Page_2 Comments line includes abbreviations and ambiguous words; transcribed as read."
+}

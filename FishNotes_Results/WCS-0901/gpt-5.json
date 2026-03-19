@@ -1,0 +1,103 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "8 Jun 1978",
+    "TIME": "~1600",
+    "FIELD#": "WCS-0961",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "Oceania - Pacific",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "Amer. Samoa",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "South shore, Fagatuta",
+      "LOCALITY": "Tutuila I., stream entering sea at Alao E of Pago Pago",
+      "LAT": "14.2700 S",
+      "LONG": "170.6800 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Sec. 0847",
+      "COLLECTORS": "WC + CB Starnes",
+      "METHOD CAPTURE": "12' seine",
+      "DEPTH CAPTURE": "to 2'",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2126",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "",
+    "text": "2/14/02"
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Drainage/System": "Pacific O.",
+    "Collector": "W.C. STARNES",
+    "Coll#": "0901",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "Tutuila I. Stream entering ocean at Alao (south shore) (freshwater)",
+    "Date": "6/8/78",
+    "Time": "~1600",
+    "Coll'rs": "W.C. + C.B.",
+    "Method": "seine",
+    "H2O Temp.": "75°",
+    "Current": "mod.",
+    "Width": "6'-10'",
+    "Depth": "to 2'",
+    "Color": "",
+    "Substrate": "cobble",
+    "Veget.": "",
+    "Shore": "jungle",
+    "Comments": "no aquatic inverts seen",
+    "Lat": "14.2877 S",
+    "Long": "170.6531 W",
+    "species_list": [],
+    "text": "Some gobies seen"
+  },
+  "page_3": {
+    "species_list": [
+      {
+        "species": "Kuhlia salelea",
+        "count": "",
+        "notes": ""
+      }
+    ]
+  },
+  "page_4": {
+    "species_list": [
+      {
+        "code": "0901x",
+        "species": "Kuhlia salelea",
+        "count": "",
+        "notes": ""
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": "Overall legibility fair; handwritten elements are light and occasionally ambiguous. Page 1 is an NCSM Aquatic/Marine Field Data Sheet. 'CONTINENT' appears to read 'Oceania - Pacific' but the handwriting is not perfectly clear. 'MAP SHEET' reads 'South shore, Fagatuta'—place name uncertain; may be Fagaitua. Permit looks like 'Sec. 0847'. Page 1 LAT/LONG recorded as 14.2700 S / 170.6800 W; Page 2 card lists 14.2877 S / 170.6531 W—both transcribed as written. Page 2 is a W.C. Starnes Collections card; 'Method' line showed 's. seine' or similar; recorded simply as 'seine'. Comments included 'no aquatic inverts seen' and a separate note 'Some gobies seen'. Pages 3 and 4 are species cards; only species name 'Kuhlia salelea' is written, with page 4 also showing code '0901x'. Crossed-out coordinates on page 2 were ignored per instructions."
+}

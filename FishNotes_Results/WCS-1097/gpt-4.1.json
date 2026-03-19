@@ -1,0 +1,71 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a typed species list, labeled with drainage/system, location, collectors, date, and detailed species tallies. All text is legible. The eighth species is crossed out/scribbled and was ignored, as per instructions. Page 2 is a W.C. Starnes Collections card — handwritten but legible, and all fields are transcribed. 'Coll'rs' field: 'W. & L. S' is interpreted as initials for collectors. 'Current' field: 'fast mod.' is interpreted as 'fast/moderate.' 'Comments' field: 'mupiled' likely refers to 'multiple,' but transcription preserves the handwritten form. Form types: page 1 — species list card; page 2 — W.C. Starnes Collections card.",
+  "page_1": {
+    "PEEDEE/YADKIN": "",
+    "Coll#": "1097",
+    "Locality": "Roaring R.-confluence W & Middle prongs, rt 1002-1745 jct., 13 air mi NNE Wilkesboro, Wilkes Co., N.C.",
+    "Date": "8 July 1979",
+    "Collectors": "W. & L. Starnes.",
+    "Species_List": [
+      {
+        "number": "01",
+        "name": "Clinostomus funduloides",
+        "count": "13"
+      },
+      {
+        "number": "02",
+        "name": "Hybopsis hypsinotus",
+        "count": "4"
+      },
+      {
+        "number": "03",
+        "name": "H. labrosa",
+        "count": "10"
+      },
+      {
+        "number": "04",
+        "name": "Nocomis leptocephalus",
+        "count": "4"
+      },
+      {
+        "number": "05",
+        "name": "Notropis chiliticus",
+        "count": "45"
+      },
+      {
+        "number": "06",
+        "name": "N. scepticus",
+        "count": "11"
+      },
+      {
+        "number": "07",
+        "name": "Moxostoma robustum",
+        "count": "3"
+      }
+    ],
+    "Det": "WCS 12/79"
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "1097",
+      "Drainage/System": "Peedee/Yadkin",
+      "St": "NC",
+      "Co": "Wilkes",
+      "Locality": "Roaring R. conflu. W & Mid. Prongs, Rts 1002-1745 jct. 13 air mi NNE Wilkesboro",
+      "Date": "8 July 1979",
+      "Time": "1830-1930",
+      "Coll'rs": "W & L S",
+      "Method": "12' seine",
+      "H2O Temp": "75°",
+      "Current": "fast mod.",
+      "Width": "30-50'",
+      "Depth": "1-3'",
+      "Substrate": "rubble, gravel, boulder",
+      "Veget.": "",
+      "Color": "clear",
+      "Shore": "brush",
+      "Comments": "mupiled H. labrosa from shallow gravel run",
+      "Species_List_Attached": "(species list attached)"
+    }
+  }
+}

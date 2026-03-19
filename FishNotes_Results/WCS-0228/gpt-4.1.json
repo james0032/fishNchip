@@ -1,0 +1,26 @@
+{
+  "TRANSCRIPTION NOTES": "The page is a W.C. Starnes Collections card. All fields are clearly legible, but some handwriting may be interpreted incorrectly, specifically for the county field (it appears as 'Mecklenburg'), the collector's name ('Menhenick' or similar), and the comments field (might be 'GM–1973'). 'W.C.' is not expanded in the template. Some fields are pre-printed with no entry; these have been recorded as empty strings. No species lists are present on this page.",
+  "page_1": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "228"
+    },
+    "Drainage/System": "Lake Wylie",
+    "St": "NC",
+    "Co": "Mecklenburg",
+    "Locality": "Lake Wylie",
+    "Date": "9/4/66",
+    "Time": "",
+    "Coll'rs": "Menhenick",
+    "Method": "",
+    "H2O Temp.": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Color": "",
+    "Shore": "",
+    "Veget": "",
+    "Comments": "GM–1973",
+    "species list": "(species list attached)"
+  }
+}

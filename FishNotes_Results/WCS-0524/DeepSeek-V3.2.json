@@ -1,0 +1,98 @@
+```json
+{
+    "TRANSCRIPTION NOTES": {
+        "page_1": "Form identified as 'NCSM Aquatic/Marine Field Data Sheet'. Date field includes a scribbled-out year; only the clear '1988' was transcribed. Some text in 'LOCALITY' and 'METHOD CAPTURE' fields is located partially above or below the printed line; all associated text was captured. Handwriting is generally legible.",
+        "page_2": "Form identified as a typed/handwritten species list. The header 'NCSM 100' is present. The table structure with columns for number, species, count, and notes is clear. The final note 'W. C. Starnes' is outside the table but appears associated with the list.",
+        "page_3": "Form identified as a continuation species list from the same collection. Header 'NCSM 100' and collection info at top repeated. The table structure and notes column are consistent with page 2."
+    },
+    "page_1": {
+        "DATE": "8 Aug 1988",
+        "TIME": "",
+        "FIELD#": "",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "DRAINAGE/SYSTEM/SUB SYSTEM": "Cahaba R. System / Hll Cr.",
+                "STREAM/LAKE/IMPOUNDMENT": "Copperas Cr."
+            },
+            "MARINE": {
+                "OCEAN/REGION/CONSTITUENCY": "",
+                "SPEC. COASTAL ZONE": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "STATE": "AL",
+            "COUNTY": "Jefferson",
+            "LOCALITY": "at US Hwy 78, 3.8 mi W. Leeds. Coords: from mouth of Copperas Cr. at Cahaba R., 2.9 mi W., 2.0 mi N. Leeds"
+        },
+        "LAT/LONG (start/end)": "33.53872° / 33.54023°",
+        "METHOD CAPTURE": "Seine - 4.6 m, backpack electroshocker, dip nets",
+        "STREAM WIDTH": "5",
+        "MAX DEPTH": "0.6",
+        "CURRENT": "moderate",
+        "ECOLOGICAL DATA": {
+            "SALINITY": "",
+            "SUBSTRATE": "rock, sand",
+            "AQUATIC VEG": "algae",
+            "OVERHEAD COVER": "",
+            "SURROUNDING VEG/HABITAT": "wooded",
+            "WATER COLOR/CLARITY": "clear"
+        },
+        "ACC.#": "1056",
+        "ADD. NOTES/SPECIES LISTS ETC. (on back)": "See back: Spec. list"
+    },
+    "page_2": {
+        "Collection": "NCSM 100",
+        "Locality": "Copperas Cr. at US Hwy 78, 3.8 mi W Leeds, Jefferson Co., AL",
+        "Date": "8 Aug 1988",
+        "Collectors": "J. R. Shute, P. W. Shute",
+        "species_list": [
+            {
+                "Number": "1",
+                "Species": "Noturus munitus",
+                "Count": "40",
+                "Notes": "33-71 mm SL"
+            },
+            {
+                "Number": "2",
+                "Species": "Percina vigil",
+                "Count": "1",
+                "Notes": "1F"
+            },
+            {
+                "Number": "3",
+                "Species": "Etheostoma stigmaeum",
+                "Count": "20",
+                "Notes": ""
+            }
+        ],
+        "text": "W. C. Starnes"
+    },
+    "page_3": {
+        "Collection": "NCSM 100",
+        "Locality": "Copperas Cr. at US Hwy 78, 3.8 mi W Leeds, Jefferson Co., AL",
+        "Date": "8 Aug 1988",
+        "Collectors": "J. R. Shute, P. W. Shute",
+        "species_list": [
+            {
+                "Number": "4",
+                "Species": "Lepomis macrochirus",
+                "Count": "7",
+                "Notes": "35-55 mm SL"
+            },
+            {
+                "Number": "5",
+                "Species": "Lepomis megalotis",
+                "Count": "1",
+                "Notes": "45 mm SL"
+            },
+            {
+                "Number": "6",
+                "Species": "Semotilus atromaculatus",
+                "Count": "2",
+                "Notes": "55-85 mm SL"
+            }
+        ],
+        "text": ""
+    }
+}
+```

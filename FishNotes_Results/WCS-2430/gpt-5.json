@@ -1,0 +1,75 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "1 Jun 2003",
+    "TIME": "1030-1200",
+    "FIELD#": "WCS-2430 (= WFSR-2003-16)",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Atchafalaya",
+          "RIVER SUBBASINS": "Red / Ouachita"
+        },
+        "COUNTRY": "USA",
+        "ST/PROV.": "ARK"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Calhoun",
+      "MAP SHEET": "",
+      "LOCALITY": "Locust Bayou at US 278 (= ARK 4) / 9.6 air mi. E Camden",
+      "LAT": "33.3580",
+      "LONG": "92.6759",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "See 2426",
+      "COLLECTORS": "See 2426",
+      "METHOD CAPTURE": "12' seine",
+      "DEPTH CAPTURE": "to 1 m +",
+      "PRESERVATIVE": "form."
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "med.-large lowland creek",
+      "ELEV.": "",
+      "STREAM WIDTH": "8.5-10 m",
+      "MAX DEPTH": "1 m +",
+      "CURRENT": "slg.",
+      "COLOR": "muddy",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "silty sand / detritus",
+      "VEGETATION": "thick in open areas",
+      "SHORE TYPE": "lowland forest"
+    },
+    "ACC.#": "11363",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "text": ""
+  },
+  "TRANSCRIPTION NOTES": [
+    "Handwriting in several areas was faint or abbreviated.",
+    "FIELD# had an added note that appears to read \"(= WFSR-2003-16)\"; included in the field value.",
+    "PRINCIPAL DRAINAGE BASIN read as \"Atchafalaya\"; RIVER SUBBASINS read as \"Red / Ouachita\".",
+    "LOCALITY second line interpreted as \"9.6 air mi. E Camden\".",
+    "Coordinates interpreted as LAT 33.3580, LONG 92.6759.",
+    "PERMIT and COLLECTORS both referenced \"See 2426\"; the small leading letters were unclear.",
+    "PRESERVATIVE abbreviated as \"form.\" (likely formalin) but left as written.",
+    "STREAM WIDTH may read as \"5-10 m\" or \"8.5-10 m\"; recorded as \"8.5-10 m\" with uncertainty.",
+    "CURRENT written as \"slg.\" meaning sluggish; recorded as written.",
+    "VEGETATION line hard to read; interpreted as \"thick in open areas\".",
+    "COLOR interpreted as \"muddy\" (could be \"murky\").",
+    "Bottom-left marginal numbers (e.g., 3.2, etc.) were present but not clearly tied to a specific field and were not transcribed into fields.",
+    "Page 2 was blank."
+  ]
+}

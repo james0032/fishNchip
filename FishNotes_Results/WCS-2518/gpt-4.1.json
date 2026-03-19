@@ -1,0 +1,194 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: Form partially obscured by handwriting and some text written at odd angles or extending into margins (e.g., locality directions). Some handwriting (especially names) is difficult to read clearly. Page 2: Contains free-form species tally with handwritten numbers and data—some specimen IDs and scientific names were hard to decipher; text squished together in cases. All crossed-out numbers and text omitted as per rules.",
+  "page_1": {
+    "FORM_TYPE": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "17 May 2005",
+    "TIME": "1130 - 1345",
+    "FIELD#": "WCS-2518",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Pee Dee",
+        "RIVER SUBBASINS": "Little",
+        "COUNTRY": "USA",
+        "ST/PROV": "NC Montgomery"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Montgomery",
+      "MAP SHEET": "",
+      "LOCALITY": "Little R. immediately below Smitherman Dam & just above Cander Rd, 7.5 mi. ani. ca. 2.5 mi to Smitherman (landed above Capelsie dam at mill & up road from end ESE of Troy)",
+      "LAT": "35.3931",
+      "LONG": "79.8537",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "2",
+      "PERMIT": "NC 1062",
+      "COLLECTORS": "W.C. Starnes, J.P. Ferrant, B.H. Tracy (R.E. Jenkins, W.H. Dixon)",
+      "METHOD CAPTURE": "boat shock",
+      "DEPTH CAPTURE": "1-3'",
+      "PRESERVATIVE": "Form"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small cool piedmont river",
+      "(small/large stream, upland/lowland, swamp, beach, etc.)": "small/mod.",
+      "ELEV.": "",
+      "STREAM WIDTH": "Ave. 46-66'",
+      "MAX DEPTH": "4.5+'",
+      "CURRENT": "fast-slag",
+      "COLOR": "turbid",
+      "TEMP": "19.8 C",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "gravel-silty bedrock",
+      "VEGETATION": "",
+      "SHORE TYPE": "ripo. trees etc."
+    },
+    "ACC.#": "11769",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "* rain nite before"
+  },
+  "page_2": {
+    "text": "",
+    "species_list_or_tally": [
+      {
+        "number": "",
+        "species_or_name": "L. c. seees",
+        "count": "4-5",
+        "notes": "otsc."
+      },
+      {
+        "number": "",
+        "species_or_name": "Mox. collapsum",
+        "count": "Common",
+        "notes": "n/12"
+      },
+      {
+        "number": "",
+        "species_or_name": "Mox. sp. 'Carolina'",
+        "count": "9 (1 ret'd 8 rel)",
+        "notes": ""
+      },
+      {
+        "number": "",
+        "species_or_name": "PIT+FS & Bob.",
+        "count": "8 PIT-tagged & rel. & fin-clipped",
+        "notes": "889"
+      },
+      {
+        "number": "2518-1",
+        "species_or_name": "prosed (not clipped) (# not weel)",
+        "count": "470 FL 378 SL 119b gr",
+        "notes": ""
+      },
+      {
+        "number": "2",
+        "species_or_name": "45090BD143",
+        "count": "579 415 1510",
+        "notes": ""
+      },
+      {
+        "number": "3",
+        "species_or_name": "454B85026",
+        "count": "579 427 1660",
+        "notes": "female"
+      },
+      {
+        "number": "4",
+        "species_or_name": "454B98527C",
+        "count": "723 387 1300",
+        "notes": "female"
+      },
+      {
+        "number": "5",
+        "species_or_name": "454B82CL2F",
+        "count": "515 417 1176",
+        "notes": "female"
+      },
+      {
+        "number": "6",
+        "species_or_name": "454B93B04B",
+        "count": "520 441 1540",
+        "notes": "female"
+      },
+      {
+        "number": "7",
+        "species_or_name": "454B997C4YJ",
+        "count": "541 421 1622",
+        "notes": "female"
+      },
+      {
+        "number": "8",
+        "species_or_name": "454B85493A",
+        "count": "528 494 1490",
+        "notes": "female"
+      },
+      {
+        "number": "9",
+        "species_or_name": "454B94930B",
+        "count": "481 387 1490",
+        "notes": "female"
+      },
+      {
+        "number": "",
+        "species_or_name": "Scant. sp.",
+        "count": "abundant",
+        "notes": "1 riv. roth"
+      },
+      {
+        "number": "",
+        "species_or_name": "Catostom",
+        "count": "1 ret'd",
+        "notes": "(prob. sev. present?)"
+      },
+      {
+        "number": "",
+        "species_or_name": "Erimyzon oblongus",
+        "count": "20",
+        "notes": "1 ret'd"
+      },
+      {
+        "number": "",
+        "species_or_name": "Gambusia holbrooki",
+        "count": "1",
+        "notes": "obsd."
+      },
+      {
+        "number": "",
+        "species_or_name": "L. acutis",
+        "count": "Several",
+        "notes": "Obsv."
+      },
+      {
+        "number": "",
+        "species_or_name": "L. cyanellus",
+        "count": "Several",
+        "notes": "Obsv."
+      },
+      {
+        "number": "",
+        "species_or_name": "L. macrochirus",
+        "count": "Several",
+        "notes": "Obsv."
+      },
+      {
+        "number": "",
+        "species_or_name": "L. microlophus",
+        "count": "",
+        "notes": "few"
+      },
+      {
+        "number": "",
+        "species_or_name": "M. dolomieu",
+        "count": "",
+        "notes": "few"
+      }
+    ]
+  }
+}

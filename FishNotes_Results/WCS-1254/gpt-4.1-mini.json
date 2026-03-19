@@ -1,0 +1,81 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: W.C. Starnes Collections card. Handwriting legible though some abbreviations difficult to interpret, such as vegetation names and comments. 'Tubthuyseum' and 'eelgrass' vegetation might have minor spelling uncertainty.",
+    "page_2": "Form type: NCSM Aquatic/Marine Field Data Sheet. Date and some locality and ecological data sections are handwritten with good legibility. Some minor uncertainty in exact spelling of locality continuation and ecological data ('midbay in Miami Beach- Virginia Key / Vicinity' and 'seining grass flats & angling channels')."
+  },
+  "page_1": {
+    "Coll. Act.#": "1254",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Atlantic",
+    "Ocean-Region/Const.": "W. North",
+    "ST": "Fla.",
+    "Co": "Miami",
+    "Locality": "Biscayne Bay",
+    "Date": "9 Aug 1980",
+    "Time": "",
+    "Coll'rs": "W.C.S., M. Perry",
+    "Method": "seine angling",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "*",
+    "Color": "murky",
+    "Substrate": "sand, marl, grass",
+    "Veget.": "Tubthuyseum, eelgrass",
+    "Environs": "",
+    "Comments": "- Seined grass flats - mid bay * 1 -5' deep - Angling - 2-15' depth"
+  },
+  "page_2": {
+    "DATE": "9 Aug 1980",
+    "TIME": "",
+    "FIELD#": "WCS-1254",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Atlantic",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "USA",
+        "ST./PROV.": "FL"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Miami - Dade",
+      "MAP SHEET": "",
+      "LOCALITY": "Biscayne Bay, midbay in Miami Beach - Virginia Key / Vicinity",
+      "LAT": "25.7620",
+      "LONG": "86.1590",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "FL",
+      "COLLECTORS": "WC & CB Starnes, M Perry",
+      "METHOD CAPTURE": "25' seine boat angling",
+      "DEPTH CAPTURE": "F.P. to 5m",
+      "PRESERVATIVE": "",
+      "ECOLOGICAL DATA": "seining grass flats & angling channels",
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": "",
+      "ACC.#": "2176"
+    },
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  }
+}

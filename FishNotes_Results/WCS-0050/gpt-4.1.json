@@ -1,0 +1,72 @@
+{
+  "TRANSCRIPTION NOTES": "Some handwritten values were difficult to distinguish, especially in the drainage/stream names, collector signatures, and coordinates. Some connecting lines and carets were used to indicate continuation of field values. There is some overlap in values between both pages that may be redundant, but all were included as presented. Page 1 is the 'NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET' type; Page 2 is a 'W.C. STARNES COLLECTIONS' summary card.",
+  "page_1": {
+    "FORM_TITLE": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "8 Jan 1970",
+    "TIME": "",
+    "FIELD#": "WCS-0050",
+    "REGIONAL DATA": {
+      "FRESHWATER ONLY": {
+        "CONTINENT": "No. Am.",
+        "PRINCIPAL DRAINAGE (entering sea)": "N. branch / Roanoke",
+        "SUBBASINS": "",
+        "COUNTRY": "USA",
+        "ST/PROV.": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTY/COUNTRIES": "Montgomery",
+      "MAP SHEET": "",
+      "LOCALITY": "North Fork Roanoke R. off Rt 603, ca. 8-9 mi E Blacksburg",
+      "LAT": "37.2334 N",
+      "LONG": "80.2556 W",
+      "OTHER COORDS": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, R.W. Bouchard"
+    },
+    "METHOD CAPTURE": "",
+    "DEPTH CAPTURE": "",
+    "PRESERVATIVE": "",
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "2176"
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll.#": "0050",
+      "Drainage/System": "N. Fk Roanoke St. Va. Co. Montgomery",
+      "Locality": "N. Fk. Roanoke R. 1 mi. off Rt. 603",
+      "Date": "8 Jan 1970",
+      "Time": "",
+      "Coll'rs": "W.C.S., R.W. Bouchard",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Color": "",
+      "Shore": "",
+      "Comments": "(species list attached)"
+    }
+  }
+}

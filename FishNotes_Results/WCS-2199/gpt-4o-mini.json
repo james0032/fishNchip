@@ -1,0 +1,60 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "legibility": "Most fields were clear, but some handwritten entries were slightly difficult to read."
+  },
+  "page_1": {
+    "DATE": "06 Jun 2000",
+    "TIME": "12-1800",
+    "FIELD#": "WCS 2199",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "0101-163",
+        "BASIN (entering sea)": "Miss.",
+        "RIVER SUBBASINS": "Ohio/Little",
+        "COUNTRY": "USA",
+        "ST/PROV": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Blount",
+      "MAP SHEET": "",
+      "LOCALITY": "Little R. at US 411, 5 mi E Maryville",
+      "LAT": "35.7850",
+      "LONG": "83.88829",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Sec 2189",
+      "COLLECTORS": "Sec 2189",
+      "METHOD CAPTURE": "12' seine / DEPTH CAPTURE to 3' / PRESERVATIVE",
+      "ECOLOGICAL DATA": {
+        "GENERAL HABITAT": "small upland river",
+        "ELEV": "60-100",
+        "STREAM WIDTH": "5'",
+        "MAX DEPTH": "5'",
+        "CURRENT": "fast",
+        "COLOR": "turbid",
+        "TEMP": "",
+        "SALINITY": "",
+        "TIDE": "",
+        "BOTTOM TYPE": "gravel / rocky / sand",
+        "VEGETATION": "Hydrilla",
+        "SHORE TYPE": "flood / rip. ties",
+        "ACC.#": "6431",
+        "ADD. NOTES/SPECIES LISTS ETC. on back": "(Keep out for Coastal ca.)"
+      }
+    }
+  },
+  "page_2": {
+    "text": ""
+  }
+}

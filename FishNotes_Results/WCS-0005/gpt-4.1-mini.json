@@ -1,0 +1,102 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+      "uncertain_handwriting": [
+        "The continent written under FOR FRESHWATER ONLY looks like 'N. Am'.",
+        "BASIN field is 'Miss.' but may be unclear.",
+        "RIVER SUBBASINS looks like 'Ohio/Tenn./Little Tenn' but the writing is somewhat cramped.",
+        "ST/PROV. 'TN' is confirmed but the line above ST/PROV is crossed out; not transcribed.",
+        "LOCALITY contains location and distance info that is somewhat cramped but mostly legible.",
+        "Some notes above ACC.# and below ADD. NOTES are transcribed as written but hard to fully interpret."
+      ]
+    },
+    "page_2": {
+      "form_type": "W.C. Starnes Collections card",
+      "uncertain_handwriting": [
+        "Locality field is mostly legible with the same info as page 1 but written a little differently.",
+        "Collectors' names abbreviated as 'W.C. Starnes, D.A. Ethier, R. Stiles' though some letters are unclear.",
+        "Comments field is 'lampreys spawning L. Appendix' but some words are squeezed together.",
+        "Date handwritten has some overtyping but read as 3 Apr 1969."
+      ]
+    }
+  },
+  "page_1": {
+    "DATE": "3 Apr 1969",
+    "TIME": "",
+    "FIELD#": "WCS-0005",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Miss.",
+          "RIVER SUBBASINS": "Ohio / Tenn / Little Tenn"
+        },
+        "COUNTRY": "USA",
+        "ST/PROV.": "TN",
+        "LOCALE DATA/COLLECTING INFORMATION": "0101-155"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Monroe",
+      "MAP SHEET": "",
+      "LOCALITY": "Citico Cr. Ca. 1 mi. above Contl. w/ Little Tennessee R. Ca 16 mi. mi E Madisonville 35.5873°N 84.046°W",
+      "LAT": "",
+      "LONG": "",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, D.A. Ethier, R. Stiles",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "free large upland creek",
+      "ELEV.": "",
+      "STREAM WIDTH": "20-30",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "gravel etc -",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2126",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "This area now impounded L. Appendix - 2 (lamp spawning clutches)"
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll.#": "0005",
+      "Drainage/System": "Tenn. / L. Tenn.",
+      "ST": "TN",
+      "Co": "Monroe",
+      "Locality": "Citico. Cr. Ca. 1 mi. above mouth",
+      "Date": "3 Apr 1969",
+      "Time": "",
+      "Coll'rs": "W.C. Starnes, D.A. Ethier, R. Stiles",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Color": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Shore": "",
+      "Comments": "lampreys spawning L. Appendix",
+      "species list attached": "2"
+    }
+  }
+}

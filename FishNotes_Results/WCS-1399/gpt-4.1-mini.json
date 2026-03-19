@@ -1,0 +1,88 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "Species list card",
+      "uncertainties": [
+        "The species name 'Oregonichthys crameri' is typed but the 'th' in 'Oregonichthys' appears smudged or unclear.",
+        "Notes '(4-REJ, 5-UT)' and '(10-UT)' interpreted as written but abbreviations uncertain."
+      ]
+    },
+    "page_2": {
+      "form_type": "W.C. Starnes Collections card",
+      "uncertainties": [
+        "Locality field includes '(: Olalla ?)' with a question mark indicating uncertainty in the original handwritten note.",
+        "Environs field written with somewhat unclear handwriting - transcribed as 'decid. brush, rip. trees, fields'.",
+        "Comments include asterisks and notes about 'Oregonichthys' with some abbreviations ('most from vegetated side pool', 'Many additional spp ret. by CRB.').",
+        "Some handwritten underlines and caret symbols treated as continuation or emphasis."
+      ]
+    }
+  },
+  "page_1": [
+    {
+      "number": "01",
+      "species_name": "Oregonichthys crameri",
+      "count": "52",
+      "notes": "4-REJ, 5-UT"
+    },
+    {
+      "number": "02",
+      "species_name": "Ptychochielus umpquae",
+      "count": "14",
+      "notes": ""
+    },
+    {
+      "number": "03",
+      "species_name": "Richardonius balteatus",
+      "count": "54",
+      "notes": "10-UT"
+    },
+    {
+      "number": "04",
+      "species_name": "Catostomus macrocheilus",
+      "count": "22",
+      "notes": ""
+    },
+    {
+      "number": "05",
+      "species_name": "Gasterosteus aculeatus",
+      "count": "18",
+      "notes": ""
+    },
+    {
+      "number": "06",
+      "species_name": "Cottus perplexus",
+      "count": "1",
+      "notes": ""
+    },
+    {
+      "number": "07",
+      "species_name": "Lepomis macrochirus",
+      "count": "1",
+      "notes": ""
+    }
+  ],
+  "page_2": {
+    "W. C. STARNES COLLECTIONS": "",
+    "Coll. Act.#": "1399",
+    "Continent": "N. Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Umpqua / S. Umpqua",
+    "Ocean-Region/Const.": "",
+    "ST": "Ore.",
+    "Co": "Douglas",
+    "Locality": "Lookingglass Cr. (: Olalla ?) - on 42 0.4 mi E Tenmile",
+    "Date": "27 June 1981",
+    "Time": "12 - 1400",
+    "Coll'rs": "W. & L. S.  G. Gilbert  G. Burgess",
+    "Method": "",
+    "H2O Temp": "25°",
+    "Current": "mod",
+    "Width": "40'",
+    "Depth": "1-4+",
+    "Color": "turbid",
+    "Substrate": "large cobble, silt-gravel",
+    "Veget.": "coontail in pools",
+    "Environs": "decid. brush, rip. trees, fields",
+    "Comments": "* Oregonichthys from slack water - most from vegetated side pool.  Many additional spp ret. by CRB."
+  }
+}

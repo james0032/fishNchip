@@ -1,0 +1,65 @@
+{
+  "TRANSCRIPTION NOTES": "Fields such as Date, Time, and names were consistently readable. The form type is identified as 'W.C. Starnes Collections card' for both pages. No significant legibility issues were noted.",
+  "page_1": {
+    "Coll. Act.#": "1351",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Santee",
+    "Ocean-Region/Const.": "Wateree/Catawba",
+    "ST": "N.C.",
+    "Co": "McDowell",
+    "Locality": "Catawba R. S Old Fort",
+    "Date": "21 May 1979",
+    "Time": "",
+    "Coll'rs": "R. Bryant",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "Det WCS 4/81",
+    "Species": [
+      {
+        "number": "01",
+        "name": "Moxostoma rupiscartes",
+        "count": "5",
+        "notes": ""
+      }
+    ]
+  },
+  "page_2": {
+    "Coll. Act.#": "1351",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Santee",
+    "Ocean-Region/Const.": "Wateree/Catawba",
+    "ST": "N.C.",
+    "Co": "McDowell",
+    "Locality": "Catawba R. S Old Fort",
+    "Date": "21 May 1979",
+    "Time": "",
+    "Coll'rs": "R. Bryant",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "Aug 4/28/81",
+    "Species": [
+      {
+        "number": "5",
+        "name": "Moxostoma rupiscartes",
+        "count": "",
+        "notes": ""
+      }
+    ]
+  }
+}

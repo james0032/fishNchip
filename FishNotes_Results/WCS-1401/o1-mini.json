@@ -1,0 +1,80 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 identified as a typed species list card. Count for Ptychocheilus oregonensis read as '17'. Page 2 identified as a W.C. Starnes Collections card. The Coll'rs field on page 2 shows only 'C. Gilbert, G. Burgess' (uncertain if W & L Starnes should be included). Method '25 seine' interpreted from handwriting but the '25' is ambiguous (likely 25 ft seine). Current read as 'fast-day', likely 'fast'. Environs read as 'ripar. bush, conif. forest' with abbreviated forms. Comments read as 'addl. spec. to CRG.'",
+  "page_1": {
+    "form_type": "Species list card",
+    "Header": {
+      "Drainage/System/Subsyst.": "COLUMBIA/WILLAMETTE/COAST FK",
+      "Coll#": "1401",
+      "Locality": "Coast Fk. Willamette R. 2 mi E Creswell, Lane Co., Ore.",
+      "Date": "27 June 1981",
+      "Collectors": "W & L Starnes, C. Gilbert, G. Burgess"
+    },
+    "Species": [
+      {
+        "No": "01",
+        "Scientific name": "Acrocheilus alutaceus",
+        "Count": "1"
+      },
+      {
+        "No": "02",
+        "Scientific name": "Ptychocheilus oregonensis",
+        "Count": "17"
+      },
+      {
+        "No": "03",
+        "Scientific name": "Rhinichthys cataractae",
+        "Count": "10"
+      },
+      {
+        "No": "04",
+        "Scientific name": "R. falcatus",
+        "Count": "1"
+      },
+      {
+        "No": "05",
+        "Scientific name": "R. osculus",
+        "Count": "11"
+      },
+      {
+        "No": "06",
+        "Scientific name": "Richardsonius balteatus",
+        "Count": "14"
+      },
+      {
+        "No": "07",
+        "Scientific name": "Cottus perplexus",
+        "Count": "20"
+      },
+      {
+        "No": "08",
+        "Scientific name": "C. rhotheus",
+        "Count": "2"
+      }
+    ],
+    "Det": "WCS 8/81"
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll. Act.#": "1401",
+    "Continent": "N. Am.",
+    "Country": "USA.",
+    "Drainage/System/Subsyst.": "Coast FK.",
+    "Ocean-Region/Const.": "",
+    "ST": "Ore.",
+    "Co": "Lane",
+    "Locality": "Coast Fk. Willamette R. 2 mi E Creswell",
+    "Date": "27 June 1981",
+    "Time": "",
+    "Coll'rs": "C. Gilbert, G. Burgess",
+    "Method": "25 seine",
+    "H2O Temp": "65°",
+    "Current": "fast-day",
+    "Width": "60 ft",
+    "Depth": "1-4 ft",
+    "Color": "murky",
+    "Substrate": "cobble, sand",
+    "Veget.": "algal, weeds",
+    "Environs": "ripar. bush, conif. forest",
+    "Comments": "addl. spec. to CRG."
+  }
+}

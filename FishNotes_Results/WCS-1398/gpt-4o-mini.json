@@ -1,0 +1,77 @@
+{
+  "TRANSCRIPTION NOTES": "Transcription from two separate forms identified as species list and W.C. Starnes Collections card. The crossed-out text was ignored, and there were some minor legibility issues in the handwriting. The species name for entry 03 was illegible.",
+  "page_1": {
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Salmo gairdneri",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "02",
+        "name": "Ptychocheilus oregonensis",
+        "count": "6",
+        "notes": ""
+      },
+      {
+        "number": "03",
+        "name": "Rxxxxx balteatus",
+        "count": "131 (16 ret., 115 UT)",
+        "notes": ""
+      },
+      {
+        "number": "04",
+        "name": "Rhinichthys oculus",
+        "count": "10",
+        "notes": ""
+      },
+      {
+        "number": "05",
+        "name": "Catostomus macrocheilus",
+        "count": "3",
+        "notes": ""
+      },
+      {
+        "number": "06",
+        "name": "Percopsis transmontana",
+        "count": "20 (5 UT)",
+        "notes": ""
+      },
+      {
+        "number": "07",
+        "name": "Cottus perplexus",
+        "count": "18",
+        "notes": ""
+      },
+      {
+        "number": "08",
+        "name": "C. rhotheus",
+        "count": "28",
+        "notes": ""
+      }
+    ]
+  },
+  "page_2": {
+    "field_data": {
+      "Continent": "N.Am",
+      "Country": "USA",
+      "ST": "OR",
+      "Co": "Benton",
+      "Locality": "Marys R S Philomath",
+      "Date": "26 June 1981",
+      "Time": "20-2200",
+      "Coll'rs": "W. & L. Starnes, C. Gilbert",
+      "Method": "seine",
+      "H2O Temp": "65",
+      "Current": "",
+      "Width": "20-40",
+      "Depth": "1-4+",
+      "Color": "muddy",
+      "Substrate": "gravel-sand",
+      "Veget.": "",
+      "Environs": "riparian tree-bush",
+      "Comments": "Percopsis - dark white over sand-silt"
+    }
+  }
+}

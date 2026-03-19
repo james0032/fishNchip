@@ -1,0 +1,66 @@
+{
+  "TRANSCRIPTION NOTES": "Forms clearly readable. No crossed-out text was present. The page types are identified as W.C. Starnes Collections cards, and handwritten details are transcribed as-is.",
+  "page_1": {
+    "COLLECTION": {
+      "Coll.#": "1404",
+      "Locality": "Ahtanum Cr. at S 16th Ave 3-4 mi W Yakima, Yakima Co., Wa. 30 June 1981. W & L Starnes",
+      "Species List": [
+        {
+          "number": "01",
+          "name": "Acrocheilus alutaceus",
+          "count": "92",
+          "notes": "(10-UT, 3-WCD, 3-REJ, 5-U Fla)"
+        },
+        {
+          "number": "02",
+          "name": "Ptychocheilus oregonensis",
+          "count": "10",
+          "notes": ""
+        },
+        {
+          "number": "04",
+          "name": "Rhinichthys osculus",
+          "count": "6",
+          "notes": ""
+        },
+        {
+          "number": "05",
+          "name": "Catostomus columbianus",
+          "count": "20",
+          "notes": ""
+        },
+        {
+          "number": "06",
+          "name": "Cottus rhotheus",
+          "count": "8",
+          "notes": ""
+        }
+      ]
+    }
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "1404",
+      "Continent": "N.Am.",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "Columbia/Yakima",
+      "Ocean-Region/Const.": "",
+      "ST": "Wash.",
+      "Co": "Yakima",
+      "Locality": "Ahtanum Cr. - S 16th Ave 3-4 mi W Yakima",
+      "Date": "30 June 1981",
+      "Time": "16-1700",
+      "Coll'rs": "W & L S.",
+      "Method": "",
+      "H2O Temp": "76",
+      "Current": "",
+      "Width": "3-15",
+      "Depth": "5-3",
+      "Color": "Clear",
+      "Substrate": "rubble-gravel, silt",
+      "Veget.": "algae, submerged veg.",
+      "Environs": "rip. bush, field",
+      "Comments": "Acrocheilus very abundant in some deep pools w/ mud sediment"
+    }
+  }
+}

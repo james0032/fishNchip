@@ -1,0 +1,99 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet with significant overwriting and crossed-out text, particularly in COUNTRY, FIELD#, and ECOLOGICAL DATA fields; I omitted text that was struck through. Some handwritten notes in the margins are difficult to attribute, especially right of FIELD#. Names of collectors and some site names (e.g., 'Vanilla coste', 'Cheilinus', 'Rhinocanthus') are partially overwritten or scribbled and are transcribed as best as possible. Page 2 is a W.C. Starnes Collections card, typewritten with clear fields, though handwritten comments have overwritten marks; some characters in comments were hard to read. Page 3 is a standard species list card, typewritten and fully legible.",
+  "page_1": {
+    "FORM_TYPE": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "Sep.-Nov. 1978",
+    "TIME": "",
+    "FIELD#": "1158 WCS-464845",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "American Samoa",
+        "ST/PROV.": ""
+      },
+      "COUNTRY": "American Samoa"
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila Island (no further data)",
+      "LAT": "170.6666 W",
+      "LONG": "14.2350 S",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "- to W.C. Starnes 11/16/79",
+      "COLLECTORS": "P. Batty",
+      "METHOD CAPTURE": "angling",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": "",
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "text": "fishes, peculiarly gulf reef / marine rec'd by P. Batty, Z.C. UCSP in hold 1978"
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "See following pages."
+  },
+  "page_2": {
+    "FORM_TYPE": "W.C. Starnes Collections card",
+    "Coll. Act.#": "1158",
+    "Coll.#": "447254429",
+    "Drainage/System": "W. Trop. Pacific",
+    "St.": "",
+    "Co.": "",
+    "Locality": "Tutuila Island",
+    "Date": "c. Sept. 1978",
+    "Time": "",
+    "Coll'rs": "Peter Batty",
+    "Method": "angling",
+    "H2O Temp.": "",
+    "Current.": "",
+    "Width.": "",
+    "Depth.": "",
+    "Substrate.": "",
+    "Veget.": "",
+    "Color.": "",
+    "Shore.": "",
+    "Comments": "Gift - recvd 1/16/79 # pre-identif. filed 1/16/79\n(species list attached)"
+  },
+  "page_3": {
+    "FORM_TYPE": "Species list card",
+    "Coll#": "WTP/SM-29",
+    "species_list": [
+      {
+        "name": "Variola louti",
+        "count": "1"
+      },
+      {
+        "name": "Cheilinus rhodochrous",
+        "count": "1"
+      },
+      {
+        "name": "Rhinecanthus rectangulus",
+        "count": "1"
+      }
+    ],
+    "Det.": "Starnes 1/16/79"
+  }
+}

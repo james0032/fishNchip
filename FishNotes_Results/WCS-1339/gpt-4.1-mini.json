@@ -1,0 +1,52 @@
+{
+  "page_1": {
+    "TENNESSEE/FRENCH BROAD/NOLICHUCKY": {
+      "Coll#": "1339",
+      "Location": "Nolichucky R. at Steele I. (RM 19.7), Greene Co., Tn.",
+      "Date": "24 June 1978",
+      "Collectors": "R. Bryant, M. Crawford",
+      "Species List": [
+        {
+          "No": "01",
+          "Species": "Hybopsis aestivalis",
+          "Count": "10"
+        },
+        {
+          "No": "02",
+          "Species": "Phenabobius uranops",
+          "Count": "5"
+        }
+      ],
+      "Det": "RTB 1978"
+    }
+  },
+  "page_2": {
+    "- W. C. STARNES COLLECTIONS -": {
+      "Coll. Act.#": "1339",
+      "Continent": "N. Am",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "Tenn. R.",
+      "Ocean-Region/Const.": "French Broad/Nolichucky",
+      "ST": "Tn.",
+      "Co": "Greene",
+      "Locality": "Nolichucky R. - Steele I. (RM 19.7)",
+      "Date": "24 June 1978",
+      "Time": "",
+      "Coll'rs": "R. Bryant, M. Crawford",
+      "Method": "seine",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Color": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Environs Comments": "Hybopsis aestivalis - 10 Phenacobius uranops 5 Acid 4/14/81"
+    }
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type identified as species list card with site and collection metadata. All fields legible.",
+    "page_2": "Form type identified as W.C. Starnes Collections field data sheet. Some text ('Acid 4/14/81') in Environs Comments was handwritten and possibly adds sample condition information. The Method field handwritten 'seine' was added. Other fields left blank on form were transcribed as empty strings.",
+    "general": "No smearing, overwriting, or ambiguous text noted."
+  }
+}

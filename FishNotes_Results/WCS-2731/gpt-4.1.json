@@ -1,0 +1,98 @@
+{
+  "TRANSCRIPTION NOTES": "Several handwritten portions were difficult to interpret due to cursive/overwriting. Specific uncertainties: 'method capture' (likely 'seine' and 'hand net'), 'Collectors' handwriting was not absolutely clear ('Sam as 2720'), text for 'General Habitat' may have small errors due to tight handwriting; some species/tag numbers ambiguous (e.g., 'Stegastes?' and 'Spanisoma?' are best guesses from handwriting), and part labeled 'juv. wrasses & panfish' could be interpreted multiple ways. The form on page 1 is the NCSM Aquatic/Marine Field Data Sheet. Page 2 is a free-form species/individuals tally and observation notes.",
+  "page_1": {
+    "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET": {
+      "DATE": "18 July 2008",
+      "TIME": "1415-1615",
+      "FIELD#": "WCS-2731",
+      "REGIONAL DATA": {
+        "FOR FRESHWATER ONLY": {
+          "CONTINENT": "",
+          "PRINCIPAL DRAINAGE": "",
+          "BASIN (entering sea)": "",
+          "RIVER SUBBASINS": "",
+          "COUNTRY": "Puerto Rico",
+          "ST/PROV.": ""
+        },
+        "FOR MARINE ONLY": {
+          "OCEAN": "Atlantic",
+          "OCEAN SUBBASIN": "",
+          "COUNTRY (if coastal collection)": "",
+          "ST/PROV.": "Puerto Rico"
+        }
+      },
+      "LOCALE DATA/COLLECTING INFORMATION": {
+        "COUNTIES": "Muni: Luquillo",
+        "MAP SHEET": "",
+        "LOCALITY": "sort of E of Luquillo, Playa Azul, Northeast coast and in shoal of Luquillo at Playa Azul (by Calle Luquillo Blvd)",
+        "LAT": "18.3861 N",
+        "LONG": "65.7163 W",
+        "OTHER COORDS": "(by Calle Luquillo Blvd)",
+        "VESSEL": "",
+        "CRUISE": "",
+        "STA#": "",
+        "PERMIT": "",
+        "COLLECTORS": "Sam as 2720",
+        "METHOD CAPTURE": "seine, hand net, 30' seine bag",
+        "DEPTH CAPTURE TO": "1m",
+        "PRESERVATIVE": ""
+      },
+      "ECOLOGICAL DATA": {
+        "GENERAL HABITAT": "beach area w/ often sand swale, grass bed, and old fringe reef ~100 m off shore",
+        "ELEV.": "",
+        "STREAM WIDTH": "",
+        "MAX DEPTH": "1.5m",
+        "CURRENT": "",
+        "COLOR": "Cloudy",
+        "TEMP": "",
+        "SALINITY": "full sea",
+        "TIDE": "rising",
+        "BOTTOM TYPE": "sand, coral rubble, some coral",
+        "VEGETATION": "",
+        "SHORE TYPE": "beach w/piped concrete wall"
+      },
+      "ACC.#": "12344",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": "Took for coral largely dead and grass bed severely degraded. #1 seine haul yielded n.-sight single juv. (anchovy). "
+    }
+  },
+  "page_2": {
+    "species_observations": [
+      {
+        "observation": "2-3 juv. wrasses & panfish plus below"
+      }
+    ],
+    "Vial/tag #s": [
+      {
+        "number": "55-56",
+        "name": "Acanthores",
+        "count": "2"
+      },
+      {
+        "number": "57-58",
+        "name": "Thalassoma",
+        "count": "2"
+      },
+      {
+        "number": "59",
+        "name": "Stegastes?",
+        "count": "",
+        "notes": "blue/yellow juv"
+      },
+      {
+        "number": "60",
+        "name": "Spanisoma?",
+        "count": "juv"
+      },
+      {
+        "number": "61-63",
+        "name": "Stegastes?",
+        "count": ""
+      },
+      {
+        "number": "64-67",
+        "name": "H. bivittatus",
+        "count": "4"
+      }
+    ]
+  }
+}

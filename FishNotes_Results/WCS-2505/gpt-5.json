@@ -1,0 +1,186 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "23 Oct 2004",
+    "TIME": "1645-1745",
+    "FIELD#": "WCS - 2505",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "Cape Fear",
+        "RIVER SUBBASINS": "Deep",
+        "COUNTRY": "USA",
+        "ST/PROV.": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Randolph",
+      "MAP SHEET": "",
+      "LOCALITY": "Fork C. at Riverside Rd, 4.2 mi ... Robbins",
+      "LAT": "35.3870",
+      "LONG": "79.6889",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NC-0579",
+      "COLLECTORS": "WCS",
+      "METHOD CAPTURE": "12' seine",
+      "DEPTH CAPTURE": "to 1'",
+      "PRESERVATIVE": "form"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "med. Piedmont Creek",
+      "ELEV.": "20-30'",
+      "STREAM WIDTH": "20-30'",
+      "MAX DEPTH": "4'",
+      "CURRENT": "mod. - (swift)",
+      "COLOR": "light tannic",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "bedrock, gravelly, cobbly, silt",
+      "VEGETATION": "",
+      "SHORE TYPE": "wooded"
+    },
+    "ACC.#": "11549",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "arrow noted to back"
+  },
+  "page_2": {
+    "type": "free_form_notes_with_species_list",
+    "text": "1/27/05. Jenkins took formal-preserved specimens to Rands Collec. (to return later to NCSM). Notes: 'these nos.? get from Jenkins'. Mox. yoy -> to REJ; coll. 5; mac. 1; pap. 7; scart. sp. 2.",
+    "species_list": [
+      {
+        "name": "Nocomis leptocephalus",
+        "notes": "common"
+      },
+      {
+        "name": "N. hudsonius",
+        "notes": "common"
+      },
+      {
+        "name": "N. procne ?",
+        "notes": "few; some red"
+      },
+      {
+        "name": "N. scaptus",
+        "notes": "common; 'is external' (note)"
+      },
+      {
+        "name": "Moxostoma, YOY",
+        "notes": "coll. 5; mac. 1; pap. 7; scart. sp. 2"
+      },
+      {
+        "name": "Erimyzon oblongus",
+        "notes": "2"
+      },
+      {
+        "name": "A. sayanus",
+        "notes": "1-2"
+      },
+      {
+        "name": "L. auritus",
+        "notes": "common"
+      },
+      {
+        "name": "E. olmstedi",
+        "notes": "common"
+      },
+      {
+        "name": "P. crassa",
+        "notes": "few"
+      }
+    ]
+  },
+  "page_3": {
+    "form_type": "Survey field card (handwritten)",
+    "header": "CAPE FEAR",
+    "Survey": "NC",
+    "Drainage": "",
+    "Locality": "Fork Creek, Riverside Rd bridge (SSR 2873) trib Deep R., RM 1.37-1.59; 6.55 air mi NNE of Robbins",
+    "County": "Randolph",
+    "Quadrangle": "Bennett",
+    "Elevation": "",
+    "Water": "clear",
+    "Flow": "N",
+    "Width": "25-40'",
+    "Vegetation": "",
+    "Bottom": "",
+    "Shore": "wood",
+    "Distance from shore": "",
+    "Temperature": {
+      "Air": "",
+      "Water": ""
+    },
+    "Weather": "all cloud",
+    "Depth of Capture": "",
+    "Depth of Water": "to 4'",
+    "Method of Capture": "12' seine",
+    "Date": "23 Oct 2004",
+    "Collected by": "Jenkins, W.C. Starnes, B.H. Tracy",
+    "Time": "1645 - 1745",
+    "Orig. preserv.": "form (suckers)",
+    "General notes": "sampled ~250 m; relatively easy seining; mostly shallow stream; 'flats (shallow) pools'. Stream is Deep R trib at DR RM 58.87; above(?) Hills Dam; notes on bridges: RM 1.5?; next bridge up is RM 3.6?.",
+    "Suckers": [
+      {
+        "name": "Erimyzon oblongus",
+        "count_and_stage": "2 yg",
+        "measurements": ""
+      },
+      {
+        "name": "Moxostoma collapsum",
+        "count_and_stage": "5 yg",
+        "measurements": ""
+      },
+      {
+        "name": "Moxostoma macrolepidotum",
+        "count_and_stage": "1 yg",
+        "measurements": ""
+      },
+      {
+        "name": "Moxostoma pappillosum",
+        "count_and_stage": "7 yg",
+        "measurements": ""
+      },
+      {
+        "name": "Scartomyzon braesius",
+        "count_and_stage": "2 yg",
+        "measurements": ""
+      }
+    ],
+    "note": "see p. 2 for distinguishing characters",
+    "Other species observed": [
+      "Nocomis leptocephalus",
+      "Luxilus albeolus",
+      "Notropis procne",
+      "N. hudsonius",
+      "Aphredoderus sayanus",
+      "Etheostoma olmstedi",
+      "Percina crassa",
+      "Lepomis auritus",
+      "L. macrochirus",
+      "Fundulus rathbuni"
+    ],
+    "marginal_notes": "reddish distal intensities in Mox (all spp?)"
+  },
+  "page_4": {
+    "type": "free_form_notes",
+    "text": "REJ 1971, p. 2 of 2. Handwritten comparative 'distinguishing characters' for suckers: columns headed collapsum / pappillosum / macrolepidotum / (Scartomyzon) [braesius]. Numerous bullet points on body shape, fin margins, scale counts, pigmentation, and mouth/pectoral characters; handwriting largely illegible in scan."
+  },
+  "TRANSCRIPTION NOTES": [
+    "Overall: Four-page set contained one NCSM Aquatic/Marine Field Data Sheet (page 1), two pages of handwritten notes/species lists (pages 2 and 4), and a handwritten survey card summarizing the station (page 3).",
+    "Legibility: Many handwritten entries are faint or partially obscured; several species spellings and numbers could not be read with certainty. Where content was illegible, fields were left blank and the issue noted here.",
+    "Page 1: Field numbers/date/time clear. LOCALITY line contained additional qualifiers that were partially illegible; '... Robbins' clearly present; 'Riverside Rd' and 'Fork C.' legible. Latitude/Longitude interpreted as 35.3870 and 79.6889 but some digits were hard to confirm. 'CURRENT' note included 'mod.' and a second word that appears to be 'swift'. 'PRESERVATIVE' reads 'form'.",
+    "Page 1 collectors line appears to show 'WCS'; full collector names were legible on page 3 and are given there.",
+    "Page 2: Free-form notes. Top note reads 'Jenkins took formal-preserved specimens to Rands Collec (to return later to NCSM)'; institution name partly uncertain. Species items recorded as 'name' with 'notes' only; counts were sometimes given as ranges or qualitative (e.g., common, few). 'N. scaptus' spelling uncertain; may be a different Notropis species.",
+    "Page 3: Several fields (Vegetation, Bottom, exact temperatures, some remarks about bridges and riffles/pools) were only partly readable; they are summarized in 'General notes'. Species list for suckers had measurement columns (e.g., TL/SL) with many numbers that were too faint to read; those were left blank. 'Scartomyzon braesius' spelling taken from page; taxonomic spelling may differ.",
+    "Page 4: Entirely handwritten comparative characters for redhorse species; most lines were not legible at scan resolution; provided a summary only."
+  ]
+}

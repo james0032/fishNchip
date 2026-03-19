@@ -1,0 +1,92 @@
+{
+  "page_1": {
+    "DATE": "21 July 2009",
+    "TIME": "1055-1110",
+    "FIELD#": "WCS-2734",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Guanajibo",
+          "RIVER SUBBASINS": ""
+        },
+        "COUNTRY": "Puerto Rico",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "MUN.": "",
+      "COUNTIES": "San Germán",
+      "MAP SHEET": "",
+      "LOCALITY": "Río Hoconuco at P.R. Rt 358, 2.8 air 2 mi NNW San Germán",
+      "LAT": "18.1180",
+      "LONG": "67.0627",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Same as 2720",
+      "METHOD CAPTURE": "2' bp. Shocker",
+      "DEPTH CAPTURE": "0.2 m",
+      "PRESERVATIVE": "ethan. for."
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland stream",
+      "ELEV.": "2-3 m",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "0.5 m",
+      "CURRENT": "mod.",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "small rubble, ground",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "12344",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "NCSM st# 356 (Kristin's)"
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "species": "Xiphophorus",
+        "count": "1",
+        "notes": "vid"
+      },
+      {
+        "species": "Atya",
+        "count": "common",
+        "notes": "3 rects"
+      },
+      {
+        "species": "Gobionarius",
+        "count": "1",
+        "notes": "rects"
+      },
+      {
+        "species": "Sicydium",
+        "count": "40+",
+        "notes": ""
+      }
+    ],
+    "vial_log_#5": {
+      "E.05": "Sicydium sp",
+      "E.44": ""
+    },
+    "other_notes": "E-25 Blue pundatum ?"
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Handwritten text mostly legible, some crossed-out text ignored, locality text spanned two lines combined. 'bp.' interpreted as 'backpack' abbreviated. Preservative 'ethan. for.' presumed ethanol formalin (not expanded).",
+    "page_2": "Species list legible but some species names and counts were abbreviated or shorthand. 'vid' likely means 'video' or observed visually. '3 rects' unclear, assumed shorthand notes. Vial numbers matched with species where apparent. 'pundatum ?' uncertain spelling, possibly a species or specimen descriptor.",
+    "form_type_page_1": "NCSM Aquatic/Marine Field Data Sheet",
+    "form_type_page_2": "Species list and free-form notes"
+  }
+}

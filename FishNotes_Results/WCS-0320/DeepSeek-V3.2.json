@@ -1,0 +1,147 @@
+{
+  "page_1": {
+    "Aquatic Marine Field Data Sheet (Front)": {
+      "DATE": "11 Aug 1997",
+      "TIME": "1830",
+      "FIELD#": "WCS-1223",
+      "REGIONAL DATA": {
+        "Freshwater": {
+          "STATE": "NC",
+          "COUNTY": "Onslow",
+          "DRAINAGE": "White Oak River",
+          "RIVER": "Queens Cr",
+          "TRIBUTARY": ""
+        },
+        "Marine": {
+          "COUNTRY": "",
+          "STATE": "",
+          "COUNTY": "",
+          "SYSTEM/BASIN": "",
+          "SUBSYSTEM/ESTUARY": "",
+          "BAY/SOUND": "",
+          "LOCAL SITE": ""
+        }
+      },
+      "LOCALE DATA / COLLECTING INFORMATION": {
+        "LOCALITY": "Bridge on Queens Cr. at NC 24/58 E of Maysville, 50 m upstream of bridge",
+        "ELEVATION": "",
+        "LAT / LONG": "34.90694N, -77.19844W",
+        "METHOD CAPTURE": "seine, 25' x 6' with 1/8\" mesh",
+        "STREAM WIDTH": "6 m",
+        "MAX DEPTH": "0.8 m",
+        "WATER": {
+          "TEMP": "",
+          "SALINITY": "fresh",
+          "CURRENT": "slow",
+          "OTHER": ""
+        }
+      },
+      "ECOLOGICAL DATA": {
+        "SUBSTRATE": "sand",
+        "AQUATIC VEGETATION": "none",
+        "BANKS/EMERGENT": "cypress; Taxodium",
+        "LAND USE": "forest",
+        "OTHER ENVIRON. INFO": ""
+      },
+      "ACC. #": "",
+      "ADDITIONAL NOTES/SPECIES LISTS ETC. (on back)": "Species list"
+    }
+  },
+  "page_2": {
+    "Aquatic Marine Field Data Sheet (Back)": {
+      "ADDITIONAL NOTES/SPECIES LISTS": [
+        {
+          "Number": "1",
+          "Name": "Lepisosteus osseus",
+          "Count": "3",
+          "Notes": "100 TL"
+        },
+        {
+          "Number": "2",
+          "Name": "Notemigonus crysoleucas",
+          "Count": "15",
+          "Notes": "50-75 TL"
+        },
+        {
+          "Number": "3",
+          "Name": "Notropis chalybaeus",
+          "Count": "7",
+          "Notes": "50"
+        },
+        {
+          "Number": "4",
+          "Name": "Notropis petersoni",
+          "Count": "19",
+          "Notes": "45-55 TL"
+        },
+        {
+          "Number": "5",
+          "Name": "Notropis chiliticus",
+          "Count": "7",
+          "Notes": "45-55"
+        },
+        {
+          "Number": "6",
+          "Name": "Luxilus chrysocephalus",
+          "Count": "7",
+          "Notes": "60-75 TL"
+        },
+        {
+          "Number": "7",
+          "Name": "Lythrurus ardens",
+          "Count": "1",
+          "Notes": "45 TL"
+        },
+        {
+          "Number": "8",
+          "Name": "Pimephales notatus",
+          "Count": "1",
+          "Notes": "55"
+        },
+        {
+          "Number": "9",
+          "Name": "Ameiurus natalis",
+          "Count": "1",
+          "Notes": "75"
+        },
+        {
+          "Number": "10",
+          "Name": "Esox americanus",
+          "Count": "1",
+          "Notes": "120"
+        }
+      ]
+    }
+  },
+  "page_3": {
+    "W.C. Starnes Collections Card": {
+      "Coll. Act.#": "WCS-1223",
+      "Continent": "North America",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "White Oak River",
+      "Ocean-Region/Const.": "",
+      "ST": "NC",
+      "Co": "Onslow",
+      "Locality": "bridge on Queens Cr. at Rt. 24/58, E of Maysville, 50 m upstream of bridge",
+      "Date": "11 VIII 97",
+      "Time": "18:30",
+      "Coll'rs": "Starnes, Grady",
+      "Method": "seine 25'x6', 1/8\" mesh",
+      "H2O Temp": "",
+      "Current": "slow",
+      "Width": "6 m",
+      "Depth": "0.8 m",
+      "Color": "clear",
+      "Substrate": "sand",
+      "Veget.": "none",
+      "Environs": "cypress swamp",
+      "Comments": "Freshwater. Species list on separate sheet (WCS-1223)."
+    }
+  },
+  "TRANSCRIPTION NOTES": [
+    "Page 1 & 2: Form identified as 'NCSM Aquatic Marine Field Data Sheet'. 'Ecological Data' section title includes 'Aquatic' in handwriting, but printed form label is just 'ECOLOGICAL DATA'. This handwritten addition is included in the key for clarity.",
+    "Page 1: All fields clearly legible. Salinity value 'fresh' is handwritten above the line. The latitude/longitude format uses cardinal directions (N, W) and commas.",
+    "Page 2: Species list on reverse of Page 1. Numbers, names, and counts are clear. Notes include size (e.g., 'TL' for total length).",
+    "Page 3: Form identified as 'W.C. Starnes Collections Card'. All fields are clearly legible. Date uses Roman numeral for month ('VIII'). Method field includes quote marks around mesh size (1/8\"). Comments refer to a separate species list sheet."
+  ]
+}

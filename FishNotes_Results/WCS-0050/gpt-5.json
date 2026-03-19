@@ -1,0 +1,79 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "8 Jan 1970",
+    "TIME": "",
+    "FIELD#": "WCS-0050",
+    "REGIONAL DATA": {
+      "FRESHWATER ONLY": {
+        "CONTINENT": "No. Am.",
+        "PRINCIPAL DRAINAGE (entering sea)": "Albemarle",
+        "SUBBASINS": "Roanoke N. Fk. R.",
+        "COUNTRY": "USA",
+        "ST/PROV": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Montgomery",
+      "MAP SHEET": "",
+      "LOCALITY": "North Fork Roanoke R. off RT 603, ca. 8–9 mi E Blacksburg",
+      "LAT": "37.233? N",
+      "LONG": "80.355? W",
+      "OTHER COORDS": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, R.W. Bouchard",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll#": "0050",
+    "Drainage/System": "Chowan/Roanoke St. Va Co. Montgomery",
+    "Locality": "N. Fk. Roanoke R., 1 mi. off Rt. 603.",
+    "Date": "8 Jan 1970",
+    "Time": "",
+    "Coll'rs": "W.C.S., R.W. Bouchard",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "(species list attached)"
+  },
+  "TRANSCRIPTION NOTES": [
+    "Form types identified: Page 1 – NCSM Aquatic/Marine Field Data Sheet; Page 2 – W.C. Starnes Collections card.",
+    "Several handwritten entries were faint/partially obscured. LAT/LONG on page 1 appear as '37.233? N' and '80.355? W'—final digit(s) were not legible.",
+    "Collector second name is written as 'R.W. Bouchard' but could be read as 'Borchard'; spelling uncertain.",
+    "Page 1 'PRINCIPAL DRAINAGE (entering sea)' read as 'Albemarle' but the line had overwriting; interpreted best as 'Albemarle'.",
+    "An accession number may be scribbled in two places on page 1, but was not clearly legible; 'ACC.#' left blank accordingly.",
+    "A small date-like annotation near the page 1 title ('4/12/01') appears unrelated to any field and was not transcribed into a specific field."
+  ]
+}

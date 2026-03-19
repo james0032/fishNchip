@@ -1,0 +1,164 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "W.C. Starnes Collections card; some handwritten abbreviations and unclear acronyms; name of American town/cross and regional name partly overwritten but transcribed as best as possible",
+    "page_2": "Species list card; some species names abbreviated due to layout; handwritten numerals and notes added beside some species; some handwritten notes partially unclear"
+  },
+  "page_1": {
+    "Coll. Act.#": "601 v",
+    "Date": "25 May 1976",
+    "Time": "",
+    "Coll'rs": "W.C.S., L. Starnes U. Tenn. Regional Envirom Cross",
+    "Continent": "N. Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Beaverdam",
+    "Ocean-Region/Const.": "Pascagoula / Leaf",
+    "ST": "MS",
+    "Co": "Perry",
+    "Locality": "Beaverdam Cr. at MS 15 0.9 GR 4 mi N Richton",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "Silt 5 1/2",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "Spp. list -> 5 x 8 file 31.36238 88.73599"
+  },
+  "page_2": {
+    "System": "Periy [sic] Co., MS Sect. 16-15-15",
+    "Coll. Act.#": "601",
+    "Date": "25 May 1976",
+    "Time": "1700",
+    "Method": "seine",
+    "Locality": "Beaverdam Cr, at MS 15 4 mi N Richton",
+    "H2O Temp": "70°F",
+    "Current": "mod.",
+    "Width": "35 ft",
+    "Depth": "3 ft",
+    "Substrate": "mud, sand",
+    "Vegetation": "shore & veg",
+    "Species": [
+      {
+        "No.": 1,
+        "Species": "Exos americanus",
+        "Cat#": 3
+      },
+      {
+        "No.": 2,
+        "Species": "Elomiger",
+        "Cat#": 14
+      },
+      {
+        "No.": 3,
+        "Species": "Notemathes siculus",
+        "Cat#": 11
+      },
+      {
+        "No.": 4,
+        "Species": "Notropomus crysoleucas",
+        "Cat#": 2
+      },
+      {
+        "No.": 5,
+        "Species": "Notropismipinnis",
+        "Cat#": 1
+      },
+      {
+        "No.": 6,
+        "Species": "N. eximipinnis",
+        "Cat#": 2
+      },
+      {
+        "No.": 7,
+        "Species": "N. texanus",
+        "Cat#": 11
+      },
+      {
+        "No.": 8,
+        "Species": "Ospopedius emiliae",
+        "Cat#": 162,
+        "Notes": "TB 345 11/95"
+      },
+      {
+        "No.": 9,
+        "Species": "Etheymzon vermula",
+        "Cat#": 1
+      },
+      {
+        "No.": 10,
+        "Species": "No=turnus leptocanthus",
+        "Cat#": 5
+      },
+      {
+        "No.": 11,
+        "Species": "N. fumbriis",
+        "Cat#": 16
+      },
+      {
+        "No.": 12,
+        "Species": "N. pululsilvaceous",
+        "Cat#": 10
+      },
+      {
+        "No.": 13,
+        "Species": "F. notatus",
+        "Cat#": 2
+      },
+      {
+        "No.": 14,
+        "Species": "F. mirabilis",
+        "Cat#": 7
+      },
+      {
+        "No.": 15,
+        "Species": "Gambusia affinis",
+        "Cat#": 8
+      }
+    ],
+    "Additional species": [
+      {
+        "No.": 1,
+        "Species": "Amblyopites arionmus",
+        "Cat#": 3
+      },
+      {
+        "No.": 2,
+        "Species": "Elassoma zonatum",
+        "Cat#": 24
+      },
+      {
+        "No.": 3,
+        "Species": "Lepomis machirrus",
+        "Cat#": 11
+      },
+      {
+        "No.": 4,
+        "Species": "L. aunitus",
+        "Cat#": 2
+      },
+      {
+        "No.": 5,
+        "Species": "L. chlorotes salmonides",
+        "Cat#": 1
+      },
+      {
+        "No.": 6,
+        "Species": "Etheostoma chlorosomum",
+        "Cat#": 21
+      },
+      {
+        "No.": 7,
+        "Species": "E. swaini",
+        "Cat#": 66
+      },
+      {
+        "No.": 8,
+        "Species": "Perclia nigrofasciata",
+        "Cat#": ""
+      }
+    ],
+    "Notes": "Most goes in U. Tenn. Coll. (selected specs. ret'd by WCS) Y. Zimpel  N/R"
+  }
+}

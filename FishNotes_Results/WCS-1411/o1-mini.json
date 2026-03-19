@@ -1,0 +1,74 @@
+{
+  "TRANSCRIPTION NOTES": "Form types identified: species list card on page_1, W.C. Starnes Collections card on page_2. Uncertainty in species 'Xererpes fucorum' spelling. Water temperature recorded as '~60', transcribed with tilde. Time field '100' may represent 1:00 but transcribed exactly. Drainage/System/Subsyst. and Ocean-Region/Const. written by hand over printed labels. Depth '1-3' includes foot marks as written.",
+  "page_1": {
+    "Drainage/System/Subsyst.": "PACIFIC/E. NOR/Wash.",
+    "Coll#": "1411",
+    "text": "Strait Juan de Fuca E of Pillar Point, Clallum Co., Wa. 3 July 1981. W & L. Starnes",
+    "species_list": [
+      {
+        "number": "01",
+        "species": "Syngnathus leptorhynchus",
+        "count": "1"
+      },
+      {
+        "number": "02",
+        "species": "Artedius corallinus",
+        "count": "1"
+      },
+      {
+        "number": "03",
+        "species": "Blepsias cirrhosus",
+        "count": "5"
+      },
+      {
+        "number": "04",
+        "species": "Oligocottus snyderi",
+        "count": "2"
+      },
+      {
+        "number": "05",
+        "species": "Embiotica lateralis",
+        "count": "2"
+      },
+      {
+        "number": "06",
+        "species": "Apodichthys flavidus",
+        "count": "2"
+      },
+      {
+        "number": "07",
+        "species": "Xererpes fucorum",
+        "count": "6"
+      },
+      {
+        "number": "08",
+        "species": "Parophrys vetulus",
+        "count": "7"
+      }
+    ],
+    "Det": "WCS 12/81"
+  },
+  "page_2": {
+    "Coll. Act.#": "1411",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Pacific",
+    "Ocean-Region/Const.": "E Nor",
+    "ST": "Wa.",
+    "Co": "Clallam",
+    "Locality": "Strait Juan de Fuca E of Pillar Point",
+    "Date": "3 July 1981",
+    "Time": "100",
+    "Coll'rs": "W & L. S.",
+    "Method": "25' seine",
+    "H2O Temp": "~60",
+    "Current": "",
+    "Width": "",
+    "Depth": "1-3'",
+    "Color": "murky",
+    "Substrate": "rubble, bedrock",
+    "Veget.": "kelp etc.",
+    "Environs": "rocky beach",
+    "Comments": ""
+  }
+}

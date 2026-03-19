@@ -1,0 +1,154 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Some handwriting was difficult to decipher, particularly in locality and method capture fields. Crossed-out map sheet info was ignored. Some abbreviations such as 'c' and 'elth.' were transcribed as-is. Form type: NCSM Aquatic/Marine Field Data Sheet.",
+    "page_2": "Species list handwriting was cursive and partially ambiguous but mostly legible. Numbers such as counts were sometimes unclear (e.g. 7-8). Form type: Free-form species list."
+  },
+  "page_1": {
+    "DATE": "29 Aug 2009",
+    "TIME": "0900 - 0950",
+    "FIELD#": "WCS-2751",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Miss.",
+          "RIVER SUBBASINS": "Ohio / Tenn / Fri. Bord.",
+          "COUNTRY": "USA",
+          "ST./PROV.": "NC"
+        }
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Madison",
+      "MAP SHEET": "",
+      "LOCALITY": "Spring Cr, from AA to 100 m below in Hot Springs 0525/70 bridge",
+      "LAT": "35.8932°",
+      "LONG": "82.8274°",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NC 1062",
+      "COLLECTORS": "W.C. Starnes, B.H. Tracey",
+      "METHOD CAPTURE": "bp shocks (1114 sec)",
+      "DEPTH CAPTURE": "to 1 m",
+      "PRESERVATIVE": "elth."
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "724 m",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "to 2 m",
+      "CURRENT": "fast / sluggish",
+      "COLOR": "tardid",
+      "TEMP": "19.6 C",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "boulder / cobble, silty sand",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "12384",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "species": "Largery amencetus",
+        "count": "3",
+        "notes": "(few sandbank)"
+      },
+      {
+        "species": "Cyr. galatium",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "species": "Campostoma",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "species": "Nozomis micropoga",
+        "count": "\"\"",
+        "notes": ""
+      },
+      {
+        "species": "Lax coccogen",
+        "count": "\"\"",
+        "notes": ""
+      },
+      {
+        "species": "Nstr. kaecidum",
+        "count": "\"\"",
+        "notes": ""
+      },
+      {
+        "species": "R. ottosus",
+        "count": "?",
+        "notes": ""
+      },
+      {
+        "species": "Hyp. negricim",
+        "count": "2",
+        "notes": "(4 reds)"
+      },
+      {
+        "species": "Mox. duquerni",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "species": "Mox. erygthrum",
+        "count": "2",
+        "notes": "large \"kr\""
+      },
+      {
+        "species": "Pylodectis",
+        "count": "1",
+        "notes": "\"\""
+      },
+      {
+        "species": "Lep. acuitus",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "species": "Amblyoplotes supetris",
+        "count": "7-8",
+        "notes": ""
+      },
+      {
+        "species": "Micrip. dolomien",
+        "count": "3",
+        "notes": "(1 ret'd)"
+      },
+      {
+        "species": "Eth. blunmate",
+        "count": "7-8",
+        "notes": ""
+      },
+      {
+        "species": "E. retfilmata",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "species": "E. zonda",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "species": "E. chlorobronche",
+        "count": "1",
+        "notes": ""
+      }
+    ]
+  }
+}

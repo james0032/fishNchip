@@ -1,0 +1,77 @@
+{
+  "page_1": {
+    "Species list": [
+      {
+        "number": "01",
+        "name": "Clinostomus funduloides",
+        "count": "13"
+      },
+      {
+        "number": "02",
+        "name": "Hybopsis hypsinotus",
+        "count": "4"
+      },
+      {
+        "number": "03",
+        "name": "H. labrosa",
+        "count": "10"
+      },
+      {
+        "number": "04",
+        "name": "Nocomis leptocephalus",
+        "count": "4"
+      },
+      {
+        "number": "05",
+        "name": "Notropis chiliticus",
+        "count": "45"
+      },
+      {
+        "number": "06",
+        "name": "N. scepticus",
+        "count": "11"
+      },
+      {
+        "number": "07",
+        "name": "Moxostoma robustum",
+        "count": "3"
+      },
+      {
+        "number": "08",
+        "name": "Percina crassa",
+        "count": "1"
+      }
+    ],
+    "Coll#": "1097",
+    "Location": "Roaring R.-confluence W & Middle prongs, rt 1002-1745 jct., 13 air mi NNE Wilkesboro, Wilkes Co, N.C.",
+    "Date": "8 July 1979",
+    "Collectors": "W. & L. Starnes",
+    "Det": "WCS 12/79"
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "1097",
+      "Drainage/System": "Peedee/Yadkin",
+      "St": "NC",
+      "Co": "Wilkes",
+      "Locality": "Roaring R. confl. W. & Mid. Prongs, rts 1002-1745 jct., 13 air mi. NNE Wilkesboro",
+      "Date": "8 July 1979",
+      "Time": "1830-1930",
+      "Coll'rs": "W & L S",
+      "Method": "12 seine",
+      "H2O Temp": "~75°",
+      "Current": "fast mod.",
+      "Width": "20-50'",
+      "Depth": "1-3+ ft",
+      "Substrate": "rubble, gravel, boulders",
+      "Veget.": "clean",
+      "Color": "",
+      "Shore": "bush",
+      "Comments": "noted H. labrosa from shallow gravel runs"
+    }
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type identified as a species list card with collection number and location header. 'Wilkes Co' abbreviated as 'Wilkes Co' with a stray partial 'Co' on line removed due to illegibility.",
+    "page_2": "Form type identified as a W.C. Starnes Collections card. Handwritten and typed texts combined under the printed field labels. 'Current' field has abbreviation 'fast mod.' interpreted as 'fast moderate'. 'Substrate' includes 'rubble, gravel, boulders'. 'Veget.' notes 'clean'. 'Comments' notes 'noted H. labrosa from shallow gravel runs.' The 'Color' field was blank. Some punctuation and spacing cleaned to clarify values."
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "TRANSCRIPTION NOTES": "Species lists are typed and legible. The W.C. Starnes Collections card is handwritten and mostly clear, though a few rapid pen strokes in substrate and vegetation could be ambiguous (interpreted as 'sand w/ fine gravel', 'open bank', and 'cypress, etc.'). 'tub. males' meaning tuberculate males, and 'y-o-y' read as 'young-of-year' from context. Form types: pages 1 & 2 are species list cards, page 3 is a W.C. Starnes Collections card.",
+  "page_1": {
+    "Header": {
+      "Drainage_System": "CAPE FEAR/BLACK/SOUTH R.",
+      "Coll#": "1088"
+    },
+    "Locality": "South R. - US 701, @ 16 mi S Clinton, Sampson Co., N.C.",
+    "Date": "6 July 1979",
+    "Collectors": "W. & L. Starnes",
+    "Species List": [
+      {
+        "number": "01",
+        "name": "Esox americanus",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "02",
+        "name": "E. niger",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "03",
+        "name": "Anguilla rostrata",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "04",
+        "name": "Hybopsis sp.",
+        "count": "2",
+        "notes": "(tub. males)"
+      },
+      {
+        "number": "05",
+        "name": "Notropis cummingsae",
+        "count": "58",
+        "notes": ""
+      },
+      {
+        "number": "06",
+        "name": "Erimyzon oblongus",
+        "count": "1",
+        "notes": "(y-o-y)"
+      },
+      {
+        "number": "07",
+        "name": "Noturus insignis",
+        "count": "3",
+        "notes": "(1 y-o-y)"
+      },
+      {
+        "number": "08",
+        "name": "Enneacanthus chaetodon",
+        "count": "1",
+        "notes": "(cont'd)"
+      }
+    ]
+  },
+  "page_2": {
+    "Header": {
+      "Drainage_System": "CAPE FEAR/BLACK/SOUTH R.",
+      "Coll#": "1088 (cont'd)"
+    },
+    "Species List": [
+      {
+        "number": "09",
+        "name": "Lepomis auritus",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "10",
+        "name": "Etheostoma olmstedi",
+        "count": "8",
+        "notes": ""
+      },
+      {
+        "number": "11",
+        "name": "E. serriferum",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "12",
+        "name": "Percina crassa",
+        "count": "7",
+        "notes": ""
+      }
+    ],
+    "Det": "WCS 12/79"
+  },
+  "page_3": {
+    "Header": "W.C. STARNES COLLECTIONS",
+    "Coll#": "1088",
+    "Drainage/System": "Cape Fear/Black/Sth R.",
+    "ST": "N.C.",
+    "Co": "Sampson",
+    "Locality": "South R.: US 701, 16 mi S Clinton",
+    "Date": "6 July 1979",
+    "Time": "1930",
+    "Coll'rs": "W. & L. S.",
+    "Method": "seine",
+    "H2O Temp.": "75°",
+    "Current": "med",
+    "Width": "30-46'",
+    "Depth": "1-3'",
+    "Color": "",
+    "Substrate": "sand w/ fine gravel, dark acid stain",
+    "Veget.": "open bank",
+    "Environs": "",
+    "Comments": "Hybopsis = gravid run (species list attached)"
+  }
+}

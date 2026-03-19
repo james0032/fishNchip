@@ -1,0 +1,71 @@
+{
+  "TRANSCRIPTION NOTES": "Form identification: Page 1 is a printed 'NCSM Aquatic/Marine Field Data Sheet' with handwritten entries. Page 2 is a continuation sheet for the same form, containing the 'SPECIES LISTS ETC.' section. The printed form has faint, partially underlined text in the ECOLOGICAL DATA section ('Riparian veg' and 'Bankside cond.'). Most handwriting is legible. Specific uncertainties: 1) The 'FIELD#' is written as 'WCS- 1007' with a space, which is preserved. 2) In 'LOCALE DATA/COLLECTING INFORMATION', the locality description runs across two printed lines, and the specific site detail '~100m upstream of first large curve in river SE of bridge' appears to be a continuation of the LOCALE field. 3) The salinity 'SALINITY:' field entry 'Slgt?' (likely 'Slight?') is ambiguous, the transcription preserves what was written. 4) In ECOLOGICAL DATA, the values for 'Riparian veg' and 'Bankside cond.' are aligned with the printed text but written in the spaces provided; they are transcribed accordingly. 5) The back page (page 2) has a species list numbered 1-6; numbers and names are clear, but the 'notes' column for species 3 contains an entry that may be a specimen count (e.g., '1 spec.') but is transcribed as written.",
+  "page_1": {
+    "DATE": "11 Oct 2007",
+    "TIME": "1400-1500",
+    "FIELD#": "WCS- 1007",
+    "REGIONAL DATA": {
+      "freshwater": {
+        "DRAINAGE": "Cape Fear",
+        "SYSTEM": "Haw",
+        "SUBSYSTEM": "New Hope"
+      },
+      "marine": {
+        "OCEAN": "",
+        "REGION": "",
+        "CONSTITUENT": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "CONTINENT": "N. America",
+      "COUNTRY": "USA",
+      "STATE": "NC",
+      "COUNTY": "Chatham",
+      "LOCALITY": "New Hope River, SR 1008 (New Hope Church Rd.) bridge, 3.1 km W of intersection with SR 1004. ~100m upstream of first large curve in river SE of bridge"
+    },
+    "ECOLOGICAL DATA": {
+      "LAT/LONG": "35.75817, -79.13502",
+      "METHOD CAPTURE": "seine 4.5m, also hand/dip net, angling",
+      "STREAM WIDTH": "~10-11m",
+      "MAX DEPTH": "0.3-1.0m",
+      "CURRENT": "moderate",
+      "SALINITY": "Slgt?",
+      "WATER TEMP": "20.5° C",
+      "COLOR": "moderately stained",
+      "SUBSTRATE": "silt/sand; some gravel",
+      "Riparian veg": "hardwood forest",
+      "Bankside cond.": "steep, eroding",
+      "ENVIRONS": "",
+      "VEGET": ""
+    },
+    "ACC.#": "2007-"
+  },
+  "page_2": {
+    "SPECIES LISTS ETC.": [
+      {
+        "Number": "1",
+        "Name/Notes": "Lepomis macrochirus"
+      },
+      {
+        "Number": "2",
+        "Name/Notes": "Lepomis megalotis"
+      },
+      {
+        "Number": "3",
+        "Name/Notes": "Lepomis microlophus 1 spec."
+      },
+      {
+        "Number": "4",
+        "Name/Notes": "Micropterus salmoides"
+      },
+      {
+        "Number": "5",
+        "Name/Notes": "Notemigonus crysoleucas"
+      },
+      {
+        "Number": "6",
+        "Name/Notes": "Erimyzon oblongus"
+      }
+    ]
+  }
+}

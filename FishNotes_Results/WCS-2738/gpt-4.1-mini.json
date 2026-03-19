@@ -1,0 +1,59 @@
+{
+  "page_1": {
+    "TRANSCRIPTION NOTES": "Form type: NCSM Aquatic/Marine Field Data Sheet. Some handwritten words had unclear spelling and minor ambiguity; presumed best match. LAT and LONG were left blank on the form. Interpretation of METHOD CAPTURE includes handwritten notes above and below the line. 'COUNTRIES' is noted as 'Mun. Las Marias'.",
+    "DATE": "22 Jul 2009",
+    "TIME": "1120 - 1145",
+    "FIELD#": "WCS - 2738",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Añasco",
+          "RIVER SUBBASINS": ""
+        },
+        "COUNTRY": "Puerto Rico",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Mun. Las Marias",
+      "MAP SHEET": "",
+      "LOCALITY": "Rio Cese..." (at end of drive) NW off P.R. Rt. 397 / 3.8 air mi WSW Las Marias",
+      "LAT": "",
+      "LONG": "",
+      "OTHER COORDS": "18.2381 N / 67.6455 W",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Same as 2720",
+      "METHOD CAPTURE": "2 bp / 0.5 m preservative / shadom"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": "",
+      "ACC.#": "NCSU Stat # 37E",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  },
+  "page_2": {
+    "TRANSCRIPTION NOTES": "Handwritten notes on vial/tally numbers and species identifications. Some abbreviated species names and uncertainty markers ('?', '♂', '♀'). Handwriting was moderately clear but some abbreviations uncertain.",
+    "text": "Vial / Tally #\nF41 - Sycidium sp large\nF42-50 - S. punctatrum? (blue smiles)\nF51 - S. sp - large\nF52 - S. punit? ♂\nF53-58 S '' ♀? \nF59-63 S '' ♂?\nF64-81 S. sp.?\nG1-G9 '' ''"
+  }
+}

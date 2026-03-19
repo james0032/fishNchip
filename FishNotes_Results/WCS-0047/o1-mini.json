@@ -1,0 +1,77 @@
+{
+  "TRANSCRIPTION NOTES": "page_1 form type identified as NCSM Aquatic/Marine Field Data Sheet; page_2 form type identified as W.C. Starnes Collections card. Uncertain readings: page_1 LOCALITY \"4.9 air mi L3° NE New Castle\" – handwritten angle/abbreviation unclear; page_1 METHOD CAPTURE \"Se1. cycled\" – handwriting ambiguous; page_2 COMMENTS \"D coarse sand\" – leading character uncertain.",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "7 Jan 1970",
+    "TIME": "",
+    "FIELD#": "WCS-0047",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE BASIN": "Chesapeake Bay",
+        "RIVER SUBBASINS": "James",
+        "COUNTRY": "USA",
+        "ST/PROV": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Craig",
+      "MAP SHEET": "",
+      "LOCALITY": "Craig Co. at Rt 614, 4.9 air mi L3° NE New Castle",
+      "LAT": "37.5354° N",
+      "LONG": "80.0343° W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, R.W. Bouchard",
+      "METHOD CAPTURE": "Se1. cycled",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "NOTES": "* There are 3 crossings of Craig Co. by Rt 314; not sure which one collecting occurred at",
+      "GENERAL HABITAT": "what one",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176"
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll.#": "0047 V/...",
+    "Drainage/System/Subsyst.": "James",
+    "ST": "Va",
+    "Co": "Craig",
+    "Locality": "Craig Co. at Rt. 614",
+    "Date": "7 Jan. 1970",
+    "Time": "",
+    "Coll'rs": "W.C. & R. Bouchard",
+    "Method": "",
+    "H2O Temp.": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "D coarse sand"
+  }
+}

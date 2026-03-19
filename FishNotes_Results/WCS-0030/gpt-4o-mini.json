@@ -1,0 +1,75 @@
+{
+  "TRANSCRIPTION NOTES": "The forms were mostly legible, but there were some unclear or ambiguous characters in the handwritten entries. The main forms identified include the NCSM Aquatic/Marine Field Data Sheet and a W.C. Starnes Collections card.",
+  "page_1": {
+    "DATE": "29 Sep 1969",
+    "TIME": "",
+    "FIELD#": "WCS-0030",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Miss",
+        "BASIN (entering sea)": "Miss",
+        "RIVER SUBBASINS": "Tombigbee",
+        "COUNTRY": "USA",
+        "ST./PROV.": "Tn"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Henry",
+      "MAP SHEET": "",
+      "LOCALITY": "Flat Co. at US 431 / 12.3 mi NE Columbia",
+      "LAT": "35.66353",
+      "LONG": "-86.8301",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "R.W. Brookland"
+    },
+    "METHOD CAPTURE": "",
+    "DEPTH CAPTURE": "",
+    "PRESERVATIVE": "",
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small/large stream, upland/lowland, swamp; beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC.": "on back"
+  },
+  "page_2": {
+    "COLL#": "0830",
+    "Drainage/System": "",
+    "St.": "",
+    "Co.": "",
+    "Locality": "Flat 9 / 45.831",
+    "Date": "",
+    "Time": "",
+    "Coll'rs": "",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "Apr 8 1969 (species list attached)"
+  }
+}

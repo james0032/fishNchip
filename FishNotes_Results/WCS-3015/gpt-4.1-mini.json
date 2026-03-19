@@ -1,0 +1,146 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+      "uncertainties": [
+        "Basin (entering sea) possibly 'Chespeake Bay'",
+        "River Subbasins possibly 'James / Appomattox'",
+        "Counties possibly 'Chesterfield'",
+        "Locality full transcription uncertain due to handwriting; includes location references and coordinates",
+        "Preservative: 'formalin' and 'eth.' written nearby",
+        "General Habitat description is partly hard to distinguish but likely 'large flooded backwater area'",
+        "Color read as 'mod. turbid' (moderately turbid?)",
+        "Salinity is blank but 'abundant SAV' (submerged aquatic vegetation) seems written in the same row",
+        "Acc.# appears to be 19226"
+      ],
+      "notes": "Handwriting is cursive and occasionally hard to decipher exactly. Some values are spread across the lines and written in small cursive."
+    },
+    "page_2": {
+      "form_type": "Species list with abundance and notes",
+      "uncertainties": [
+        "Some species abbreviated or partially illegible like D. cepedon, A. catous, E. gosius, etc.",
+        "Symbols and shorthand for abundance are not formally defined but interpreted intuitively: 'abund.' means abundant, 'common', 'few', '1', '2', 'observ(ed)', 'ret'd' may mean retained, 'D. Neely (photo)' indicating a photograph taken",
+        "One species note reads 'Gambusia holbrooki = 1'",
+        "Species list order and spelling mostly based on handwritten scientific or common names with some abbreviations"
+      ]
+    }
+  },
+  "page_1": {
+    "DATE": "5 Sept 2013",
+    "TIME": "1200 - 1330",
+    "FIELD#": "WCS-3015",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Chespeake Bay",
+          "RIVER SUBBASINS": "James / Appomattox"
+        },
+        "COUNTRY": "USA",
+        "ST./PROV.": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Chesterfield",
+      "MAP SHEET": "photos 53 - 60\nwaypoints 32 + 33\non N side",
+      "LOCALITY": "Backwater area of Appomattox R. ('The Stump Field') 9.4 - 9.8 mi NW of Sutherland 37.29767 = 37.30138 N; 77.63888 - 77.67741 W",
+      "LAT": "",
+      "LONG": "",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "VDGIF",
+      "COLLECTORS": "WC Starnes, GM Hogue, MG Gatens, L.A. Weaver (visitor)",
+      "METHOD CAPTURE": "EF Boat (L. Allan Weaver)",
+      "DEPTH CAPTURE": "to 1 mt",
+      "PRESERVATIVE": "formalin eth.",
+      "ECOLOGICAL DATA": {
+        "GENERAL HABITAT": "shallow large flooded backwater area",
+        "ELEV.": "",
+        "STREAM WIDTH": "",
+        "MAX DEPTH": "1 mt",
+        "CURRENT": "0",
+        "COLOR": "mod. turbid",
+        "TEMP": "",
+        "SALINITY": "abundant SAV",
+        "TIDE": "",
+        "BOTTOM TYPE": "silt",
+        "VEGETATION": "",
+        "SHORE TYPE": "wooded"
+      },
+      "ACC.#": "19226",
+      "ADD. NOTES/SPECIES LISTS ETC.": "backes up from L. chesdiv"
+    }
+  },
+  "page_2": {
+    "SPECIES LIST": [
+      {
+        "species": "D. cepedon",
+        "notes": "abund."
+      },
+      {
+        "species": "C. caprio",
+        "notes": "common"
+      },
+      {
+        "species": "Not. crysolucas",
+        "notes": "''"
+      },
+      {
+        "species": "A. catous",
+        "notes": "few 2 ret'd (L., stor D. Neely (photos))"
+      },
+      {
+        "species": "A. redhlorus",
+        "notes": "''"
+      },
+      {
+        "species": "Esox niger",
+        "notes": "common"
+      },
+      {
+        "species": "Gambusia holbrooki",
+        "notes": "= 1"
+      },
+      {
+        "species": "Morone americana",
+        "notes": "about"
+      },
+      {
+        "species": "Chi. gularus",
+        "notes": "2 observd"
+      },
+      {
+        "species": "L. macro",
+        "notes": "abundant"
+      },
+      {
+        "species": "L. microlophus",
+        "notes": "1"
+      },
+      {
+        "species": "Penu flavescens",
+        "notes": "few"
+      },
+      {
+        "species": "Ei. fusform",
+        "notes": "1 (ret'd)"
+      },
+      {
+        "species": "M. salmolidus",
+        "notes": "abundant"
+      },
+      {
+        "species": "P. nigromac",
+        "notes": "few"
+      }
+    ]
+  }
+}

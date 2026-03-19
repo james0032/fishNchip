@@ -1,0 +1,60 @@
+{
+  "TRANSCRIPTION NOTES": "Form type on page 1 is the 'NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET'. All sections are present and mostly legible, though handwriting poses difficulty for the river subbasin, shore type, and some text in General Habitat and Bottom Type fields. There is no content on page 2.",
+  "page_1": {
+    "DATE": "4 June 2003",
+    "TIME": "2030 - 2115",
+    "FIELD#": "WCS-2452\n= MSR-2003-41",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Miss.",
+        "BASIN (entering sea)": "White",
+        "RIVER SUBBASINS": "White",
+        "COUNTRY": "USA",
+        "ST./PROV.": "AR"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Independence",
+      "MAP SHEET": "",
+      "LOCALITY": "Sullivan Creek at Sandtown Rd., ca. 9.3 air mi. N ctr. Batesville",
+      "LAT": "35.9039",
+      "LONG": "91.6357",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Sec 2456",
+      "COLLECTORS": "Sec 2451",
+      "METHOD CAPTURE": "12' seine",
+      "DEPTH CAPTURE": "to 1 m",
+      "PRESERVATIVE": "formalin, etc."
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "to mod-large upland creek",
+      "(small/large stream, upland/lowland, swamp, beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "6-10 m",
+      "MAX DEPTH": "1 m",
+      "CURRENT": "fast",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "rubble, gravel, silt/sand",
+      "VEGETATION": "",
+      "SHORE TYPE": "tall, rip wood, etc."
+    },
+    "ACC.#": "11363",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "text": ""
+  }
+}

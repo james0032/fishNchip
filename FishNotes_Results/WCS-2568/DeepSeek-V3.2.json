@@ -1,0 +1,72 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a structured 'NCSM Aquatic/Marine Field Data Sheet' with many handwritten entries, some with faint writing and potential for misinterpretation. The date '14 JUN 1979' is clear. The field number is faint but appears to be 'WCS-1410'. Some handwritten annotations are not clearly associated with standard fields: '20' written vertically on the right side near the water body info, and '2' with a line drawn to the latitude/longitude section. The method capture includes a continuation arrow and text written above, below, and around the line, transcribed as best as possible. Page 2 is a handwritten 'W.C. Starnes Collections card' in all caps. Handwriting is generally clear but some specifics are challenging: The 'Drainage/System/Subsyst.' field's 'Chesapeake Bay' and 'WEST R.' are clear, but the preceding word before 'Chesapeake Bay' may be 'ATLANTIC' or 'ATLANTIC COAST'. The locality field includes a potentially crossed-out or overwritten word before 'LITTLE PATUXENT'. 'ST' (state) appears to be 'MD' (Maryland). The method includes '1 12 ft. Sein' and '1' before the standard 'Seining', which was included. Depth values for 'Depth' and 'Depth at Net' appear to be single numbers and were transcribed as such. The collector's surname could be 'Starnes' or 'Stames'; 'Starnes' was chosen based on form context.",
+  "page_1": {
+    "DATE": "14 JUN 1979",
+    "TIME": "0930",
+    "FIELD#": "WCS-1410",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "PRIMARY DRAINAGE": "Chesapeake Bay",
+        "SECONDARY DRAINAGE (SUB)": "Patuxent R.",
+        "WATER BODY": "Little Patuxent River",
+        "RIVER MILE": ""
+      },
+      "MARINE": {
+        "OCEAN-REGION": "",
+        "BASIN": "",
+        "NEAREST CONTINENT/ISLAND": "",
+        "COASTAL FEATURE": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "Bridge at US Rte. 1, 0.8 mi. NW of MD Rte. 216, between Savage and Laurel",
+      "LAT/LONG": "39.14480 -76.81683",
+      "METHOD CAPTURE": "Seine 15 ft. bag seine, 1/8 in. mesh",
+      "STREAM WIDTH": "8 mt",
+      "MAX DEPTH": "0.5 m",
+      "CURRENT": "slow",
+      "SALINITY": "",
+      "COLLECTORS": "W. C. Starnes",
+      "SPECIMEN DISPOSITION": "NCSM 23220, 23226, 23227"
+    },
+    "ECOLOGICAL DATA": {
+      "WATER TEMP": "22",
+      "AIR TEMP": "",
+      "pH": "",
+      "DISSOLVED OXYGEN": "",
+      "CONDUCTIVITY": "",
+      "TURBIDITY (Secchi)": "",
+      "COLOR": "clear",
+      "SUBSTRATE": "silt, sand, some gravel",
+      "VEGETATION": "",
+      "ENVIRONS": "",
+      "COMMENTS": "Shore sampled with seine. 40 meters of shore sampled. Few fish obtained."
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC. ON BACK": "See attached species list"
+  },
+  "page_2": {
+    "Coll. Act.#": "1410",
+    "Continent": "NORTH AMERICA",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "ATLANTIC (?) COAST / CHESAPEAKE BAY / PATUXENT R. (WEST R.)",
+    "Ocean-Region/Const.": "",
+    "ST": "MD",
+    "Co": "",
+    "Locality": "LITTLE PATUXENT RIVER, BRIDGE AT US RTE. 1, 0.8 MI NW MD RTE. 216, BETWEEN SAVAGE AND LAUREL",
+    "Date": "14 JUN 1979",
+    "Time": "0930",
+    "Coll'rs": "W.C. STARNES",
+    "Method": "1 12 FT. SEIN, SEINING",
+    "H2O Temp": "22° C",
+    "Current": "SLOW",
+    "Width": "8 M",
+    "Depth": "0.5",
+    "Depth at Net": "0.5",
+    "Color": "CLEAR",
+    "Substrate": "SILT, SAND, SOME GRAVEL",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "SHORE SAMPLED WITH SEINE, 40 M OF SHORE SAMPLED, FEW FISH OBTAINED"
+  }
+}

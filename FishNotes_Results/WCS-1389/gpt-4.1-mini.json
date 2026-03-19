@@ -1,0 +1,56 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "Species list card",
+      "notes": "Species names and quantities were clear; no legibility issues."
+    },
+    "page_2": {
+      "form_type": "W.C. Starnes Collections card",
+      "notes": "Handwritten cursive text was transcribed with best effort; some words in 'Comments' and 'Veget.' were partially ambiguous but transcribed as close as possible."
+    }
+  },
+  "page_1": {
+    "GREAT BASIN/WARNER BASIN": "",
+    "Coll#": "1389",
+    "Location": "Twentymile Creek 7 air mi SW Adel, Lake Co., Ore.",
+    "Date": "20 June 1981",
+    "Collectors": "W. & L. Starnes",
+    "Species List": [
+      {
+        "Number": "01",
+        "Species": "Rhinichthys osculus",
+        "Count": "37"
+      },
+      {
+        "Number": "02",
+        "Species": "Catostomus warnerensis",
+        "Count": "1"
+      }
+    ],
+    "Det": "WCS 8/81"
+  },
+  "page_2": {
+    "W. C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "1389",
+      "Continent": "N. Am.",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "Great Basin / Warner",
+      "ST": "Ore.",
+      "Co": "Lake",
+      "Locality": "Twentymile C. - 7 air mi SW Adel.",
+      "Date": "20 Jun 1981",
+      "Time": "",
+      "Coll'rs": "W. & L. S.",
+      "Method": "seine 12'",
+      "H2O Temp": "75 °F",
+      "Current": "mod. 10-15'",
+      "Width": "75",
+      "Depth": "1-2'",
+      "Color": "Clear",
+      "Substrate": "gravel - sand - silt",
+      "Veget.": "marginal - submersed",
+      "Environs": "open sage - juniper - sage",
+      "Comments": "Collected above  foil valley floor @ ½ mi ^ onduer from veget. - 1' depth - along bank"
+    }
+  }
+}

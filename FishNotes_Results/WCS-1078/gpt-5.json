@@ -1,0 +1,119 @@
+{
+  "page_1": {
+    "card_type": "Species list card",
+    "header": {
+      "title": "PEEDEE/ROCKY R.",
+      "Coll#": "1078",
+      "Locality": "Goose Cr. - Rt. 1524 @ 4 mi E US 74, 0.7 mi S Mecklenburg Co. line, Union Co., N.C.",
+      "Date": "4 July 1979.",
+      "Collectors": "W. & L. Starnes"
+    },
+    "species_list": [
+      {
+        "no": "01",
+        "name": "Clinostomus funduloides",
+        "count": "8",
+        "notes": ""
+      },
+      {
+        "no": "02",
+        "name": "Nocomis leptocephalus",
+        "count": "4",
+        "notes": ""
+      },
+      {
+        "no": "03",
+        "name": "Hybopsis hypsinotus",
+        "count": "42",
+        "notes": ""
+      },
+      {
+        "no": "04",
+        "name": "Notropis alborus",
+        "count": "5",
+        "notes": ""
+      },
+      {
+        "no": "05",
+        "name": "N. altipinnis",
+        "count": "18",
+        "notes": ""
+      },
+      {
+        "no": "06",
+        "name": "N. analostanus",
+        "count": "6",
+        "notes": ""
+      },
+      {
+        "no": "07",
+        "name": "N. chiliticus",
+        "count": "10",
+        "notes": ""
+      },
+      {
+        "no": "08",
+        "name": "Lepomis auritus",
+        "count": "4",
+        "notes": ""
+      }
+    ],
+    "footer_note": "(cont'd)"
+  },
+  "page_2": {
+    "card_type": "Species list card (cont.)",
+    "header": {
+      "title": "PEEDEE/ROCKY R.",
+      "Coll#": "1078 (cont)"
+    },
+    "species_list": [
+      {
+        "no": "09",
+        "name": "Lepomis macrochirus",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "no": "10",
+        "name": "Etheostoma flabellare",
+        "count": "6",
+        "notes": ""
+      },
+      {
+        "no": "11",
+        "name": "E. olmstedi",
+        "count": "23",
+        "notes": ""
+      }
+    ],
+    "notes": "Det WCS 12/79"
+  },
+  "page_3": {
+    "form_type": "W.C. STARNES COLLECTIONS",
+    "header": {
+      "Coll#": "1078"
+    },
+    "Drainage/System": "Peedee/Rocky",
+    "St": "N.C.",
+    "Co": "Union",
+    "Locality": "Goose C. - Rt. 1524 @ 4 mi E US 74, 0.7 mi S Mecklenburg Co. line",
+    "Date": "4 July 1979",
+    "Time": "1800",
+    "Coll'rs": "W. & L. S.",
+    "Method": "seine",
+    "H2O Temp": "",
+    "Current": "mod",
+    "Width": "15'",
+    "Depth": "1-2'",
+    "Substrate": "sand, gravel, rubble",
+    "Veget": "",
+    "Color": "clear",
+    "Shore": "decid woods",
+    "Comments": "1 - Natrix",
+    "footer_note": "(species list attached)"
+  },
+  "page_4": {
+    "text": "Herp: cat. 29 Nov 2000\nNerodia sipedon NCSM 61634"
+  },
+  "TRANSCRIPTION NOTES": "Form types: pages 1–2 are typed species list cards; page 3 is a W.C. STARNES COLLECTIONS card; page 4 is a handwritten note on the reverse. Handwriting on page 3 is partly abbreviated. 'Date' on page 3 was somewhat unclear; interpreted as '4 July 1979' based on legibility and corroborating typed cards. 'Current' read as 'mod' (moderate). 'Shore' read as 'decid woods' (abbrev. for deciduous woods). 'Comments' appears to read '1 - Natrix' (old genus name for water snake), supported by page 4 note about Nerodia sipedon. All other fields and species names transcribed as seen; abbreviations (e.g., 'N.' for Notropis, 'E.' for Etheostoma) preserved."
+}

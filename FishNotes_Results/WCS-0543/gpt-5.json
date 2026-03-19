@@ -1,0 +1,54 @@
+{
+  "page_1": {
+    "form_type": "W.C. STARNES COLLECTIONS",
+    "Coll. Act.#": "543",
+    "Continent": "N. Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "W. Cen Atl",
+    "ST": "FL",
+    "Co": "Monroe",
+    "Locality": "Ohio Key",
+    "Date": "2/28/76",
+    "Time": "",
+    "Coll'rs": "G. Tolbert",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "1 Gymnothorax moringa",
+    "printed_note": "Collection Lists Filed Separately by Drainage/System, Ocean-Region/Const., or Continent/Country/ST. (Territorials)."
+  },
+  "page_2": {
+    "form_type": "W.C. STARNES card",
+    "Drainage/System": "Atlantic O.",
+    "Coll#": "543; wm/FL-18",
+    "Co.": "Monroe",
+    "St.": "Fla.",
+    "Locality": "Ohio Key",
+    "Date": "2/28/76",
+    "Time": "",
+    "Coll'rs": "G. Tolbert",
+    "Method": "?",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Shore": "",
+    "Comments": "",
+    "species_list": [
+      {
+        "No. Spns.": "1",
+        "Species": "Gymnothorax moringa"
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": "Both pages are W.C. STARNES collection cards. Page 1 is the standard 'W.C. STARNES COLLECTIONS' summary card; page 2 is a typed species list card. Handwriting was light; several fields were left blank. Uncertainties: 'Continent' read as 'N. Am' (could be abbreviated); 'Ocean-Region/Const.' read as 'W. Cen Atl' (abbrev. for West Central Atlantic). Page 2 top-right 'Coll#' included '543' plus a handwritten fragment that looks like 'wm/FL-18'—transcribed as written but uncertain. 'Method' on page 2 is a single handwritten '?' mark. Species name clearly reads 'Gymnothorax moringa'. Dates appear as 2/28/76 on both pages."
+}

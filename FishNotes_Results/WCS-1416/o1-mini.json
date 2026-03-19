@@ -1,0 +1,89 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "page_1 identified as a species list card; header fields transcribed from top of first image",
+    "page_1 notes column contains literal double-quote marks '\"' indicating ditto; entry 07 has no ditto",
+    "page_2 identified as a W.C. Starnes Collections card",
+    "page_2 'Current' field handwritten as 'along' or possibly 'sluggish'; transcribed as 'along (?)'",
+    "page_2 'Veget.' field is a tilde '~'",
+    "page_2 Comments are multiple lines of scribbled species notes combined into one semicolon-separated string",
+    "page_3 free-form text begins with 'Expand Hayes Cr.' but first word uncertain; transcribed as read"
+  ],
+  "page_1": {
+    "Drainage/System": "CUMBERLAND (upper)",
+    "Coll#": "1416",
+    "Locality": "Marsh Cr. (?) 0.2 mi S Rt 1240-Rt 592 jct 4 mi E Pine Knot, McCreary Co., Ky.",
+    "Date": "25 July 1981",
+    "Coll'rs": "W & L Starnes",
+    "Species List": [
+      {
+        "Number": "01",
+        "Species": "Notropis rubellus",
+        "Count": "5",
+        "Notes": "n/r"
+      },
+      {
+        "Number": "02",
+        "Species": "Catostomus commersoni",
+        "Count": "5+",
+        "Notes": "\""
+      },
+      {
+        "Number": "03",
+        "Species": "Hypentelium",
+        "Count": "2",
+        "Notes": "\""
+      },
+      {
+        "Number": "04",
+        "Species": "Ictalurus melas",
+        "Count": "1",
+        "Notes": "\""
+      },
+      {
+        "Number": "05",
+        "Species": "Lepomis macrochirus",
+        "Count": "5+",
+        "Notes": "\""
+      },
+      {
+        "Number": "06",
+        "Species": "Lepomis macrochirus x megalotis?",
+        "Count": "1",
+        "Notes": "\""
+      },
+      {
+        "Number": "07",
+        "Species": "Percina maculata",
+        "Count": "3",
+        "Notes": ""
+      }
+    ]
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll. Act.#": "1416",
+    "Continent": "",
+    "Country": "",
+    "Drainage/System/Subsyst.": "Cumb (upper)",
+    "Ocean-Region/Const.": "",
+    "ST": "Ky.",
+    "Co": "McCreary",
+    "Locality": "Marsh Cr. ? .2 mi S Rt1470-592 jct 4 mi E Pine Knot",
+    "Date": "25 July 1981",
+    "Time": "",
+    "Coll'rs": "W. & L. S.",
+    "Method": "seine",
+    "H2O Temp": "75°",
+    "Current": "along (?)",
+    "Width": "15'",
+    "Depth": "1-3'",
+    "Color": "murky",
+    "Substrate": "sand - silt",
+    "Veget.": "~",
+    "Environs": "rip. bank - grass - trees",
+    "Comments": "N. rubellus - 5 w/ n/r; L. macrochirus - 5 w/12; Hypentelium 4/12; Catostomus n/r (basal?); I. melas - 1 + trib 3-4'; 3 - P. maculata"
+  },
+  "page_3": {
+    "text": "Expand Hayes Cr. - tiny & polluted w/domestic"
+  }
+}

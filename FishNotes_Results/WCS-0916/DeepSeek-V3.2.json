@@ -1,0 +1,67 @@
+{
+  "page_1": {
+    "DATE": "27 Apr 1987",
+    "TIME": "1130",
+    "FIELD #": "WCS-2186",
+    "REGIONAL DATA": {
+      "Freshwater": {
+        "CONTINENT": "",
+        "COUNTRY": "USA",
+        "STATE": "NC",
+        "COUNTY": "Wake",
+        "DRAINAGE": "Neuse",
+        "SYSTEM": "Crabtree Creek",
+        "SUBSYSTEM": ""
+      },
+      "Marine": {
+        "OCEAN": "",
+        "REGION": "",
+        "CONSTITUENT WATER": "",
+        "NEAREST CONTINENTAL LAND": ""
+      }
+    },
+    "LOCALE DATA": {
+      "LOCALITY": "About 0.9 mi. N of jet. of US70 with I-40 in SW Raleigh, just upstream from Glen Eden Rd. bridge crossing. Site = E (upstream) of Glen Eden Dr. crossing.",
+      "COORDINATES": "35.77737°N / 78.67548°W"
+    },
+    "COLLECTING INFORMATION": {
+      "METHOD OF CAPTURE": "Seine, 4.5m",
+      "SALINITY": ""
+    },
+    "ECOLOGICAL DATA": {
+      "STREAM WIDTH": "5-6m",
+      "MAXIMUM DEPTH": "0.5m",
+      "CURRENT": "mod",
+      "SUBSTRATE": "Silt, sand, gravel, some rock.",
+      "VEGETATION": "Grass, submergent aquatic veg.",
+      "AQUATIC ENVIRONS": "Lotic stream, pool and riffle (pools sampled).",
+      "WATER QUALITY": "",
+      "OTHER": "Clear, sun"
+    },
+    "ACC. #": "1987-06-30-01",
+    "ADD. NOTES / SPECIES LISTS ETC.": "Abundance = 300+; large numbers of Fundulus olivaceus and Etheostoma nigrum, few Lepomis macrochirus and Noturus leptacanthus."
+  },
+  "page_2": {
+    "text": "Species list: 1. Fundulus olivaceus, 2. Etheostoma nigrum, 3. Lepomis macrochirus, 4. Noturus leptacanthus. Collections at USNM and NCSM."
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1_notes": [
+      "Form identified as 'NCSM Aquatic/Marine Field Data Sheet'.",
+      "DATE field: The day '27' and month 'Apr' are handwritten. The year '1987' is handwritten and clear.",
+      "FIELD #: Handwritten clearly as 'WCS-2186'.",
+      "REGIONAL DATA: Under 'Freshwater', 'COUNTRY', 'STATE', 'COUNTY', 'DRAINAGE', 'SYSTEM' are handwritten. 'CONTINENT' and 'SUBSYSTEM' were left blank.",
+      "LOCALE DATA: Handwriting spans two printed lines. 'COORDINATES' provided as a pair of decimal degrees with cardinal directions, separated by slash as per instruction.",
+      "METHOD OF CAPTURE: Handwritten clearly as 'Seine, 4.5m'.",
+      "ECOLOGICAL DATA: Values for STREAM WIDTH, MAXIMUM DEPTH, and CURRENT written above printed lines. 'SUBSTRATE', 'VEGETATION', and 'AQUATIC ENVIRONS' are handwritten descriptions. 'WATER QUALITY' and 'OTHER' sections had only 'Clear, sun' written in a box that may correspond to 'OTHER'. This has been placed there.",
+      "ADD. NOTES: Handwritten note transcribed in full.",
+      "Page 2 is a free-form note/species list continuation, treated as a text block."
+    ],
+    "legibility_issues": [
+      "No significant legibility issues; all handwriting is clear and unambiguous.",
+      "No crossed-out text or scribbles present."
+    ],
+    "unassociated_text": [
+      "No text found that could not be associated with a specific form field."
+    ]
+  }
+}

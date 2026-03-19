@@ -1,0 +1,51 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1 is a structured 'NCSM Aquatic/Marine Field Data Sheet' with handwritten entries.",
+    "Handwriting is generally clear.",
+    "'ACC.' field partially overwritten; transcribed as read.",
+    "'TOTAL NO. SPECIES' and 'TOTAL NO. SPECIMENS' text is pre-printed; the '4' and '28' are handwritten.",
+    "'ADD. NOTES' field on page 2 is blank."
+  ],
+  "page_1": {
+    "DATE": "13 APR 1994",
+    "TIME": "1400",
+    "FIELD #": "WCS-3942",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "STREAM": "",
+        "COUNTY": "Grady",
+        "DRAINAGE": "Florida Panhandle (Perdido River Drainage?)"
+      },
+      "MARINE": {
+        "BAY": "",
+        "INLET": "",
+        "COUNTY": "",
+        "ESTUARY": ""
+      }
+    },
+    "LOCALE DATA / COLLECTING INFORMATION": {
+      "STATE": "FL",
+      "LOCALITY": "Hwy 87 crossing of Alligator Cr, 3.2 air mi SW Sumatra, FL. (30°03'00''N, 85°03'00''W)"
+    },
+    "LATITUDE / LONGITUDE": "30°03'00''N, 85°03'00''W",
+    "METHOD CAPTURE": "Seine, 10 ft",
+    "STREAM WIDTH": "1.5 m",
+    "MAX DEPTH": "0.3 m",
+    "CURRENT": "Fast",
+    "ECOLOGICAL DATA": {
+      "SALINITY": "",
+      "TEMP": "17°C",
+      "COLOR": "Brownish-tan",
+      "SUBSTRATE": "Clay, Sand",
+      "VEGETATION": "Moderate growth of aquatic plants",
+      "SURROUNDINGS": "Pine woods",
+      "MISC.": ""
+    },
+    "ACC.": "1999-",
+    "TOTAL NO. SPECIES": "4",
+    "TOTAL NO. SPECIMENS": "28"
+  },
+  "page_2": {
+    "ADD. NOTES / SPECIES LISTS ETC. ON BACK": ""
+  }
+}

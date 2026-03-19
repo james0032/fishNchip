@@ -1,0 +1,140 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Legible handwritten text in many fields; some abbreviations and scientific names. Form type: NCSM Aquatic/Marine Field Data Sheet.",
+    "page_2": "Species names and counts mostly legible; some abbreviations in species names and tally counts. Some text difficult to interpret fully (e.g. crossed-out or partially unclear notes). Form type: Species tally list."
+  },
+  "page_1": {
+    "DATE": "13 Sept 2011",
+    "TIME": "0945-1245 / 1800-1530",
+    "FIELD#": "WCS-2936",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "Miss R.",
+        "RIVER SUBBASINS": "Ohio / Tenn / Little",
+        "COUNTRY": "USA",
+        "ST./PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Blount",
+      "MAP SHEET": "",
+      "LOCALITY": "Little R. by TN 73, ~200 m below confl. of West Prong Little R. (the \"LR\") in Great Smokey Mtns, nat. park.",
+      "LAT": "35.6612",
+      "LONG": "83.7092",
+      "OTHER COORDS": "Google map 15.8 air mi ESE Maryville NPS GPSM-2011-SCI-0052",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, G.M. Hague, M. Moorman, T. Cufney, E. Staub, D. Henschel, R. Knight, Kathryn Kilb",
+      "METHOD CAPTURE": "bp. shadow and 16.5 N depth capture, 76-1.5 m preser[vative]",
+      "GENERAL HABITAT": "Small mountain river",
+      "ELEV.": "30 m",
+      "STREAM WIDTH": "32-3 m",
+      "MAX DEPTH": "",
+      "CURRENT": "fast/ mod.",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "boulder/cobble, sand, gravel",
+      "VEGETATION": "",
+      "SHORE TYPE": "forest",
+      "ACC.#": "12646",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "name": "Lamprey?",
+        "I": 1,
+        "I_Comment": "costanus",
+        "I_Count": 1,
+        "I_Rate": 1,
+        "L": "galegae",
+        "L_Count": 1,
+        "L_Rate": 1,
+        "few": ""
+      },
+      {
+        "name": "Campostoma anomalum",
+        "count": 27,
+        "note": 4
+      },
+      {
+        "name": "Cypr. galactura",
+        "count": "",
+        "note": ""
+      },
+      {
+        "name": "Hybop. amphops",
+        "count": 43,
+        "note": 10
+      },
+      {
+        "name": "Lux. coccogenis",
+        "count": 151,
+        "note": 38
+      },
+      {
+        "name": "Noc - micropogon",
+        "count": 30,
+        "note": 4
+      },
+      {
+        "name": "Notr. leuciodus",
+        "count": 165,
+        "note": 75
+      },
+      {
+        "name": "Nc. talaseopus",
+        "count": 181,
+        "note": 151
+      },
+      {
+        "name": "Hyptotadon migrins",
+        "count": 11,
+        "note": 3
+      },
+      {
+        "name": "Catlus caroline",
+        "count": 26,
+        "note": 5
+      },
+      {
+        "name": "M. sedolomiea",
+        "count": 6,
+        "note": 2
+      },
+      {
+        "name": "E. newmaril",
+        "count": 9,
+        "note": 4
+      },
+      {
+        "name": "S. ruf.",
+        "count": 54,
+        "note": 4
+      },
+      {
+        "name": "E. tennescensis",
+        "count": 31,
+        "note": 7
+      },
+      {
+        "name": "E. vulneratum",
+        "count": 4,
+        "note": 3
+      }
+    ]
+  }
+}

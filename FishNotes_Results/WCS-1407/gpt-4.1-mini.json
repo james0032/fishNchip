@@ -1,0 +1,59 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "Species list card",
+      "notes": "Species scientific names and numbers clearly typed. 'UT' abbreviation likely for unidentified tag or unit type."
+    },
+    "page_2": {
+      "form_type": "W.C. Starnes Collections card",
+      "notes": "Some handwritten cursive text required interpretation, especially in 'Comments' and 'Veget.' fields. 'flow' and 'temp' are abbreviated. 'Alt' symbol (degree) used in H2O Temp, context read as 65°. 'Current' interpreted as 'slow' despite unclear handwriting. Minor uncertainty in 'Environs' (interpreted as 'field - resp. trees')."
+    }
+  },
+  "page_1": {
+    "location": "CHEHALIS/BLACK",
+    "Coll#": "1407",
+    "Locality": "Salmon Creek @ 1 mi E I-5, @ 6 mi S Tumwater, Thurston Co., Wa.",
+    "Date": "2 July 1981",
+    "Collectors": "W & L Starnes, H. Beecher",
+    "species_list": [
+      {
+        "No": "01",
+        "Name": "Novumbra hubbsi",
+        "Count": "112",
+        "Notes": "(14 UT)"
+      },
+      {
+        "No": "02",
+        "Name": "Gasterosteus aculeatus",
+        "Count": "17",
+        "Notes": "(UT)"
+      }
+    ],
+    "Det": "WCS 8/81"
+  },
+  "page_2": {
+    "W. C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "1407",
+      "Continent": "N. Am.",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "Chehalis / Black",
+      "Ocean-Region/Const.": "",
+      "ST": "Wa.",
+      "Co": "Thurston",
+      "Locality": "Salmon Cr. @ 1 mi E I-5 c 6 mi S Tumwater",
+      "Date": "2 July 1981",
+      "Time": "12-1230",
+      "Coll'rs": "W. & L. S., H. Beecher",
+      "Method": "seine",
+      "H2O Temp": "65°",
+      "Current": "slow",
+      "Width": "6'",
+      "Depth": "3'",
+      "Color": "brown",
+      "Substrate": "silt",
+      "Veget.": "grass, subsequent",
+      "Environs": "field - resp. trees",
+      "Comments": "Novumbra very abundant in marginal veget."
+    }
+  }
+}

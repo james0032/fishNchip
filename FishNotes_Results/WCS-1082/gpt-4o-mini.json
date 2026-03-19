@@ -1,0 +1,115 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Species names and their counts are mostly clear. Some species are abbreviated. Handwriting is generally legible with minor variations in clarity for certain names.",
+    "page_2": "Species list is clearly labeled and content is legible, but one species name on line 10 has a character that is ambiguous.",
+    "page_3": "Some handwritten entries are difficult to read, particularly in the comments section where the handwriting is less clear. The structure is consistent with the W.C. Starnes Collections card."
+  },
+  "page_1": {
+    "Collector": "W. & L. Starnes",
+    "Date": "5 July 1979",
+    "Location": {
+      "Locality": "Lumber R. -by Wagram-Maxton Hy @ 5 mi SSE Wagran, Scotland Co., N.C.",
+      "Field#": "1082"
+    },
+    "Species": [
+      {
+        "Number": "01",
+        "Name": "Esox americanus",
+        "Count": "3",
+        "Notes": ""
+      },
+      {
+        "Number": "02",
+        "Name": "E. niger",
+        "Count": "1 (juv)",
+        "Notes": ""
+      },
+      {
+        "Number": "03",
+        "Name": "Hybopsis sp.",
+        "Count": "12 (25-77 mm SL incl tub. male)",
+        "Notes": ""
+      },
+      {
+        "Number": "04",
+        "Name": "Minytrema melanops",
+        "Count": "29 (y-o-y)",
+        "Notes": ""
+      },
+      {
+        "Number": "05",
+        "Name": "Noturus gyrinus",
+        "Count": "3",
+        "Notes": ""
+      },
+      {
+        "Number": "06",
+        "Name": "N. insignis",
+        "Count": "13",
+        "Notes": "(cont'd)"
+      }
+    ]
+  },
+  "page_2": {
+    "Species": [
+      {
+        "Number": "07",
+        "Name": "Aphredoderus sayanus",
+        "Count": "8",
+        "Notes": ""
+      },
+      {
+        "Number": "08",
+        "Name": "Chologaster cornuta",
+        "Count": "17",
+        "Notes": ""
+      },
+      {
+        "Number": "09",
+        "Name": "Elassoma zonatum",
+        "Count": "4",
+        "Notes": ""
+      },
+      {
+        "Number": "10",
+        "Name": "Etheostoma olmstedi",
+        "Count": "8 (7 y-o-y)",
+        "Notes": ""
+      },
+      {
+        "Number": "11",
+        "Name": "E. serriferum",
+        "Count": "11",
+        "Notes": ""
+      },
+      {
+        "Number": "12",
+        "Name": "Percina crassa",
+        "Count": "1 (juv)",
+        "Notes": ""
+      }
+    ]
+  },
+  "page_3": {
+    "Collector": "W. C. Starnes",
+    "Field#": "1082",
+    "Drainage/System": "Peedee/Lumber",
+    "Locale": {
+      "Locality": "Lumber R. @ 5 mi SSE Wagram",
+      "Co": "Scotland"
+    },
+    "Date": "5 July 1979",
+    "Time": "",
+    "Collectors": "W.S.",
+    "Method": "25, 12 ounce",
+    "H2O Temp": "",
+    "Current": "moderate",
+    "Width": "40",
+    "Depth": "1-6 ft",
+    "Substrate": "sand - shingle",
+    "Vegetation": "phragmites",
+    "Environs": "acid bottom",
+    "Comments": "Hybopsis in sand shale w/ 1 inch gravel",
+    "text": ""
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "PAGE 1: The date field appears to say 'July 1973'. The time is left blank.",
+    "PAGE 1: There is text written in a circle over the 'COUNTY/STATE' section, possibly noting a later update or review (includes '7/31/01'), which appears to be an annotation not related to this collection event.",
+    "PAGE 1: Some collector names, methods, and general habitat descriptions are present in cursive handwriting and are partially hard to read; best attempt was made.",
+    "PAGE 2: The 'Coll#' and 'Drainage/System' fields contain some unclear portions due to small, tight handwriting. Best effort was made. 'Color', 'Veget', 'Substrate' have unclear/partial information.",
+    "PAGE 2: 'Spp. name (bucket)' is written in comments—it's unclear if this is a species list or just a note that a list is attached (not present here)."
+  ],
+  "page_1": {
+    "form_type": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "July 1973",
+    "TIME": "",
+    "FIELD#": "WCS-0186",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Atlantic",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "USA",
+        "ST/PROV": "SC"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Colleton",
+      "MAP SHEET": "",
+      "LOCALITY": "Edisto Beach\nEdisto Beach State Park",
+      "LAT": "32.485° N",
+      "LONG": "80.3060° W",
+      "OTHER COORDS": ""
+    },
+    "VESSEL": "",
+    "CRUISE": "",
+    "STA#": "",
+    "PERMIT": "",
+    "COLLECTORS": "WC Starnes, U.TN. Ich. Class",
+    "METHOD CAPTURE": "Angling / Seines",
+    "DEPTH CAPTURE": "",
+    "PRESERVATIVE": "",
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "S. marsh. hammerhead caught beach casting",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "2'",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "Sand",
+      "COLOR": "",
+      "VEGETATION": "",
+      "SHORE TYPE": "Beach"
+    },
+    "ACC.#": "9176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. STARNES COLLECTIONS CARD",
+    "Coll#": "0186",
+    "Drainage/System": "W. N. Atl. ... S.C. Co. Colleton",
+    "Locality": "Edisto Beach",
+    "Date": "July 1973",
+    "Time": "",
+    "Coll'rs": "WCS, U.T. Ich. Class",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Color": "",
+    "Veget": "",
+    "Comments": "@ Hamlets, Tropidens, Sphynae (beach - bucket)\n(species list attached)"
+  }
+}

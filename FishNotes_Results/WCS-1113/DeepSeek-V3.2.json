@@ -1,0 +1,59 @@
+```json
+{
+    "TRANSCRIPTION NOTES": "Page 1 is a structured NCSM Aquatic/Marine Field Data Sheet with handwritten entries. All writing is generally legible. The printed text 'NCSM Aquatic / Marine Field Data Sheet' is present at the top. 'Sect.' appears to be an abbreviation for Section in the printed form. The written text next to 'ADD. NOTES/SPECIES LISTS ETC.' spans onto a second line, which has been transcribed in full. Page 2 is a standard 'W.C. Starnes Collections' card with handwritten entries. All writing is legible. The written text for 'Locality' and 'Comments' spans multiple lines; line breaks are not preserved, but all content is included. The field 'H2O Temp' is written as '19° C' and transcribed as-is. The form types are identified for each page.",
+    "page_1": {
+        "DATE": "15 JAN 2004",
+        "TIME": "1000-1400",
+        "FIELD#": "WCS-111",
+        "REGIONAL DATA": {
+            "STATE/PROV.": "Bahia",
+            "CO/MAHAKAM": "Brazil",
+            "DRAINAGE/RIVER SYSTEM": "Rio Sao Francisco",
+            "OCEAN REGION": ""
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "Corrente, near bridge on road to Tabocas, Rio Corrente; trib Rio Carinhanha, Rio Sao Francisco drainage",
+            "LAT/LONG": "",
+            "SECT.": "",
+            "TOWN": "",
+            "METHOD CAPTURE": "Seine, dipnets",
+            "STREAM WIDTH": "",
+            "MAX DEPTH": "",
+            "CURRENT": "",
+            "SALINITY": ""
+        },
+        "ECOLOGICAL DATA": {
+            "WATER TEMP": "",
+            "COLOR": "",
+            "SUBTRA": "",
+            "VEGETATION": "",
+            "ENVIRONS": ""
+        },
+        "ACC.#": "",
+        "ADD. NOTES/SPECIES LISTS ETC.": "Collectors: W. C. Starnes, L. M. Page, J. Maclaine, R. E. M. I. 15 specimens preserved in EtOH"
+    },
+    "page_2": {
+        "Coll. Act.#": "WCS-111",
+        "Continent": "S. America",
+        "Country": "Brazil",
+        "Drainage/System/Subsyst.": "Rio Sao Francisco",
+        "Ocean-Region/Const.": "",
+        "ST": "Bahia",
+        "Co": "",
+        "Locality": "Corrente, near bridge on road to Tabocas, Rio Corrente; trib Rio Carinhanha, Rio Sao Francisco drainage",
+        "Date": "15 Jan 2004",
+        "Time": "1000-1400",
+        "Coll'rs": "Starnes, Page, Maclaine, R. E. M. I.",
+        "Method": "Seine, dipnets",
+        "H2O Temp": "19° C",
+        "Current": "",
+        "Width": "",
+        "Depth": "",
+        "Color": "",
+        "Substrate": "",
+        "Veget.": "",
+        "Environs": "",
+        "Comments": "15 specimens preserved in EtOH"
+    }
+}
+```

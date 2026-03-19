@@ -1,0 +1,91 @@
+```json
+{
+    "TRANSCRIPTION NOTES": [
+        "Page 1: This is a 'W.C. Starnes Collections' card. Several fields have values written directly on the printed labels, making some readings uncertain due to overwriting. Handwriting is generally clear but cramped.",
+        "Page 1: The 'Coll. Act.#' is written on the label. The prefix 'WCS-' may be implied but is not explicitly written. Reading is: 'WCS-15193'.",
+        "Page 1: 'Drainage/System/Subsyst.' field: Reading is challenging due to text written over the printed label. Best transcription is 'Chesapeake Bay / Potomac R / N Br.'.",
+        "Page 1: 'ST Co' field: 'ST' and 'Co' are combined. Reading appears to be 'VA / Fredk' (Virginia / Frederick).",
+        "Page 1: 'Date' field: Format is '16 MAR 1999'. The day '16' is clear, the month abbreviation 'MAR' is clear, and the year '1999' is written on the line.",
+        "Page 1: 'Time' field: Format '1300-'. End time is not provided. Transcribed as is.",
+        "Page 1: 'Current' field: Abbreviated as 'slugg'. Interpreted as 'sluggish'.",
+        "Page 1: 'Width' and 'Depth' fields: The unit 'm' is printed, values are written above the line ('3-7' for width, '0.5' for depth). '3-7' indicates a range; transcribed as '3-7 m'.",
+        "Page 1: 'Substrate' field: Abbreviation 'Md' likely means 'Mud'.",
+        "Page 1: 'Environs' field: Abbreviation 'Rif' likely means 'Riffle'.",
+        "Page 1: 'Comments' field: Text is lengthy and wraps. Transcription attempts to capture all legible text, though some words at the line edges are uncertain ('...trib at FR-???', '...ponds along old RR...').",
+        "Page 2: This is a 'Species list card' titled 'NCSM 15200'. Handwriting is clear. Transcription follows the columnar structure: number, species name, count, and notes.",
+        "Page 2: The '#' column contains sequential numbers.",
+        "Page 2: Species names are abbreviated but standard. 'L. macrochirus' transcribed as 'Lepomis macrochirus'. 'P. promelas' transcribed as 'Pimephales promelas'.",
+        "Page 2: 'NOTES' column: Contains symbols and shorthand. 'c+' likely indicates 'common plus'. 'juv.' is 'juvenile'. '?' indicates uncertainty. All transcribed as written.",
+        "Page 2: A line of text at the bottom of the page ('Seine #2 at site 2 of WCS-15193') is not part of the tabular list. It has been added as a top-level 'collection_note'."
+    ],
+    "page_1": {
+        "Coll. Act.#": "WCS-15193",
+        "Continent": "N. Amer.",
+        "Country": "USA",
+        "Drainage/System/Subsyst.": "Chesapeake Bay / Potomac R / N Br.",
+        "Ocean-Region/Const.": "",
+        "ST Co": "VA / Fredk",
+        "Locality": "N Br Potomac R ca 1.0 km S jet. Rt 688 & 684, 3.8 mi NE Gore",
+        "Date": "16 MAR 1999",
+        "Time": "1300-",
+        "Coll'rs": "W. Starnes, K. Hamed",
+        "Method": "1 x 3 m bag seine",
+        "H2O Temp": "11 C",
+        "Current": "slugg",
+        "Width": "3-7 m",
+        "Depth": "0.5 m",
+        "Color": "clear",
+        "Substrate": "Md / grav / cobble",
+        "Veget.": "",
+        "Environs": "Rif / pool",
+        "Comments": "Collected from a side pool just upstream from a concrete bridge abutment of the former western RR of Virginia. Large tributary entering from south side immediately upstream of collections site, & up this trib at FR-??? and series of beaver ponds along old RR grade. Most fishes collected from pool or in slower runs along margins of pool."
+    },
+    "page_2": {
+        "collection_note": "Seine #2 at site 2 of WCS-15193",
+        "species_list": [
+            {
+                "#": "1",
+                "SPECIES": "Semotilus atromaculatus",
+                "COUNT": "24",
+                "NOTES": "c+, juv."
+            },
+            {
+                "#": "2",
+                "SPECIES": "Notropis procne",
+                "COUNT": "5",
+                "NOTES": ""
+            },
+            {
+                "#": "3",
+                "SPECIES": "Rhinichthys atratulus",
+                "COUNT": "4",
+                "NOTES": ""
+            },
+            {
+                "#": "4",
+                "SPECIES": "Catostomus commersoni",
+                "COUNT": "12",
+                "NOTES": "juv."
+            },
+            {
+                "#": "5",
+                "SPECIES": "Etheostoma olmstedi",
+                "COUNT": "2",
+                "NOTES": ""
+            },
+            {
+                "#": "6",
+                "SPECIES": "Lepomis macrochirus",
+                "COUNT": "1",
+                "NOTES": "juv."
+            },
+            {
+                "#": "7",
+                "SPECIES": "Pimephales promelas",
+                "COUNT": "5",
+                "NOTES": "?"
+            }
+        ]
+    }
+}
+```

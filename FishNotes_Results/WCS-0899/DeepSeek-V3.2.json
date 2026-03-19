@@ -1,0 +1,15 @@
+```json
+{
+    "TRANSCRIPTION NOTES": "This document contains a single page that appears to be a standard wildlife field data sheet, similar to the described NCSM form, though the printed headings are not identical. The form is predominantly handwritten. The following specific notes apply: 1) The handwriting is generally clear. 2) The date format is ambiguous: the day is clearly '27', but the month could be read as either 'Fev' or 'Fey', and the year is '81'. 'Fev' is a common abbreviation for February, but the final character is unclear. 3) The collector's name is a single word, likely a last name: 'H'. 4) The 'STATION' heading spans two printed lines, but the handwriting fits on the first line. 5) The field number follows the WCS-#### format. 6) 'METHOD of CAPTURE' is clearly written but uses an abbreviation for seine. 7) 'SALINITY' is written on the correct line but flows beyond it. 8) No other text on the page was crossed out or ambiguous.",
+    "page_1": {
+        "STATION": "Guadalupe River, about 0.5 mi below Hwy 35, Aransas Co., Texas",
+        "DATE": "27 Fev 81",
+        "TIME": "",
+        "FIELD #": "WCS-1168",
+        "METHOD of CAPTURE": "50 ft seine",
+        "STREAM WIDTH / MAX DEPTH": "",
+        "CURRENT": "",
+        "SALINITY": "fresh"
+    }
+}
+```

@@ -1,0 +1,56 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: W.C. Starnes Collections card. Handwriting legible except for 'method' which is blank. Locality has a caret after 'Ohio' connected to 'Key'.",
+    "page_2": "Form type: W.C. Starnes Collections card, arranged horizontally with dotted lines. Handwriting legible except for 'Method' marked as '?'. Species name same as page 1. Date format mixed handwritten and typed."
+  },
+  "page_1": {
+    "Coll. Act.#": "543",
+    "Continent": "N. Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "W. Can Atl",
+    "ST": "FL",
+    "Co": "Monroe",
+    "Locality": "Ohio Key",
+    "Date": "2/28/76",
+    "Time": "",
+    "Coll'rs": "G. Tolbert",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "1. Gymnothorax moringa"
+  },
+  "page_2": {
+    "Drainage/System": "Atlantic O.",
+    "W.C. STARNES": "",
+    "Coll#": "WNFA/FL-18 / 543",
+    "Co.": "Monroe",
+    "St.": "Fla",
+    "Locality": "Ohio Key",
+    "Date": "2/28/76",
+    "Time": "",
+    "Coll'rs": "G. Tolbert",
+    "Method": "?",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Shore": "",
+    "Comments": "",
+    "Species List": [
+      {
+        "No.": "1",
+        "Spns.": "",
+        "Species": "Gymnothorax moringa"
+      }
+    ]
+  }
+}

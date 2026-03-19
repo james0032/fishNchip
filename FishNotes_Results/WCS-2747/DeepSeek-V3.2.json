@@ -1,0 +1,157 @@
+{
+  "page_1": {
+    "TYPE": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "16 JUL 1978",
+    "TIME": "1500-1800 / 1000-1100",
+    "FIELD#": "WCS-1135",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "DRAINAGE": "Catawba",
+        "RIVER SYSTEM/STREAM": "Second Cr.",
+        "COUNTY": "Mecklenburg",
+        "OCEAN/DRAINAGE": ""
+      },
+      "MARINE": {
+        "DRAINAGE SYSTEM": "",
+        "RIVER": "",
+        "COUNTY": "",
+        "OCEAN/REGION": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "NC Hwy 27 bridge crossing, at 3rd road upstream from jet. w/ Hwy 51, ca. 1/2 mi W of Matthews",
+      "LAT/LONG": "35.09786 -80.76210 / 35.10119 -80.76237",
+      "METHOD CAPTURE": "15 ft seine, 5 mm mesh; minnow traps 2 ea.",
+      "OTHER": "8 ft seine used (part time)"
+    },
+    "ECOLOGICAL DATA": {
+      "AQUATIC ENVIRONS": "Creek",
+      "BOTTOM": "Mud & Sand",
+      "CURRENT": "Slow",
+      "SALINITY": "Fresh",
+      "TEMP": "26-28C",
+      "pH": "",
+      "STREAM WIDTH": "1.5-3.0 m",
+      "MAX DEPTH": "0.4 m",
+      "COLOR": "Slight stained, 7' vis.",
+      "VEGETATION": "Sparse water-willow, smartweed",
+      "REMARKS": ""
+    },
+    "ACC.#": "N/A",
+    "ADD. NOTES/SPECIES LISTS ETC.": "Collectors: W.C. Starnes, L.D. Bortone. Additional Notes: 16 Jul: traps set; 17 Jul: traps pulled, seine run. 8 ft seine used in fast shallow riffle area (part time)."
+  },
+  "page_2": {
+    "TYPE": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "16-17 JUL 1978",
+    "TIME": "1500-1800 / 1000-1100",
+    "FIELD#": "WCS-1135",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "DRAINAGE": "Catawba",
+        "RIVER SYSTEM/STREAM": "Second Cr.",
+        "COUNTY": "Mecklenburg",
+        "OCEAN/DRAINAGE": ""
+      },
+      "MARINE": {
+        "DRAINAGE SYSTEM": "",
+        "RIVER": "",
+        "COUNTY": "",
+        "OCEAN/REGION": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "NC Hwy 27 bridge crossing, at 3rd road upstream from jet. w/ Hwy 51, ca. 1/2 mi W of Matthews",
+      "LAT/LONG": "35.09786 -80.76210 / 35.10119 -80.76237",
+      "METHOD CAPTURE": "15 ft seine, 5 mm mesh; minnow traps 2 ea.",
+      "OTHER": "8 ft seine used (part time)"
+    },
+    "ECOLOGICAL DATA": {
+      "AQUATIC ENVIRONS": "Creek",
+      "BOTTOM": "Mud & Sand",
+      "CURRENT": "Slow",
+      "SALINITY": "Fresh",
+      "TEMP": "26-28C",
+      "pH": "",
+      "STREAM WIDTH": "1.5-3.0 m",
+      "MAX DEPTH": "0.4 m",
+      "COLOR": "Slight stained, 7' vis.",
+      "VEGETATION": "Sparse water-willow, smartweed",
+      "REMARKS": ""
+    },
+    "ACC.#": "N/A",
+    "ADD. NOTES/SPECIES LISTS ETC.": "Species List",
+    "SPECIES_LIST": [
+      {
+        "NUMBER": "1",
+        "NAME": "Lepomis cyanellus",
+        "COUNT": "3",
+        "NOTES": "adults"
+      },
+      {
+        "NUMBER": "2",
+        "NAME": "Lepomis macrochirus",
+        "COUNT": "5",
+        "NOTES": "juv."
+      },
+      {
+        "NUMBER": "3",
+        "NAME": "Lepomis microlophus",
+        "COUNT": "1",
+        "NOTES": "juv."
+      },
+      {
+        "NUMBER": "4",
+        "NAME": "Lepisosteus osseus",
+        "COUNT": "1",
+        "NOTES": "juv."
+      },
+      {
+        "NUMBER": "5",
+        "NAME": "Pimephales notatus",
+        "COUNT": "15",
+        "NOTES": ""
+      },
+      {
+        "NUMBER": "6",
+        "NAME": "Etheostoma olmstedi",
+        "COUNT": "4",
+        "NOTES": ""
+      }
+    ]
+  },
+  "page_3": {
+    "TYPE": "W.C. Starnes Collections card",
+    "Coll. Act.#": "WCS-1135",
+    "Continent": "NAm",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Catawba / Second Cr.",
+    "Ocean-Region/Const.": "",
+    "ST": "NC",
+    "Co": "Mecklenburg",
+    "Locality": "NC Hwy 27 br. crossing, at 3rd road upstream from jet. w/ Hwy 51, ca. 1/2 mi W of Matthews",
+    "Date": "16-17 Jul 78",
+    "Time": "1500-1800; 1000-1100",
+    "Coll'rs": "W.C. Starnes, L.D. Bortone",
+    "Method": "Seine 15', mesh 5 mm; 2 minnow traps",
+    "H2O Temp": "26-28",
+    "Current": "Slow",
+    "Width": "1.5-3.0 m",
+    "Depth": "0.4 m",
+    "Color": "Slight stained 7' vis",
+    "Substrate": "Mud, sand",
+    "Veget.": "Sparse water-willow, smartweed",
+    "Environs": "Creek",
+    "Comments": ""
+  },
+  "TRANSCRIPTION NOTES": [
+    "Page 1 & 2: Forms are identical front and back. Page 2 has a species list in the 'ADD. NOTES/SPECIES LISTS ETC.' area. The 'ACC.#' field is marked 'N/A' on page 1 but left blank on page 2; transcribed as empty string on page 2.",
+    "Page 1 & 2: In the TIME field, '1000-1100' is written below the line and appears to be for the second day; transcribed with ' / ' as instructed.",
+    "Page 1 & 2: LAT/LONG includes two pairs of coordinates separated by a slash; transcribed as instructed.",
+    "Page 1 & 2: In METHOD CAPTURE, '8 ft seine used (part time)' is written below and to the side; associated with the 'OTHER' line as it is not part of the primary capture method.",
+    "Page 1: In the ADD. NOTES section, the text continues from the front to back (page 1 to page 2) logically; transcribed the portion present on each page.",
+    "Page 2: Species list is handwritten in a tabular format. Columns appear to be NUMBER, NAME, COUNT, NOTES. Transcribed as an array of objects.",
+    "Page 3: Collection card format. 'Time' field uses a semicolon; transcribed as written.",
+    "Page 3: 'Coll. Act.#' matches FIELD# from other pages.",
+    "General: All handwriting is reasonably legible. No significant smearing or ambiguous characters."
+  ]
+}

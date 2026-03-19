@@ -1,0 +1,122 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 form identified as NCSM Aquatic/Marine Field Data Sheet. Uncertainties: RIVER SUBBASINS text handwritten across two lines, read as 'Ohio/Tenn - Little Tenn; Cullasaja'. METHOD CAPTURE handwritten entry difficult to read, transcribed as 'bp shaker / seine'. ELEV. field contained overlapping scribbles; no clear elevation recorded. ADD. NOTES scribbled-out and ignored. Page 2 is a free-form handwritten species list; many species abbreviations and counts uncertain, transcribed exactly as written including question marks and tildes.",
+  "page_1": {
+    "FORM TYPE": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "27/5/99",
+    "TIME": "1430-1630",
+    "FIELD#": "WCS 2111",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "0101-162",
+        "BASIN (entering sea)": "Miss.",
+        "RIVER SUBBASINS": "Ohio/Tenn - Little Tenn; Cullasaja",
+        "COUNTRY": "USA",
+        "ST/PROV.": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Macon",
+      "MAP SHEET": "Fulton",
+      "LOCALITY": "Cullasaja R. by road on S side of ca. 0.5 mi off US 64 3.3 air mi E Franklin",
+      "LAT": "35.1650 N",
+      "LONG": "83.3287 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Same as 2107",
+      "METHOD CAPTURE": "bp shaker / seine",
+      "DEPTH CAPTURE": "to 1 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland river",
+      "ELEV.": "",
+      "STREAM WIDTH": "15 m",
+      "MAX DEPTH": "1 m+",
+      "CURRENT": "fast/mod",
+      "COLOR": "slight muck",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "boulder, sand, bedrock, gravel",
+      "VEGETATION": "filamentous algae",
+      "SHORE TYPE": "fields, woods"
+    },
+    "ACC.#": "99-10-3",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_2": {
+    "FORM TYPE": "Free-form species list",
+    "species_list": [
+      {
+        "species": "Ichthyomyzon greeleyi",
+        "count": "?",
+        "notes": ""
+      },
+      {
+        "species": "No. macromyzon",
+        "count": "several",
+        "notes": ""
+      },
+      {
+        "species": "N. lutipinnis n?",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "species": "Lux. coccogen",
+        "count": "50+",
+        "notes": ""
+      },
+      {
+        "species": "Not. leucodon",
+        "count": "100+",
+        "notes": "some over Noc. nest"
+      },
+      {
+        "species": "Cyp. galactura",
+        "count": "15+",
+        "notes": ""
+      },
+      {
+        "species": "Hyp. nigricans",
+        "count": "5-6",
+        "notes": "w/p"
+      },
+      {
+        "species": "E. chlorobranchium",
+        "count": "20+",
+        "notes": ""
+      },
+      {
+        "species": "St. gutselli",
+        "count": "5-6",
+        "notes": ""
+      },
+      {
+        "species": "E. vulnerata",
+        "count": "1?",
+        "notes": ""
+      },
+      {
+        "species": "P. rubidum",
+        "count": "50+",
+        "notes": ""
+      },
+      {
+        "species": "P. flavescens",
+        "count": "1",
+        "notes": ""
+      }
+    ]
+  }
+}

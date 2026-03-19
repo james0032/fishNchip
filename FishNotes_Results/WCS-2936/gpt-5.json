@@ -1,0 +1,156 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "13 Sept 2011",
+    "TIME": "0945-1245 / ~1400-1530",
+    "FIELD#": "WCS-2936",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Miss R.",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "Ohio/Tenn/ Little",
+        "COUNTRY": "USA",
+        "ST./PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Blount",
+      "MAP SHEET": "",
+      "LOCALITY": "Little R by TN 73 ~ 200 m below confl. w/ West Prong Little R. (the \"Y\"?) in Great Smoky Mtns., 15.8 mi ESE Maryville; in GSMNP.",
+      "LAT": "35.60?",
+      "LONG": "83.7092",
+      "OTHER COORDS": "Google",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NPS GRSM-2011-SCI-0052",
+      "COLLECTORS": "W.C. Starnes, G. Hogue?, M. Moorman, T. Cuffney, E. Staub, D. Harned, R. Knight, Kathryn Kils",
+      "METHOD CAPTURE": "BP shocker + 10' SN",
+      "DEPTH CAPTURE": "to .5 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small mountain river",
+      "ELEV.": "",
+      "STREAM WIDTH": "30 m",
+      "MAX DEPTH": "0.2-3 m",
+      "CURRENT": "fast/mod.",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "boulder/cobble, sand/gravel",
+      "VEGETATION": "",
+      "SHORE TYPE": "forest"
+    },
+    "ACC.#": "12646",
+    "text": "Greg Johnson"
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "name": "Lamprey? (I. castaneus / I. greeleyi / L. appendix)",
+        "notes": "",
+        "count_1": "1 / 1 / 1",
+        "count_2": ""
+      },
+      {
+        "name": "Campostoma anomalum",
+        "notes": "few",
+        "count_1": "27",
+        "count_2": "4"
+      },
+      {
+        "name": "Hybopsis amblops",
+        "notes": "common",
+        "count_1": "43",
+        "count_2": "10"
+      },
+      {
+        "name": "Lux. coccogenis",
+        "notes": "abund.",
+        "count_1": "151",
+        "count_2": "38"
+      },
+      {
+        "name": "Noc. micropogon",
+        "notes": "common",
+        "count_1": "30",
+        "count_2": "4"
+      },
+      {
+        "name": "Notr. leuc...",
+        "notes": "abund.",
+        "count_1": "165",
+        "count_2": "75"
+      },
+      {
+        "name": "No. telescopus",
+        "notes": "common",
+        "count_1": "181",
+        "count_2": "151"
+      },
+      {
+        "name": "Hypentelium nigricans",
+        "notes": "few",
+        "count_1": "11",
+        "count_2": "3"
+      },
+      {
+        "name": "Cottus carolinae",
+        "notes": "common",
+        "count_1": "26",
+        "count_2": "5"
+      },
+      {
+        "name": "M. s. dolomieu",
+        "notes": "few",
+        "count_1": "6",
+        "count_2": "2"
+      },
+      {
+        "name": "E. newmanii",
+        "notes": "few",
+        "count_1": "9",
+        "count_2": "4"
+      },
+      {
+        "name": "E. ruf.",
+        "notes": "common",
+        "count_1": "54",
+        "count_2": "4"
+      },
+      {
+        "name": "E. tumescentus",
+        "notes": "",
+        "count_1": "31",
+        "count_2": "7"
+      },
+      {
+        "name": "E. vulneratum",
+        "notes": "",
+        "count_1": "4",
+        "count_2": "3"
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": [
+    "Form type on page 1 identified as NCSM Aquatic/Marine Field Data Sheet; page 2 is a handwritten species tally.",
+    "TIME appears to have two intervals; first clearly '0945-1245'; the second interval has a leading tilde and the hour is difficult to read — interpreted as '~1400-1530'.",
+    "LAT value: last digit is not legible; recorded as '35.60?'. LONG reads as 83.7092.",
+    "LOCALITY handwriting difficult; transcribed as best as possible, including the note '(the \"Y\"?)' and 'in GSMNP'.",
+    "Collectors’ names are partly uncertain due to handwriting; interpreted as 'W.C. Starnes, G. Hogue?, M. Moorman, T. Cuffney, E. Staub, D. Harned, R. Knight, Kathryn Kils'.",
+    "METHOD CAPTURE interpreted as 'BP shocker + 10' SN' (backpack electrofisher plus 10-foot seine).",
+    "MAX DEPTH written with a range; interpreted as '0.2-3 m'.",
+    "Species list: one line ('Cyp. galactura') was crossed out and omitted. Abbreviated or uncertain species names (e.g., 'Notr. leuc...') were transcribed literally as written. The lamprey lines were grouped into one entry with all candidate species and counts as written.",
+    "A stray name 'Greg Johnson' appears near the ecological data section with no clear field; preserved under 'text' on page 1.",
+    "Some smaller marks (e.g., check marks) were ignored per instructions."
+  ]
+}

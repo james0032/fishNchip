@@ -1,0 +1,62 @@
+{
+  "TRANSCRIPTION NOTES": "Some handwritten text is difficult to read due to cursive script and overwriting, especially in the LOCALE DATA/COLLECTING INFORMATION section (locality name and collectors). Partial text in OCR may differ due to ambiguous characters. Form on page 1 is the standard NCSM Aquatic/Marine Field Data Sheet. Page 2 is blank.",
+  "page_1": {
+    "FORM TYPE": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "6 Mar 2001",
+    "TIME": "",
+    "FIELD#": "WCS - 2253",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Indian",
+        "OCEAN SUBBASIN": "Andaman Sea",
+        "COUNTRY (if coastal collection)": "Myanmar - Thailand",
+        "ST/PROV.": "Ranong (Thailand)\nTanintharyi (Myanmar)"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "estuary",
+      "LOCALITY": "Maq. pham Kra Buri (River mouth)\nN of Ranong (TH)",
+      "GPS": "from the markets in town (Kraburi town)",
+      "LAT": "10.3970 / 10.3760",
+      "LONG": "098.9294 / 098.7506",
+      "OTHER COORDS": "",
+      "VESSEL": "orig(inal) Thai. fish boat",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Coll. w/ Thai. Fisheries",
+      "COLLECTORS": "W.C. Starnes, C. Vidthayanon, Jamya Jadjiaroen, KD Amnan",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large estuary",
+      "(small/large stream, upland/lowland, swamp, beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "partly sand/mud",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "7410",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "Purchased at 2 markets in or near Kraburi"
+  },
+  "page_2": {
+    "text": ""
+  }
+}

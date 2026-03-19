@@ -1,0 +1,59 @@
+```json
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1 appears to be an NCSM Aquatic/Marine Field Data Sheet with sections filled out. The 'METHOD CAPTURE' entry for 'seine' is partially overwritten; only the first word is clearly 'seine'.",
+    "Page 2 is a handwritten species list on a lined card. All text is clear and legible.",
+    "Page 3 is a typed species list on a form with handwritten additions. The printed text is clear; the handwritten 'REMARKS' at the bottom are fully legible."
+  ],
+  "page_1": {
+    "DATE": "16 MAY 1991",
+    "TIME": "0830-1100",
+    "FIELD#": "WCS-1991",
+    "REGIONAL DATA": {
+      "Freshwater": {
+        "DRAINAGE": "",
+        "STATE/COUNTRY": "",
+        "COUNTY": "",
+        "FISH MANAGEMENT REGION": ""
+      },
+      "Marine": {
+        "OCEAN/BASIN": "",
+        "REGION/PROVINCE": "",
+        "MAJOR BANK/SHOAL": "",
+        "NEAREST LAND": ""
+      }
+    },
+    "LOCALE DATA / COLLECTING INFORMATION": {
+      "LOCALITY": "Big Flat Creek - about 100 m above mouth of Lick Log Branch\nApprox. 1.4 mi SE of Bryson City, NC",
+      "COORDINATES": {
+        "LATITUDE": "35° 22.50'",
+        "LONGITUDE": "083° 37.40'"
+      },
+      "METHOD CAPTURE": "seine",
+      "DESCRIPTION": "",
+      "PHYSICAL DATA": {
+        "STREAM WIDTH": "3 m",
+        "MAX DEPTH": "0.3 m",
+        "CURRENT": "moderate",
+        "SALINITY": ""
+      }
+    },
+    "ECOLOGICAL DATA": {
+      "ENVIRONS": "",
+      "BOTTOM": "",
+      "TEMPERATURE": "",
+      "WATER COLOR": "",
+      "VEGETATION": "",
+      "REMARKS": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES / SPECIES LISTS ETC.": "see attached list"
+  },
+  "page_2": {
+    "text": "1. Semotilus atromaculatus - 2\n2. Notropis leuciodus - 20 (1 lot) 1 female running ripe\n3. Notropis rubellus - 4 (1 lot) young of the year\n4. Campostoma anomalum - 14 (1 lot)\n5. Rhinichthys cataractae - 1\n6. Etheostoma rufilineatum - 1\n7. Percina roanoka - 1"
+  },
+  "page_3": {
+    "text": "SPECIMENS OF FISHES RECEIVED FROM W. C. STARNES\nBIG FLAT CREEK - ABOUT 100 M ABOVE MOUTH OF LICK LOG BRANCH\nNORTH CAROLINA: SWAIN CO. APPROX. 1.4 MI. S.E. OF BRYSON CITY\n16 MAY 1991, 0830-1100 HOURS\n\nFIELD NO. WCS-1991\n\nSTATION DATA: Stream width 3 m; max. depth 0.3 m; current moderate\n\nMethod: Seine\n\nNO. SPECIMENS SPECIES / SUBSPECIES\n\n2 Semotilus atromaculatus (Cope)\n20 Notropis leuciodus (Cope) 1 female running ripe\n4 Notropis rubellus (Agassiz) young of the year\n14 Campostoma anomalum (Rafinesque)\n1 Rhinichthys cataractae (Valenciennes)\n1 Etheostoma rufilineatum (Cope)\n1 Percina roanoka (Jordan and Jenkins)\n\nTOTAL = 43 specimens, 7 species\n\nAll specimens in 70% ethanol.\n\nREMARKS: Stream is located approx. 50 m from Lake Fontana."
+  }
+}
+```

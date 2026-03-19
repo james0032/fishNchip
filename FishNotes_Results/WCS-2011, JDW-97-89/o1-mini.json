@@ -1,0 +1,121 @@
+{
+  "TRANSCRIPTION NOTES": "- Page 1 identified as NCSM Aquatic/Marine Field Data Sheet. Some handwritten field placements were ambiguous (e.g. PRINCIPAL DRAINAGE BASIN, LAT/LONG decimals vs DMS). “Waccasassa” spelling uncertain. “10' seine” refers to a ten-foot seine. “to 4′” depth capture. “mod” current abbreviation. - Page 2 is a handwritten species list; some names and abbreviations (Centrarchus mac., Chaenobryttus gulosis) may be misspelled or truncated. - Page 3 is free-form crayfish/shrimp counts; genus abbreviations (Procam. paeninsulanus, Palaemon paludosus) are uncertain; det. information included.",
+  "page_1": {
+    "DATE": "1 Nov 1997",
+    "TIME": "16–17:30",
+    "FIELD#": "WCS 2011",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": "0071-033",
+      "CONTINENT": "N. Am.",
+      "PRINCIPAL DRAINAGE BASIN (entering sea)": "Waccasassa",
+      "RIVER SUBBASINS": "",
+      "COUNTRY": "USA",
+      "ST./PROV.": "FL",
+      "FOR MARINE ONLY": "",
+      "OCEAN": "",
+      "OCEAN SUBBASIN": "",
+      "COUNTRY (if coastal collection)": "",
+      "ST./PROV.": ""
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Levy",
+      "MAP SHEET": "Delorme Gaz. - FL",
+      "LOCALITY": "Otter Cr. at FL 24 1.0 mi SW of US 98-19 jct & Otter Creek (town)",
+      "LAT": "29°19′10″ N / 27.3196",
+      "LONG": "82°47′30″ W / 82.7890",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "w/ USGS BRD",
+      "COLLECTORS": "W.C. Starnes, K.D. Fitzpatrick, J.D. Williams",
+      "METHOD CAPTURE": "10' seine",
+      "DEPTH CAPTURE": "to 4′",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "roadside ditches & main channel of lowland marsh + tidal creek",
+      "(small/large stream, upland/lowland, swamp, beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "to 50",
+      "MAX DEPTH": "to 6+",
+      "CURRENT": "mod",
+      "COLOR": "dark acid stain",
+      "TEMP.": "24°C",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "silty sand, veget.",
+      "VEGETATION": "varied",
+      "SHORE TYPE": "marshy, scrub forest"
+    },
+    "ACC.#": "97-11-3",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "gar feeding at surface (none caught)"
+  },
+  "page_2": {
+    "species": [
+      {
+        "name": "Notemigonus",
+        "count": "1"
+      },
+      {
+        "name": "Notropis petersoni",
+        "count": "1"
+      },
+      {
+        "name": "Elassoma zonatum",
+        "count": "6"
+      },
+      {
+        "name": "Centrarchus mac.",
+        "count": "1"
+      },
+      {
+        "name": "Chaenobryttus gulosis",
+        "count": "7"
+      },
+      {
+        "name": "Lepisoma amites",
+        "count": "4"
+      },
+      {
+        "name": "L. marginatus",
+        "count": "4"
+      },
+      {
+        "name": "L. macrochirus",
+        "count": "1"
+      },
+      {
+        "name": "Poecilia latipinna",
+        "count": "17"
+      },
+      {
+        "name": "Gambusia holbrooki",
+        "count": "24"
+      },
+      {
+        "name": "Heterandria formosa",
+        "count": "28"
+      },
+      {
+        "name": "Jordanella floridae",
+        "count": "27"
+      }
+    ]
+  },
+  "page_3": {
+    "species": [
+      {
+        "group": "Crayfish",
+        "species": "Procam. paeninsulanus",
+        "count": "1♂, 1♀"
+      },
+      {
+        "group": "Shrimp",
+        "species": "Palaemon paludosus",
+        "count": "19",
+        "notes": "Det. Cooper 11/99"
+      }
+    ]
+  }
+}

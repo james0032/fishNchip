@@ -1,0 +1,28 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Form type identified as W.C. Starnes Collections card",
+    "Handwritten line 'E North Pac / Wash.' has no explicit printed label on image; mapped here to 'Ocean-Region/Const.' per typical card layout",
+    "Reading of comments text uncertain: '19 - oligochaetus mawsonus Ajd C 10/76 (species list attached)'",
+    "All blank fields transcribed as empty strings"
+  ],
+  "page_1": {
+    "Form Type": "W.C. Starnes Collections card",
+    "Coll#": "697",
+    "Ocean-Region/Const.": "E North Pac / Wash.",
+    "Drainage/System": "St. Wa. Co. Clallam",
+    "Locality": "Cape Alava - 3.3 mi. NW. Lake Ozette",
+    "Date": "3 Oct. 1976",
+    "Time": "",
+    "Coll'rs": "A.E. Bogan",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "19 - oligochaetus mawsonus Ajd C 10/76 (species list attached)"
+  }
+}

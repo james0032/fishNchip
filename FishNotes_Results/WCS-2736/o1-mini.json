@@ -1,0 +1,92 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 identified as NCSM Aquatic/Marine Field Data Sheet. Uncertain reading of species names on page 2 (e.g. Agryrotaenia, Aiwares, Gobionus, Sicydia vs. Sicyidium). \"2 bp shocker\" may be mis‐read; map sheet field illegible; locality description partly crossed out and interpreted. Coordinates transcribed as 18.2087 N / 67.1152 W but handwriting ambiguous. The note \"clay silt\" placed under additional notes on back. \"some ethanol\" interpreted as preservative. Page 2 vial section interpreted as a single entry for F04-723.",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "21 July 2009",
+    "TIME": "1630-1715",
+    "FIELD#": "WCS-2736",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "Rio Yagüez",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "Puerto Rico",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Mayaguez",
+      "MAP SHEET": "",
+      "LOCALITY": "Rio Yagüez trib. 1.8 mi SSW ENE (the Mayaguez)",
+      "LAT": "18.2087 N",
+      "LONG": "67.1152 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "See 2720",
+      "METHOD CAPTURE": "2 bp shocker",
+      "DEPTH CAPTURE": "to 1 m",
+      "PRESERVATIVE": "some ethanol"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "med upland creek & small trib",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "clear, easily silted",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "rubble, cobble, silt & sand, boulders, gravel & sand",
+      "VEGETATION": "",
+      "SHORE TYPE": "riparian forest"
+    },
+    "ACC.#": "12344",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "clay silt"
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "name": "Anguilla",
+        "note": "common"
+      },
+      {
+        "name": "Agryrotaenia",
+        "note": "abund."
+      },
+      {
+        "name": "Pom. crocea",
+        "note": "common"
+      },
+      {
+        "name": "Aiwares",
+        "note": "common"
+      },
+      {
+        "name": "Gobionus",
+        "note": "common"
+      },
+      {
+        "name": "Sicydia",
+        "note": "common (mostly small juveniles)"
+      }
+    ],
+    "vial_tags": [
+      {
+        "vial": "F04-723",
+        "species": "Sicyidium sp.",
+        "notes": "1 eel whole in invert ethanol bottle"
+      }
+    ]
+  }
+}

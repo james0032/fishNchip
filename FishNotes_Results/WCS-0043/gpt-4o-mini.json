@@ -1,0 +1,56 @@
+{
+  "TRANSCRIPTION NOTES": "Fields such as TIME and LAT/LONG were a bit ambiguous due to handwriting, but were transcribed as closely as possible. Notes indicate specific entries for locality and methodology where continuous fields appeared. Handwritten text was mostly legible without any major issues. Form types identified: NCSM Aquatic/Marine Field Data Sheet and W.C. Starnes Collections card.",
+  "page_1": {
+    "DATE": "15 May 1970",
+    "TIME": "",
+    "FIELD#": "WCS-0043",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. A.",
+        "PRINCIPAL DRAINAGE": "Miss.",
+        "BASIN (entering sea)": "Miss.",
+        "RIVER SUBBASINS": "Shay/Tenn.",
+        "COUNTRY": "USA",
+        "ST/PROV": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Blount",
+      "LOCALITY": "Little R. near Walland by Old Walland, 8.4 mi E Maryville",
+      "LAT": "35.7371 N",
+      "LONG": "83.8255 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, D.A. Stiles, R.C. Boughman",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small/large stream, upland/lowland, swamp; beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_2": {
+    "text": "W.C. STARNES COLLECTIONS\nColl# 9043\nDrainage/System: Tenn./Little St. Co. Blount\nLocality: Little R. Walland\nDate 15 May 1970 Time\nColl'rs: W.C. Starnes, R.C. Boughman\nH2O Temp. Current. Width. Depth.\nSubstrate. Veget.\nColor. Shore. \nComments: P. burtoni - 1\n(species list attached)"
+  }
+}

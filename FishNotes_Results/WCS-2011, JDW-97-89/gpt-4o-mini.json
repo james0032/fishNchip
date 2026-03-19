@@ -1,0 +1,133 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "The date and time fields are legible but could possibly contain smudges. Some details in the middle section are slightly unclear due to handwriting.",
+    "page_2": "The species list is legible but some species names were somewhat unclear due to handwriting."
+  },
+  "page_1": {
+    "DATE": "1 Nov 1992",
+    "TIME": "16-1730",
+    "FIELD#": "WCS 2011",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": "0071-033",
+      "CONTINENT": "N. Am.",
+      "PRINCIPAL DRAINAGE": "",
+      "BASIN (entering sea)": "Waccasassa",
+      "RIVER SUBBASINS": "",
+      "COUNTRY": "USA",
+      "ST/PROV": "FL",
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Levy",
+      "MAP SHEET": "Daleom Gnz - FL",
+      "LOCALITY": "Otter Cr. at FL 24, 10 mi. SW of US 98-19 (pit) & Otter Creek (town)",
+      "LAT": "29.01917 / 82.7870",
+      "LONG": "82.47230 / W",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, K.D. Fitzpatrick, J.D. Williams",
+      "METHOD CAPTURE": "10' seine",
+      "DEPTH CAPTURE": "to 4'",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "roadside ditches & main channel of lowland marsh",
+      "ELEV": "",
+      "STREAM WIDTH": "to 30'",
+      "MAX DEPTH": "to 6'",
+      "CURRENT": "dark acid stain",
+      "TEMP": "24°C",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "silty sand, slight",
+      "VEGETATION": "varied",
+      "SHORE TYPE": "mangrove swamp forest"
+    },
+    "ACC.#": "97-11-3",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "Saw feeding at shallow (more caught)"
+  },
+  "page_2": {
+    "text": "",
+    "species_list": [
+      {
+        "number": "1",
+        "name": "Notemigonus",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "2",
+        "name": "Nitrotila petersoni",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "3",
+        "name": "Elassoma zonatum",
+        "count": "6",
+        "notes": ""
+      },
+      {
+        "number": "4",
+        "name": "Centrachus mac.",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "5",
+        "name": "Chaudhrythys golssus",
+        "count": "7",
+        "notes": ""
+      },
+      {
+        "number": "6",
+        "name": "Lepomis auritus",
+        "count": "4",
+        "notes": ""
+      },
+      {
+        "number": "7",
+        "name": "L. magnullus",
+        "count": "4",
+        "notes": ""
+      },
+      {
+        "number": "8",
+        "name": "L. macrochium",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "9",
+        "name": "Poecilia latipinna",
+        "count": "17",
+        "notes": ""
+      },
+      {
+        "number": "10",
+        "name": "Gambusia holbrooki",
+        "count": "24",
+        "notes": ""
+      },
+      {
+        "number": "11",
+        "name": "Heterandria formosa",
+        "count": "28",
+        "notes": ""
+      },
+      {
+        "number": "12",
+        "name": "Jordanella floridae",
+        "count": "27",
+        "notes": ""
+      }
+    ]
+  }
+}

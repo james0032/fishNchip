@@ -1,0 +1,45 @@
+{
+  "page_1": {
+    "type": "Species list card",
+    "header": {
+      "Region": "TENNESSEE (upper)",
+      "Coll#": "1343",
+      "Locality": "Taylor Br. at Middle Settlements, Blount Co., Tn.",
+      "Date/Collectors": "1 Apr. 1978,  R. Bryant,  M. Ryon"
+    },
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Lampetra appendix",
+        "count": "3",
+        "notes": ""
+      }
+    ],
+    "notes": "Det WCS 4/81"
+  },
+  "page_2": {
+    "form_type": "W. C. STARNES COLLECTIONS",
+    "Coll. Act.#": "1343",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Tenn. R.",
+    "Ocean-Region/Const.": "(upper)",
+    "ST": "Tn.",
+    "Co": "Blount",
+    "Locality": "Taylor Br. - Middle Settlement",
+    "Date": "1 Apr 1978",
+    "Time": "",
+    "Coll'rs": "R. Bryant, M. Ryon",
+    "Method": "seine",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "3 - Lampetra appendix / Ag'd - 4/14/81"
+  },
+  "TRANSCRIPTION NOTES": "Page 1 is a typed species list card. Retained punctuation and abbreviations as seen (e.g., 'Br.', 'Tn.'). Page 2 is a W. C. Starnes Collections card. The 'Date' field had '1 Apr' written near the locality and '1978' on the date line; combined as '1 Apr 1978' per instruction to include associated text. The 'Method' appears to read 'seine' but handwriting was light. The word in Comments after the species line looks like 'Ag'd' (possibly 'Ag'd' or 'Agd'); exact characters uncertain; transcribed as 'Ag'd - 4/14/81'. Species name appears as 'Lampetra appendix' on both pages; left as written."
+}

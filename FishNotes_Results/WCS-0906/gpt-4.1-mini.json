@@ -1,0 +1,92 @@
+{
+  "page_1": {
+    "TRANSCRIPTION NOTES": "NCSM Aquatic/Marine Field Data Sheet, handwritten portions mostly legible except for some minor overwriting. Time field overwritten with two values, first struck out. Permit field partially obscured.",
+    "DATE": "10 Jan 1978",
+    "TIME": "1200-1400",
+    "FIELD#": "WCS-096",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "Gaema Bank",
+      "LOCALITY": "Tutuila Is, offshore reef about 5 km S Pago Pago",
+      "LAT": "14.3333 S",
+      "LONG": "170.6666 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Sea 0877",
+      "COLLECTORS": "WC & LB Starnes, RC Wass",
+      "METHOD CAPTURE": "scuba Spear",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "TRANSCRIPTION NOTES": "W.C. Starnes Collections card, handwritten with some text at different angles, smudging present but most legible",
+    "System": "Am. Samoa",
+    "Co": "Tutelai I.",
+    "St.": "Gaema Bank 3 mi S/ Pago Pago Harbor",
+    "W.C. STARNES": "Wass, R. Clarke",
+    "Date": "6/1/87",
+    "Time": "1200",
+    "Coll#": "10",
+    "Locality": "Pago Pago Harbor, Pago Pago",
+    "Method": "dive",
+    "H2O Temp": "88",
+    "Current": "off",
+    "Width": "",
+    "Depth": "30-50",
+    "Substrate": "coral sand",
+    "Veget.": "",
+    "Shore": "",
+    "No.": "",
+    "Species": "",
+    "Cat#": "",
+    "Additional notes": "14.3340 170.6660  ~ 2.8 mi S of Pago Pago Harbor Small species: S. speciosa L = chlorurus gradatus"
+  },
+  "page_3": {
+    "TRANSCRIPTION NOTES": "Empty or mostly blank secondary form page with faded columns and few legible entries",
+    "Primary System": "Am. Samoa",
+    "Co": "",
+    "St": "W.C. St.",
+    "Date": "",
+    "Time": "",
+    "Coll#": "",
+    "Locality": "",
+    "Call#": "",
+    "Substrate": "",
+    "Common#": "",
+    "Species": "",
+    "No.": "",
+    "Species": "",
+    "Size": "",
+    "Weight": ""
+  }
+}

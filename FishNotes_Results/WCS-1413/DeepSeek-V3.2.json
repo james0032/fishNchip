@@ -1,0 +1,99 @@
+```json
+{
+  "TRANSCRIPTION NOTES": "Transcription is generally clear. Some fields have handwriting that flows between lines or is placed in unconventional positions, but all content has been captured. Field labels on page 1 are from a pre-printed 'NCSM Aquatic/Marine Field Data Sheet'. Page 2 is a pre-printed 'W.C. Starnes Collections' card. Page 3 is a free-form species list and notes page. Specific notes: On page 1, under 'REGIONAL DATA (Freshwater)', the written locality continues onto the line above and below the provided 'LOCALITY' field label. On page 2, the 'H2O Temp' value is placed very close to the preceding 'Method' field. On page 3, the list is not a standard form but a handwritten series of entries; it has been transcribed as an array of objects based on the apparent columnar structure (Species, Count, Notes). The term 'F1' was included as written in the notes on page 1, and the species names on page 3 were transcribed exactly as handwritten, including potential abbreviations.",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "1 FEB 1991",
+    "TIME": "1600",
+    "FIELD#": "WCS-130",
+    "REGIONAL DATA": {
+      "Freshwater": {
+        "Drainage System": "Mississippi",
+        "Stream": "Muddy Creek",
+        "River miles above mouth (if known)": "",
+        "LOCALITY": "Mississippi R., main channel, in 2-3 mtr water along the Iowa shore, S end of the island"
+      },
+      "Marine": {
+        "Ocean/Region": "",
+        "Constituent": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "STATE": "IA",
+      "COUNTY": "Louisa",
+      "LAT/LONG": "41°08.00'N / 91°04.00'W",
+      "COLLECTORS": "W.C. Starnes",
+      "METHOD CAPTURE": "otter trawl",
+      "STREAM WIDTH (m)": "",
+      "MAX DEPTH (m)": "",
+      "CURRENT (fast, mod., sluggish)": "",
+      "SALINITY (qualitative only)": ""
+    },
+    "ECOLOGICAL DATA": {
+      "TEMPERATURE (H2O)": "3°C",
+      "COLOR/CLARITY (stained, turbid, clear)": "",
+      "SUBS (sand, silt, mud, veg., debris)": "",
+      "VEGETATION (emergent, submergent)": "",
+      "ENVIRONS (lake, stream, marsh, tidal creek, pool)": "",
+      "OTHER (shoreline, etc.)": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES / SPECIES LISTS ETC.": "F1 otter trawl; 15 ft headrope. At 5 stations. 4 of the 5 stations had no fish; only 1 station produced fish (these)."
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll. Act.#": "WCS-130",
+    "Continent": "N.A.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Mississippi R.",
+    "Ocean-Region/Const.": "",
+    "ST": "IA",
+    "Co": "Louisa",
+    "Locality": "Main channel along Iowa shore, S end of island, 2-3 m water",
+    "Date": "1 Feb 91",
+    "Time": "1600",
+    "Coll'rs": "W.C. Starnes",
+    "Method": "otter trawl 16°C",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "2-3 m",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "At 5 stations, only 1 station produced fish (these)"
+  },
+  "page_3": {
+    "form_type": "Handwritten species list and notes",
+    "species_list": [
+      {
+        "Species": "P. nigromaculatus",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "Species": "P. annularis",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "Species": "I. punctatus",
+        "Count": "3",
+        "Notes": ""
+      },
+      {
+        "Species": "D. cepedianum",
+        "Count": "12",
+        "Notes": ""
+      },
+      {
+        "Species": "D. petenense",
+        "Count": "3",
+        "Notes": ""
+      }
+    ],
+    "text": "Trawl was out ca 5 min at each station."
+  }
+}
+```

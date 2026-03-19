@@ -1,0 +1,84 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+      "uncertainties": [
+        "Principal Drainage note '0101-464' is ambiguous in placement.",
+        "River Subbasins partly unclear: reads 'ohio/Tenn/ French Broad' with slash and spacing that suggest multiple basins.",
+        "Locality GPS coordinates and locality line handwritten notes difficult to parse fully.",
+        "Method Capture has both 'bp sharpen' and 'C seine' written; 'bp' likely 'backpack'; 'sharpen' may be unclear.",
+        "General Habitat 'longa upland creek' likely 'large upland creek', but transcribed as written.",
+        "Stream Width and Max Depth partly ambiguous; '10 m / fast slugs' - 'slugs' unclear, possibly 'slugs' = sluggish current.",
+        "Color 'muddy' is readable but placement among other words ambiguous.",
+        "Vegetation field is blank.",
+        "Shore Type field says 'large to small rocks, rubble, bedrock' but part may be missing.",
+        "Additional notes/specific species info is written as very little silt/silty sand; plus additional notes on stream and siltation.",
+        "Multiple abbreviations and shortened words present.",
+        "Coll# might be '7410'."
+      ]
+    },
+    "page_2": {
+      "form_type": "Free-form notes page attached to NCSM Field Data Sheet",
+      "uncertainties": [
+        "Handwriting is somewhat difficult; 'Reps. of all spp. Voucher extent relation w/ except.' not fully clear in meaning.",
+        "Line '1 - redeorse seen (sp. ?)' unclear: 'redeorse' could be 'redhorse' or some other species misspelling."
+      ]
+    }
+  },
+  "page_1": {
+    "DATE": "11 Apr 2001",
+    "TIME": "1645-1745",
+    "FIELD#": "WCS - 2257 = MER-2001-01",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "0101-464 Miss.",
+        "BASIN (entering sea)": "Miss.",
+        "RIVER SUBBASINS": "ohio / Tenn / French Broad",
+        "COUNTRY": "USA",
+        "ST./PROV.": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Madison",
+      "MAP SHEET": "",
+      "LOCALITY": "Spring Cr. in Hot Springs 100 m above NC 209 (Bridge St.) crossing",
+      "LAT": "35.8925 N",
+      "LONG": "82.8265 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NC - 0599",
+      "COLLECTORS": "W.C. Starnes, M.E. Raley",
+      "METHOD CAPTURE": "bp sharpen / C seine",
+      "DEPTH CAPTURE": "to 1 m",
+      "PRESERVATIVE": "formaldehyde"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "longa upland creek",
+      "ELEV.": "10 m",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "1.5 m",
+      "CURRENT": "fast slugs",
+      "COLOR": "muddy",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "large to small rocks / rubble, bedrock",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "7410",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "Very little silt / silty sand / stream appears to receive silt & nutrients"
+  },
+  "page_2": {
+    "text": "Reps. of all spp. Voucher extent relation w/ except.\n\n1 - redeorse seen (sp. ?)"
+  }
+}

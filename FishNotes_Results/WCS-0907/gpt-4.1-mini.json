@@ -1,0 +1,102 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: NCSM Aquatic/Marine Field Data Sheet. Handwriting legible but some overwriting on Latitude and Longitude fields. Crossed out text ignored.",
+    "page_2": "Form type: W.C. Starnes Collections card. Handwriting mostly legible, slight uncertainty on 'Substrate' (possibly 'coralline rock sand'). 'Method' abbreviated as 'angling'.",
+    "page_3": "Form type: Species list card. Some species names faint but legible. No counts provided.",
+    "page_4": "Form type: Species list handwritten note. Writing clear."
+  },
+  "page_1": {
+    "DATE": "16 Jan 1978",
+    "TIME": "",
+    "FIELD#": "Fish-0907",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila Is., South shore, Faga Neu Neu Bay near Pago Pago",
+      "LAT": "14.24600 S",
+      "LONG": "170.6700",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "See 0897",
+      "COLLECTORS": "WC & LB Starnes",
+      "METHOD CAPTURE": "angling",
+      "DEPTH CAPTURE": "to 10 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": "",
+      "ACC.#": "2176",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  },
+  "page_2": {
+    "Drainage/System": "Pacif. O.",
+    "W.C. STARNES": "6907",
+    "Coll#": "",
+    "Co": "Am. Samoa",
+    "St": "",
+    "Locality": "Tutuila Is. South shore. Faga Neu Neu bay",
+    "Date": "6/10/78",
+    "Time": "",
+    "Coll'rs": "W.C. & L.B. S. P. Batty",
+    "Method": "angling",
+    "H2O Temp": "85",
+    "Current": "tidal",
+    "Width": "",
+    "Depth": "2-30 ft",
+    "Substrate": "coralline rock sand",
+    "Veget.": "",
+    "Shore": "rocky, beach",
+    "Comments": "",
+    "Species List": []
+  },
+  "page_3": {
+    "Species List": [
+      {"Species": "Adio ryx microstoma"},
+      {"Species": "Lethrinus harak"},
+      {"Species": "L. ? (species illegible)"},
+      {"Species": "Scorpaenopsis ?? (Schultz)"},
+      {"Species": "Halichoeres centiquadrus"},
+      {"Species": "Balistapus undulatus"}
+    ]
+  },
+  "page_4": {
+    "Species List": [
+      {"Species": "Adior yx microstomas"},
+      {"Species": "Lethrinus harak"},
+      {"Species": "L. ? (species illegible)"},
+      {"Species": "Scorpaenopsis ?? (Schultz)"},
+      {"Species": "Halichoeres centiquadrus"},
+      {"Species": "Balistapus undulatus"}
+    ]
+  }
+}

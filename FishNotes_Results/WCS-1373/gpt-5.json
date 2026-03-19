@@ -1,0 +1,52 @@
+{
+  "page_1": {
+    "type": "Species list card",
+    "header": {
+      "Drainage/System/Subsyst.": "GREAT BASIN/LAHONTAN/CARSON",
+      "Coll#": "1373",
+      "Locality": "Carson R. by Cal. 89 just E Markleeville, Alpine Co., Cal.",
+      "Date": "13 June 1981",
+      "Collectors": "W & L Starnes"
+    },
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Prosopium williamsoni ?",
+        "count": "2",
+        "notes": "(fry)"
+      },
+      {
+        "number": "02",
+        "name": "Catostomus platyrhynchus",
+        "count": "1",
+        "notes": "(tub. male)"
+      }
+    ],
+    "notes": "Det. WCS 8/81"
+  },
+  "page_2": {
+    "form_type": "W. C. STARNES COLLECTIONS",
+    "Coll. Act.#": "1373",
+    "Continent": "N. Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Great Basin",
+    "Ocean-Region/Const.": "Lahontan/Carson",
+    "ST": "Cal.",
+    "Co": "Alpine",
+    "Locality": "Carson R. by Cal 89 just E Markleeville",
+    "Date": "13 June 1981",
+    "Time": "",
+    "Coll'rs": "W. + L.S.",
+    "Method": "seine 12'",
+    "H2O Temp": "~50",
+    "Current": "mod.",
+    "Width": "40+",
+    "Depth": "1-3'",
+    "Color": "Clear",
+    "Substrate": "boulder-cobble",
+    "Veget.": "",
+    "Environs": "rip. trees - brush, pasture",
+    "Comments": "Seine from dep pool area."
+  },
+  "TRANSCRIPTION NOTES": "Page 1 appears to be a typed species list card without printed field labels; header interpreted as drainage, collection number, locality, date, and collectors as typed on the card. Page 2 is a W. C. Starnes Collections card. Some handwritten elements were difficult to read: 'Continent' looks like 'N. Am' (possibly 'N. Amer'); 'Coll'rs' written as 'W. + L.S.'; 'Method' shows 'seine' with a small '12'' noted near the field—transcribed as 'seine 12''. H2O temperature includes an approximation mark '~50'. 'Current' read as 'mod.' (moderate). 'Width' appears as '40+'; 'Depth' as '1-3''. Comments line is somewhat unclear; it looks like 'Seine from dep pool area.' with 'dep' likely shorthand for 'deep'. If 'dep' is intended as 'deep', the exact letters looked like 'dep', so that was transcribed verbatim with note here."
+}

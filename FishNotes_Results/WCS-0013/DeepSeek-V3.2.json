@@ -1,0 +1,43 @@
+```json
+{
+    "TRANSCRIPTION NOTES": "This document is a single page that matches the 'NCSM Aquatic/Marine Field Data Sheet' form type. All handwriting is clear and legible. The printed form field labels are distinct, and all handwritten entries are easily associated with their respective fields. There is no crossed-out text or ambiguous content to note.",
+    "page_1": {
+        "DATE": "15 JUL 2008",
+        "TIME": "1230-1300",
+        "FIELD #": "WCS-12598",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "DRAINAGE": "Cape Fear",
+                "SYSTEM": "Rockfish Creek",
+                "SUBSYSTEM": ""
+            },
+            "MARINE": {
+                "OCEAN": "",
+                "REGION": "",
+                "CONSTITUENT": ""
+            }
+        },
+        "LOCALE DATA / COLLECTING INFORMATION": {
+            "LOCALITY": "Rockfish Creek on NC 24 bridge, just W of intersection with NC 210 (Lillington), Harnett Co., NC, USA",
+            "LAT/LONG": "35.41139 N / 79.03639 W",
+            "METHOD CAPTURE": "seine, 10 m",
+            "STREAM WIDTH": "18 m",
+            "MAX DEPTH": "0.4 m",
+            "CURRENT": "slow",
+            "SALINITY": "0"
+        },
+        "ECOLOGICAL DATA": {
+            "AIR TEMP": "",
+            "WATER TEMP": "",
+            "WEATHER": "sunny",
+            "SUBSTRATE": "mud",
+            "COLOR/CLARITY": "tea-stained",
+            "VEGETATION": "sparse",
+            "ENVIRONS": "",
+            "DESCRIPTION": ""
+        },
+        "ACC.#": "",
+        "ADD. NOTES / SPECIES LISTS ETC.": "Field # assigned in lab to collections made during NCSU Stream Classification Study - 2008, Rockfish Creek, lower 2 sites. Site #3"
+    }
+}
+```

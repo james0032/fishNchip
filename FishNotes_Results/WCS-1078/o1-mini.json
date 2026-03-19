@@ -1,0 +1,65 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1 identified as a typed species list card for fish, header 'PEEDEE/ROCKY R.' with Coll# and locality information.",
+    "Page 2 is the continuation of the species list card from page 1.",
+    "Page 3 identified as a W.C. Starnes Collections card. Handwriting legibility issues: the date field is ambiguous (appears as '4 // July 1977') but original typed list says 1979; Comments field reads '1 - Noting' but exact meaning uncertain; Drainage/System and ST/Co fields inferred from context.",
+    "Page 4 is a free-form herpetology note. Handwritten 'Herp: cat. 29 Nov 2000' and below 'Nerodia sipedon NCSM 61634'."
+  ],
+  "page_1": {
+    "Form Type": "Species list card",
+    "Drainage/System": "PEEDEE/ROCKY R.",
+    "Coll#": "1078",
+    "Locality": "Goose Cr. - Rt. 1524 @ 4 mi E US 74, 0.7 mi S Mecklenburg Co. line, Union Co., N.C.",
+    "Date": "4 July 1979",
+    "Collectors": "W. & L. Starnes",
+    "Species_list": [
+      { "No": "01", "Species": "Clinostomus funduloides", "Count": "8" },
+      { "No": "02", "Species": "Nocomis leptocephalus", "Count": "4" },
+      { "No": "03", "Species": "Hyopsis hypsinotus", "Count": "42" },
+      { "No": "04", "Species": "Notropis alborus", "Count": "5" },
+      { "No": "05", "Species": "N. altipinnis", "Count": "18" },
+      { "No": "06", "Species": "N. analostanus", "Count": "6" },
+      { "No": "07", "Species": "N. chiliticus", "Count": "10" },
+      { "No": "08", "Species": "Lepomis auritus", "Count": "4" }
+    ],
+    "Continuation": "(cont'd)"
+  },
+  "page_2": {
+    "Form Type": "Species list card (continuation)",
+    "Drainage/System": "PEEDEE/ROCKY R.",
+    "Coll#": "1078 (cont)",
+    "Species_list": [
+      { "No": "09", "Species": "Lepomis macrochirus", "Count": "1" },
+      { "No": "10", "Species": "Etheostoma flabellare", "Count": "6" },
+      { "No": "11", "Species": "E. olmstedi", "Count": "23" }
+    ],
+    "Determiner": "Det WCS 12/79"
+  },
+  "page_3": {
+    "Form Type": "W.C. Starnes Collections card",
+    "Coll#": "1078",
+    "Drainage/System": "Peedee/Rocky R.",
+    "State": "N.C.",
+    "County": "Union",
+    "Locality": "Goose Cr. - Rt. 1524 @ 4 mi. E. US 74. 0.7 mi. S. Mecklenburg Co. line",
+    "Date": "4 // July 1977",
+    "Time": "1800",
+    "Collectors": "W. & L. S.",
+    "Method": "seine",
+    "H2O Temp": "",
+    "Current": "mod.",
+    "Width": "15.",
+    "Depth": "1-2'",
+    "Substrate": "sand, gravel, rubble",
+    "Vegetation": "",
+    "Color": "clear",
+    "Shore": "decid woods",
+    "Comments": "1 - Noting",
+    "Note": "(species list attached)"
+  },
+  "page_4": {
+    "Form Type": "Free-form herp note",
+    "Herp": "cat. 29 Nov 2000",
+    "Notes": "Nerodia sipedon NCSM 61634"
+  }
+}

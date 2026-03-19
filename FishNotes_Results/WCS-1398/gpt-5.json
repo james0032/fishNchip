@@ -1,0 +1,94 @@
+{
+  "page_1": {
+    "header": {
+      "Heading": "COLUMBIA/WILLAMETTE/MARYS",
+      "Coll#": "1398",
+      "Locality": "Marys R. S Philomath, Benton Co., Ore.",
+      "Date": "26 June 1981.",
+      "Collectors": "W & L Starnes, C. Gilbert, G. Burgess",
+      "Det": "Det WCS 8/81"
+    },
+    "species_list": [
+      {
+        "number": "01",
+        "species": "Salmo gairdneri",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "02",
+        "species": "Ptychocheilus oregonensis",
+        "count": "6",
+        "notes": ""
+      },
+      {
+        "number": "03",
+        "species": "Richardsonius balteatus",
+        "count": "131",
+        "notes": "(16 ret., 115 UT)"
+      },
+      {
+        "number": "04",
+        "species": "Rhinichthys osculus",
+        "count": "10",
+        "notes": ""
+      },
+      {
+        "number": "05",
+        "species": "Catostomus macrocheilus",
+        "count": "3",
+        "notes": ""
+      },
+      {
+        "number": "06",
+        "species": "Percopsis transmontana",
+        "count": "20",
+        "notes": "(5 UT)"
+      },
+      {
+        "number": "07",
+        "species": "Cottus perplexus",
+        "count": "18",
+        "notes": ""
+      },
+      {
+        "number": "08",
+        "species": "C. rhotheus",
+        "count": "28",
+        "notes": ""
+      }
+    ]
+  },
+  "page_2": {
+    "form_type": "W. C. STARNES COLLECTIONS",
+    "Coll. Act.#": "1398",
+    "Continent": "N. Am",
+    "Country": "USA.",
+    "Drainage/System/Subsyst.": "Columbia",
+    "Ocean-Region/Const.": "Willamette/Marys",
+    "ST": "Ore.",
+    "Co": "Benton",
+    "Locality": "Marys R. S Philomath",
+    "Date": "26 Jun 1981",
+    "Time": "20-2200",
+    "Coll'rs": "G. Burgess; W. & L.S., C. Gilbert",
+    "Method": "seine 25'",
+    "H2O Temp": "65",
+    "Current": "",
+    "Width": "20-40",
+    "Depth": "1-4'",
+    "Color": "murky",
+    "Substrate": "gravel-sand",
+    "Veget.": "",
+    "Environs": "riparian tree-bush",
+    "Comments": "Percopsis - slack water over sand-silt"
+  },
+  "TRANSCRIPTION NOTES": [
+    "Page 1 is a typed species list card with a header; Page 2 is a W. C. Starnes Collections card.",
+    "Species 03 shows an original genus that was crossed out; the replacement genus appears as Richardsonius written above/near the line. I transcribed the non-crossed text only.",
+    "Minor uncertainty in reading: the handwritten genus for item 03 is slightly unclear (could be read with or without the 's'); recorded as 'Richardsonius'.",
+    "On Page 2, the 'Current' field appears blank or illegible; left as an empty string.",
+    "Color interpreted as 'murky' (handwriting could be read as 'murky' vs. 'muddy'); chose 'murky'.",
+    "Comments line read as 'Percopsis - slack water over sand-silt'; the 'sand' word was faint and could be misread."
+  ]
+}

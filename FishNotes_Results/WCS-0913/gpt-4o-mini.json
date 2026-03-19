@@ -1,0 +1,85 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Some handwritten text is hard to read due to smudging. The date format and locality have ambiguity in spacing.",
+    "page_2": "Handwriting is clear but some characters may be uncertain, particularly in species names.",
+    "page_3": "Some entries are hard to read due to smudging.",
+    "page_4": "Clear handwriting. Some abbreviations used."
+  },
+  "page_1": {
+    "DATE": "14 Feb 1927",
+    "TIME": "1100-1300",
+    "FIELD#": "WCS-0913",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Samoa",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila Is. South shore, W of Pago Pago, American Samoa, Fagatogo",
+      "LAT": "14.2633",
+      "LONG": "170.6800",
+      "OTHER COORDS": "",
+      "Vessel": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "See 0847",
+      "COLLECTORS": "W.C. Starnes",
+      "METHOD CAPTURE": "Angling, Nets",
+      "DEPTH CAPTURE": "1 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small/large stream, upland/lowland, swamp; beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Drainage/System": "Pacific O.",
+    "Country": "Samoa",
+    "St": "",
+    "Locality": "Tutuila Is. South shore, Fagatogo",
+    "Date": "6/4/1971",
+    "Time": "1100-1300",
+    "Coll'rs": "W.C. Starnes",
+    "Method": "Angling, Hand Net",
+    "H2O Temp": "25 °C",
+    "Current": "",
+    "Width": "",
+    "Depth": "1-3",
+    "Substrate": "Rocky",
+    "Veget.": "",
+    "Shore": "N/a",
+    "Comments": ""
+  },
+  "page_3": {
+    "text": "Acanthurus triuneatus.\nSalarias fasciatus.\nEviota or Trimma sp. - small gobie."
+  },
+  "page_4": {
+    "text": "0913x\nEel - key (key out)."
+  }
+}

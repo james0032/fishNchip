@@ -1,0 +1,140 @@
+{
+  "page_1": {
+    "header": {
+      "title": "NEUSE/ENO R.",
+      "Coll#": "1091",
+      "Locality": "Eno R. - Rt 1401 (Cole Mill Rd) N of Durham, Durham Co., N.C.",
+      "Date": "7 July 1979",
+      "Collectors": "W. & L. Starnes"
+    },
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Nocomis leptocephalus",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "02",
+        "name": "N. raneyi",
+        "count": "8",
+        "notes": "(3 y-o-y)"
+      },
+      {
+        "number": "03",
+        "name": "Notropis albeolus",
+        "count": "30",
+        "notes": ""
+      },
+      {
+        "number": "04",
+        "name": "N. analostanus",
+        "count": "29",
+        "notes": "(27 y-o-y)"
+      },
+      {
+        "number": "05",
+        "name": "N. ardens",
+        "count": "7",
+        "notes": ""
+      },
+      {
+        "number": "06",
+        "name": "N. procne",
+        "count": "18",
+        "notes": ""
+      },
+      {
+        "number": "07",
+        "name": "Moxostoma cervinum",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "08",
+        "name": "Ambloplites cavifrons",
+        "count": "1",
+        "notes": "(y-o-y 19 mm SL)"
+      }
+    ],
+    "footer": "(cont'd)"
+  },
+  "page_2": {
+    "header": {
+      "title": "NEUSE/ENO R.",
+      "Coll#": "1091 (cont'd)"
+    },
+    "species_list": [
+      {
+        "number": "09",
+        "name": "Lepomis auritus",
+        "count": "5",
+        "notes": ""
+      },
+      {
+        "number": "10",
+        "name": "Micropterus salmoides",
+        "count": "1",
+        "notes": "(y-o-y)"
+      },
+      {
+        "number": "11",
+        "name": "Etheostoma flabellare",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "12",
+        "name": "E. nigrum",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "13",
+        "name": "Percina peltata",
+        "count": "3",
+        "notes": ""
+      },
+      {
+        "number": "14",
+        "name": "P. roanoka",
+        "count": "14",
+        "notes": ""
+      }
+    ],
+    "Herp": "1 Stenotherus odaratus",
+    "Determination": "Det. WCS 12/79"
+  },
+  "page_3": {
+    "form_type": "W.C. STARNES COLLECTIONS",
+    "Coll#": "1091",
+    "Drainage/System": "Neuse",
+    "St": "NC",
+    "Co": "Durham",
+    "Locality": "Eno R. - RT 1401 (Cole Mill Rd.) N side of Durham  6.25 air mi - NW ctr Durham (det. WMP 12/2000)",
+    "Date": "7 July 1979",
+    "Time": "14-1600",
+    "Coll'rs": "W. & L. S.",
+    "Method": "seine",
+    "H2O Temp": "75",
+    "Current": "fast mod.",
+    "Width": "40-50'",
+    "Depth": "1-3'",
+    "Substrate": "boulder - rubble - gravel; silty",
+    "Veget.": "Justicia",
+    "Color": "turbid",
+    "shore": "dead woods - Pine",
+    "Comments": "herp: sternotherus odoratus juvenile NCSM 61706",
+    "Notes": "(species list attached)"
+  },
+  "TRANSCRIPTION NOTES": [
+    "Form types: Pages 1–2 are typed species list cards; Page 3 is a W.C. Starnes Collections card.",
+    "Page 2 'Herp' appears as 'Stenotherus odaratus' on the card; species is commonly Sternotherus odoratus, but transcription preserves original spelling.",
+    "Page 3 locality includes an added parenthetical note above the line: '6.25 air mi - NW ctr Durham (det. WMP 12/2000)'.",
+    "Page 3 method is written in cursive and interpreted as 'seine' (uncertain handwriting).",
+    "Page 3 'Color' read as 'turbid' (handwriting somewhat unclear).",
+    "Page 3 'Substrate' second line interpreted as 'silty'; the word was small and could be read as 'silky/silty'.",
+    "Page 3 'Veget.' read as 'Justicia' (water willow), but handwriting could be ambiguous.",
+    "Time on page 3 written as '14-1600' and recorded verbatim."
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is an 'NCSM Aquatic/Marine Field Data Sheet'. Handwritten text included several abbreviations and ambiguous words. The names of some collectors are partially unclear due to scribbles. The locality description was densely handwritten with side notes, so some portions were challenging to interpret. For 'Depth Capture', the value may refer to two ranges ('To 1.5 m' and '+ 10.5 N'), which is written in a nonstandard fashion. On Page 2, species names and counts are written with varied legibility; 'L. appendix' and some Etheostoma spp. details are partly crossed out or overwritten—best readings are transcribed. Some scientific names are abbreviated. The spellings of some species are inferred from context and best practice, but strictly adhering to what is visibly written.",
+  
+  "page_1": {
+    "DATE": "13 Sept 2011",
+    "TIME": "0945-1245 / 1400-1530",
+    "FIELD#": "WCS-2936",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Miss R.",
+        "RIVER SUBBASINS": "Ohio/Tenn./Little",
+        "COUNTRY": "USA",
+        "ST./PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Blount",
+      "MAP SHEET": "",
+      "LOCALITY": "Little R. by TN 73 ~200 m below conflu. w/ West Prong Little R. (The \"Y\") in Great Smoky Mtns, West Prong air mi. ENE Maryville",
+      "LAT": "",
+      "LONG": "",
+      "OTHER COORDS": "35.6042\n-83.7092 / NPS GRSM-2011-SCI-0052",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, G.M. Hogue, M. Moormany, T. Cuffney, E. Staub, D. Hurd, R. Knight, Kathryn Klib",
+      "METHOD CAPTURE": "Backpack elec.",
+      "DEPTH CAPTURE": "To 1.5 m + 10.5 N",
+      "PRESERVATIVE": "",
+      "locale note": "in GSMNP"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small mountain river",
+      "(small/large stream, upland/lowland, swamp, beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "30 m",
+      "MAX DEPTH": "0.3-0.32 m",
+      "CURRENT": "Fast / mod.",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "bouldery/cobbly, sandy, gravel",
+      "VEGETATION": "",
+      "SHORE TYPE": "forest"
+    },
+    "ACC.#": "12646",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "",
+    "notes": "Greg Johnson"
+  },
+
+  "page_2": {
+    "species_list": [
+      {
+        "name": "Lamprey?",
+        "notes": "I. castaneus 1 juv., T 1 RAT / I. greeleyi 1 1 / L. appendix 1 1"
+      },
+      {
+        "name": "Campostoma anomalum",
+        "notes": "few",
+        "count_1": "27",
+        "count_2": "4"
+      },
+      {
+        "name": "Cyprinella galactura",
+        "notes": "",
+        "count_1": "1000?"
+      },
+      {
+        "name": "Hypentelium etowanum",
+        "notes": "comm",
+        "count_1": "43",
+        "count_2": "10"
+      },
+      {
+        "name": "Luxilus coccogenis",
+        "notes": "abund.",
+        "count_1": "151",
+        "count_2": "38"
+      },
+      {
+        "name": "Notropis micropogon",
+        "notes": "comm",
+        "count_1": "30",
+        "count_2": "4"
+      },
+      {
+        "name": "Notropis leuciodus",
+        "notes": "abund.",
+        "count_1": "165",
+        "count_2": "75"
+      },
+      {
+        "name": "Notropis telescopus",
+        "notes": "comm",
+        "count_1": "181",
+        "count_2": "151"
+      },
+      {
+        "name": "Hypostelium nigricans",
+        "notes": "few",
+        "count_1": "11",
+        "count_2": "3"
+      },
+      {
+        "name": "Catostomus carolinae",
+        "notes": "comm",
+        "count_1": "26",
+        "count_2": "5"
+      },
+      {
+        "name": "M. dolomieui",
+        "notes": "few",
+        "count_1": "6",
+        "count_2": "2"
+      },
+      {
+        "name": "E. newmani",
+        "notes": "few",
+        "count_1": "9",
+        "count_2": "4"
+      },
+      {
+        "name": "E. ruf.",
+        "notes": "comm",
+        "count_1": "54",
+        "count_2": "4"
+      },
+      {
+        "name": "E. tennesseensis",
+        "notes": "comm",
+        "count_1": "31",
+        "count_2": "7"
+      },
+      {
+        "name": "E. vulneratum",
+        "notes": "",
+        "count_1": "4",
+        "count_2": "3"
+      }
+    ]
+  }
+}

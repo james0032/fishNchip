@@ -1,0 +1,49 @@
+```json
+{
+    "TRANSCRIPTION NOTES": "This dataset consists of two pages. Page 1 is a 'NCSM Aquatic/Marine Field Data Sheet' with clear handwriting and structure, though some fields are left blank or only partially filled. Minor uncertainties: The TIME start could be '0950' (looks like '095D' but likely '0950'). The text '0.1m depth' is written directly on the line for STREAM WIDTH / MAX DEPTH, possibly as a clarification for DEPTH. 'SALINITY' field has 'slight?' written, which is transcribed as is. The LOCALE DATA/COLLECTING INFORMATION sections are combined into a single logical block in the JSON, with 'METHOD CAPTURE' containing multi-line text. 'ECOLOGICAL DATA' notes are clear. Page 2 is a free-form note page, not a pre-printed form. The handwriting is generally clear but includes lists and abbreviations; all content is transcribed as a single text block.",
+    "page_1": {
+        "DATE": "13 MAY 2024",
+        "TIME": "0950-1200",
+        "FIELD#": "WCS-10256",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "DRAINAGE/SYSTEM": "WACCAMAW RIVER",
+                "MAJOR": "PEE DEE",
+                "MINOR": ""
+            },
+            "MARINE": {
+                "OCEAN/REGION": "",
+                "MAJOR PROVINCE": "",
+                "MINOR ZONE": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "CONTINENT": "",
+            "COUNTRY": "USA",
+            "STATE": "SC",
+            "COUNTY": "GEORGETOWN",
+            "LOCALITY": "Waccamaw River at S-24-15 river landing (Browns Ferry Landing), near Andrews",
+            "HABITAT": "River bank, slack water behind old wooden pilings and overhanging bank with some veg.",
+            "LAT/LONG": "33.55902, -79.44171",
+            "METHOD CAPTURE": "Seine 20' long, 1/8\" mesh\n(backpack electrofisher - broken)",
+            "WATER TEMP": "27.5 C"
+        },
+        "ECOLOGICAL DATA": {
+            "STREAM WIDTH / MAX DEPTH": "20m / 0.1m depth",
+            "CURRENT": "sluggish",
+            "SALINITY": "slight?",
+            "CLARITY": "",
+            "CONDUCTIVITY": "",
+            "BOTTOM TYPE": "silt over sand",
+            "VEGETATION": "sparse, grass overhang",
+            "ENVIRONS": "",
+            "FISH BEHAVIOR": "juveniles in slack water"
+        },
+        "ACC.#": "287894",
+        "ADD. NOTES/SPECIES LISTS ETC.": "Some sunken leaves & woody debris"
+    },
+    "page_2": {
+        "text": "13 MAY 2024\nWCS-10256\nWaccamaw River at S-24-15 (Browns Ferry Landing)\nGeorgetown Co., SC\nSeine, 20', 1/8\" mesh\nWater temp. 27.5°C\nCurrent: sluggish\nSalinity slight?\nWidth ~20m, depth ~0.1m\nBottom: silt over sand\nVeg: sparse, grass overhang\n\nSpecies list:\n1. Cyprinella lutrensis - 21\n2. Gambusia affinis - 11\n3. Lepomis macrochirus - 8 (juv.)\n4. Lepomis sp. (cf. marginatus?) - 2 (juv., need ID)\n5. Notemigonus crysoleucas - 5\n6. Dorosoma cepedianum - 4 (YOY)\n7. Menidia beryllina - 1\n8. Lepomis gulosus - 1 (juv.)\n9. Fundulus chrysotus - 6\n10. Notropis sp. - 2 (small, silvery)\n\nNote: Backpack electrofisher not working, used seine only. Water very shallow along vegetated edge.\n"
+    }
+}
+```

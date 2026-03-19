@@ -1,0 +1,51 @@
+```json
+{
+    "TRANSCRIPTION NOTES": {
+        "page_1": "Identified as a 'NCSM Aquatic/Marine Field Data Sheet'. Most fields are cleanly printed or typed. Handwritten entries are generally clear. 'LOCALITY' field contains text on two printed lines as per the form. 'LAT/LONG' appears to be a single coordinate pair, not a range, written above the line. 'ACC.#' is left blank. The 'ADD. NOTES/SPECIES LISTS ETC.' section on the reverse is blank, confirmed by page_2.",
+        "page_2": "Identified as the reverse side (back) of the 'NCSM Aquatic/Marine Field Data Sheet' form, labeled 'ADD. NOTES/SPECIES LISTS ETC.'. The page is entirely blank with no handwritten or printed content."
+    },
+    "page_1": {
+        "DATE": "24 MAY 1997",
+        "TIME": "0900-1000",
+        "FIELD#": "WCS-14580",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "CONTINENT": "North America",
+                "COUNTRY": "USA",
+                "STATE/PROVINCE": "TX",
+                "COUNTY": "Liberty",
+                "DRAINAGE": "Trinity R."
+            },
+            "MARINE": {
+                "OCEAN": "",
+                "REGION": "",
+                "BODY": ""
+            }
+        },
+        "LOCALE DATA / COLLECTING INFORMATION": {
+            "LOCALITY": "Farm Road 1011 crossing of Caney Creek, 4.0 miles south of intersection of Interstate Highway 10 and US Highway 90, Cleveland",
+            "LAT/LONG": "30.23523 / -94.87867",
+            "ELEVATION": "",
+            "METHOD CAPTURE": "Seine, 10 ft. bag",
+            "STREAM WIDTH": "5 m",
+            "MAX DEPTH": "0.4 m",
+            "CURRENT": "slow",
+            "SALINITY": ""
+        },
+        "ECOLOGICAL DATA": {
+            "SURSTRATE BOTTOM": "sand, clay",
+            "VEGETATION": "none",
+            "TURBIDITY": "clear",
+            "WATER TEMP": "24 C",
+            "pH": "",
+            "CONDUCTIVITY": "",
+            "ENVIRONS": "wooded"
+        },
+        "ACC.#": "",
+        "ADD. NOTES/SPECIES LISTS ETC.": "(see reverse)"
+    },
+    "page_2": {
+        "text": ""
+    }
+}
+```

@@ -1,0 +1,100 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Handwritten species names and counts were clear. No significant legibility issues.",
+    "page_2": "Some text was cramped but legible. Might need confirmation on certain abbreviations."
+  },
+  "page_1": {
+    "Coll.#": "852",
+    "Drainage/System/Subsyst.": "Ohio/Green",
+    "Location": "Trace Fork at Labascus by KY 501 3.3 mi E US 127 jct, Casey Co., Ky.",
+    "Date": "23 Oct 1977",
+    "Coll'rs": "W. & L. Starnes.",
+    "Species": [
+      {
+        "Number": "01",
+        "Name": "Campostoma anomalum",
+        "Count": "1 d/c"
+      },
+      {
+        "Number": "02",
+        "Name": "Hybopsis amblops",
+        "Count": "1"
+      },
+      {
+        "Number": "03",
+        "Name": "Notropis ardens",
+        "Count": "2 d/c"
+      },
+      {
+        "Number": "04",
+        "Name": "N. cornutus",
+        "Count": "1 \""
+      },
+      {
+        "Number": "05",
+        "Name": "N. leuciodus",
+        "Count": "4"
+      },
+      {
+        "Number": "06",
+        "Name": "Moxostoma erythrurum",
+        "Count": "2 d/c"
+      },
+      {
+        "Number": "07",
+        "Name": "Noturus elegans",
+        "Count": "3"
+      },
+      {
+        "Number": "08",
+        "Name": "Etheostoma barbouri",
+        "Count": "19"
+      },
+      {
+        "Number": "09",
+        "Name": "E. bellum",
+        "Count": "3"
+      },
+      {
+        "Number": "10",
+        "Name": "E. blennioides",
+        "Count": "1 d/c"
+      },
+      {
+        "Number": "11",
+        "Name": "E. caeruleum",
+        "Count": "2 \""
+      },
+      {
+        "Number": "12",
+        "Name": "E. flabellare",
+        "Count": "2"
+      },
+      {
+        "Number": "13",
+        "Name": "(Ulocentra) sp.",
+        "Count": "2"
+      }
+    ]
+  },
+  "page_2": {
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "ST": "Ky",
+    "Co": "Casey",
+    "Locality": "Trace Fork at Labascus by KY 501 3.3 mi E US 127",
+    "Date": "23 Oct 1977",
+    "Time": "1900",
+    "Coll'rs": "W. & L. S.",
+    "Method": "H2O",
+    "Temp": "5°",
+    "Current": "",
+    "Width": "10/16'",
+    "Depth": "1-2'",
+    "Color": "Clear",
+    "Substrate": "Bedrock, silt, gravel",
+    "Veget.": "",
+    "Environs": "riperian bush",
+    "Comments": "Ulocentra along ground - below interface (only 2 seen)"
+  }
+}

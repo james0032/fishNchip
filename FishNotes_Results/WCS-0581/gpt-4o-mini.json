@@ -1,0 +1,171 @@
+{
+  "page_1": {
+    "TRANSCRIPTION NOTES": "Identified as a W.C. Starnes Collections card. Handwriting is mostly legible but some counts are unclear.",
+    "System": "Coosa",
+    "Bradley": "Tn.",
+    "Co": "",
+    "St": "",
+    "Locality": "Conasauga R. at Tn 74",
+    "Date": "4/25/76",
+    "Time": "1000",
+    "Coll.#": "",
+    "Coll'rs": "W.C. Starnes; WCS, Etnier; Williams; Jenkins et al.",
+    "Method": "seine",
+    "H2O Temp": "60.0",
+    "Current": "strong",
+    "Width": "40-50",
+    "Depth": "1-2",
+    "Substrate": "",
+    "Veget.": "",
+    "Shore": "",
+    "H2O Quality": "",
+    "Species List": [
+      {
+        "No": "3",
+        "Species": "Campostoma anomalum",
+        "Cat#": "REJ"
+      },
+      {
+        "No": "1",
+        "Species": "Hybsopis aestivalis",
+        "Cat#": "REJ"
+      },
+      {
+        "No": "20+",
+        "Species": "Notropis callistius",
+        "Cat#": "REJ"
+      },
+      {
+        "No": "30+",
+        "Species": "N. caeruleus",
+        "Cat#": "REJ"
+      },
+      {
+        "No": "2",
+        "Species": "N. c. chrysocephalus",
+        "Cat#": "REJ"
+      },
+      {
+        "No": "2",
+        "Species": "N. lirus",
+        "Cat#": "REJ"
+      },
+      {
+        "No": "10+",
+        "Species": "N. trichroistius",
+        "Cat#": "REJ"
+      },
+      {
+        "No": "15+",
+        "Species": "N. venustus stigmaturus",
+        "Cat#": "REJ"
+      },
+      {
+        "No": "2",
+        "Species": "N. xenocephalus",
+        "Cat#": ""
+      },
+      {
+        "No": "20+",
+        "Species": "Phenacobius catostomus",
+        "Cat#": "REJ"
+      },
+      {
+        "No": "1",
+        "Species": "Hypentelium etowanum",
+        "Cat#": ""
+      },
+      {
+        "No": "4",
+        "Species": "Noturus leptacanthus",
+        "Cat#": ""
+      },
+      {
+        "No": "2",
+        "Species": "Fundulus stellifer",
+        "Cat#": ""
+      },
+      {
+        "No": "10+",
+        "Species": "Gambusia affinis",
+        "Cat#": ""
+      },
+      {
+        "No": "1",
+        "Species": "Lepomis cyanellus",
+        "Cat#": ""
+      },
+      {
+        "No": "5",
+        "Species": "L. megalotus",
+        "Cat#": ""
+      },
+      {
+        "No": "5",
+        "Species": "Micropterus coosae",
+        "Cat#": "REJ"
+      },
+      {
+        "No": "1",
+        "Species": "Ambloplites arbrammus",
+        "Cat#": "REJ"
+      },
+      {
+        "No": "10",
+        "Species": "Etheostoma coosae",
+        "Cat#": "REJ"
+      },
+      {
+        "No": "40",
+        "Species": "E. jordani",
+        "Cat#": "REJ"
+      },
+      {
+        "No": "1",
+        "Species": "E. rupestre",
+        "Cat#": "REJ"
+      },
+      {
+        "No": "10",
+        "Species": "E. stigmaeum",
+        "Cat#": "REJ"
+      },
+      {
+        "No": "1",
+        "Species": "E. trisella",
+        "Cat#": "REJ"
+      },
+      {
+        "No": "3",
+        "Species": "Persina antesella",
+        "Cat#": ""
+      },
+      {
+        "No": "3",
+        "Species": "P. caprodes carbonaria",
+        "Cat#": "UT"
+      },
+      {
+        "No": "3",
+        "Species": "P. sp. cf. caprodes",
+        "Cat#": "UT"
+      },
+      {
+        "No": "2",
+        "Species": "P. palmaris",
+        "Cat#": "REJ"
+      },
+      {
+        "No": "10+",
+        "Species": "P. nigrofasciata",
+        "Cat#": ""
+      },
+      {
+        "No": "3",
+        "Species": "Cottus carolinae zopherus",
+        "Cat#": ""
+      }
+    ],
+    "text": ""
+  }
+}

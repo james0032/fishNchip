@@ -1,0 +1,60 @@
+{
+  "page_1": {
+    "type": "Species list card",
+    "header": "MOBILE/ALABAMA/COOSA/OOSTANULLA/CONASAUGA  Col# 1330",
+    "location": "Conasauga R. near Minnewauga Cr., Polk Co., Tn.  Early June 1980.  R. Bryant.",
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Ichthyomyzon castaneus",
+        "count": "4",
+        "notes": ""
+      },
+      {
+        "number": "02",
+        "name": "I. gagei",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "03",
+        "name": "Percina sp.",
+        "count": "2",
+        "notes": "(cf caprodes)"
+      },
+      {
+        "number": "04",
+        "name": "P. sp.",
+        "count": "1",
+        "notes": "(cf carbonaria)"
+      }
+    ],
+    "determiner": "Det WCS 1/81"
+  },
+  "page_2": {
+    "form_type": "W. C. STARNES COLLECTIONS",
+    "Coll. Act.#": "1330*",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Coosa",
+    "Ocean-Region/Const.": "Mobile/Coosa/  Oostanula/Conasauga",
+    "ST": "Tn.",
+    "Co": "Polk",
+    "Locality": "Conasauga R. near Minnewauga",
+    "G.": "",
+    "Date": "early June 1980",
+    "Time": "",
+    "Coll'rs": "R. Bryant",
+    "Method": "seine",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "* ajl - 1/6/81 - R. Bryant\nIchthyomyzon castaneus, I. gagei,\nPercina cf caprodes etc"
+  },
+  "TRANSCRIPTION NOTES": "Page 1 is a typed species-list card; the top header string is difficult to read and may contain spelling variations of 'Oostanaula'. 'Minnewauga' Creek spelling is carried over from the card and may be a variant. Page 2 is a W. C. Starnes Collections form. Handwritten entries around 'Drainage/System/Subsyst.' and 'Ocean-Region/Const.' are cramped; I read 'Mobile/Coosa/  Oostanula/Conasauga' but the exact slashes/spacing are uncertain. The 'Method' field appears to read 'seine' but there are stray marks nearby; interpretation noted as uncertain. The 'Comments' line begins with a starred abbreviation that looks like 'ajl'; this is uncertain. Species names listed under Comments were copied as written, including 'cf'. Time, water conditions, and several other fields were left blank on the form."
+}

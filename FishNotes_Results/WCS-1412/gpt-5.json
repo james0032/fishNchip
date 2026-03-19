@@ -1,0 +1,58 @@
+{
+  "page_1": {
+    "form_type": "Species list card",
+    "header": "PACIFIC/E NOR/Wash.",
+    "Coll#": "1412",
+    "collection_info": {
+      "locality": "Puget Sound-Bainbridge I. at Manitou Beach, Kitsap Co., Wa.",
+      "date": "3 July 1981",
+      "collectors": "W & L Starnes"
+    },
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Gasterosteus aculeatus",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "02",
+        "name": "Leptocottus armatus",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "03",
+        "name": "Cymatogaster aggregata",
+        "count": "6",
+        "notes": ""
+      }
+    ],
+    "notes": "Det WCS 7/81"
+  },
+  "page_2": {
+    "form_type": "W. C. STARNES COLLECTIONS",
+    "Coll. Act.#": "1412",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Pacific",
+    "Ocean-Region/Const.": "E North",
+    "ST": "Wa.",
+    "Co": "Kitsap",
+    "Locality": "Puget Sound - Bainbridge I. at Manitou Beach",
+    "Date": "3 July 1981",
+    "Time": "",
+    "Coll'rs": "W. & L. S.",
+    "Method": "seine 25'",
+    "H2O Temp": "~65°",
+    "Current": "",
+    "Width": "",
+    "Depth": "1-4",
+    "Color": "sandy",
+    "Substrate": "rubble - sand",
+    "Veget.": "seaweed",
+    "Environs": "sand - rubble beach, roadside grass",
+    "Comments": "seaweed, extremely dense; seining largely ineffective; debris"
+  },
+  "TRANSCRIPTION NOTES": "Page 1 is a typed species list card. I treated the heading 'PACIFIC/E NOR/Wash.' and Coll# 1412 as fields and parsed the locality/date/collectors line into separate keys. Page 2 is a W. C. STARNES COLLECTIONS form. Some handwriting was difficult: 'Ocean-Region/Const.' read as 'E North'; the H2O temperature appears approximate '~65°'; method 'seine 25'' indicates a 25-foot seine; units for 'Depth 1-4' not specified; 'Current' and 'Width' were left blank. In Comments a caret seemed to insert the word 'debris'—included as part of the field. 'W. & L. S.' interpreted as initials for the collectors."
+}

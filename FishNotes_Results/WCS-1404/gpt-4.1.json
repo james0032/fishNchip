@@ -1,0 +1,68 @@
+{
+  "TRANSCRIPTION NOTES": "All fields were legible and clearly associated with the printed field labels. The first page is a typed species list card with accompanying location and collection data, and the second page is a W.C. Starnes Collections handwritten field card. There were no ambiguous characters or uncertainty in any fields.",
+  "page_1": {
+    "Title": "COLUMBIA/YAKIMA",
+    "Coll#": "1404",
+    "Location": "Ahtanum Cr. at S 16th Ave 3-4 mi W Yakima, Yakima Co., Wa.",
+    "Date": "30 June 1981.",
+    "Collectors": "W & L Starnes",
+    "Species List": [
+      {
+        "number": "01",
+        "species": "Acrocheilus alutaceus",
+        "count": "92",
+        "notes": "(10-UT, 3-WCD, 3-REJ, 5-U Fla)"
+      },
+      {
+        "number": "02",
+        "species": "Ptychocheilus oregonensis",
+        "count": "10",
+        "notes": ""
+      },
+      {
+        "number": "04",
+        "species": "Rhinichthys osculus",
+        "count": "6",
+        "notes": ""
+      },
+      {
+        "number": "05",
+        "species": "Catostomus columbianus",
+        "count": "20",
+        "notes": ""
+      },
+      {
+        "number": "06",
+        "species": "Cottus rhotheus",
+        "count": "8",
+        "notes": ""
+      }
+    ],
+    "Det": "WCS 8/81"
+  },
+  "page_2": {
+    "Header": "- W. C. STARNES COLLECTIONS -",
+    "Coll. Act.#": "1404",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Columbia / Yakima",
+    "Ocean-Region/Const.": "",
+    "ST": "Wash.",
+    "Co": "Yakima",
+    "Locality": "Ahtanum Cr. - S 16th Ave 3-4 mi W Yakima",
+    "Date": "30 June 1981",
+    "Time": "16-1700",
+    "Coll'rs": "W. & L.S.",
+    "Method": "12' seine",
+    "H2O Temp": "",
+    "Current": "mod.",
+    "Width": "3-15'",
+    "Depth": ".5-3'",
+    "Color": "Clear",
+    "Substrate": "rubble, gravel, volc.",
+    "Veget.": "algae, submerged veget.",
+    "Environs": "rip. bush, field",
+    "Comments": "Acrocheilus very abundant in some deep pools w/ mod. current",
+    "Collection Lists Filed Separately by Drainage/System, Ocean-Region/Const., Continent/Country/ST. (Territorials).": ""
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: Field number on the form appears as 'WCS - 0186', but might be read as 'WCS-0186'. The latitude and longitude appear complete, but formatting consistency may vary across pages. The locality it seems has multiple line connections which were preserved. Page 2: Several fields are left blank, and comments are written informally. The field 'Coll'rs' might have miswritten names due to unclear handwriting.",
+  "page_1": {
+    "DATE": "July 1977",
+    "TIME": "",
+    "FIELD#": "WCS - 0186",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV": "",
+        "LOCALE DATA/COLLECTING INFORMATION": {
+          "COUNTIES": "Calhoun",
+          "LOCALITY": "Edisto Beach",
+          "LAT": "32.485 N",
+          "LONG": "80.3060 W",
+          "OTHER COORDS": "",
+          "VESSEL": "",
+          "CRUISE": "",
+          "STAFF": "",
+          "PERMIT": "",
+          "COLLECTORS": "W.C. Starnes, U.T. Tech Class",
+          "METHOD CAPTURE": "Angling",
+          "DEPTH CAPTURE": "",
+          "PRESERVATIVE": ""
+        }
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Atlantic",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "USA"
+      }
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "small/large stream, upland/lowland, swamp, beach, etc.",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "23",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "Sand",
+      "VEGETATION": "",
+      "SHORE TYPE": "Beach"
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll.#": "0186",
+      "Drainage/System": "W. N. A.",
+      "Locality": "Edisto Beach",
+      "Date": "July 1977",
+      "Time": "",
+      "Coll'rs": "W.C. Starnes, U.T. Tech Class",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Color": "",
+      "Comments": "9 months, Trophius sp."
+    }
+  }
+}

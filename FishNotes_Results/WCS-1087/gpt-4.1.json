@@ -1,0 +1,40 @@
+{
+  "TRANSCRIPTION NOTES": "Both pages are summary cards (W.C. Starnes Collections) and species list cards. All handwritten text was mostly legible, though some collector initials (KST?) and method field ('K 24 seine') may be uncertain due to handwriting. On page 2, handwriting for 'acid stain' in substrate field and 'beach' in shore field was slightly ambiguous but interpreted based on context. No significant overwriting or smearing present.",
+  "page_1": {
+    "PEEDEE/WACCAMAW R.": "",
+    "Coll#": "1087",
+    "Locality": "Lake Waccamaw - N. shore at public beach, Columbus Co., N.C.",
+    "Date": "6 July 1979",
+    "Collectors": "Karen Tipton et al.",
+    "Species List": [
+      {
+        "number": "01",
+        "name": "Menidia extensa",
+        "count": "16"
+      }
+    ],
+    "Determiner": "WCS 12/79"
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": "",
+    "Coll#": "1087",
+    "Drainage/System": "Peedee/Waccamaw",
+    "ST": "NC",
+    "Co": "Columbus",
+    "Locality": "Lake Waccamaw. N. shore - Public beach",
+    "Date": "6 July 1979",
+    "Time": "1600",
+    "Coll'rs": "KST? et al Karen Tipton",
+    "Method": "K 24 seine",
+    "H2O Temp": "80",
+    "Current": "0",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "sand acid stain",
+    "Color": "",
+    "Veget.": "",
+    "Environs": "",
+    "Shore": "beach",
+    "Comments": "(species list attached)"
+  }
+}

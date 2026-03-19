@@ -1,0 +1,113 @@
+{
+  "page_1": {
+    "DATE": "9 Nov 2011",
+    "TIME": "1730-1800",
+    "FIELD#": "WCS-2969",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Miss / Ohio",
+          "RIVER SUBBASINS": "Tenn / Hoth"
+        },
+        "COUNTRY": "USA",
+        "ST./PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Blount",
+      "MAP SHEET": "",
+      "LOCALITY": "Little R shoal area 56-150 m below US 441 TN 35, EWE, 5.3 mi 4 Cpe. of Maryville",
+      "LAT": "35.7865",
+      "LONG": "83.8832",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "TUNRA 1189",
+      "COLLECTORS": "Sec 2967",
+      "METHOD CAPTURE": "bp shocker / 12' seine",
+      "DEPTH CAPTURE": "to 1m +",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland river",
+      "(small/ large stream, upland/lowland, swamp, beach, etc.)": "",
+      "ELEV.": "25-56 m",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "2 m",
+      "CURRENT": "Very strong",
+      "COLOR": "murky",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "Small rubble, cobbles, large gravel / sand / silt",
+      "VEGETATION": "",
+      "SHORE TYPE": "rip / low shrub",
+      "ACC.#": "12642",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": "up in 1 ft. Collecting somewhat difficult"
+    }
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "species": "Largstro appendix ?",
+        "count": "1"
+      },
+      {
+        "species": "Compstr",
+        "count": "common"
+      },
+      {
+        "species": "Hy. aurdrops",
+        "count": "few"
+      },
+      {
+        "species": "Nottrops. leucisde",
+        "count": "11"
+      },
+      {
+        "species": "N. telescops",
+        "count": "11"
+      },
+      {
+        "species": "others ?",
+        "count": ""
+      },
+      {
+        "species": "Hypoptaltion ^gricans",
+        "count": "few"
+      },
+      {
+        "species": "Nott.- eleutheus",
+        "count": "2"
+      },
+      {
+        "species": "Coths carolinive",
+        "count": "few"
+      },
+      {
+        "species": "Etho. jessiae",
+        "count": "few"
+      },
+      {
+        "species": "Etho. rut.",
+        "count": "com"
+      },
+      {
+        "species": "Etho. Smatous",
+        "count": "few"
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Field 'PRINCIPAL DRAINAGE: BASIN' partly illegible: transcription 'Miss / Ohio' tentative. 'RIVER SUBBASINS' partly illegible: transcription 'Tenn / Hoth' tentative. 'LOCALITY' text heavily overwritten and difficult to fully decipher; transcription best effort. 'METHOD CAPTURE' includes 'bp shocker' (likely backpack shocker) and '12' seine'. 'BOTTOM TYPE' lists multiple substrates separated by commas and slashes, potentially including 'Small rubble, cobbles, large gravel / sand / silt'. 'SHORE TYPE' partially illegible; rendered as 'rip / low shrub'. Some abbreviation and scribbles present.",
+    "page_2": "Species names mostly abbreviated or unclear handwriting. Some names likely scientific but uncertain; e.g., 'Largstro appendix ?', 'Hypoptaltion ^gricans', 'Nottrops. leucisde', 'Etho. Smatous'. The question mark (?) and caret (^) indicate uncertainty. Count values include words 'common', 'few', numbers such as '1', '2', and '11', and 'com' (likely 'common'). Some species names crossed out but included if partially readable."
+  }
+}

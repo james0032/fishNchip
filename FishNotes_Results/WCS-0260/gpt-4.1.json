@@ -1,0 +1,79 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a W. C. Starnes Collections card; certain handwritten scientific names were hard to fully decipher, mostly in the comments section: especially 'P. antictella (ms.)' and the genus on the final line. Some surnames (coll'rs) are ambiguous but mostly legible. The location line ('Locality') contains a caret and multiple lines indicating multiple locations; this was consolidated under 'Locality.' The phrase referencing 'Island above RR Bridge' is written in two places, merged for clarity in the respective fields. The small-case handwritten 'snorkles/swift' next to Method and Current is included as written. Page 2 is a 'Field Notes' form. Some scientific names were written with abbreviations or ms. ('manuscript') status, which was preserved as seen. Scratched-through text was ignored. Handwriting is mostly clear but a few species names might have errors; last two entries on the species list are difficult to decipher the genus. Both pages reference the same collection event.",
+  "page_1": {
+    "form_type": "W. C. STARNES COLLECTIONS card",
+    "Coll. Act.#": "0260",
+    "Continent": "N. AM",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "Mobile/Basin/",
+    "ST": "TN",
+    "Co": "Polk/Bradley",
+    "Locality": "Conasauga R (2 locations) ISLE ABOVE RR BRIDGE + AT TN 74",
+    "Date": "6/9/74",
+    "Time": "",
+    "Coll'rs": "WCS, Patterson, Roberts, BTK, Dickinson",
+    "Method": "snorkles",
+    "H2O Temp": "",
+    "Current": "swift",
+    "Width": "30-40'",
+    "Depth": "1-4'",
+    "Color": "",
+    "Substrate": "rock, sand",
+    "Veget.": "",
+    "Environs": "brush",
+    "Comments": "E. asstinnalis - 1\nE. stigmaeum - 18\nP. antictella (ms.) - 2\nP. chapodes carbonarium - 1\nP. \" \" m 1 at TN 74\nisle.",
+    "Collection Lists Filed Separately": "by Drainage/System, Ocean-Region/Const., or Continent/Country/ST. (Territorials)."
+  },
+  "page_2": {
+    "form_type": "Field Notes",
+    "FIELD NOTES": {
+      "STREAM LOCALITY": "Conasauga R, 2 localns.; isle above RR bridge & at TN 74",
+      "COLLECTION NO.": "Act 3",
+      "COLLECTORS": "Starnes, Patterson, R. Roberts, B.J. Clark, B.K. Dickinson",
+      "COUNTY": "Polk, Bradley",
+      "DATE": "6/9/74",
+      "NOTES1": "DEPTH 1-4'; WIDTH 30-40'; CURRENT swift; SUBSTRATE rock, sand",
+      "SHORE": "brush",
+      "MISC": "snorkle collection"
+    },
+    "species_collected": [
+      {
+        "number": "1",
+        "name": "Hypanis asstinnalis",
+        "count": "1",
+        "notes": "at TN 74"
+      },
+      {
+        "number": "2",
+        "name": "Percina asstinnalis",
+        "count": "2 18",
+        "notes": ""
+      },
+      {
+        "number": "3",
+        "name": "Stigmation stigmaeum",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "4",
+        "name": "Percina antictella m.s.",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "5",
+        "name": "P. chapodes carbonarium",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "6",
+        "name": "P. \" \" m",
+        "count": "1",
+        "notes": "isle."
+      }
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+      "uncertain_fields": ["Latitude and Longitude numeric values are faint but transcribed as best as possible."],
+      "handwritten_text_unclear_association": "None",
+      "legibility_issues": "Some crowded text in Collectors field; multiple names with some initials difficult to separate but transcribed as fully as possible."
+    },
+    "page_2": {
+      "form_type": "W.C. Starnes Collections card",
+      "uncertain_fields": ["None"],
+      "handwritten_text_unclear_association": "None",
+      "legibility_issues": "None"
+    }
+  },
+  "page_1": {
+    "DATE": "16 Oct 1971",
+    "TIME": "",
+    "FIELD#": "WCS-0065",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "0101-001",
+        "BASIN (entering sea)": "Miss. R.",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "USA",
+        "ST./PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Lauderdale",
+      "MAP SHEET": "",
+      "LOCALITY": "Open Lake (overflown of Miss. R.) at public access on W bank, N OFF TN 191, 9.7 air mi. wnw Ripley",
+      "LAT": "35.2869 N",
+      "LONG": "  84.6466 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. STARNES, DA Strain, M.A. Perry, WC Dickinson, FV Caldwell, CH Taylor, RL Henson, A. Mongin, F.E. Henson S. Gregory",
+      "METHOD CAPTURE": "Seine"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": "",
+      "ACC.#": "2176",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": "3 C. humilis (other sp. for UT)"
+    }
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "WCS-8-0065",
+      "Drainage/System": "Miss. R.",
+      "ST": "TN",
+      "Co.": "Lauderdale",
+      "Locality": "Open lake at public access on W bank @ 12 mi. wnw of Ripley",
+      "Date": "16 Oct 1971",
+      "Time": "",
+      "Coll'rs": "W.C. Starnes, M. Perry, et al.",
+      "Method": "seine",
+      "H2O Temp": "",
+      "Current": "0",
+      "Width": "",
+      "Depth": "1.5 ft",
+      "Substrate": "",
+      "Veget.": "cypress",
+      "Color": "dark",
+      "Shore": "cypress bottom",
+      "Comments": "Lepomis humilis - 3 / other sp. not by U.T."
+    }
+  }
+}

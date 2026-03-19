@@ -1,0 +1,40 @@
+{
+  "TRANSCRIPTION NOTES": "This PDF contains a single scanned page. The page is a pre-printed 'NCSM Aquatic/Marine Field Data Sheet' form, filled out by hand. The handwriting is generally clear and legible. Field # is entered as a printed code (WCS-1400) and also hand-written, which has been transcribed. The method of capture has a caret (^) connecting 'seine' on the line to '15'' above it; these have been combined into a single field value. The longitude appears to be written with a space after the degrees symbol, which has been preserved. No significant legibility issues were encountered.",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "10 APR 1990",
+    "TIME": "1400-1545",
+    "FIELD #": "WCS-1400",
+    "REGIONAL DATA": {
+      "freshwater": {
+        "Drainage / Basin": "Gulf of Mexico",
+        "Subbasin": "Aucilla / Wacissa",
+        "Body of Water": "Wacissa River"
+      },
+      "marine": {
+        "Ocean / Sea": "",
+        "Regional Sector": ""
+      }
+    },
+    "LOCALE DATA / COLLECTING INFORMATION": {
+      "LOCALITY": "Florida, Jefferson Co., Wacissa River, just upriver from Goose Pasture (SR 259) and the headsprings.",
+      "LAT. (dd°mm'ss.s\")": "30° 17.55' N",
+      "LONG. (dd°mm'ss.s\")": "83° 59.10' W",
+      "METHOD CAPTURE": "15' seine",
+      "STREAM WIDTH (m)": "75 mt",
+      "MAX DEPTH (m)": "1 mt",
+      "CURRENT (fast/mod/sluggish)": "sluggish",
+      "SALINITY (qualitative only)": "slight"
+    },
+    "ECOLOGICAL DATA": {
+      "H2O TEMP (C)": "22.0",
+      "H2O CLARITY": "clear",
+      "BOTTOM SUBSTRATE": "sand, silt, scattered aquatic veg",
+      "EMERG. VEG.": "cyprus",
+      "FISH ASSOC.": "",
+      "OTHER (birds, mammals, etc.)": ""
+    },
+    "ACC. #": "WCS-1400",
+    "ADD. NOTES/SPECIES LISTS ETC. (on back)": ""
+  }
+}

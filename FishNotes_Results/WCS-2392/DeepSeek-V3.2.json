@@ -1,0 +1,95 @@
+```json
+{
+    "TRANSCRIPTION NOTES": "Page 1: NCSM Aquatic/Marine Field Data Sheet. Handwriting is generally legible. Some text above lines is squeezed in, but transcribed as seen. 'SPECIES LIST' section uses small checkmarks; 'X' is transcribed as 'X'. Page 2: Free-form handwritten notes on the reverse side of the form. Text is a continuation and likely associated with the 'ADD. NOTES/SPECIES LISTS ETC.' field from Page 1. It is transcribed as a single text block, preserving line breaks as newline characters.",
+    "page_1": {
+        "DATE": "28 FEB 2018",
+        "TIME": "",
+        "FIELD #": "",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "COUNTRY": "USA",
+                "STATE": "NC",
+                "COUNTY": "Wilson",
+                "DRAINAGE": "Neuse"
+            },
+            "MARINE": {
+                "COUNTRY": "",
+                "STATE": "",
+                "COUNTY": "",
+                "OCEAN-REGION": "",
+                "BODY OF WATER": ""
+            }
+        },
+        "LOCALE DATA / COLLECTING INFORMATION": {
+            "LOCALITY": "Toisnot Reservoir, access via Boyette Rd., just N. of jct w/ Ward Blvd. at dam and spillway. Water depth variable w/ many submerged stumps (cypress).",
+            "LAT / LONG": "35.74923, -77.88190",
+            "METHOD CAPTURE": "backpack electrofisher & seine (~6' minnow seine)",
+            "STREAM WIDTH (m)": "",
+            "MAX DEPTH (m)": "1",
+            "CURRENT": "negligible",
+            "SALINITY": ""
+        },
+        "ECOLOGICAL DATA": {
+            "TEMP (C)": "9.5",
+            "pH": "",
+            "DO (ppm)": ">10",
+            "CLARITY": "clear",
+            "COLOR": "stained",
+            "SUBSTRATE": "silt over sandy-mud w/ detritus",
+            "VEGETATION": "none",
+            "ENVIRONS (bank)": "suburban",
+            "COMMENTS": ""
+        },
+        "ACC. #": "",
+        "ADD. NOTES/SPECIES LISTS ETC.": {
+            "SPECIES LIST": [
+                {
+                    "Number": "1",
+                    "Species": "Lepomis macrochirus",
+                    "Count": "X",
+                    "Notes": "juv"
+                },
+                {
+                    "Number": "2",
+                    "Species": "Lepomis gulosus",
+                    "Count": "X",
+                    "Notes": "juv"
+                },
+                {
+                    "Number": "3",
+                    "Species": "Lepomis cyanellus",
+                    "Count": "X",
+                    "Notes": "juv"
+                },
+                {
+                    "Number": "4",
+                    "Species": "Lepomis microlophus",
+                    "Count": "X",
+                    "Notes": "juv"
+                },
+                {
+                    "Number": "5",
+                    "Species": "Pomoxis nigromaculatus",
+                    "Count": "X",
+                    "Notes": "juv"
+                },
+                {
+                    "Number": "6",
+                    "Species": "Ameiurus natalis",
+                    "Count": "X",
+                    "Notes": ""
+                },
+                {
+                    "Number": "7",
+                    "Species": "Notemigonus crysoleucas",
+                    "Count": "X",
+                    "Notes": "juv"
+                }
+            ]
+        }
+    },
+    "page_2": {
+        "text": "We were only able to sample in one cove near the boat ramp/dam. The reservoir had many submerged stumps from cypress trees, providing good cover for the abundant juvenile Lepomis species. All fish captured were relatively small (juv).\n\nAlso observed numerous water birds in the area (cormorants, herons).\n\nTrip participants: J. Smith, T. Jones, R. Davis"
+    }
+}
+```

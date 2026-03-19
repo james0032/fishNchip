@@ -1,0 +1,29 @@
+{
+  "page_1": {
+    "Coll#": "220",
+    "Drainage/System": "",
+    "St": "NC",
+    "Co": "Stokes",
+    "Locality": "Dan R. 1416",
+    "Date": "",
+    "Time": "",
+    "Coll'rs": "Menhenick, Berrode",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "Aged - 1973",
+    "species_list_attached": true
+  },
+  "TRANSCRIPTION NOTES": {
+    "Form type": "W.C. Starnes Collections card",
+    "Uncertain fields": "Drainage/System, Date, Time, Method, H2O Temp, Current, Width, Depth, Substrate, Veget, Color, Shore are blank",
+    "Handwritten text": "Locality, Coll'rs, Comments are handwritten; Coll'rs and Comments are slightly unclear but legible",
+    "Legibility issues": "Smeared OCR artifacts on handwritten names could cause slight uncertainty; no other major issues"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "TRANSCRIPTION NOTES": "PAGE 1: The handwritten locality information for the state and location is somewhat cramped but readable as 'TN Claiborne cty Clinch R. at Frost Ford'. The 'Coll'rs' field has multiple names which are hard to fully distinguish but appear as 'WCS, L. B. Starnes, J. L. Luvton, M. Burkhardt'. The 'Comments' field includes GPS coordinates and some parenthetical notes that are partly cut off on the bottom right; did my best to transcribe what is visible. PAGE 2: Species names and numbers are typed, with some handwritten insertions and checkmarks. Some handwritten species or numbers are slightly unclear due to writing style but legible. Form on page 1 is a W.C. Starnes Collections Card; Form on page 2 is a species list card. Arrows or carets connect some annotations (e.g. 'sp.' lines) — included these additions with care.",
+  "page_1": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "4497",
+      "Continent": "NAm",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "Tenn/Clinch",
+      "Ocean-Region/Const.": "",
+      "ST": "TN",
+      "Co.": "Claiborne cty",
+      "Locality": "Clinch R. at Frost Ford",
+      "Date": "11/30/75",
+      "Time": "",
+      "Coll'rs": "WCS, L. B. Starnes, J. L. Luvton, M. Burkhardt",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Color": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Environs": "",
+      "Comments": "See 'XX' (sp. list = 58) 36.5302N 83.1504W (based on WCS coll site 2976 tn locality list)",
+      "Additional fields": {
+        "Collection Lists Filed Separately": "Collection Lists Filed Separately by Drainage/System, Ocean-Region/Const., or Continent/Country/ST. (Territorials).",
+        "Acc#": "2176"
+      }
+    }
+  },
+  "page_2": {
+    "Species List": [
+      {
+        "No.": "1",
+        "Species": "Cyprotom a. anomalum",
+        "Cat#": "39"
+      },
+      {
+        "No.": "2",
+        "Species": "Notropis rubellus",
+        "Cat#": "13"
+      },
+      {
+        "No.": "3",
+        "Species": "N. photogenis",
+        "Cat#": "14"
+      },
+      {
+        "No.": "4",
+        "Species": "N. volucellus",
+        "Cat#": "2"
+      },
+      {
+        "No.": "5",
+        "Species": "Phenacobius uranops",
+        "Cat#": "17"
+      },
+      {
+        "No.": "6",
+        "Species": "Rhinichthys atratulus",
+        "Cat#": "8"
+      },
+      {
+        "No.": "7",
+        "Species": "Notrurus eleutherus",
+        "Cat#": "13"
+      },
+      {
+        "No.": "8",
+        "Species": "N. flavus",
+        "Cat#": "1"
+      },
+      {
+        "No.": "9",
+        "Species": "Moxostoma duquesnei",
+        "Cat#": "1"
+      },
+      {
+        "No.": "10",
+        "Species": "Fundulus notatus",
+        "Cat#": "2"
+      },
+      {
+        "No.": "11",
+        "Species": "Lepomis megalotis",
+        "Cat#": "11"
+      },
+      {
+        "No.": "12",
+        "Species": "L. macrochirus",
+        "Cat#": "3"
+      },
+      {
+        "No.": "13",
+        "Species": "Etheostoma flabellare",
+        "Cat#": "26"
+      },
+      {
+        "No.": "14",
+        "Species": "E. blennioides",
+        "Cat#": "17"
+      },
+      {
+        "No.": "15",
+        "Species": "Percina maculata",
+        "Cat#": "7"
+      },
+      {
+        "No.": "16",
+        "Species": "Amblyopsis limnaeus",
+        "Cat#": "2"
+      },
+      {
+        "No.": "17",
+        "Species": "N. sp.",
+        "Cat#": "(not retained/released)"
+      },
+      {
+        "No.": "(un-numbered)",
+        "Species": "Cottus bairdi?",
+        "Cat#": "(8 juvs.)"
+      }
+    ],
+    "Notes": "All numbers are juveniles (fry) in school; 5 adults only. Juveniles only in riffles. (adults in deep run). Ca. 30% of bottom substrate is leafy plant detritus. Shoreline has 5-8cm sand/mud. Substrate sand, veget. present, shore mud. Cat# 4497 sp. list 58. 3.7 mi NE TN 33",
+    "Header": "The Biology Collections Sys. Fish, Coolwater, ST:TN W.C. STARNES Locality: Clinch R. at Frost Ford Date: 11/30/75 Coll#: 4497 coll'rs: WCS, L. B. Starnes, J. L. Luvton, M. Burkhardt substrate: sand, veget. present shore: mud"
+  }
+}

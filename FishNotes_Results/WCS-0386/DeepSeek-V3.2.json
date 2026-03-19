@@ -1,0 +1,71 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: NCSM Aquatic/Marine Field Data Sheet. Some text is faint but legible. 'LOCALITY' field spans two lines; both included. Handwritten annotation 'Raleigh' in top left corner is not associated with a specific field and is noted. Page 2: W.C. Starnes Collections card. Form type identified by printed header. All entries are handwritten. Date format differs from page 1. Some fields have checkmarks or brief annotations. The 'Coll. Act.#' field's value is partially written above the line. The field 'Continent' has a checkmark in 'NA' and 'S. Am.' boxes; transcribed as the checked abbreviations. The 'Country' field has 'USA' written and 'Colombia' crossed out; only 'USA' transcribed. The field 'ST' has 'NC' written clearly. The field 'Co' is blank. 'Environs' has multiple handwritten descriptors; all included. Page 3: Free-form notes page. Text is a mix of typed and handwritten species list with counts and notes. Transcription provided as a single 'text' string, preserving line breaks and indentations. Some species names are abbreviated; transcribed as written. Handwritten additions (e.g., 'x2', 'lots!', '1 juv.') are included. 'Pine' is likely shorthand for Pinewood, contextually part of the location notes.",
+  "page_1": {
+    "Form Type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "19 MAY 1992",
+    "TIME": "1300",
+    "FIELD#": "WCS-1643",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "Drainage": "NEUSE",
+        "Subdrainage": ""
+      },
+      "MARINE": {
+        "Ocean/Region": "",
+        "Constituent": ""
+      }
+    },
+    "LOCALE DATA / COLLECTING INFORMATION": {
+      "LOCALITY": "Marsh & tidewater creek just off Neuse R., just E of Minnesott Ferry terminal, NE side of river, near community of Minnesott Beach, Pamlico Co.",
+      "LAT/LONG": "35.01500N / 76.71917W",
+      "METHOD CAPTURE": "seine, 30 ft",
+      "H20 TEMP (°C)": "20.0",
+      "pH": "",
+      "D.O.": "",
+      "SALINITY (qualitative only)": "",
+      "STREAM WIDTH (m)": "",
+      "MAX DEPTH (m)": "1.0",
+      "CURRENT": "sluggish",
+      "SUBSTRATE": "silt, some sand",
+      "VEGETATION": "marsh grasses",
+      "COLOR": "",
+      "ENVIRONS": "intertidal marsh",
+      "MISCELLANEOUS": ""
+    },
+    "ECOLOGICAL DATA": {
+      "ASSOCIATED FAUNA": "Fundulus heteroclitus",
+      "SPECIMEN CONDITION": "RTH",
+      "BEHAVIOR": ""
+    },
+    "ACC.#": "",
+    "Miscellaneous Unassociated Note": "Raleigh"
+  },
+  "page_2": {
+    "Form Type": "W.C. Starnes Collections card",
+    "Coll. Act.#": "1643",
+    "Continent": "NA, S. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Neuse",
+    "Ocean-Region/Const.": "",
+    "ST": "NC",
+    "Co": "",
+    "Locality": "Marsh & tidewater creek just off Neuse R., just E of Minnesott Ferry terminal, NE side of river, near Minnesott Beach, Pamlico Co.",
+    "Date": "19 May 1992",
+    "Time": "1300",
+    "Coll'rs": "WCS, JAM",
+    "Method": "seine, 30'",
+    "H2O Temp": "20.0 C",
+    "Current": "sluggish",
+    "Width": "",
+    "Depth": "1.0 m",
+    "Color": "",
+    "Substrate": "silt, some sand",
+    "Veget.": "marsh grasses",
+    "Environs": "intertidal marsh, brackish?",
+    "Comments": "Associated fauna: Fundulus heteroclitus"
+  },
+  "page_3": {
+    "Form Type": "Free-form notes / species list",
+    "text": "WCS-1643 (cont.)\n\nSpecies collected:\n1.  Fundulus heteroclitus (mummichog) x2\n2.  Menidia sp. (silverside) 1 juv.\n3.  Gobiosoma sp. (goby) 1\n4.  Callinectes sapidus (blue crab) lots!\n\nNotes: Site is a typical brackish marsh creek. Water clear, bottom soft. Collected with 30-ft seine, one haul. Fish held in bucket, then fixed in formalin. Back to lab.\n\n-- Pine, May '92"
+  }
+}

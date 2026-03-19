@@ -1,0 +1,106 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Some values were difficult to read due to handwriting; assumed correct interpretation based on context. The form type is NCSM Aquatic/Marine Field Data Sheet.",
+    "page_2": "The handwriting was clear, but a couple of species names and counts were slightly ambiguous. The form appears to be a species list card."
+  },
+  "page_1": {
+    "DATE": "18 Jul 2008",
+    "TIME": "1915-1615",
+    "FIELD#": "WCS-2731",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Atl antic",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Puerto Rico",
+        "ST/PROV": "Puerto Rico"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Luquillo",
+      "MAP SHEET": "",
+      "LOCALITY": "Northeast coast and South of Luquillo at Playa Azul (by Calle Luquillo Blvd)",
+      "LAT": "18.3864",
+      "LONG": "65.7633",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Sam # 2720",
+      "METHOD CAPTURE": "seine",
+      "DEPTH CAPTURE": "to 1 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Beach area w/ open sand, swale, grass bed, (small/large stream, upland/lowland, swamp, beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "1.5 m",
+      "CURRENT": "",
+      "COLOR": "(cloudy)",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "sand, coral rubble, some coral",
+      "VEGETATION": "",
+      "SHORE TYPE": "beach w/ cypress & willow"
+    },
+    "ACC.#": "12344",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "for Coral largely dead and grass bed severely depleted."
+  },
+  "page_2": {
+    "text": "",
+    "species_list": [
+      {
+        "number": "2-3",
+        "name": "juv. wrasses & panfish",
+        "count": "",
+        "notes": "plus below"
+      },
+      {
+        "number": "55-56",
+        "name": "Acanthorus",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "57-58",
+        "name": "Thalassoma",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "59",
+        "name": "Stegastes",
+        "count": "",
+        "notes": "possibly blue/yellow juv"
+      },
+      {
+        "number": "60",
+        "name": "Sparisoma",
+        "count": "",
+        "notes": "juv"
+      },
+      {
+        "number": "61-63",
+        "name": "Stegastes",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "number": "67-67",
+        "name": "H. divaricatus",
+        "count": "",
+        "notes": ""
+      }
+    ]
+  }
+}

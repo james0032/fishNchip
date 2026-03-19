@@ -1,0 +1,46 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: Species list card. All text is legible.",
+    "page_2": "Form type: W.C. Starnes Collections card. All text is legible. Handwritten text transcribed as written."
+  },
+  "page_1": {
+    "Collection Region": "TENNESSEE/FRENCH BROAD",
+    "Coll#": "1362",
+    "Locality": "Laurel Cr. & Big Laurel Cr. S of Belva, Madison Co;, N.C.",
+    "Date": "23 Sept 1978",
+    "Collector": "R. Bryant",
+    "Species List": [
+      {
+        "Number": "01",
+        "Species": "Etheostoma rufilineatum",
+        "Count": "12"
+      }
+    ],
+    "Det": "RTB"
+  },
+  "page_2": {
+    "W. C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "1362",
+      "Continent": "N. Am.",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "Tenn.",
+      "Ocean-Region/Const.": "Fr. Broad",
+      "ST": "N.C.",
+      "Co": "Madison",
+      "Locality": "Laurel Cr. - Big Laurel Cr. S Belva",
+      "Date": "23 Sept 1978",
+      "Time": "",
+      "Coll'rs": "R. Bryant, M. Ryan, J. Berta",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Color": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Environs": "",
+      "Comments": "12 - Etheostoma rufilineatum\nAccyld - 5/10/81"
+    }
+  }
+}

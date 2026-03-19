@@ -1,0 +1,45 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is an 'NCSM Aquatic/Marine Field Data Sheet'. The form is predominantly printed with pre-printed headings and sections. All handwriting is in blue ballpoint pen and is generally clear. The 'LOCALITY' field spans two printed lines; the top line ('E Fork of Harkers Island, south of...') and the bottom line ('...Atlantic Ocean') have been combined. The 'METHOD CAPTURE' field has 'seine (30 ft)' written above the line and 'in surf' written below the line; these have been combined. Under 'ADD. NOTES/SPECIES LISTS ETC.', the text begins at the bottom of the page and continues on page 2. The text on the back (page 2) is a continuation of this section and is transcribed as free-form text. There are no crossed-out words or illegible sections. All values are transcribed exactly as seen, including abbreviations ('N.C.').",
+  "page_1": {
+    "NCSM Aquatic/Marine Field Data Sheet": {
+      "DATE": "29 Dec 1976",
+      "TIME": "1030-1300",
+      "FIELD #": "WCS-177",
+      "REGIONAL DATA": {
+        "FRESHWATER": {
+          "DRAINAGE": ""
+        },
+        "MARINE": {
+          "OCEAN": "Atlantic Ocean",
+          "BAY OR ESTUARY": "Back Sound, N.C."
+        }
+      },
+      "LOCALE DATA/COLLECTING INFORMATION": {
+        "LOCALITY": "E Fork of Harkers Island, south of Atlantic Ocean"
+      },
+      "GEOGRAPHIC COORDINATES": {
+        "LAT": "34.67000 / 34.66933",
+        "LONG": "-76.52833 / -76.52833"
+      },
+      "ECOLOGICAL DATA": {
+        "METHOD CAPTURE": "seine (30 ft) in surf",
+        "SALINITY": "",
+        "TEMPERATURE": "13 C",
+        "STREAM WIDTH (m)": "",
+        "MAX DEPTH (m)": "",
+        "CURRENT": "",
+        "DOMINANT SUBSTRATE": "",
+        "VEGETATION": "",
+        "WATER COLOR": "",
+        "PH": "",
+        "D.O.": "",
+        "OTHER": ""
+      },
+      "ACC. #": "NCSM 211",
+      "ADD. NOTES/SPECIES LISTS ETC.": "2 coll'rs: Wayne C. Starnes & Frank B. Schwartz, surf zone; water clear; slight surf. Salinity - taken from map. See over →"
+    }
+  },
+  "page_2": {
+    "text": "Page 2 is the reverse side of the 'NCSM Aquatic/Marine Field Data Sheet', continuing the 'ADD. NOTES/SPECIES LISTS ETC.' section. The content is handwritten notes, presumably the species list and collection details. The notes are: \n\nAbundance: 1 = common, 2 = occasional, 3 = rare, 4 = single\n\nParalichthys dentatus (1) adult flounder (1, immature) \nParalichthys oblongus (1) \nScophthalmus aquosus (2) \nCitharichthys arctifrons (2) \nCyclopterus lumpus (4) large mature male on eggs in wash up algae\nAnchoa mitchilli (1) \nMenidia beryllina (3) \nLeiostomus xanthurus (2) \nLagodon rhomboides (1) \nOrthopristis chrysoptera (2) \nBairdicella chrysoura (2) \nMugil cephalus (2) \nSphoeroides maculatus (2)"
+  }
+}

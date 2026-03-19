@@ -1,0 +1,92 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a North Carolina State Museum of Natural Sciences AQUATIC/MARINE FIELD DATA SHEET. Page 2 contains a species list and tally notes. Difficult handwriting on species names and for some field responses; certain overlapping or squeezed text was hard to associate precisely with field labels, especially in the lower third of page 1. Some values (such as river name 'Matilde' and the coordinates) were written at a slant and are my best interpretation. All crossed-out content was ignored. A few items (especially species names on page 2) are likely encoded abbreviations or colloquialisms.",
+  "page_1": {
+    "FORM_TYPE": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "17 July 2009",
+    "TIME": "1300 - 1330",
+    "FIELD#": "2726",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "Rio Canas ?",
+        "BASIN (entering sea)": "Matilde",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Municipio Ponce",
+      "MAP SHEET": "(Cattle la Poncena)",
+      "LOCALITY": "Rio Canas at Rt PR 123 ~0.5 mi S int. w/ ave Ponce de Leon on NW side of Ponce",
+      "LAT": "18.0247 n",
+      "LONG": "66.6409 w",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Same as 2720",
+      "METHOD CAPTURE": "2 bp. Shockers",
+      "DEPTH CAPTURE": "to 1m",
+      "PRESERVATIVE": "formol, 2ch"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland stream",
+      "(small/ large stream, upland/lowland, swamp, beach, etc.)": "",
+      "ELEV.": "15-20",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "0.5 m",
+      "CURRENT": "mod",
+      "COLOR": "clear",
+      "TEMP.": "",
+      "SALINITY": "X chalk w/",
+      "TIDE": "",
+      "BOTTOM TYPE": "Cobble, gravel, sand, vegd",
+      "VEGETATION": "floating edges",
+      "SHORE TYPE": "riparian"
+    },
+    "ACC.#": "12344",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "GERS, vessel stns FF 28D. Site appears very limited"
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "name": "Aguas ___",
+        "abundance": "comm"
+      },
+      {
+        "name": "Awaous",
+        "abundance": "few"
+      },
+      {
+        "name": "Gobiominn",
+        "abundance": "\""
+      },
+      {
+        "name": "Sycalt",
+        "abundance": "comm"
+      },
+      {
+        "name": "Electris sp.",
+        "abundance": "1"
+      }
+    ],
+    "notes": {
+      "Vial/Tag#": "5",
+      "Coll": "29-68 - Sicydium",
+      "Photo": {
+        "Aguas___": "78/94",
+        "Aguas___ 2": "58/73",
+        "Aguas___ 3": "3/84",
+        "Electris": "115/139"
+      }
+    }
+  }
+}

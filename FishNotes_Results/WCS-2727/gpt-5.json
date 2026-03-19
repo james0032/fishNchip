@@ -1,0 +1,109 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "17 July 2008",
+    "TIME": "1530-1550",
+    "FIELD#": "WCS-2727",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Tallaboa",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "Puerto Rico",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Peñuelas",
+      "MAP SHEET": "0.2 air mi N near end of Calle C",
+      "LOCALITY": "Rio Tallaboa at PR 132 / N of Tallaboa Alta 6.7 air mi NW Ponce",
+      "LAT": "18.0536 N",
+      "LONG": "66.7065 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "same as 2720"
+    },
+    "METHOD CAPTURE": "2 bp shocker",
+    "DEPTH CAPTURE": "to 1 m",
+    "PRESERVATIVE": "etoh",
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "small upland creek",
+      "ELEV.": "",
+      "STREAM WIDTH": "10-15",
+      "MAX DEPTH": "1 m",
+      "CURRENT": "fast",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "large cobble, boulder, gravel",
+      "VEGETATION": "",
+      "SHORE TYPE": "grassy, incised channel"
+    },
+    "ACC.#": "12349",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "NCSM - 294"
+  },
+  "page_2": {
+    "form_type": "Back - notes/species list",
+    "species_list": [
+      {
+        "name": "Anguilla",
+        "count_or_abundance": "3-4",
+        "notes": "N/R"
+      },
+      {
+        "name": "Agonostomus",
+        "count_or_abundance": "",
+        "notes": "common"
+      },
+      {
+        "name": "Awaous",
+        "count_or_abundance": "",
+        "notes": "\"\""
+      },
+      {
+        "name": "Gobiomorus",
+        "count_or_abundance": "",
+        "notes": "\"\""
+      },
+      {
+        "name": "Sicydium",
+        "count_or_abundance": "",
+        "notes": "\"\""
+      },
+      {
+        "name": "P. coco",
+        "count_or_abundance": "",
+        "notes": "few"
+      }
+    ],
+    "vial_tag_numbers": [
+      {
+        "range_or_id": "C72-74",
+        "species": "P. coco",
+        "notes": ""
+      },
+      {
+        "range_or_id": "C75-??",
+        "species": "Sicydium sp.",
+        "notes": ""
+      },
+      {
+        "range_or_id": "D-01-13",
+        "species": "Sicydium sp.",
+        "notes": ""
+      }
+    ],
+    "text": ""
+  },
+  "TRANSCRIPTION NOTES": "Form type on page 1 is the NCSM Aquatic/Marine Field Data Sheet; page 2 contains the notes/species list from the back. Several items were difficult to read: the year in the DATE looks like 2008 (a small '8/5/08' is written at top right of the page but appears to be an external note), the FIELD# appears to be WCS-2727, and the COLLECTORS line seems to read 'same as 2720'. Principal drainage interpreted as 'Tallaboa'. Map sheet note is partially illegible; transcribed as '0.2 air mi N near end of Calle C'. Coordinates were written in decimal; any additional degree-minute-second annotations were unclear and not transcribed. STREAM WIDTH read as '10-15'; MAX DEPTH '1 m'. CURRENT clearly says 'fast'; any second descriptor is unclear. Bottom type interpreted as 'large cobble, boulder, gravel'; shore type includes 'grassy, incised channel'. ACC.# looks like 12349; final digits were hard to distinguish. At bottom right of page 1 the note appears to read 'NCSM - 294'. Page 2 species names are as written; some abbreviations remain uncertain (e.g., 'P. coco'). Ditto marks (\"\"\") were used to indicate repetition of 'common' for several taxa; they are transcribed literally. Vial/tag ranges: the second line after 'C75-' is smudged; recorded as 'C75-??'."
+}

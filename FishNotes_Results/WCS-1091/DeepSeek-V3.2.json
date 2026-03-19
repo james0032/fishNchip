@@ -1,0 +1,72 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: Structured form, appears to be an NCSM Aquatic/Marine Field Data Sheet with some fields left blank. Handwriting is generally clear. 'STREAM' is pre-printed under 'LOCALITY'; the written locality spans two lines as intended. 'STREAM WIDTH' and 'MAX DEPTH' values are written above the line. 'CURRENT' appears to be written as 'mod' (likely 'moderate'). The 'METHOD' line has a 'se' written above it, likely an incomplete abbreviation for 'seine'. Page 2: Free-form handwritten notes, generally legible but some words are slightly unclear. There are also three columns of data which may represent species counts or observations, but no column headers are visible, so they are transcribed as a single text block under the 'text' key. Page 3: Structured form, appears to be a W.C. Starnes Collections card. Handwriting is clear. Some field values are abbreviated (e.g., 'NC' for state, 'W' possibly for 'West' in drainage, 'P' for county). 'Continent' is pre-printed as 'NA'. 'Date' format is month/day/year. 'H2O Temp' and 'Current' values are written clearly. 'Environs' entry is 'Pond margin'.",
+  "page_1": {
+    "DATE": "27 APR 1999",
+    "TIME": "",
+    "FIELD#": "WCS-10115",
+    "REGIONAL DATA": {
+      "Freshwater": {
+        "Drainage": "Nash / Little Cr"
+      },
+      "Marine": {
+        "Subprovince": "",
+        "Biogeographic Zone": "",
+        "Dominant Biotope": "",
+        "Tidal Stage": ""
+      }
+    },
+    "LOCALE DATA / COLLECTING INFORMATION": {
+      "LOCALITY": "Trib to Mill Pond Creek (Pond) near Nash - Halifax Co line. STREAM",
+      "LAT / LONG": "36.26283 / 36.26233",
+      "LONG / LAT": "-77.96575 / -77.96494",
+      "ELEVATION (m)": "",
+      "METHOD CAPTURE": "se",
+      "STREAM WIDTH (m)": "4",
+      "MAX DEPTH (m)": "1.5",
+      "CURRENT": "mod",
+      "SALINITY (ppt)": ""
+    },
+    "ECOLOGICAL DATA": {
+      "WATER TEMP (C)": "",
+      "pH": "",
+      "COND (µS/cm)": "",
+      "D.O. (mg/l)": "",
+      "TURBIDITY (NTU)": "",
+      "COLOR": "",
+      "SUBSTRATE": "",
+      "VEGETATION": "",
+      "EMRG VEGETATION": "",
+      "WEATHER": "",
+      "OTHER HABITAT DATA": "",
+      "ASSOC. SPECIES": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES / SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "text": "All fish released. No specimens taken.\n\n27 Apr 1999\nWCS-10115\nTrib to Mill Pond Creek (Pond) near Nash - Halifax Co line.\n36.26283N  77.96575W  36.26233N  77.96494W\n\n2  1-2'  seine  \n3  10-20'  mod  \n4  1.5m"
+  },
+  "page_3": {
+    "Coll. Act.#": "10115",
+    "Continent": "NA",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "W",
+    "Ocean-Region/Const.": "",
+    "ST": "NC",
+    "Co": "P",
+    "Locality": "Trib to Mill Pond Creek (Pond) near Nash-Halifax Co line",
+    "Date": "4/27/99",
+    "Time": "",
+    "Coll'rs": "Starnes et al.",
+    "Method": "Seine",
+    "H2O Temp": "20 C",
+    "Current": "moderate",
+    "Width": "4 m",
+    "Depth": "1.5 m",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Environs": "Pond margin",
+    "Comments": "All fish released. No specimens taken."
+  }
+}

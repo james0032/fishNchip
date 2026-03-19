@@ -1,0 +1,69 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Form type identified as NCSM Aquatic/Marine Field Data Sheet",
+    "DATE read as '1 Apr 2003'",
+    "BASIN (entering sea) interpreted as 'Savannah' from cursive 'Savannah'",
+    "RIVER SUBBASINS read as 'Stevens Cr.'; could be 'Stevens Co.' but locality suggests 'Cr.'",
+    "MAP SHEET entry reads 'above', handwritten next to label",
+    "LOCALITY spans two printed lines, combined into one string",
+    "METHOD CAPTURE shows 'seine' with duration '12.5 min'; combined with slash",
+    "DEPTH CAPTURE read as 'to 3''",
+    "PRESERVATIVE read as 'EtOH'",
+    "ACC.# read as '11363'",
+    "Most ecological data fields left blank"
+  ],
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "1 Apr 2003",
+    "TIME": "1745-1845",
+    "FIELD#": "WCS-2392",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Savannah",
+          "RIVER SUBBASINS": "Stevens Cr."
+        },
+        "COUNTRY": "USA",
+        "ST./PROV.": "SC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Edgefield",
+      "MAP SHEET": "above",
+      "LOCALITY": "Beaverdam Cr. at SSR 51, 5.2 air mi WNW Edgefield",
+      "LAT": "33.8137",
+      "LONG": "82.0558",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "SC-63-19",
+      "COLLECTORS": "See 2391",
+      "METHOD CAPTURE": "seine / 12.5 min",
+      "DEPTH CAPTURE": "to 3'",
+      "PRESERVATIVE": "EtOH"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "See 2002 notes",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "11363"
+  }
+}

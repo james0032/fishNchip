@@ -1,0 +1,32 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "form_type": "W.C. Starnes Collections card",
+    "fields_uncertain": [
+      "Drainage/System" has an unclear indication (could be 'Flint' but not certain)",
+      "Locality has unclear handwritten text ('Stream N. C. Cullohin')",
+      "Collecting Method is not provided",
+      "Species list not attached, no details were transcribed"
+    ],
+    "legibility_issues": "None of the text was smudged or difficult to read, but some crossed-out text was ignored.",
+    "handwritten_text": "N/A"
+  },
+  "page_1": {
+    "W.C. STARNES COLLECTIONS": "",
+    "Coll#": "211",
+    "Drainage/System": "St GA Co Monroe",
+    "Locality": "Stream N. 1 Cullohin",
+    "Date": "",
+    "Time": "",
+    "Coll'rs": "Merhenk Niddos",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Color": "Shore",
+    "Veget": "",
+    "Comments": "Apr. 1973",
+    "species_list": []
+  }
+}

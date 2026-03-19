@@ -1,0 +1,61 @@
+{
+  "page_1": {
+    "form_type": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES — AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "3 Sep 2013",
+    "TIME": "1600-1700",
+    "FIELD#": "WCS-3011",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Chesapeake Bay",
+          "RIVER SUBBASINS": "Potomac"
+        },
+        "COUNTRY": "USA",
+        "ST./PROV.": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Stafford",
+      "MAP SHEET": "",
+      "LOCALITY": "Accokeek Creek, lower tidal reach. 7.2 air mi ENE of Fredericksburg. photos 6-13; waypoint 22 & 23",
+      "LAT": "38.37134 / 38.3654",
+      "LONG": "77.33578 / 77.32758",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "VDGIF",
+      "COLLECTORS": "See 3610"
+    },
+    "METHOD CAPTURE": "EF boat",
+    "DEPTH CAPTURE TO": "2 m +",
+    "PRESERVATIVE": "",
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large tidal creek w/ heavy SAV etc.",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "2 m ?",
+      "CURRENT": "slug.",
+      "COLORS": "light-turbid",
+      "TEMP": "",
+      "SALINITY": "low",
+      "TIDE": "high",
+      "BOTTOM TYPE": "mud, sand, etc.",
+      "VEGETATION": "Hydrilla + other",
+      "SHORE TYPE": "wooded"
+    },
+    "ACC.#": "12926",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "→"
+  },
+  "page_2": {
+    "text": "Same as 3010 except: No Hybog., Erimyzon, M. sax., [illeg.] Plus - Cat. commersonii - 1  rest [illeg.]"
+  },
+  "TRANSCRIPTION NOTES": "Form type on page 1 is the NCSM Aquatic/Marine Field Data Sheet; page 2 is free-form notes. Several handwritten items were difficult to read: basin 'Chesapeake Bay' was partially scribbled; locality line contained extra numbers that were unclear—only clearly readable parts were transcribed. Coordinates showed two pairs; interpreted as start/end and separated with '/'; exact decimals may have minor uncertainty due to legibility (especially last digits). Permit read as 'VDGIF'. 'CURRENT' written as 'slug.' assumed to mean 'sluggish'. 'SHORE TYPE' looked like 'wooded'. Page 2 contains brief notes referencing field 3010 and species presence/absence; some abbreviated species names and words were not fully legible and are marked '[illeg.]'."
+}

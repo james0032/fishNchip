@@ -1,0 +1,155 @@
+{
+  "TRANSCRIPTION NOTES": "Some handwriting on page 2 (especially species names and notes) was difficult to read. Where spellings were ambiguous, best guesses were used, with question marks when the original form included them. Some handwritten cards on pages 2 and 3 have smears and fading, making certain species names and notes uncertain. Page 1 is the 'NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET.' Pages 2 and 3 are summary/collection cards and notes. Page 4 is a typed/handwritten species tally card.",
+  "page_1": {
+    "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET": {
+      "DATE": "7 Jun 1978",
+      "TIME": "1800-2200",
+      "FIELD#": "WCS-0905",
+      "REGIONAL DATA": {
+        "FOR FRESHWATER ONLY": {
+          "CONTINENT": "",
+          "PRINCIPAL DRAINAGE": "",
+          "BASIN (entering sea)": "",
+          "RIVER SUBBASINS": "",
+          "COUNTRY": "",
+          "ST/PROV": ""
+        },
+        "FOR MARINE ONLY": {
+          "OCEAN": "Pacific",
+          "OCEAN SUBBASIN": "",
+          "COUNTRY (if coastal collection)": "Am. Samoa",
+          "ST/PROV": ""
+        }
+      },
+      "LOCALE DATA/COLLECTING INFORMATION": {
+        "COUNTIES": "",
+        "MAP SHEET": "SW",
+        "LOCALITY": "Tutuila I., south shore, Leone Bay, basaltic area; tidepools at Vailoatai",
+        "LAT": "14.35801 S",
+        "LONG": "170.7780 W",
+        "OTHER COORDS": "",
+        "VESSEL": "",
+        "CRUISE": "",
+        "STA#": "",
+        "PERMIT": "Samoa 0897",
+        "COLLECTORS": "WC & LB Starnes, P. Batty",
+        "METHOD CAPTURE": "Net, dip nets",
+        "DEPTH CAPTURE": "1 m",
+        "PRESERVATIVE": ""
+      },
+      "ECOLOGICAL DATA": {
+        "GENERAL HABITAT": "",
+        "ELEV.": "",
+        "STREAM WIDTH": "",
+        "MAX DEPTH": "",
+        "CURRENT": "",
+        "COLOR": "",
+        "TEMP": "",
+        "SALINITY": "",
+        "TIDE": "",
+        "BOTTOM TYPE": "",
+        "VEGETATION": "",
+        "SHORE TYPE": ""
+      },
+      "ACC.#": "2174",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS CARD": {
+      "Drainage/System": "Pacific O.",
+      "Coll. Act.#": "0905",
+      "Continent": "",
+      "Country": "Am. Samoa",
+      "Tutuila I.": "",
+      "ST": "",
+      "Co": "",
+      "Locality": "South shore, Leone, tidepools - Vailoatai",
+      "Date": "6/9/78",
+      "Time": "1800",
+      "Coll'rs": "W.C., L.B.S., P. Batty",
+      "Method": "dipnet, net",
+      "H2O Temp": "*",
+      "Current": "",
+      "Width": "",
+      "Depth": "1.3",
+      "Color": "",
+      "Substrate": "lava flow rock",
+      "Veget.": "",
+      "Environs": "",
+      "Shore": "rock/jungle",
+      "Comments": "strong waves to west",
+      "Species List": [],
+      "No. Spns.": "",
+      "Species": "",
+      "No. Spns.": "",
+      "Species": "",
+      "text": "* temp. in tidepools"
+    }
+  },
+  "page_3": {
+    "species_list": [
+      {
+        "name": "Kuhlia mugil",
+        "count": ""
+      },
+      {
+        "name": "Mugil - ? (1)",
+        "count": ""
+      },
+      {
+        "name": "Crenimugil crenilabis",
+        "count": ""
+      },
+      {
+        "name": "Abudefduf sordidus ?",
+        "count": ""
+      },
+      {
+        "name": "Acanthurus triestegus ?",
+        "count": ""
+      },
+      {
+        "name": "Bathygobius ? (Schultz)",
+        "count": ""
+      },
+      {
+        "name": "Trimma ? sp ?",
+        "count": ""
+      },
+      {
+        "name": "Adiorhych lacteoguttatus ??",
+        "count": ""
+      }
+    ],
+    "text": "Some species names on this page had uncertain spellings and question marks. Partial notes were visible but faded or overwritten."
+  },
+  "page_4": {
+    "species_tally": [
+      {
+        "species": "Adiorhych lacteoguttatus ??"
+      },
+      {
+        "species": "Kuhlia mugil"
+      },
+      {
+        "species": "Mugil ? - (1)"
+      },
+      {
+        "species": "Crenimugil crenilabis"
+      },
+      {
+        "species": "Abudefduf sordidus ?"
+      },
+      {
+        "species": "Acanthurus triestegus ?"
+      },
+      {
+        "species": "Bathygobius ? (Schultz)"
+      },
+      {
+        "species": "Trimma ? sp ?"
+      }
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form identified as a species list card with typed species names and counts. The species name 'Catostomus commersoni' was partially overwritten; the corrected form is transcribed.",
+    "page_2": "Form identified as a W.C. Starnes Collections card. Some handwriting is difficult to interpret ('Marsh Cr.? 0.2 mi S Rt 1470-592 jct 4 mi E Pine Knot'). 'Coll'rs' abbreviation is expanded as collector's name initials.",
+    "page_3": "Free form handwritten note; legible but brief."
+  },
+  "page_1": {
+    "location": "CUMBERLAND (upper)",
+    "Coll#": "1416",
+    "Locality": "Marsh Cr. (?) 0.2 mi S Rt 1240 - Rt 592 jct 4 mi E Pine Knot, McCreary Co., Ky.",
+    "Date": "25 July 1981",
+    "Collectors": "W & L Starnes",
+    "Species": [
+      {
+        "No.": "01",
+        "Name": "Notropis rubellus",
+        "Count": "5",
+        "Notes": "n/r"
+      },
+      {
+        "No.": "02",
+        "Name": "Catostomus commersoni",
+        "Count": "5+",
+        "Notes": "\""
+      },
+      {
+        "No.": "03",
+        "Name": "Hypentelium",
+        "Count": "2",
+        "Notes": "\""
+      },
+      {
+        "No.": "04",
+        "Name": "Ictalurus melas",
+        "Count": "1",
+        "Notes": "\""
+      },
+      {
+        "No.": "05",
+        "Name": "Lepomis macrochirus",
+        "Count": "5+",
+        "Notes": "\""
+      },
+      {
+        "No.": "06",
+        "Name": "Lepomis macrochirus x megalotis?",
+        "Count": "1",
+        "Notes": "\""
+      },
+      {
+        "No.": "07",
+        "Name": "Percina maculata",
+        "Count": "3",
+        "Notes": ""
+      }
+    ]
+  },
+  "page_2": {
+    "W. C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "1416",
+      "Drainage/System/Subsyst.": "Cumb (upper)",
+      "Continent": "",
+      "Country": "",
+      "Ocean-Region/Const.": "",
+      "ST": "Ky.",
+      "Co": "McCreary",
+      "Locality": "Marsh Cr. ? 0.2 mi S Rt 1470 - 592 jct 4 mi E Pine Knot",
+      "Date": "25 July 1981",
+      "Time": "",
+      "Coll'rs": "W. & L. S.",
+      "Method": "seine",
+      "H2O Temp": "75°",
+      "Current": "slow",
+      "Width": "15'",
+      "Depth": "1-3'",
+      "Color": "murky",
+      "Substrate": "sand - silt",
+      "Veget.": "",
+      "Environs": "rip. bush - grass - trees",
+      "Comments": "N. rubellus - 5 w/r\nL. macrochirus - 5 w/r\nI. melas - 1, trib 3-4'\n3 - P. maculata\nHypentelium 4/12\nCatostomum n/r (bare)"
+    }
+  },
+  "page_3": {
+    "text": "Expanded Hayes Cr. - tiny & polluted w/ domestic"
+  }
+}

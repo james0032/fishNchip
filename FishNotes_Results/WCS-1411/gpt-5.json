@@ -1,0 +1,86 @@
+{
+  "page_1": {
+    "form_type": "Species list card",
+    "Header": "PACIFIC/E. NOR/Wash.",
+    "Coll#": "1411",
+    "Locality": "Strait Juan de Fuca E of Pillar Point, Clallum Co., Wa.",
+    "Date": "3 July 1981",
+    "Collectors": "W & L Starnes",
+    "species_list": [
+      {
+        "no": "01",
+        "name": "Syngnathus leptorhynchus",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "no": "02",
+        "name": "Artedius corallinus",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "no": "03",
+        "name": "Blepsias cirrhosus",
+        "count": "5",
+        "notes": ""
+      },
+      {
+        "no": "04",
+        "name": "Oligocottus snyderi",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "no": "05",
+        "name": "Embiotica lateralis",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "no": "06",
+        "name": "Apodichthys flavidus",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "no": "07",
+        "name": "Xererpes fucorum",
+        "count": "6",
+        "notes": ""
+      },
+      {
+        "no": "08",
+        "name": "Parephrys vetulus",
+        "count": "7",
+        "notes": ""
+      }
+    ],
+    "Det": "Det WCS 12/81"
+  },
+  "page_2": {
+    "form_type": "W. C. Starnes Collections card",
+    "Coll. Act.#": "1411",
+    "Continent": "N. Am.",
+    "Country": "USA.",
+    "Drainage/System/Subsyst.": "Pacific",
+    "Ocean-Region/Const.": "E Nor",
+    "ST": "Wa.",
+    "Co": "Clallam",
+    "Locality": "Strait Juan de Fuca E of Pillar Point",
+    "Date": "3/July 1981",
+    "Time": "1100",
+    "Coll'rs": "W. & L.S.",
+    "Method": "25' seine",
+    "H2O Temp": "60°",
+    "Current": "",
+    "Width": "",
+    "Depth": "1-3'",
+    "Color": "muddy",
+    "Substrate": "rubble, bedrock",
+    "Veget.": "kelp etc.",
+    "Environs": "rocky beach",
+    "Comments": ""
+  },
+  "TRANSCRIPTION NOTES": "Page 1 is a typed species list card. Page 2 is a W.C. Starnes Collections card filled in by hand. Some scientific names appear to contain typographical errors relative to standard spellings (e.g., 'Embiotica lateralis' likely Embiotoca lateralis, 'Xererpes fucorum', 'Parephrys vetulus' likely Parophrys vetulus). Transcribed exactly as written. Page 1 locality shows 'Clallum Co.' while Page 2 shows 'Clallam'—both recorded as seen. Date on page 2 written as '3/July 1981'; temperature symbolized with a degree sign and recorded as '60°'."
+}

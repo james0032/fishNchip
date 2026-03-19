@@ -1,0 +1,52 @@
+{
+  "page_1": {
+    "header": {
+      "Drainage/System/Subsyst.": "CHEHALIS/BLACK",
+      "Coll#": "1407",
+      "Locality": "Salmon Creek @ 1 mi E I-5, @ 6 mi S Tumwater, Thurston Co., Wa.",
+      "Date": "2 July 1981.",
+      "Collectors": "W & L Starnes, H. Beecher",
+      "Determination": "Det WCS 8/81"
+    },
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Novumbra hubbsi",
+        "count": "112",
+        "notes": "(14 UT)"
+      },
+      {
+        "number": "02",
+        "name": "Gasterosteus aculeatus",
+        "count": "17",
+        "notes": "(UT)"
+      }
+    ]
+  },
+  "page_2": {
+    "W. C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "1407",
+      "Continent": "N. Am",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "Chehalis/ Black",
+      "Ocean-Region/Const.": "",
+      "ST": "Wa.",
+      "Co": "Thurston",
+      "Locality": "Salmon G. @ 1 mi E I-5 @ 6 mi S Tumwater",
+      "Date": "2 July 1981",
+      "Time": "12 - 1230",
+      "Coll'rs": "W., L.S., H. Beecher",
+      "Method": "seine",
+      "H2O Temp": "65°",
+      "Current": "sluggish",
+      "Width": "6'",
+      "Depth": "3+",
+      "Color": "brown",
+      "Substrate": "silt",
+      "Veget.": "poor, submergt",
+      "Environs": "field - rip. trees",
+      "Comments": "Novumbra very abundant in marginal veget."
+    }
+  },
+  "TRANSCRIPTION NOTES": "Form types: page_1 is a typed species list card; page_2 is a W. C. STARNES COLLECTIONS card. Page_1 locality/date line and collectors were taken exactly as typed. The meaning of 'UT' in the species notes is not clarified on the card and is transcribed as written. Page_2 uncertainties: 'Locality' appears to read 'Salmon G.'; this likely abbreviates 'Salmon C.' (Creek) based on page_1, but was transcribed as seen. 'Coll'rs' uses initials and punctuation that are somewhat ambiguous; interpreted as 'W., L.S., H. Beecher'. 'Current' appears to read 'sluggish' (could be 'slow'); 'Veget.' appears to read 'poor, submergt' (abbrev. for 'submerged'); both were transcribed as written. Width and depth include foot notation; depth shows '3+' which was copied literally. Country written as 'USA' without punctuation on the card; recorded as 'USA'."
+}

@@ -1,0 +1,48 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a partially filled 'NCSM Aquatic/Marine Field Data Sheet'. Some handwriting is small and scribbled. The 'DATE' field was likely overwritten, with '13 JUN' more visible. 'FIELD#' is partially obscured; the prefix 'WCS-' is clear, but the following digits are difficult and could be '0010' or '0040'. 'LOCALITY' text is split; the top part appears to say 'BOGUE BANKS' while the bottom part is likely a site description. 'LOCALE DATA' text is in very small print and possibly indicates a specific beach or access point. 'METHOD CAPTURE' has writing both on the line and below it. 'WIDTH / MAX DEPTH' and 'CURRENT / SALINITY' fields have values scribbled above the lines. 'ACC.#' is blank. The 'SPECIES' section on this side is unused; its structure is inferred from the printed form. Page 2 is the reverse side of the same form, with the pre-printed header 'ADD. NOTES / SPECIES LISTS ETC.'. It is entirely blank with no handwritten text.",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet (Front)",
+    "DATE": "13 JUN 1994",
+    "TIME": "",
+    "FIELD#": "WCS-0010",
+    "REGIONAL DATA": {
+      "Fresh Water": {
+        "DRAINAGE": "",
+        "BASIN": "",
+        "RIVER": "",
+        "CREEK": ""
+      },
+      "Marine": {
+        "CONTINENT": "",
+        "COUNTRY": "",
+        "STATE": "",
+        "COUNTY": "",
+        "OCEAN": "",
+        "BAY": "",
+        "SOUND": "",
+        "INLET": "",
+        "LOCALITY": "BOGUE BANKS / W OF PIER AT ATLANTIC BEACH"
+      }
+    },
+    "LOCALE DATA": {
+      "LAT/LONG": "N34 41.998 / W076 44.273",
+      "MAP": "",
+      "HABITAT": "",
+      "METHOD CAPTURE": "SEINE / 50' MINNOW",
+      "WIDTH / MAX DEPTH": "10 / .5",
+      "CURRENT / SALINITY": "MODERATE / SLIGHT",
+      "TEMPERATURE / pH": "",
+      "SECCHI / VISIBILITY": "",
+      "SUBSTRATE": "",
+      "VEGETATION": "",
+      "MISC": ""
+    },
+    "ECOLOGICAL DATA": "",
+    "ACC.#": "",
+    "SPECIES": []
+  },
+  "page_2": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet (Back)",
+    "text": ""
+  }
+}

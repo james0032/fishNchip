@@ -1,0 +1,131 @@
+{
+  "TRANSCRIPTION NOTES": "Most entries are legible but some characters are ambiguous. Locality and method capture fields contain handwritten notes that are smudged or unclear. The transcription describes entries from two distinct types of forms: the NCSM Aquatic/Marine Field Data Sheet and the W.C. Starnes Collections card. Some species names are partially illegible.",
+  "page_1": {
+    "DATE": "15 Jun 1978",
+    "TIME": "1900",
+    "FIELD#": "WCS-0914",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I, S. shore, Limo Bay at Vailoa",
+      "LAT": "14.35608",
+      "LONG": "170.77900",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "See 0897",
+      "COLLECTORS": "W.C. Starnes, P. Batty",
+      "METHOD CAPTURE": "seine",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small/large stream, upland/lowland, swamp; beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Drainage/System": "Pacific",
+    "W.C. Starnes": "",
+    "COLL.": "0914",
+    "Coll.#": "",
+    "Co": "Am. Samoa",
+    "St": "",
+    "Locality": "Tutuila I, S. shore - Vailoa - tidepools",
+    "Date": "6/15/78",
+    "Time": "1900",
+    "Coll'rs": "W.C. Starnes, P. Batty",
+    "Method": "seine",
+    "H2O Temp": "-85",
+    "Current": "Tidal",
+    "Width": "5-6",
+    "Depth": "7",
+    "Substrate": "bare flat rocks",
+    "Veget": "",
+    "Shore": "bare boulders",
+    "Comments": "",
+    "Species List": [
+      {
+        "No. Spns.": "14",
+        "Species": "Crenimugil crenilabis"
+      },
+      {
+        "No. Spns.": "1",
+        "Species": "Kuhlia mugil"
+      },
+      {
+        "No. Spns.": "",
+        "Species": "Lutjanus monostigma?"
+      },
+      {
+        "No. Spns.": "",
+        "Species": "Glyphidodon leucocynus (blue/yellow)"
+      },
+      {
+        "No. Spns.": "",
+        "Species": "G. laucus (Dusky)"
+      },
+      {
+        "No. Spns.": "",
+        "Species": "Abudefduf sordidus (juveniles)"
+      },
+      {
+        "No. Spns.": "",
+        "Species": "Chaetodon lunula"
+      },
+      {
+        "No. Spns.": "",
+        "Species": "Thalassoma quinquevittata"
+      },
+      {
+        "No. Spns.": "3",
+        "Species": "small blennies??"
+      }
+    ]
+  },
+  "page_3": {
+    "Species List": [
+      {
+        "No. Spns.": "",
+        "Species": "Xenistius clara (tiny striped? (word illegible))"
+      },
+      {
+        "No. Spns.": "",
+        "Species": "Entomacrodus decussatus (large blenny)"
+      },
+      {
+        "No. Spns.": "",
+        "Species": "Salarias fasciatus"
+      }
+    ]
+  }
+}

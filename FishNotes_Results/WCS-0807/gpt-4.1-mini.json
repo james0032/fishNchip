@@ -1,0 +1,51 @@
+{
+  "page_1": {
+    "System": "Clouds Colorado St. Vds.",
+    "W.C. STARNES": "",
+    "Date": "7/28/77",
+    "Time": "2000",
+    "Coll#": "CO/YG-1",
+    "Locality": "Virgin River Cobbville by U.S. 15",
+    "Coll'rs": "W.H.S.",
+    "Method": "seine",
+    "H2O Temp": "75",
+    "Current": "strong",
+    "Width": "25.50",
+    "Depth": "1.2",
+    "Substrate": "cobble - sand - clay",
+    "Veget.": "none",
+    "Shore": "brush",
+    "Species List": [
+      {
+        "No.": "40",
+        "Species": "Lepidomeda mollispinis",
+        "Cat#": "(3-UT)"
+      },
+      {
+        "No.": "67",
+        "Species": "Rhinichthys osculus",
+        "Cat#": "(5- \"\")"
+      },
+      {
+        "No.": "11",
+        "Species": "Catostomus clarki",
+        "Cat#": "(2- \"\")"
+      },
+      {
+        "No.": "19",
+        "Species": "C. latipinnis",
+        "Cat#": "(3- \"\")"
+      }
+    ],
+    "Herp": {
+      "Species": "Bufo m. microscaphus"
+    }
+  },
+  "TRANSCRIPTION NOTES": {
+    "Page_1": {
+      "Uncertain readings": "Handwritten system name \"Clouds\" and \"Colorado St. Vds.\" partially unclear.",
+      "Legibility issues": "Some overwriting and smudging in 'H2O Temp' and 'Current' fields.",
+      "Form Type": "W.C. Starnes Collections card"
+    }
+  }
+}

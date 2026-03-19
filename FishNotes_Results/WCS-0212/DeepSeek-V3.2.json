@@ -1,0 +1,177 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a structured 'NCSM Aquatic/Marine Field Data Sheet' with most fields completed in a mix of print and cursive handwriting. Some fields have handwriting that is difficult to associate definitively (see details below). Page 2 is the reverse side of the same form, containing free-form notes and a species list written on pre-printed lines. Page 2 notes are in cursive and some words are challenging to decipher. Page 1 specifics: The 'ADD. NOTES/SPECIES LIST' field has a partial date written before the notes begin. The handwritten text 'Cove, not in stream' is written near 'LOCALE DATA/COLLECTING INFORMATION' but does not clearly align with a specific printed label. The handwritten text '>5' is written above '0-1m' under 'Aquatic Veg/Substrate' but its association is ambiguous. 'METHOD CAPTURE' has 'seine (30 m)' written on the line and 'beach' written above it; 'beach' is transcribed as part of the field. 'Stratum' has handwritten text that is extremely faint and likely says 'Littoral' or 'Littoral?' but is transcribed as best guess. 'Waves/Surf' has handwriting that could be 'Low' or 'Light'; transcribed as 'Low'. Page 2 specifics: The pre-printed numbers for the species list (1-20) have been transcribed as the 'number' field. The species names, counts, and notes are transcribed as written. Some notes are abbreviated or unclear (e.g., 'imm', 'juv', 'yoy', 'recruit'). The free-form notes at the bottom of the page include a date, which is transcribed as part of the text string.",
+  "page_1": {
+    "FORM TYPE": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "15 Apr 1999",
+    "TIME": "0830-1100",
+    "FIELD #": "WCS-1999",
+    "REGIONAL DATA": {
+      "freshwater": {
+        "Drainage/System": "",
+        "Stream/River": "",
+        "Lake/Pond": "",
+        "Estuary": ""
+      },
+      "marine": {
+        "Ocean/Sea": "Pacific Ocean",
+        "Region/Const": "Galapagos"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "Continent": "South America",
+      "Country": "Ecuador",
+      "Prov/St": "Galapagos",
+      "County": "Santa Cruz",
+      "Local Place Name": "Tortuga Bay",
+      "LOCALITY": "Tortuga Bay, S Santa Cruz Island, Galapagos Islands",
+      "HABITAT TYPE (e.g., pool, run, riffle)": "Cove, not in stream"
+    },
+    "COORDINATES": {
+      "LAT/LONG": "-0.75266 / -90.31571",
+      "ACCURACY": "",
+      "ELEV/DEPTH": "",
+      "DATUM": ""
+    },
+    "ECOLOGICAL DATA": {
+      "Water Body Type": "Marine",
+      "Salinity": "Marine",
+      "METHOD CAPTURE": "beach seine (30 m)",
+      "GEAR ID": "",
+      "Stratum": "Littoral?",
+      "Waves/Surf": "Low",
+      "Tidal Stage/Fluctuation": "Incoming",
+      "TEMP (C)": "26",
+      "Current": "None",
+      "Stream Width": "",
+      "Max Depth": "",
+      "Water Clarity/Turbidity": "Clear",
+      "Color": "",
+      "pH": "",
+      "D.O.": "",
+      "Cond.": "",
+      "Aquatic Veg/Substrate": {
+        "0-1m": "Sand",
+        "1-5m": "Sand",
+        ">5m": ""
+      },
+      "Terrestrial Veg": "",
+      "Environs/Land Use": "National Park, Beach"
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LIST": "(See reverse) 15 April 1999"
+  },
+  "page_2": {
+    "FORM TYPE": "NCSM Aquatic/Marine Field Data Sheet (reverse - Notes & Species List)",
+    "text": "Tortuga Bay, S Santa Cruz Island, Galapagos Islands. Incoming tide, collected in small, shallow sandy cove at W end of main beach. Water very clear, sandy bottom. 15 April 1999.",
+    "species_list": [
+      {
+        "number": "1",
+        "name": "Girella freminvilli?",
+        "count": "1",
+        "notes": "adult"
+      },
+      {
+        "number": "2",
+        "name": "Mugil cephalus",
+        "count": "4",
+        "notes": "2 ad, 2 juv"
+      },
+      {
+        "number": "3",
+        "name": "Mugil galapagensis?",
+        "count": "1",
+        "notes": "juv"
+      },
+      {
+        "number": "4",
+        "name": "Anisotremus interruptus",
+        "count": "7",
+        "notes": "adult"
+      },
+      {
+        "number": "5",
+        "name": "Microspathodon dorsalis",
+        "count": "5",
+        "notes": "adult"
+      },
+      {
+        "number": "6",
+        "name": "Thalassoma lucasanum",
+        "count": "7",
+        "notes": "adult"
+      },
+      {
+        "number": "7",
+        "name": "Halichoeres notopsis",
+        "count": "10",
+        "notes": "adult"
+      },
+      {
+        "number": "8",
+        "name": "Abudefduf troschelii",
+        "count": "8",
+        "notes": "yoy"
+      },
+      {
+        "number": "9",
+        "name": "Chromis atrilobata",
+        "count": "2",
+        "notes": "adult"
+      },
+      {
+        "number": "10",
+        "name": "Acanthurus nigricans",
+        "count": "10",
+        "notes": "adult"
+      },
+      {
+        "number": "11",
+        "name": "Acanthurus triostegus",
+        "count": "16",
+        "notes": "adult"
+      },
+      {
+        "number": "12",
+        "name": "Prionurus laticlavius?",
+        "count": "4",
+        "notes": "juv, recruit"
+      },
+      {
+        "number": "13",
+        "name": "Scarus rubroviolaceus",
+        "count": "1",
+        "notes": "adult"
+      },
+      {
+        "number": "14",
+        "name": "Scarus ghobban",
+        "count": "1",
+        "notes": "juv"
+      },
+      {
+        "number": "15",
+        "name": "Sparisoma sp.?",
+        "count": "2",
+        "notes": "juv"
+      },
+      {
+        "number": "16",
+        "name": "Bothus sp.",
+        "count": "2",
+        "notes": "imm"
+      },
+      {
+        "number": "17",
+        "name": "Diodon holocanthus",
+        "count": "2",
+        "notes": "adult"
+      },
+      {
+        "number": "18",
+        "name": "Arothron meleagris",
+        "count": "1",
+        "notes": "juv"
+      }
+    ]
+  }
+}

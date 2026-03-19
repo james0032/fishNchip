@@ -1,0 +1,58 @@
+{
+  "page_1": {
+    "header": {
+      "MISSISSIPPI R. (Ky.)": "",
+      "Coll#": "665"
+    },
+    "location": "Mississippi R. - Columbus, Hickman Co., Ky.",
+    "date": "1 Oct 1976",
+    "collector": "W. & L. Starnes",
+    "species_list": [
+      {"number": "01", "species": "Dorosoma cepedianum", "count": "2", "notes": "d/c"},
+      {"number": "02", "species": "Hybopsis aestivalis", "count": "3", "notes": ""},
+      {"number": "03", "species": "H. storeriana", "count": "5", "notes": ""},
+      {"number": "04", "species": "Notropis atherinoides", "count": "17", "notes": ""},
+      {"number": "05", "species": "N. blennius", "count": "24", "notes": ""},
+      {"number": "06", "species": "N. shumardi", "count": "6", "notes": ""},
+      {"number": "07", "species": "N. volucellus", "count": "40", "notes": ""},
+      {"number": "08", "species": "Pimephales vigilax", "count": "1", "notes": "d/c"},
+      {"number": "09", "species": "Carpiodes carpio", "count": "8", "notes": ""},
+      {"number": "10", "species": "Morone chrysops", "count": "4", "notes": "Det WCS 1981"},
+      {"number": "11", "species": "Stizostedion vitreum", "count": "3", "notes": ""},
+      {"number": "12", "species": "Aplodinotus grunniens", "count": "3", "notes": ""}
+    ]
+  },
+  "page_2": {
+    "W. C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "665",
+      "Continent": "N. Am.",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "Miss. R.",
+      "Ocean-Region/Const.": "",
+      "ST": "Ky.",
+      "Co": "Hickman",
+      "Locality": "Mississippi R. - Columbus",
+      "Date": "1 Oct 1976",
+      "Time": "1700",
+      "Coll'rs": "W. & L. S.",
+      "Method": "seine",
+      "H2O Temp": "60's oiem strong",
+      "Current": "strong",
+      "Width": "2000+",
+      "Depth": "1-3+",
+      "Color": "turbid",
+      "Substrate": "sand, silt, gravel",
+      "Veget.": "",
+      "Environs": "boat ramp and steep mud banks",
+      "Comments": "Commercial Fisherman Lynn Benzini Rept alligator gar caught 3-4 years previous. \"Blue sucker nearly gone\""
+    }
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Some species counts and spelling required close attention due to smearing and overwriting. 'shumardi' was read though partially unclear. Species 11 number was not printed but inferred to be 11 for completeness. 'd/c' likely means 'dead/caught'.",
+    "page_2": "The Method field had text written above and below; 'seine' was chosen as the main method. 'oiem' in H2O Temp presumably a handwritten note, included literally. Some words in Comments were slightly crossed out, ignored as per instructions. Overall legibility was good with minor merging of words.",
+    "form_types": {
+      "page_1": "Species list card",
+      "page_2": "W.C. Starnes Collections card"
+    }
+  }
+}

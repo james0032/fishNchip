@@ -1,0 +1,105 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "15 July 2009",
+    "TIME": "1545-1630",
+    "FIELD#": "WCS-2721",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Rio Espiritu Santo",
+          "RIVER SUBBASINS": ""
+        },
+        "COUNTRY": "Puerto Rico",
+        "ST/PROV": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Municipio Rio Grande",
+      "MAP SHEET": "",
+      "LOCALITY": "Rio Espiritu Santo at PR 186; -1 air mi S El Verde; 3 air mi SSE Rio Grande (town)",
+      "LAT": "18.3469 N",
+      "LONG": "65.8270 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Same as 2720",
+      "METHOD CAPTURE": "2 bp / shocker",
+      "DEPTH CAPTURE": "to 1 m",
+      "PRESERVATIVE": "some 95% etoh"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large high gradient creek",
+      "ELEV.": "20-60'",
+      "STREAM WIDTH": "2 m +",
+      "MAX DEPTH": "2 m +",
+      "CURRENT": "",
+      "COLOR": "dingy",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "bedrock/boulder/pebble",
+      "VEGETATION": "",
+      "SHORE TYPE": "ripar. forest"
+    },
+    "ACC.#": "12364",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "name": "Anguilla",
+        "count": "",
+        "notes": "few y/lg"
+      },
+      {
+        "name": "Agonostomus",
+        "count": "1",
+        "notes": "adult"
+      },
+      {
+        "name": "Gobiomorus",
+        "count": "2",
+        "notes": "ret'd"
+      },
+      {
+        "name": "Sicydium sp",
+        "count": "47",
+        "notes": "ret'd"
+      }
+    ],
+    "DNA vials/tags": [
+      {
+        "range": "A-48-52",
+        "taxon": "Sicydium",
+        "notes": ""
+      },
+      {
+        "range": "A-53",
+        "taxon": "Sicydium",
+        "notes": "small blue"
+      },
+      {
+        "range": "A-54-69",
+        "taxon": "Sicydium",
+        "notes": ""
+      },
+      {
+        "range": "A-70",
+        "taxon": "Gobiomorus",
+        "notes": ""
+      }
+    ],
+    "text": ""
+  },
+  "TRANSCRIPTION NOTES": "Form type on page 1 is the NCSM Aquatic/Marine Field Data Sheet; page 2 is a free-form species list with DNA vial/tag notes. Several items were difficult to read due to handwriting: locality line had strikeouts; interpreted as “Rio Espiritu Santo at PR 186; -1 air mi S El Verde; 3 air mi SSE Rio Grande (town).” Coordinates read as 18.3469 N and 65.8270 W. 'Collectors' reads “Same as 2720.” Method capture written as “2 bp / shocker” (likely two backpack shockers). Preservative noted as “some 95% etoh.” In ECOLOGICAL DATA, the 'CURRENT' entry was illegible and left blank; 'COLOR' appears to read 'dingy'. 'BOTTOM TYPE' reads 'bedrock/boulder/pebble'. 'SHORE TYPE' appears to read 'ripar. forest'. On page 2, first line reads 'Anguilla - few y/lg' (uncertain characters after 'few', possibly 'y/lg' or similar). Second line genus interpreted as 'Agonostomus' with '1 adult'. Third and fourth lines indicate 'ret'd' (retained). DNA vial ranges and taxa are transcribed as written."
+}

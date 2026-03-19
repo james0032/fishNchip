@@ -1,0 +1,89 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet. Some handwritten text had ambiguous handwriting: collector names (especially initials) may be incorrect, as may some localities and river subbasins (possibly 'Can Cr.' for Canebreak Creek and 'Hatchary Rd.' for Hatchery Road). The 'small upland stream & tiny trib' phrase and similar genus/species names had some ambiguous letters (e.g., 'Phoxinus' could be another similar genus, 'Noturus' may have an uncertain species epithet, possibly 'spilis'). Otherwise, all fields are represented. Crossed-out time and other crossed-out fields were ignored.",
+  "page_1": {
+    "DATE": "13 Apr 2001",
+    "TIME": "1130-1215",
+    "FIELD#": "WCS-2269 = MER-2001-83",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "0101-190",
+        "BASIN (entering sea)": "W/S",
+        "RIVER SUBBASINS": "Cumb / Red",
+        "COUNTRY": "USA",
+        "ST/PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Robertson and small TN air",
+      "MAP SHEET": "",
+      "LOCALITY": "Can. Cr. at Hatchary Rd., 1.1 mi. SW Greenbrier",
+      "LAT": "36.4208 N",
+      "LONG": "86.8214 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "TWRA 1189",
+      "COLLECTORS": "WC Starnes, MS Raley",
+      "METHOD CAPTURE": "6' seine",
+      "DEPTH CAPTURE TO": "0.3 m",
+      "PRESERVATIVE": "forml, ethanol"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland stream & tiny trib",
+      "ELEV.": "774'",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "7410",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "name": "Cyprinorm",
+        "notes": "Can Cr."
+      },
+      {
+        "name": "Phoxinus",
+        "notes": "Small trib. only"
+      },
+      {
+        "name": "Rhinichthys",
+        "notes": "Small trib. only"
+      },
+      {
+        "name": "Semotilus",
+        "notes": "Small trib. only"
+      },
+      {
+        "name": "Noturus spilis",
+        "notes": "Can Cr."
+      },
+      {
+        "name": "Fundulus",
+        "notes": "Small trib. only"
+      },
+      {
+        "name": "E. squamiceps fem.",
+        "notes": "Can Cr. & trib"
+      }
+    ],
+    "text": ""
+  }
+}

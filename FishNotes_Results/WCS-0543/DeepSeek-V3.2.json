@@ -1,0 +1,131 @@
+```json
+{
+    "TRANSCRIPTION NOTES": {
+        "page_1": {
+            "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+            "notes": [
+                "Most handwriting is clear. Some uncertainty about a single numeral in the 'LAT./LONG. [Start]' field. The written value appears to be '36.54727, -76.01306'. The decimal portion for latitude could be '54727' or '54737'. It is transcribed as '54727'.",
+                "Text above the 'REGIONAL DATA - Freshwater' header ('WY & NE') appears to be related to the field number or region but is not clearly associated with a specific labeled field. It is captured as an unassociated note.",
+                "Text in the upper right corner ('Hillsborough') could not be definitively associated with a specific labeled field and is captured as an unassociated note."
+            ]
+        },
+        "page_2": {
+            "form_type": "W.C. Starnes Collections card",
+            "notes": [
+                "All handwriting is clear and legible.",
+                "The 'Date' field appears to have had another date crossed out before '9 Mar 2000' was written.",
+                "The 'Locality' entry is quite long and wraps across multiple lines on the card."
+            ]
+        },
+        "page_3": {
+            "form_type": "Handwritten species list",
+            "notes": [
+                "Handwriting is generally clear. The 'Sp.' column likely stands for 'Species'. The column labeled with a tilde (~) and a number (possibly 'No' for number) is transcribed as 'No.' as its purpose is clear.",
+                "The third entry under 'Sp.' might be 'Hybopsis' but the handwriting suggests 'Hybopsis'.",
+                "The final note in the list ('W/ ?') is transcribed as written."
+            ]
+        }
+    },
+    "page_1": {
+        "DATE": "9 March 2000",
+        "TIME": "0830-0930",
+        "FIELD #": "WCS-0009",
+        "REGIONAL DATA": {
+            "Freshwater": {
+                "CONTINENT": "N. America",
+                "COUNTRY": "USA",
+                "STATE": "NC",
+                "COUNTY": "Bertie",
+                "DRAINAGE": "Roanoke R."
+            },
+            "Marine": {
+                "OCEAN/REGION": "",
+                "CONTINENTAL SHELF": ""
+            }
+        },
+        "LOCALE DATA / COLLECTING INFORMATION": {
+            "LOCALITY": "Fishing Cr., at SR 1406 bridge, ~0.6 mi. ENE of Merry Hill, Bertie Co., NC",
+            "LAT./LONG. [Start]": "36.54727, -76.01306",
+            "LAT./LONG. [End]": "",
+            "METHOD CAPTURE": "Seine (15' x 6')",
+            "STREAM WIDTH (m)": "7.5",
+            "MAX DEPTH (m)": "0.4"
+        },
+        "ECOLOGICAL DATA": {
+            "CURRENT": "moderate",
+            "SALINITY (qualitative)": "",
+            "WATER TEMP.": "9.5",
+            "AIR TEMP.": "",
+            "pH": "",
+            "CONDUCTIVITY": "",
+            "OTHER": "",
+            "BOTTOM SUBSTRATE": "sand"
+        },
+        "ACC. #": "",
+        "ADD. NOTES / SPECIES LISTS ETC. (on back)": "WY & NE; Hillsborough"
+    },
+    "page_2": {
+        "Coll. Act. #": "WCS-0009",
+        "Continent": "No. Amer.",
+        "Country": "USA",
+        "Drainage/System/Subsyst.": "Roanoke R.",
+        "Ocean-Region/Const.": "",
+        "ST": "NC",
+        "Co": "Bertie",
+        "Locality": "Fishing Cr., at SR 1406 bridge, ~0.6 mi. ENE of Merry Hill, Bertie Co., NC",
+        "Date": "9 Mar 2000",
+        "Time": "0830-0930",
+        "Coll'rs": "WCS, SJL",
+        "Method": "Seine",
+        "H2O Temp": "9.5",
+        "Current": "moderate",
+        "Width": "7.5 m",
+        "Depth": "0.4 m",
+        "Color": "",
+        "Substrate": "sand",
+        "Veget.": "",
+        "Environs": "",
+        "Comments": ""
+    },
+    "page_3": {
+        "species_list": [
+            {
+                "No.": "1",
+                "Sp.": "Noturus gyrinus",
+                "Count": "1"
+            },
+            {
+                "No.": "2",
+                "Sp.": "Notropis hudsonius",
+                "Count": "1"
+            },
+            {
+                "No.": "3",
+                "Sp.": "Hybopsis",
+                "Count": "4"
+            },
+            {
+                "No.": "4",
+                "Sp.": "Etheostoma olmstedi",
+                "Count": "4"
+            },
+            {
+                "No.": "5",
+                "Sp.": "Fundulus diaphanus",
+                "Count": "1"
+            },
+            {
+                "No.": "6",
+                "Sp.": "Lepomis gibbosus",
+                "Count": "4"
+            },
+            {
+                "No.": "7",
+                "Sp.": "Gambusia holbrooki",
+                "Count": "2",
+                "Notes": "W/ ?"
+            }
+        ]
+    }
+}
+```

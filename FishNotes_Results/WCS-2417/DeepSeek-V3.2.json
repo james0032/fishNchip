@@ -1,0 +1,68 @@
+```json
+{
+    "TRANSCRIPTION NOTES": "Page 1 is a pre-printed 'NCSM Aquatic/Marine Field Data Sheet' filled out by hand. Legibility is good overall. The printed text 'North Carolina State Museum of Natural Sciences - Ichthyology/Herpetology' is omitted as it is a form header, not a data field. The word 'None' is written next to 'ADD. NOTES/SPECIES LISTS ETC.' on the back. 'FIELD#' format matches the common 'WCS-NNNN' pattern. Some lines on the page (e.g., the printed text below 'Time', the separator line for 'Lat/Long') are not transcribed as they are not data fields. Page 2 is a 'W.C. Starnes Collections' pre-printed card filled out by hand. Legibility is good. Some printed labels have slight deviations from the exact hint text (e.g., 'Coll. Act.#' vs. 'Coll. Act.', 'Coll'rs' vs. 'Coll'rs'), but they are transcribed as they appear. The handwriting for 'Depth' is small and somewhat unclear, but appears to be '1.5m'. The word 'WCS-' in the 'Coll. Act.#' field is crossed out and has been ignored. The printed section headers (e.g., 'COLLECTION ACTIVITY', 'SITE DATA', 'BIOTIC DATA') are included as keys to preserve the logical grouping from the form, as they are printed on the card.",
+    "page_1": {
+        "DATE": "6 Feb 1996",
+        "TIME": "0830-1100",
+        "FIELD#": "WCS-0001",
+        "REGIONAL DATA": {
+            "freshwater": {
+                "Drainage/System/Subsyst.": "",
+                "ST": "NC",
+                "Co": "Carteret"
+            },
+            "marine": {
+                "Ocean-Region/Const.": "",
+                "Proximity to": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "Core Creek, nr. mouth at Neuse River\r\nUS Hwy 70 bridge",
+            "Lat/Long": "34.93428° / -76.84747°",
+            "Method/Capture": "Seine, 30' x 6'",
+            "H2O Temp": "6°C"
+        },
+        "ECOLOGICAL DATA": {
+            "Stream Width": "8m",
+            "Max. Depth": "1.5m",
+            "Current": "Slow",
+            "Salinity": "Slight",
+            "Turbidity": "",
+            "Substrate": "",
+            "Cover": "",
+            "Vegetation": ""
+        },
+        "ACC.#": "1-00001",
+        "ADD. NOTES/SPECIES LISTS ETC.": "None"
+    },
+    "page_2": {
+        "COLLECTION ACTIVITY": {
+            "Coll. Act.#": "0001",
+            "Continent": "NA",
+            "Country": "USA",
+            "Drainage/System/Subsyst.": "Neuse R.",
+            "Ocean-Region/Const.": "",
+            "ST": "NC",
+            "Co": "Carteret",
+            "Locality": "Core Creek, nr. mouth at Neuse River, US Hwy 70 bridge",
+            "Date": "6 Feb 1996",
+            "Time": "0830-1100",
+            "Coll'rs": "Starnes, Hogue"
+        },
+        "SITE DATA": {
+            "Method": "Seine, 30' x 6'",
+            "H2O Temp": "6°C",
+            "Current": "Slow",
+            "Width": "8m",
+            "Depth": "1.5m",
+            "Color": "",
+            "Substrate": "",
+            "Veget.": "",
+            "Environs": ""
+        },
+        "BIOTIC DATA": {
+            "Comments": ""
+        }
+    }
+}
+```

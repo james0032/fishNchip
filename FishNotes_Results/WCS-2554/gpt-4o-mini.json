@@ -1,0 +1,161 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet. Some handwriting was faint, and a few letters were unclear. Page 2 contains species lists but has illegible sections and some unclear counts.",
+  "page_1": {
+    "DATE": "4 May 2006",
+    "TIME": "1100-1330",
+    "FIELD#": "WCS-2554",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Peedee",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "Little",
+        "COUNTRY": "USA",
+        "ST./PROV.": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Montgomery",
+      "MAP SHEET": "",
+      "LOCALITY": "Little R. l.c. mi. reach from 100 m below NC 24/27 downstream to Smitherman Dam just above Candor Rd. 2.5 air mi E Troy",
+      "LAT": "35.3541",
+      "LONG": "79.6517",
+      "OTHER COORDS": "35.3739 / 79.8537",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NC 1062",
+      "COLLECTORS": "W.C. Starnes, M.E. Raleigh, B.H. Tracy, R.E. Jenkins",
+      "METHOD CAPTURE": "boat seine",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": "",
+      "ECOLOGICAL DATA": {
+        "GENERAL HABITAT": "Small piedmont river.",
+        "ELEV": "",
+        "STREAM WIDTH": "",
+        "MAX DEPTH": "",
+        "CURRENT": "mod/slug",
+        "COLOR": "",
+        "TEMP": "",
+        "SALINITY": "",
+        "TIDE": "",
+        "BOTTOM TYPE": "",
+        "VEGETATION": "",
+        "SHORE TYPE": ""
+      },
+      "ACC.#": "11979",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  },
+  "page_2": {
+    "text": "Cap. albula? N. aurantius ---- common N. notatus ---- common N. hielelmur? ----- N. scaphir? Catosmorus ---- 1 Ephimphermon ---- common Mimtrum ---- common Max Collaboran ---- abundant --- all size 2 additional ---- Not sp. observed Max. Carolina 4 515 TL 4549305869 NSR Recap 4547315869 NSR ---- ---- E. nigir ---- 1 L. auritus ---- common L. microvchi ---- few C. gulosus ---- few L. cygnollus ---- common L. mB ---- few E. olmsteadri ---- __ E. cf flab ---- __ P. crassa ---- __",
+    "species_list": [
+      {
+        "name": "Cap. albula?",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "N. aurantius",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "name": "N. notatus",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "name": "N. hielelmur?",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "N. scaphir?",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Catosmorus",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "Ephimphermon",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "name": "Mimtrum",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "name": "Max Collaboran",
+        "count": "abundant",
+        "notes": "--- all size"
+      },
+      {
+        "name": "Max. Carolina",
+        "count": "4",
+        "notes": "515 TL 4549305869 NSR"
+      },
+      {
+        "name": "Recap",
+        "count": "4547315869",
+        "notes": "NSR"
+      },
+      {
+        "name": "E. nigir",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "L. auritus",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "name": "L. microvchi",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "name": "C. gulosus",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "name": "L. cygnollus",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "name": "L. mB",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "name": "E. olmsteadri",
+        "count": "",
+        "notes": "__"
+      },
+      {
+        "name": "E. cf flab",
+        "count": "",
+        "notes": "__"
+      },
+      {
+        "name": "P. crassa",
+        "count": "",
+        "notes": "__"
+      }
+    ]
+  }
+}

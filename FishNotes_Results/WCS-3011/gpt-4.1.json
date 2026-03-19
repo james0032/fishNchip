@@ -1,0 +1,62 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet. There were some hand-written words that were difficult to read: for the 'BASIN' field ('Chespeke Bay?'), the word appears to be 'Chesapeake Bay' but is slightly smudged. The names in 'COLLECTORS' refer to another data sheet ('see 3610') and were not individually listed. In the 'GENERAL HABITAT' field, the habitat description continues onto the next line. The abbreviation 'tidl' in 'large tidl Creek' is interpreted as 'tidal.' For LAT and LONG, there are two coordinates each; I separated using ' / ' as per guidelines. Throughout, some abbreviations/short forms were used by the original writer (e.g., 'slug', 'hifd', 'mud/sand/jetc.', 'Hygdilla & other', 'woodd'). 'PERMIT' is labeled as 'VDGIF'. For 'Vessel', 'Cruise', 'STA#', and 'Preservative', there is no information written. Page 2 consists of freeform notes referencing the previous page (3010) and species presence/absence. Some species names and words are ambiguous; e.g., 'Hybog.', 'Erimyz.', 'M. Sax.,' and 'Cat. Commersonii.'",
+  "page_1": {
+    "FORM_TYPE": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "3 Sep 2013",
+    "TIME": "1600-1700",
+    "FIELD#": "WCS-3011",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Chesapeake Bay",
+          "RIVER SUBBASINS": "Potomac"
+        },
+        "COUNTRY": "USA",
+        "ST/PROV.": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Stafford",
+      "MAP SHEET": "",
+      "LOCALITY": "Accokeek Creek, lower tidal reach, for\n7.2 air mi ENE ctre Fredericksburg",
+      "LAT": "38.3654 / 38.37134",
+      "LONG": "77.32758 / 77.33578",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "VDGIF",
+      "COLLECTORS": "See 3610",
+      "METHOD CAPTURE": "EF boat",
+      "DEPTH CAPTUREd": "2m",
+      "PRESERVATIVE": "",
+      "Additional notes (unlabeled)": "photos 6-13\nwaypoint 22 & 23"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large tidal Creek w/ heavy SAV etc.",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "2m ±",
+      "CURRENT": "slug.",
+      "COLORS": "light to mid",
+      "TEMP": "",
+      "SALINITY": "low",
+      "TIDE": "high",
+      "BOTTOM TYPE": "mud/sand/jetc.",
+      "VEGETATION": "Hygdilla & other",
+      "SHORE TYPE": "woodd"
+    },
+    "ACC.#": "12926",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "See page 2"
+  },
+  "page_2": {
+    "text": "Same as 3010\nexcept: No Hybog., Erimyz., M. Sax.,\ndlog\nPlus - Cat. commersonii - 1 rest id"
+  }
+}

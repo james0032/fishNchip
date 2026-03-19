@@ -1,0 +1,76 @@
+{
+  "TRANSCRIPTION NOTES": "Both pages are well-preserved and clear. No specific legibility issues noted. The first page appears to be a species list, while the second page is a collection card format.",
+  "page_1": {
+    "TENNESSEE/CLINCH/EMORY": "",
+    "Coll#: 265": "",
+    "Collection Information": {
+      "Locality": "Emory R. at Nemo @ 4 air mi WSW Wartburg, Morgan Co., Tn. 24 July 1974.",
+      "Collector(s)": "W. Starnes, G. Boronow, M. Hughs, G. Schuster."
+    },
+    "Species List": [
+      {
+        "number": "01",
+        "name": "Hybsopis monocha",
+        "count": "8",
+        "notes": ""
+      },
+      {
+        "number": "02",
+        "name": "Notropis gxxxxxxxxg coccogenis",
+        "count": "4 d/c",
+        "notes": ""
+      },
+      {
+        "number": "03",
+        "name": "N. galacturus",
+        "count": "4",
+        "notes": ""
+      },
+      {
+        "number": "04",
+        "name": "N. leuciodus",
+        "count": "20",
+        "notes": ""
+      },
+      {
+        "number": "05",
+        "name": "N. photogenis",
+        "count": "23",
+        "notes": ""
+      },
+      {
+        "number": "06",
+        "name": "N. telescopus",
+        "count": "3 d/c",
+        "notes": ""
+      },
+      {
+        "number": "07",
+        "name": "N. volucellus",
+        "count": "3",
+        "notes": ""
+      }
+    ]
+  },
+  "page_2": {
+    "W. C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "265",
+      "Continent": "N. Am.",
+      "Country": "USA",
+      "ST": "TN",
+      "Co": "Morgan",
+      "Locality": "Emory R. Nemo @ 4 air mi WSW Wartburg",
+      "Date": "24 July 1974",
+      "Time": "",
+      "Method": "H2O Temp 80°",
+      "Current": "",
+      "Width": "15-100",
+      "Depth": "3.4",
+      "Color": "Clear",
+      "Substrate": "Boulder, sand, silt",
+      "Vegetation": "Gravel beach, bush",
+      "Environs": "",
+      "Comments": "H. monacha from head of pool at base of shutr infd. observed (while wading) to concentrate in that area."
+    }
+  }
+}

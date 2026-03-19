@@ -1,0 +1,62 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet. Some text was difficult to read or abbreviated (e.g. basin name “Pe Dee?”, initial lat/long 35.351 and 79.852, method capture grouping of “boat shock; 10,023 sec pulse time”, current “mod/slug.”, bottom type “silt, sand, pebble, gravel”). Collector name M.E. Raley inferred. Page 2 is free‐form species notes with many abbreviations and uncertain spellings; rendered as a continuous text string.",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "4 May 2006",
+    "TIME": "1100-1330",
+    "FIELD#": "WCS-2554",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Pe Dee",
+          "RIVER SUBBASINS": "Little"
+        },
+        "COUNTRY": "USA",
+        "ST./PROV.": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Montgomery",
+      "MAP SHEET": "",
+      "LOCALITY": "Little R., 2.1 ca mi reach from 100 m below NC 24/27 downstream to Smitherman Dam just above Condor Rd., ~2.5 air mi E Troy",
+      "LAT": "35.351 / 35.3539",
+      "LONG": "79.852 / -79.8531",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NC 1062",
+      "COLLECTORS": "W.C. Starnes, M.E. Raley, B.H. Tracy, R.E. Jenkins",
+      "METHOD CAPTURE": "boat shock; 10,023 sec pulse time",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "small piedmont river",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "mod/slug.",
+      "COLOR": "mud-tinted",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "silt, sand, pebble, gravel",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "11979",
+    "ADD. NOTES/SPECIES LISTS ETC.": "on back ->"
+  },
+  "page_2": {
+    "form_type": "Free-form species notes",
+    "text": "Cyp. ambuston? N. anomus - Notropis spmb - common N. hudsonius - '' N. scepticus - Catostomus - 1   N. petersoni - 1 m/sk Erimyzon - common Hybistrox? - common Mox collapserum - abundant - all sizes 2 additional Mox sp. observed 100 m reach above dam 35.351? / 79.852? 200 m reach 2.1 mi 35.353? / 79.853? below powerhouse dam 35.354? / 79.854? Max. Carolina #515 TL 4549305 BG9 NSR ♀ #523 TL Recap 4547345 #48 NSR 'D'? ♂ TL rect'd HSR possible holotype? Scout sp. - abundant A. strummerus - few A. platycephalus - common E. niger - 1 L. auritus - common L. macrochirus - few C. gulosus - few L. cyanellus - common L. MB - few E. olmstedii - '' E. cf flab - '' P. crassa - ''"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "TRANSCRIPTION NOTES": "Some text is difficult to read due to handwriting. Certain sections appear smudged, particularly in the free-form notes. The form type is consistent with 'NCSM Aquatic/Marine Field Data Sheet' on the first page and 'W.C. Starnes Collections card' on the second page.",
+  "page_1": {
+    "DATE": "11-12 Jun 1977",
+    "TIME": "",
+    "FIELD#": "WCS-0909",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST.PROV": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific O.",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST.PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutú'in I. S shore, about 3.5 avi mi. SW of Diego Panya, Palo Lagoon (w brack).",
+      "LAT": "14.3333 S",
+      "LONG": "100.7580 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "See 0882",
+      "COLLECTORS": "W.C & L.B Starnes, P. Batty",
+      "METHOD CAPTURE": "gill net",
+      "DEPTH CAPTURE": "to 1.5",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small/large stream, upland/lowland, swamp; beach, etc.)",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": "",
+      "ACC.#": "276",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  },
+  "page_2": {
+    "Coll. Act.#": "W.C. Starnes - 909",
+    "Draina/ge/System": "Pacific O.",
+    "Country": "",
+    "Locality": "Tutú'in I. S shore, about 3.5 avi mi. SW of Diego Panya, Palo Lagoon (w brack)",
+    "Date": "11-12 Jun 1977",
+    "Time": "",
+    "Coll'rs": "P. Batty",
+    "Method": "gill net",
+    "H2O Temp": "",
+    "Current": "0",
+    "Width": "",
+    "Depth": "1.4",
+    "Substrate": "sand and fine shell",
+    "Veget.": "",
+    "Comments": "",
+    "No. spp": "",
+    "Species": ""
+  },
+  "page_3": {
+    "text": "Siganus sp. ? \nCaesar's wrasse (L. ?)\nScorpaenichthys sp.?\nEpinephelus sp. (bl. grouper?)\nGoby ?\nMugil sp. (mullets)\nHemiramphus sp. (spear fish)\nObservations...\n(Various species discussed here)"
+  }
+}

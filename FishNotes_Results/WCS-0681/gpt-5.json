@@ -1,0 +1,45 @@
+{
+  "page_1": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll. Act.#": "681",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Mobile/ Ala./",
+    "Ocean-Region/Const.": "Coosa",
+    "ST": "Ala.",
+    "Co": "Calhoun",
+    "Locality": "Coldwater Spring, 6.3 mi W US-78 - Ala. 21 jct., 1/4 mi N US78 on Rt 109",
+    "Date": "6 Nov 1976",
+    "Time": "1000+",
+    "Coll'rs": "WCS Etnier Boschung",
+    "Method": "seine",
+    "H2O Temp": "59°",
+    "Current": "mod",
+    "Width": "15'",
+    "Depth": "5-1",
+    "Color": "clear",
+    "Substrate": "fine gravel-sand",
+    "Veget.": "Nasturtium, moss etc.",
+    "Environs": "grass",
+    "Comments": "Cottus pygmaeus - 100+ ; Etheostoma ditrema 3 ; observed - 1000 hrs. C. pygmaeus - 14 alc'd (8-UTM) 2000 hrs."
+  },
+  "page_2": {
+    "form_type": "Sketch map / notes",
+    "text": "Anniston. Oxford. US 78 (6.3 mi). Ala. 21. I-20. N (arrow). Left margin notes near site: \"water cress\" and \"OB\" with an arrow to site."
+  },
+  "page_3": {
+    "form_type": "Species list card",
+    "Header": "MOBILE/ALABAMA/COOSA",
+    "Coll#": "681",
+    "Locality and date": "Coldwater Spring 6.3 m W US 78 - Ala. 21 juct., 1/4 mi N US 78 on Rt 109, Calhoun Co., Ala. 6 Nov 1976. W Starnes, D. Etnier",
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Cottus pygmaeus",
+        "count": "6",
+        "notes": "Det WCS 1976"
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": "Form types: p1 W.C. Starnes Collections card; p2 hand-drawn sketch map; p3 typed species list card. Some handwritten elements were difficult to read. p1 Coll'rs line appears to read \"WCS Etnier Boschung\"; additional characters after Boschung were unclear, so only these names were transcribed. p1 Locality includes marginal note above the line referring to the Ala. 21 junction and 1/4 mi N on Rt 109; the entire text was combined in the Locality field. p1 Time looks like \"1000+\"; the plus sign was preserved. p1 Current abbreviated as \"mod\". p1 Depth written as \"5-1\"; exact meaning unclear. p1 Comments are partially ambiguous; best reading rendered, including \"C. pygmaeus - 14 alc'd (8-UTM) 2000 hrs\"; the museum code in parentheses could be UTM (uncertain). p2 Several handwritten labels on the sketch were faint; \"water cress\" and \"OB\" were the clearest; any additional faint words near the spring symbol were not confidently legible."
+}

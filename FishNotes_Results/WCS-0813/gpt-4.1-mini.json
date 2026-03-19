@@ -1,0 +1,70 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: W.C. Starnes Collections card. Some text is difficult to decipher or is overwritten (e.g., 'Pulmonary? limnon Skin?' under Drainage/System). Comments section has multiple crossed-out and overwritten numerical values and coordinates. Handwriting legible but some abbreviations uncertain.",
+    "page_2": "Form type: Handwritten free-form notes. Text is mostly legible except for the name of the old crossing site which is hard to confirm. Appears to reference a map and coordinates.",
+    "page_3": "Form type: Species list card. Several species names are abbreviated or corrected with question marks and notes (e.g., 'N. percobromus ? othrinusides ?'). Crossed out text was ignored. Counts sometimes overwritten; unofficial notes included.",
+    "General": "Handwritten text transcribed as is, with no inference beyond what is clearly written. Crossed-out text ignored. Unclear words noted in transcription notes."
+  },
+  "page_1": {
+    "Coll#": "WCS-0813",
+    "Coll. Act.#": "1813",
+    "Drainage/System": "Pulmonary? limnon Skin?",
+    "St.": "",
+    "Co.": "Kingfisher",
+    "Locality": "Cimarron R. at Okla. 51 & 7 mi. E. of Okemee",
+    "Date": "22 July 1977",
+    "Time": "1800",
+    "Coll'rs": "W.C. Starnes",
+    "Method": "12 seine",
+    "H2O Temp.": "80°F",
+    "Current": "mod.",
+    "Width": "50-100",
+    "Depth": "1.4",
+    "Substrate": "sand & mud",
+    "Veget.": "",
+    "Color": "turbid",
+    "Shore": "field",
+    "Comments": "36.11950 98.16849 Google. Apparent highway has been relocated since 1977"
+  },
+  "page_2": {
+    "text": "Delorme map still shows older route. Coordinates taken at the old crossing site (now called \"20 Road\" according to GoogleEarth). W. Starnes 12/9/2013"
+  },
+  "page_3": {
+    "Coll#": "AK/CM-1",
+    "Date noted": "WCS 12/2013",
+    "Species": [
+      {
+        "Name": "Hybognathus placitus",
+        "Count": "105"
+      },
+      {
+        "Name": "Notropis bairdii",
+        "Count": "58",
+        "Notes": "(10 - 1977 - UT)"
+      },
+      {
+        "Name": "N. girardi",
+        "Count": "9 (46 - nesm)"
+      },
+      {
+        "Name": "N. percobromus ? atherinides ?",
+        "Count": "3"
+      },
+      {
+        "Name": "Fundulus kansae",
+        "Count": "7",
+        "Notes": "stat."
+      },
+      {
+        "Name": "Gambusia affinis",
+        "Count": "2"
+      },
+      {
+        "Name": "Lepomis maruchirus ?",
+        "Count": "1"
+      }
+    ],
+    "Det.": "WCS 1/Feb/1979",
+    "Verification": "Indep."
+  }
+}

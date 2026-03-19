@@ -1,0 +1,84 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: Handwriting generally legible. Some collector names hard to completely interpret; best guesses used. The map sheet is somewhat ambiguous, written as '(Hunt, Rz.?)'. The locality is densely written and runs over several lines. Line with '2nd bridge about Ga. line' and distance is split in the margins, attempted to capture all content as one value. Directional caret and 'L0 LAT' suggest an intended latitude, and numbers are clear. Handwriting for habitat and notes also interpreted to best clarity. Page 2: The system and locality information are highly abbreviated and overlapped, interpreted per handwritten conventions. Some names (e.g., m. Riesz?) are scribbled quickly and checked for accuracy. 'Microsoma spp' appears as the only species noted.",
+  "page_1": {
+    "FORM_TYPE": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "5 Apr 1969",
+    "TIME": "",
+    "FIELD#": "WCS-0006",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Mobile",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "Oostanaula / Coosawattee",
+        "COUNTRY": "USA",
+        "ST/PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "0093-016": "",
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Bradley",
+      "MAP SHEET": "Second (Hunt, Rz.?)",
+      "LOCALITY": "Coahulla Cr. at 2nd bridge, N. of GA line. Ca. 2.5 mi. mi. S etc. Cleveland",
+      "LAT": "35.0279 N",
+      "LONG": "84.8480 N",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, D.A. Stainer, R. Stiles, m. Riesz",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "rock-upland Cr.",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "Microsoma"
+  },
+  "page_2": {
+    "FORM_TYPE": "W.C. STARNES COLLECTIONS card",
+    "Coll#": "0006",
+    "Drainage/System": "Mobile / Coosa / Conasauga",
+    "TN Co.": "Bradley",
+    "Locality": "Coahulla Cr. 2nd bridge above Ga. line",
+    "Date": "5 Apr 1969",
+    "Time": "",
+    "Coll'rs": "WCS, Stainer, R. Stiles, M. Riesz",
+    "Method": "",
+    "H2O Temp.": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "Microsoma spp",
+    "species_list": [
+      {
+        "number": "0",
+        "notes": "(species list attached)"
+      }
+    ]
+  }
+}

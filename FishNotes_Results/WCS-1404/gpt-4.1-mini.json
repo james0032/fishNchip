@@ -1,0 +1,70 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: Species list card. All text legible and clearly associated with fields.",
+    "page_2": "Form type: W.C. Starnes Collections card. All handwritten text mostly legible with minimal ambiguity; 'Current' was read as 'mod.'. Comments partly cursive but legible; verified as 'Acrocheilus very abundant in some deep pools w/mod. current'.",
+    "general": "No fields left blank. No uncertain readings."
+  },
+  "page_1": {
+    "Location": "Ahtanum Cr. at S 16th Ave 3-4 mi W Yakima, Yakima Co., Wa.",
+    "Date": "30 June 1981",
+    "Collectors": "W & L Starnes",
+    "Species": [
+      {
+        "Number": "01",
+        "Name": "Acrocheilus alutaceus",
+        "Count": "92",
+        "Notes": "10-UT, 3-WCD, 3-REJ, 5-U Fla"
+      },
+      {
+        "Number": "02",
+        "Name": "Ptychochielus oregonensis",
+        "Count": "10",
+        "Notes": ""
+      },
+      {
+        "Number": "04",
+        "Name": "Rhinichthys osculus",
+        "Count": "6",
+        "Notes": ""
+      },
+      {
+        "Number": "05",
+        "Name": "Catostomus columbianus",
+        "Count": "20",
+        "Notes": ""
+      },
+      {
+        "Number": "06",
+        "Name": "Cottus rhotheus",
+        "Count": "8",
+        "Notes": ""
+      }
+    ],
+    "Det": "WCS 8/81"
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "1404",
+      "Continent": "N. Am.",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "Columbia",
+      "Ocean-Region/Const.": "Yakima",
+      "ST": "Wash.",
+      "Co": "Yakima",
+      "Locality": "Ahtanum Cr. - S 16th Ave 3-4 mi W Yakima",
+      "Date": "30 June 1981",
+      "Time": "16-1700",
+      "Coll'rs": "W. & L. S.",
+      "Method": "12’ seine",
+      "H2O Temp": "~70°",
+      "Current": "mod.",
+      "Width": "3-15'",
+      "Depth": "5-3'",
+      "Color": "Clear",
+      "Substrate": "rubble - gravel, Volcanic sed.",
+      "Veget.": "algae, submergent veget.",
+      "Environs": "rip. bushes, fields",
+      "Comments": "Acrocheilus very abundant in some deep pools w/ mod. current"
+    }
+  }
+}

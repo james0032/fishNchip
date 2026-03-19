@@ -1,0 +1,93 @@
+```json
+{
+    "TRANSCRIPTION NOTES": "Page 1 is a structured 'NCSM Aquatic/Marine Field Data Sheet' form with clear printed labels and mostly legible handwriting. Some potential issues: In the 'TIME' field, the 'H' in the printed 'HRS' is written over; the value is read as '0830-1100'. In the 'FIELD#' field, the format looks like 'WCS-1076' but the first digit could be a '1' or a '7' with a crossbar; transcribed as 'WCS-1076'. In the 'SUBSTRATE' field, the handwriting is unclear; transcribed as 'mix, soft sand, mud, some rocks, veg det' with 'veg det' standing for 'vegetation detritus'. 'SALINITY' field is blank. 'ACC#' appears blank. The back of the form (Page 2) contains free-form notes and species lists. Handwriting on Page 2 is generally clear. Species names are transcribed as written, including abbreviations (e.g., 'S. fontinalis' for 'Salvelinus fontinalis'). Numbers in the species lists are transcribed as digits. The second set of species/tally notes appears to be associated with a seine collection but lacks column headers; it is represented as an array of objects with guessed keys based on context ('category' for the fish group/note, 'count' for the tally). The final block of text on Page 2 is transcribed as a 'notes' string.",
+    "page_1": {
+        "DATE": "19 JUN 2001",
+        "TIME": "0830-1100",
+        "FIELD#": "WCS-1076",
+        "REGIONAL DATA": {
+            "OCEAN": "",
+            "DRAINAGE": "Lake Superior",
+            "MARINE": "",
+            "FRESHWATER": "Nels Cr."
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "At Hwy 28 (Co Rd 4) crossing, 8.5 mi NE (by Rd) of Two Harbors; approx 2.0 mi upstream from mouth",
+            "LAT/LONG": "47.14031 N, -091.58341 W",
+            "METHOD CAPTURE": "Backpack electrofisher, seine",
+            "STREAM WIDTH": "4 m",
+            "MAX DEPTH": "0.5 m",
+            "CURRENT": "fast",
+            "SALINITY": ""
+        },
+        "ECOLOGICAL DATA": {
+            "AIR TEMP": "",
+            "WATER TEMP": "14 C",
+            "TURBIDITY": "",
+            "COLOR": "clear",
+            "SUBSTRATE": "mix, soft sand, mud, some rocks, veg det",
+            "VEGETATION": "grass overhang",
+            "ENVIRONS": "deciduous, coniferous woods",
+            "REMARKS": "rocky riffle, pools"
+        },
+        "ACC#": "",
+        "ADD. NOTES/SPECIES LISTS ETC. ON BACK": "see back"
+    },
+    "page_2": {
+        "text": "Nels Creek, Lake Co, MN  6/19/2001  WCS-1076\nElectrofishing collection",
+        "species_list": [
+            {
+                "number": "1",
+                "name": "Salvelinus fontinalis",
+                "count": "7",
+                "notes": "(5-20 cm TL)"
+            },
+            {
+                "number": "2",
+                "name": "Culaea inconstans",
+                "count": "36",
+                "notes": ""
+            },
+            {
+                "number": "3",
+                "name": "Pungitius pungitius",
+                "count": "2",
+                "notes": ""
+            },
+            {
+                "number": "4",
+                "name": "Cottus cognatus",
+                "count": "12",
+                "notes": ""
+            }
+        ],
+        "additional_tally": [
+            {
+                "category": "Seine",
+                "count": "5"
+            },
+            {
+                "category": "S. fontinalis",
+                "count": "1"
+            },
+            {
+                "category": "C. inconstans",
+                "count": "12"
+            },
+            {
+                "category": "P. pungitius",
+                "count": "4"
+            },
+            {
+                "category": "C. cognatus",
+                "count": "4"
+            },
+            {
+                "category": "sculpin",
+                "count": "2"
+            }
+        ],
+        "notes": "Two sculpin in seine too small to ID in field; also common shiners (L. cornutus) seen; not captured."
+    }
+}
+```

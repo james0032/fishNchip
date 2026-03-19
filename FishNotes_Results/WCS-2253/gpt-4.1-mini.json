@@ -1,0 +1,78 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+      "uncertainties": [
+        "Some handwriting is difficult to read, especially in the 'COLLECTORS' and 'LOCALITY' fields.",
+        "In 'COUNTRY (if coastal collection)', the handwriting is split between 'Myanmar/Thailand'.",
+        "Under 'ST./PROV.', two locations written: 'Raanong (Thailand)' and 'Tanintharyi (Myanmar)' with overlapping text making reading difficult.",
+        "Coordinates are typed and hand-corrected multiple times; start and end values taken as pairs but original markings may cause confusion.",
+        "In 'LOCALITY', there are crossed-out words which have been ignored.",
+        "Method Capture is blank but has some handwriting around it, probably notes for method and permit not clearly linked to the form label.",
+        "Handwritten notes in 'ADD. NOTES' are partially crossed-out or scribbled, making parts hard to fully comprehend.",
+        "General handwriting style is often very cursive, making some words like 'Lagoon' ambiguous but transcribed to best guess."
+      ]
+    },
+    "page_2": {
+      "form_type": "Blank page",
+      "uncertainties": ["The page is blank with no visible text or form data."]
+    }
+  },
+  "page_1": {
+    "DATE": "6 May 2001",
+    "TIME": "",
+    "FIELD#": "WCS - 2253",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Indian",
+        "OCEAN SUBBASIN": "Andaman Sea",
+        "COUNTRY (if coastal collection)": "Myanmar - Thailand",
+        "ST./PROV.": "Raanong (Thailand) / Tanintharyi (Myanmar)"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "Asturong",
+      "LOCALITY": "Mae Nam Kra Buri / (Ranong city)",
+      "GPS": {
+        "LAT": "10.3917 / 10.3500",
+        "LONG": "098.9291 E / 098.7500"
+      },
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Coll. w/ Thailand fisheries originally Thai fishery permit",
+      "COLLECTORS": "W.C. Starnes, C. Viidthayanon, Jamya Jadejaroen, Ko Ahmani(?)"
+    },
+    "METHOD CAPTURE": "",
+    "DEPTH CAPTURE": "",
+    "PRESERVATIVE": "",
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Lago island",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "partly sand/mud",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "7410",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "Punched at 2 markets in area Kraburi"
+  },
+  "page_2": {
+    "text": ""
+  }
+}

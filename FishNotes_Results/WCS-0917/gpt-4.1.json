@@ -1,0 +1,109 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: Handwriting for locality, collectors, and coordinates is somewhat difficult to decipher; best reading supplied but some letters/numbers (mid-locality description, collectors' initials, permit, and some words in the ecological notes) are partially ambiguous. Some values written above field labels. Page 2: Handwriting legibility is moderate; cross-check with page 1 for locality details. Substrate, shore, and veget. fields difficult to parse fully. Page 3: Scientific names are handwritten, difficult to interpret but matched as best as possible to known taxa; first species could be Epinephelus merra but the spelling and uncertainty mark (?). Page 4: Clearly handwritten formatted species list card; matches page 3 but transcribed for clarity.",
+  "page_1": {
+    "Form_Type": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "19 Jan 1978",
+    "TIME": "",
+    "FIELD#": "WCS-0917",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I., east shore, ca. 3.5 mi SW Pago Pago, entrance channel to Pala Lagoon at S airport",
+      "LAT": "14.3380 S",
+      "LONG": "170.7080 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "SC 0917",
+      "COLLECTORS": "WC & LD Starnes, P. Batty",
+      "METHOD CAPTURE": "angl", 
+      "DEPTH CAPTURE": "7m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "(small/large stream, upland/lowland, swamp, beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Form_Type": "W.C. STARNES Collection Card",
+    "Drainage/System": "Pacific O.",
+    "Coll.": "W.C. STARNES",
+    "Coll.#": "0917",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "Tutuila I. S. shore, Pala Lagoon entrance channel",
+    "Date": "6/19/78",
+    "Time": "",
+    "Coll'rs": "W.C. & S. P. Batty",
+    "Method": "angling",
+    "H2O Temp.": "28.5",
+    "Current": "strong tidal",
+    "Width": "",
+    "Depth": "26'",
+    "Color": "",
+    "Substrate": "rocky",
+    "Veget.": "",
+    "Shore": "grassy (airport)",
+    "Comments": "",
+    "Species list": []
+  },
+  "page_3": {
+    "species_list": [
+      {
+        "Species": "Epinephelus merra?",
+        "No. Spns.": "",
+        "Notes": ""
+      },
+      {
+        "Species": "Apogon exostigma",
+        "No. Spns.": "",
+        "Notes": ""
+      }
+    ]
+  },
+  "page_4": {
+    "species_list": [
+      {
+        "Species": "Epinephelus merra?",
+        "No. Spns.": "",
+        "Notes": ""
+      },
+      {
+        "Species": "Apogon exostigma",
+        "No. Spns.": "",
+        "Notes": ""
+      }
+    ]
+  }
+}

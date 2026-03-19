@@ -1,0 +1,202 @@
+{
+  "page_1": {
+    "form_type": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES — AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "16 Jun 1978",
+    "TIME": "0830-1100",
+    "FIELD#": "WCS-0919",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I., S shore ca 3.5 mi SW Pago Pago, Pala Lagoon (w bank) near airport",
+      "LAT": "14.3333 S",
+      "LONG": "170.7050 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Sec. 0887",
+      "COLLECTORS": "W C + L B Starnes",
+      "METHOD CAPTURE": "25' seine",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. STARNES Collections card",
+    "Drainage/System": "Pacific, O",
+    "Collector": "W.C. STARNES",
+    "Coll.#": "6919",
+    "Co.": "",
+    "St.": "",
+    "Locality": "Tutuila I., Pala Lagoon",
+    "Date": "6/16/78",
+    "Time": "0830-1100",
+    "Coll'rs": "W.C. & L.S.",
+    "Method": "seine",
+    "H2O Temp.": "75°",
+    "Current": "n",
+    "Width": "",
+    "Depth": "1-3'",
+    "Substrate": "sandy & r.",
+    "Veget.": "scattered",
+    "Shore": "beach, mangrove",
+    "Comments": "",
+    "text": "Numbers written on card: 14.3240; 170.7125"
+  },
+  "page_3": {
+    "form_type": "Free-form notes (species list)",
+    "species_list": [
+      {
+        "species": "Choeroichthys sculptus",
+        "notes": "pipefish"
+      },
+      {
+        "species": "Flammeo sammara",
+        "notes": ""
+      },
+      {
+        "species": "Hepsetia pinguis",
+        "notes": "silverside"
+      },
+      {
+        "species": "Apogon lateralis",
+        "notes": "narrow lat. streak"
+      },
+      {
+        "species": "Apogon exostigma",
+        "notes": "wide lat. streak; copper above"
+      },
+      {
+        "species": "Apogon variegatus",
+        "notes": ""
+      },
+      {
+        "species": "Parupeneus barbarinus",
+        "notes": "?"
+      },
+      {
+        "species": "Siganus spinus",
+        "notes": "?"
+      },
+      {
+        "species": "Mugil vaigensis",
+        "notes": ""
+      },
+      {
+        "species": "Mugil troschelii",
+        "notes": "macrolepid."
+      },
+      {
+        "species": "Mugil seheh",
+        "notes": "liver scaled"
+      },
+      {
+        "species": "Periophthalmus koelreuteri",
+        "notes": ""
+      },
+      {
+        "species": "Petroscirtes mitratus",
+        "notes": "blenny"
+      },
+      {
+        "species": "Amblygobius phalaena",
+        "notes": "vert. bars - caudal ocellus"
+      }
+    ]
+  },
+  "page_4": {
+    "form_type": "Typed species list",
+    "header": "0919x",
+    "species_list": [
+      {
+        "species": "Choeroichthys sculptus",
+        "notes": "pipefish"
+      },
+      {
+        "species": "Flammeo sammara",
+        "notes": ""
+      },
+      {
+        "species": "Hepsetia pinguis",
+        "notes": "silverside"
+      },
+      {
+        "species": "Apogon lateralis",
+        "notes": ""
+      },
+      {
+        "species": "Apogon exostigma",
+        "notes": ""
+      },
+      {
+        "species": "Apogon variegatus",
+        "notes": ""
+      },
+      {
+        "species": "Parupeneaus barbarinus",
+        "notes": ""
+      },
+      {
+        "species": "Siganus spinus",
+        "notes": "?"
+      },
+      {
+        "species": "Mugil vaigiensis",
+        "notes": ""
+      },
+      {
+        "species": "Mugil troschelli",
+        "notes": "= macrulysis"
+      },
+      {
+        "species": "Mugil seheh",
+        "notes": "liver scaled"
+      },
+      {
+        "species": "Periophthalmus koelreuteri",
+        "notes": ""
+      },
+      {
+        "species": "Petroscirtes miticatus",
+        "notes": "blenning"
+      },
+      {
+        "species": "Amblygobius phalaena",
+        "notes": "vert. bars - caudal ocellus"
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": "- Page 1 is the NCSM Aquatic/Marine Field Data Sheet. Some handwriting is faint. The locality line was read as: “Tutuila I., S shore ca 3.5 mi SW Pago Pago, Pala Lagoon (w bank) near airport.” The permit looks like “Sec. 0887” but characters are not fully clear. Collectors written as “WC + LB Starnes.”\n- Coordinates on page 1 appear to read “14.3333 S” and “170.7050 W,” but the handwriting is light; precision uncertain.\n- Page 2 is a W.C. Starnes collections card. The top line after “Drainage/System” looks like “Pacific, O”. Substrate entry interpreted as “sandy & r.” (possibly ‘rock’). Vegetation word looks like “scattered.” A pair of numbers “14.3240; 170.7125” are written at bottom without a label; likely alternate coordinates.\n- Pages 3 and 4 are species lists. Species spellings and some identifications appear inconsistent or tentative; question marks were preserved. Several names likely contain misspellings (e.g., Flammeo sammara; Hepsetia pinguis; Petroscirtes miticatus/mitratus; Mugil troschelii/troschelli; ‘macrulysis’). Notes in parentheses were transcribed as written.\n- Some faint parenthetical notes on page 3 (e.g., for Apogon spp.) were difficult to decipher; best readings provided."
+}

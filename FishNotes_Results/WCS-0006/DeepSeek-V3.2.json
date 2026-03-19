@@ -1,0 +1,97 @@
+{
+  "page_1": {
+    "Structured form": {
+      "DATE": "05 OCT 1978",
+      "TIME": "0930-1000",
+      "FIELD#": "WCS-1292",
+      "REGIONAL DATA": {
+        "FRESH WATER": {
+          "DRAINAGE": "Atlantic",
+          "SUB BASIN": "",
+          "RIVER / STREAM": "Rockfish River",
+          "POND / LAKE": "",
+          "BEACH / ESTUARY / SOUND": "",
+          "COUNTRY": "USA",
+          "STATE": "NC",
+          "COUNTY": "Durham"
+        },
+        "MARINE": {
+          "OCEAN / SEA": "",
+          "CONTINENT": "",
+          "ISLAND": "",
+          "COUNTY": "",
+          "REGION": "",
+          "ZONE": "",
+          "COUNTRY": "",
+          "STATE": ""
+        }
+      },
+      "LOCALE DATA/COLLECTING INFORMATION": {
+        "LOCALITY": "SR 1129 bridge, 1.9 mi (rd.) S jct with SR 1431",
+        "LAT/LONG": "35.95001, -78.87388 / 35.95001, -78.87388",
+        "METHOD CAPTURE": "Backpack electrofisher",
+        "STREAM WIDTH": "0.3 m",
+        "MAX DEPTH": "0.2 m",
+        "CURRENT": "fast",
+        "SALINITY": ""
+      },
+      "ECOLOGICAL DATA": {
+        "WATER TEMP": "15 C",
+        "WATER COLOR": "Clear",
+        "SUBSTRATE": "gravel, sand, silt",
+        "VEGETATION": "none",
+        "AQUATIC VEGETATION": "none"
+      },
+      "ACC.#": "",
+      "ADD. NOTES/SPECIES LISTS ETC.": {
+        "text": ""
+      }
+    },
+    "Species list or tally": [
+      {
+        "number": "1",
+        "name": "Noturus insignis",
+        "count": "3",
+        "notes": ""
+      },
+      {
+        "number": "2",
+        "name": "Etheostoma olmstedi",
+        "count": "4",
+        "notes": ""
+      }
+    ],
+    "text": ""
+  },
+  "page_2": {
+    "Structured form": {
+      "Coll. Act.#": "78-1292",
+      "Continent": "North America",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "Atlantic Slope / Neuse / Neuse",
+      "Ocean-Region/Const.": "",
+      "ST": "NC",
+      "Co": "Durham",
+      "Locality": "Rockfish River at SR 1129, 1.9 mi S jct with SR 1431.",
+      "Date": "05 Oct 78",
+      "Time": "0930-1000",
+      "Coll'rs": "WCS",
+      "Method": "Backpack elec.",
+      "H2O Temp": "15 C",
+      "Current": "fast",
+      "Width": "0.3 m",
+      "Depth": "0.2 m",
+      "Color": "clear",
+      "Substrate": "gravel, sand, silt",
+      "Veget.": "none",
+      "Environs": "",
+      "Comments": ""
+    },
+    "Species list or tally": [],
+    "text": ""
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1_notes": "Page 1 is an 'NCSM Aquatic/Marine Field Data Sheet'. The LAT/LONG field appears to have the same coordinates repeated, formatted as start/end. 'WATER COLOR' and 'WATER TEMP' sections were written clearly. The species list appears as a handwritten addition in the lower section. All text is legible. The 'ACC.#' field was left blank.",
+    "page_2_notes": "Page 2 is a 'W.C. Starnes Collections card'. All fields are legible. The 'Environs' and 'Comments' fields were left blank. The 'Drainage/System/Subsyst.' entry combines three lines (Atlantic Slope / Neuse / Neuse) into a single string with slashes as seen. The date format is abbreviated '05 Oct 78'."
+  }
+}

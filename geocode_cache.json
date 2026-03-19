@@ -1,0 +1,185 @@
+{
+  "reverse:35.5873,-84.0460": {
+    "state": "Tennessee",
+    "county": "Blount County",
+    "display": "Blount County, East Tennessee, Tennessee, United States"
+  },
+  "reverse:35.0279,-84.8480": {
+    "state": "Tennessee",
+    "county": "Bradley County",
+    "display": "Bradley County, East Tennessee, Tennessee, United States"
+  },
+  "reverse:35.1835,-84.4377": {
+    "state": "Tennessee",
+    "county": "Polk County",
+    "display": "Polk County, East Tennessee, Tennessee, United States"
+  },
+  "reverse:35.3222,-89.4504": {
+    "state": "Tennessee",
+    "county": "Fayette County",
+    "display": "Fayette County, West Tennessee, Tennessee, United States"
+  },
+  "reverse:36.7179,-77.0752": {
+    "state": "Virginia",
+    "county": "Southampton County",
+    "display": "Southampton County, Virginia, United States"
+  },
+  "reverse:36.5785,-84.7866": {
+    "state": "Tennessee",
+    "county": "Pickett County",
+    "display": "Pickett County, Middle Tennessee, Tennessee, United States"
+  },
+  "reverse:35.8729,-83.2224": {
+    "state": "Tennessee",
+    "county": "Cocke County",
+    "display": "Cocke County, East Tennessee, Tennessee, United States"
+  },
+  "reverse:42.1774,-71.6378": {
+    "state": "Massachusetts",
+    "county": "Worcester County",
+    "display": "Upton, Worcester County, Massachusetts, 01568, United States"
+  },
+  "reverse:35.5789,-85.9481": {
+    "state": "Tennessee",
+    "county": "Coffee County",
+    "display": "Coffee County, Middle Tennessee, Tennessee, United States"
+  },
+  "reverse:34.9910,-84.7754": {
+    "state": "Tennessee",
+    "county": "Bradley County",
+    "display": "Bradley County, East Tennessee, Tennessee, United States"
+  },
+  "reverse:35.6653,-86.8010": {
+    "state": "Tennessee",
+    "county": "Marshall County",
+    "display": "Marshall County, Middle Tennessee, Tennessee, United States"
+  },
+  "reverse:35.7382,-85.0360": {
+    "state": "Tennessee",
+    "county": "Bledsoe County",
+    "display": "Bledsoe County, East Tennessee, Tennessee, United States"
+  },
+  "reverse:39.4382,-76.9925": {
+    "state": "Maryland",
+    "county": "Carroll County",
+    "display": "Carroll County, Maryland, United States"
+  },
+  "reverse:39.2820,-76.9849": {
+    "state": "Maryland",
+    "county": "Howard County",
+    "display": "Columbia, Howard County, Maryland, 21044, United States"
+  },
+  "reverse:35.7866,-83.8834": {
+    "state": "Tennessee",
+    "county": "Blount County",
+    "display": "Blount County, East Tennessee, Tennessee, United States"
+  },
+  "reverse:35.7371,-83.8250": {
+    "state": "Tennessee",
+    "county": "Blount County",
+    "display": "Blount County, East Tennessee, Tennessee, United States"
+  },
+  "reverse:37.0058,-80.3786": {
+    "state": "Virginia",
+    "county": "Floyd County",
+    "display": "Floyd County, Virginia, United States"
+  },
+  "reverse:37.4081,-80.1772": {
+    "state": "Virginia",
+    "county": "Craig County",
+    "display": "Craig County, Virginia, United States"
+  },
+  "reverse:37.5354,-80.0343": {
+    "state": "Virginia",
+    "county": "Craig County",
+    "display": "Craig County, Virginia, United States"
+  },
+  "reverse:37.2334,-80.2556": {
+    "state": "Virginia",
+    "county": "Montgomery County",
+    "display": "Montgomery County, Virginia, United States"
+  },
+  "reverse:35.9453,-84.3781": {
+    "state": "Tennessee",
+    "county": "Anderson County",
+    "display": "Oak Ridge, Anderson County, East Tennessee, Tennessee, United States"
+  },
+  "reverse:35.5023,-84.2674": {
+    "state": "Tennessee",
+    "county": "Monroe County",
+    "display": "Monroe County, East Tennessee, Tennessee, United States"
+  },
+  "reverse:33.5500,-81.7206": {
+    "state": "South Carolina",
+    "county": "Aiken County",
+    "display": "Aiken, Aiken County, South Carolina, United States"
+  },
+  "reverse:35.4846,-80.9490": {
+    "state": "North Carolina",
+    "county": "Lincoln County",
+    "display": "Lincoln County, North Carolina, United States"
+  },
+  "reverse:35.2869,-89.6966": {
+    "state": "Tennessee",
+    "county": "Shelby County",
+    "display": "Arlington, Shelby County, West Tennessee, Tennessee, 38802, United States"
+  },
+  "reverse:35.4610,-87.6218": {
+    "state": "Tennessee",
+    "county": "Lewis County",
+    "display": "Lewis County, Middle Tennessee, Tennessee, 38462, United States"
+  },
+  "reverse:35.2774,-88.9769": {
+    "state": "Tennessee",
+    "county": "Hardeman County",
+    "display": "Hardeman County, West Tennessee, Tennessee, United States"
+  },
+  "reverse:32.4850,-80.3060": {
+    "state": "South Carolina",
+    "county": "Colleton County",
+    "display": "Colleton County, South Carolina, United States"
+  },
+  "search:Stream 1 mi N. Culloden, Monroe County, Georgia:us": null,
+  "search:Monroe County, Georgia:us": {
+    "lat": 33.0142344,
+    "lon": -83.9044159,
+    "display": "Monroe County, Georgia, United States"
+  },
+  "search:Rolling G., Crawford County, Georgia:us": {
+    "lat": 32.5530296,
+    "lon": -83.9474189,
+    "display": "Rolling Hills Drive, Crawford County, Georgia, 31030, United States"
+  },
+  "search:New Hope G, Diane County, North Carolina:us": null,
+  "search:Diane County, North Carolina:us": {
+    "lat": 35.2980324,
+    "lon": -81.9354981,
+    "display": "Diane, Shiloh, Rutherford County, North Carolina, United States"
+  },
+  "search:North Carolina:us": {
+    "lat": 35.6729639,
+    "lon": -79.0392919,
+    "display": "North Carolina, United States"
+  },
+  "search:New R. C, Ash County, North Carolina:us": null,
+  "search:Ash County, North Carolina:us": {
+    "lat": 35.3756193,
+    "lon": -77.9576994,
+    "display": "North Carolina Community Federal Credit union, 2401, East Ash Street, Adamsville, Goldsboro, Wayne County, North Carolina, 27534, United States"
+  },
+  "search:Goose G. 1587, Union County, North Carolina:us": {
+    "lat": 35.1157202,
+    "lon": -80.5846921,
+    "display": "Goose Creek Farm, Union County, North Carolina, United States"
+  },
+  "search:Millard G, Cabarrus County, North Carolina:us": {
+    "lat": 35.4537654,
+    "lon": -80.6359195,
+    "display": "Millard Fuller Way, Kannapolis, Cabarrus County, North Carolina, 28027, United States"
+  },
+  "search:Lumber R. NC 711, Robeson County, North Carolina:us": {
+    "lat": 34.8884971,
+    "lon": -79.0722541,
+    "display": "Lumber Bridge, Robeson County, North Carolina, United States"
+  }
+}

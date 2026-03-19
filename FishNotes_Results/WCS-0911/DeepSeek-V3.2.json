@@ -1,0 +1,122 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: Form appears to be a pre-printed data sheet. Text is handwritten in blue ink, generally clear. 'LOCALITY' field spans two printed lines; both transcribed. 'HABITAT TYPE' has 'tidal creek' written under a line and 'tidal creek' above another line; transcribed as written. 'METHOD CAPTURE' has 'tidepooling' written on the line and '& seining' below the line; transcribed together. The line for 'SALINITY' is left blank. 'RIPPLE' is not crossed out. 'Substrate' includes 'some rock, wood debris, grass (Spartina)'. 'ECOLOGICAL DATA' field for 'Water' and 'Air' temperature is blank but the label is present; included as empty string. 'Weather' text is on the line and partially extends to the right; transcribed as fully as possible. 'ADDITIONAL NOTES' contains a multi-line note. Page 2: Form appears to be a pre-printed data sheet. Text is handwritten in blue ink, generally clear. 'LOCALITY' field spans two printed lines; both transcribed. The line for 'SALINITY' has 'Brackish' written above it. The line for 'RIPPLE' has 'Riffle' written above it and 'None' written on the line. 'Turbidity' is written as 'Mod. Clear'. 'METHOD CAPTURE' has 'trawl' written on the line and '& seine' below it. 'SPECIES LIST ETC' contains a handwritten list which has been transcribed as an array of objects with 'number', 'name', 'count', and 'notes' keys where present.",
+  "page_1": {
+    "Form Type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "17 May 2010",
+    "TIME": "",
+    "FIELD#": "",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "DRAINAGE": "Newport River"
+      },
+      "MARINE": {
+        "OCEAN": "N/A"
+      }
+    },
+    "LOCALE DATA / COLLECTING INFORMATION": {
+      "LOCALITY": "Cedar Point Rd. / E of Morehead City, NC",
+      "LAT/LONG": "34.69810N / 076.70715W",
+      "HABITAT TYPE": "tidal creek",
+      "METHOD CAPTURE": "tidepooling & seining",
+      "STREAM WIDTH (m)": "8m",
+      "MAX DEPTH (m)": "0.3m",
+      "CURRENT": "",
+      "SALINITY": "",
+      "RIPPLE": "",
+      "TURBIDITY": "Clear",
+      "Substrate": "mud, sand, some rock, wood debris, grass (Spartina)"
+    },
+    "ECOLOGICAL DATA": {
+      "Water": "",
+      "Air": "",
+      "Weather": "Clear skies, bright and sunny, breezy",
+      "Tide": "mid-flood to high tide (approx)"
+    },
+    "ACC.#": "226156-226163",
+    "ADDITIONAL NOTES": "2nd stop. 2 small tidal creeks near Cedar Pt road bridge."
+  },
+  "page_2": {
+    "Form Type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "17 May 2010",
+    "TIME": "0915-1015",
+    "FIELD#": "",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "DRAINAGE": "Newport River"
+      },
+      "MARINE": {
+        "OCEAN": "N/A"
+      }
+    },
+    "LOCALE DATA / COLLECTING INFORMATION": {
+      "LOCALITY": "Mill Creek @ 1st pull-off after rd / bridge N of Morehead City",
+      "LAT/LONG": "34.72582N / 076.73620W",
+      "HABITAT TYPE": "Tidal Creek",
+      "METHOD CAPTURE": "trawl & seine",
+      "STREAM WIDTH (m)": "8m",
+      "MAX DEPTH (m)": "1.2m",
+      "CURRENT": "none",
+      "SALINITY": "Brackish",
+      "RIPPLE": "Riffle None",
+      "TURBIDITY": "Mod. Clear",
+      "Substrate": "mud, sand"
+    },
+    "ECOLOGICAL DATA": {
+      "Water": "24°",
+      "Air": "27°",
+      "Weather": "Clear skies",
+      "Tide": "Low (mid outgoing)"
+    },
+    "ACC.#": "226156-226163",
+    "SPECIES LIST ETC": [
+      {
+        "number": "1",
+        "name": "Fundulus heteroclitus",
+        "count": "5",
+        "notes": "10-45mm"
+      },
+      {
+        "number": "2",
+        "name": "Lucania parva",
+        "count": "3",
+        "notes": ""
+      },
+      {
+        "number": "3",
+        "name": "Menidia beryllina",
+        "count": "12",
+        "notes": ""
+      },
+      {
+        "number": "4",
+        "name": "Gobiosoma bosc",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "5",
+        "name": "Palaeomonetes pugio",
+        "count": "3",
+        "notes": ""
+      },
+      {
+        "number": "6",
+        "name": "Callinectes sapidus",
+        "count": "3",
+        "notes": "juvenile"
+      },
+      {
+        "number": "7",
+        "name": "Libinia spp.",
+        "count": "1",
+        "notes": "juvenile"
+      },
+      {
+        "number": "8",
+        "name": "Penaeus aztecus",
+        "count": "1",
+        "notes": ""
+      }
+    ]
+  }
+}

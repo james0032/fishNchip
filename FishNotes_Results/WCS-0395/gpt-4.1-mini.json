@@ -1,0 +1,120 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "W.C. Starnes Collections card",
+      "notes": "Some text difficult to read but best interpretation made. Method field left blank. Color field left blank."
+    },
+    "page_2": {
+      "form_type": "Species list card",
+      "notes": "Handwriting legible but sometimes cursive and challenging. System field partially obscured or overwritten, interpreted as 'N____'. Some species names difficult to read perfectly but best effort made."
+    }
+  },
+  "page_1": {
+    "Coll. Act.#": "0395",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "Neuse",
+    "ST": "N. C.",
+    "Co": "Pitt",
+    "Locality": "Clayroot Swamp at Co Rd 1925",
+    "Date": "6/29/75",
+    "Time": "",
+    "Coll'rs": "WCS / LOB",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "slug",
+    "Width": "30+",
+    "Depth": "6+",
+    "Color": "",
+    "Substrate": "Mud / Detritus",
+    "Veget.": "",
+    "Environs": "Old channel / woods",
+    "Comments": {
+      "Stream High": "",
+      "Dorosoma cepedianum": "2",
+      "Anguilla": "5+",
+      "I. gyrinus": "2",
+      "Aphrododerus": "many",
+      "Gambusia": "many",
+      "Eriwyzen": "",
+      "Elassoma": "4",
+      "E. serriflorum": "3",
+      "L. macrochirus": "5+"
+    }
+  },
+  "page_2": {
+    "System": "N____",
+    "Date": "6/29/75",
+    "Collection #": "26610",
+    "Locality": "Clayroot Swamp at C. Rd 1925",
+    "Co.": "Pitt",
+    "St.": "W.C.",
+    "Depth": "6+",
+    "Width": "30+",
+    "Current": "slug",
+    "Shore": "Channel Side",
+    "Temp": "",
+    "Substrate": "mud / detritus",
+    "Collectors": "WCS, LOB",
+    "Comments": "stream high",
+    "Collection Data": [
+      {
+        "No.": "",
+        "Species": "Dorosoma cepidianum",
+        "No. coll'd.": "2",
+        "Cat. #": ""
+      },
+      {
+        "No.": "",
+        "Species": "Anguilla",
+        "No. coll'd.": "5+",
+        "Cat. #": ""
+      },
+      {
+        "No.": "",
+        "Species": "I. gyrinus",
+        "No. coll'd.": "2",
+        "Cat. #": ""
+      },
+      {
+        "No.": "",
+        "Species": "Aphrododerus",
+        "No. coll'd.": "many",
+        "Cat. #": ""
+      },
+      {
+        "No.": "",
+        "Species": "Gambusia",
+        "No. coll'd.": "many",
+        "Cat. #": ""
+      },
+      {
+        "No.": "",
+        "Species": "Euryzon",
+        "No. coll'd.": "2 + possibly V.G.Y.",
+        "Cat. #": ""
+      },
+      {
+        "No.": "",
+        "Species": "F. lmorai",
+        "No. coll'd.": "4",
+        "Cat. #": ""
+      },
+      {
+        "No.": "",
+        "Species": "E. serriferum",
+        "No. coll'd.": "3",
+        "Cat. #": ""
+      },
+      {
+        "No.": "",
+        "Species": "L. macruria",
+        "No. coll'd.": "5+",
+        "Cat. #": ""
+      }
+    ],
+    "Total": "23",
+    "Date stamp": "2/6/83"
+  }
+}

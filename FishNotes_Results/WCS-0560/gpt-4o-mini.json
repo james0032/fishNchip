@@ -1,0 +1,79 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "W.C. Starnes Collections card",
+      "uncertainties": "Legibility issues with some characters and symbols.",
+      "handwritten_text": "Page appears to have overwriting or corrections."
+    },
+    "page_2": {
+      "form_type": "W.C. Starnes Collections card",
+      "uncertainties": "Legibility issues with some characters."
+    }
+  },
+  "page_1": {
+    "System": "Atlantic Coast St. Lucie Fla.",
+    "W.C. Starnes": "",
+    "Date": "3/26/76",
+    "Time": "18:30",
+    "Coll.": "",
+    "Locality": "Indian R. E Side Ca 2 mi S Ft. Pierce Beach",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "5.0",
+    "Depth": "1.5",
+    "Substrate": "",
+    "Veget.": "",
+    "Shore": "",
+    "No": "1",
+    "Species": [
+      {
+        "Cat#": "1",
+        "Species": "Gymnura micrura"
+      },
+      {
+        "Cat#": "9",
+        "Species": "Anchoa mitchelli"
+      },
+      {
+        "Cat#": "1",
+        "Species": "Synodus foetens"
+      },
+      {
+        "Cat#": "1",
+        "Species": "Leostomus xanthurus"
+      },
+      {
+        "Cat#": "1",
+        "Species": "Mugil curema"
+      },
+      {
+        "Cat#": "1",
+        "Species": "Achirus l شماره"
+      }
+    ],
+    "text": "retained / discarded due to determination 10/29/55"
+  },
+  "page_2": {
+    "Col. Act.#": "566",
+    "Continent": "",
+    "Country": "",
+    "Drainage/System/Subsyst.": "W. Canal",
+    "Ocean-Region/Const.": "",
+    "ST": "FL",
+    "Co": "St Lucie",
+    "Locality": "Indian R. E Side Ca 2 mi S Ft. Pierce Beach",
+    "Date": "3/26/76",
+    "Time": "",
+    "Coll'rs": "Wes, L. Starnes",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "Sun 5 x 8",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "sp. list -> 5 x 8; Gymnura micrura -- only sp. still retained"
+  }
+}

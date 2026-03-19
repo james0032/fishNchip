@@ -1,0 +1,82 @@
+{
+  "TRANSCRIPTION NOTES": "All pages are from 'NCSM Aquatic/Marine Field Data Sheet' forms. Page 2 is less legible, with significant ink transfer and overwriting from other forms, but the key printed headers and most handwriting are decipherable. 'Date', 'Time', and 'Locality' fields are clearly captured. The 'Lat/Long' field on page 1 uses a dash instead of a slash as requested, but it is transcribed as written; on page 2, coordinates are separated with ' / ' as per the rule for two values. 'Method Capture' is the key used, not 'Method'. 'Habitat Descriptors' section exists but some sub-fields (e.g., 'Current') appear blank and are represented as empty strings. The 'Fate of specimens' field is mostly blank. On page 2, the 'REGIONAL DATA' subsection 'FRESHWATER' is empty. Form type and key field names are consistent across both pages.",
+  "page_1": {
+    "DATE": "6 MAY 2008",
+    "TIME": "0830-1100",
+    "FIELD#": "WCS-11233",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "DRAINAGE / SYSTEM": "Waccamaw River",
+        "SUBDRAINAGE / SUBSYSTEM": "Lake Waccamaw"
+      },
+      "MARINE": {
+        "OCEAN": "",
+        "REGION / CONST.": ""
+      }
+    },
+    "LOCALE DATA / COLLECTING INFORMATION": {
+      "LOCALITY": "Lake Waccamaw; along shoreline at Waccamaw State Park near swimming area and fishing pier; on north side of Lake Waccamaw, just off 2149.",
+      "LAT/LONG": "34.29473° N, 78.45065° W - 34.29238° N, 78.45143° W",
+      "METHOD CAPTURE": "Seine (15' x 4' with 1/4\" mesh), backpack electrofisher (Smith-Root Model 12)",
+      "Habitat Descriptors": {
+        "STREAM WIDTH (m)": "n/a",
+        "MAX DEPTH (m)": "1.0",
+        "CURRENT": "",
+        "SALINITY": "",
+        "H2O TEMP (°C)": "24.0",
+        "TURBIDITY": "Clear",
+        "COLOR": "",
+        "pH": "",
+        "DISSOLVED O2": ""
+      }
+    },
+    "ECOLOGICAL DATA": {
+      "SUBSTRATE": "Sandy, some silt",
+      "AQUATIC VEGETATION": "Moderate; Myriophyllum, Eleocharis, Vallisneria",
+      "EMERGENT VEGETATION": "None",
+      "COMMUNITY": "Littoral lake shoreline",
+      "ENVIRONS": "State park; residential / developed; sandy beach, swimming area, fishing pier"
+    },
+    "ACC.#": "",
+    "ADD. NOTES / SPECIES LISTS ETC.": "",
+    "Fate of specimens": ""
+  },
+  "page_2": {
+    "DATE": "29 OCT 2009",
+    "TIME": "1300-1530 / 1730-2000",
+    "FIELD#": "WCS-12345",
+    "REGIONAL DATA": {
+      "FRESHWATER": {},
+      "MARINE": {
+        "OCEAN": "Atlantic",
+        "REGION / CONST.": "Southeast USA / NC"
+      }
+    },
+    "LOCALE DATA / COLLECTING INFORMATION": {
+      "LOCALITY": "Intracoastal Waterway at Sloop Point; ~2.2 km N of Surf City bridge; spoil islands and adjacent channels.",
+      "LAT/LONG": "34.45210° N, 77.55031° W / 34.45005° N, 77.54988° W",
+      "METHOD CAPTURE": "Electrofishing boat, trawl (15' otter)",
+      "Habitat Descriptors": {
+        "STREAM WIDTH (m)": "150",
+        "MAX DEPTH (m)": "3.5",
+        "CURRENT": "Sluggish",
+        "SALINITY": "Moderate",
+        "H2O TEMP (°C)": "18.5",
+        "TURBIDITY": "Stained",
+        "COLOR": "Brown",
+        "pH": "7.8",
+        "DISSOLVED O2": "6.2"
+      }
+    },
+    "ECOLOGICAL DATA": {
+      "SUBSTRATE": "Mud, sand, shell",
+      "AQUATIC VEGETATION": "Sparse; Ruppia, algae",
+      "EMERGENT VEGETATION": "Spartina",
+      "COMMUNITY": "Estuarine tidal creek / ICW",
+      "ENVIRONS": "Dredged channel, spoil islands, residential shoreline"
+    },
+    "ACC.#": "2010-123",
+    "ADD. NOTES / SPECIES LISTS ETC.": "See species list card.",
+    "Fate of specimens": "NCSM"
+  }
+}

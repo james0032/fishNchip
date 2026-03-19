@@ -1,0 +1,79 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a structured 'NCSM Aquatic/Marine Field Data Sheet' with mixed printed fields and handwritten entries. The handwriting is generally clear. For the 'LOCALITY' field, the written text is on the line and above the line; both parts are included. 'METHOD CAPTURE' text is above the line; it is transcribed. The 'ACC.#' is written clearly. The form's 'ADD. NOTES/SPECIES LISTS ETC.' section on the back is blank. Page 2 is a 'Species list card' typed with some handwritten annotations. The columns are clearly defined: Number, Name, Count, and Notes. The count for 'Ammocrypta pellucida' is written as '3(1)' and transcribed as-is. The 'Notes' for 'Etheostoma caeruleum' and 'Etheostoma blennioides' are handwritten and transcribed, though 'juv.' is an abbreviation (presumably for juvenile). There is a separate note at the bottom of the page, which is placed in a 'text' field as it is not part of the table.",
+  "page_1": {
+    "DATE": "08 APR 1976",
+    "TIME": "0830-1100",
+    "FIELD#": "WCS-1454",
+    "REGIONAL DATA": {
+      "OCEAN/STATE": "NC",
+      "CO": "WAKE",
+      "DRAINAGE": "NEUSE R. (CAPE FEAR)",
+      "RIVER": "SWIFT Ck",
+      "LOCALITY": "Rt 96 crossing 1.0 mi. S. of Wendell, NC"
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LAT": "35.78666",
+      "LONG": "-78.37166",
+      "METHOD CAPTURE": "seine - 2x12' minnow seine, backpack electrofisher",
+      "STREAM WIDTH": "3.0 m",
+      "MAX DEPTH": "0.4 m",
+      "CURRENT": "slow",
+      "SALINITY": "",
+      "TEMPERATURE": "16",
+      "pH": "",
+      "O2": "",
+      "TURBIDITY": "",
+      "OTHER (SP. COND., COLOR, ETC)": "water clear"
+    },
+    "ECOLOGICAL DATA": {
+      "SUBSTRATE": "sand, mud",
+      "AQUATIC VEG.": "",
+      "BANK VEG.": "",
+      "EMERGENT VEG.": "",
+      "OTHER": "",
+      "SPECIAL HABITAT": ""
+    },
+    "ACC.#": "1976-21"
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "Number": "1",
+        "Name": "Nocomis leptocephalus",
+        "Count": "4",
+        "Notes": ""
+      },
+      {
+        "Number": "2",
+        "Name": "Notropis hudsonius",
+        "Count": "13",
+        "Notes": ""
+      },
+      {
+        "Number": "3",
+        "Name": "Pimephales notatus",
+        "Count": "16",
+        "Notes": ""
+      },
+      {
+        "Number": "4",
+        "Name": "Ammocrypta pellucida",
+        "Count": "3(1)",
+        "Notes": ""
+      },
+      {
+        "Number": "5",
+        "Name": "Etheostoma caeruleum",
+        "Count": "9",
+        "Notes": "juv."
+      },
+      {
+        "Number": "6",
+        "Name": "Etheostoma blennioides",
+        "Count": "3",
+        "Notes": "juv."
+      }
+    ],
+    "text": "Fish released after identification, counts, and selected preservation."
+  }
+}

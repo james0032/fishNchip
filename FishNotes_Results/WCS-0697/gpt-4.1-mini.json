@@ -1,0 +1,31 @@
+{
+  "page_1": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "697",
+      "Drainage/System": "E North Pac / Wash.",
+      "St": "Wa.",
+      "Co": "Clallam",
+      "Locality": "Cape Alava - 3.3 mi. NW. Lake Ozette",
+      "Date": "3. Oct. 1976",
+      "Time": "",
+      "Coll'rs": "A. E. Bogan",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Veget": "",
+      "Color": "",
+      "Shore": "",
+      "Comments": "19 - oligocottus maculosus Aja @ 16/76 (species list attached)"
+    }
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "W.C. Starnes Collections card",
+      "uncertainties": "Legibility generally good. Handwritten comments '19 - oligocottus maculosus' and 'Aja @ 16/76' included in Comments field.",
+      "missing_fields": "Time, Method, H2O Temp, Current, Width, Depth, Substrate, Veget, Color, Shore were left blank."
+    }
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "TRANSCRIPTION NOTES": "Legibility issues in some handwritten text. Identified as NCSM Aquatic/Marine Field Data Sheet for the first page and W.C. Starnes Collections card for the second and third.",
+  "page_1": {
+    "DATE": "6 Jul 1979",
+    "TIME": "",
+    "FIELD#": "WCS-1085",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Peedee",
+        "BASIN (entering sea)": "Waccamaw",
+        "RIVER SUBBASINS": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "COUNTRY": "USA",
+        "ST/PROV.": "NC"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Columbus",
+      "MAP SHEET": "",
+      "LOCALITY": "Lake Waccamaw, S shore 0.2-0.5 mi E of spillway dam ca 12 mi ESE Whiteville",
+      "LAT": "34.7594 N",
+      "LONG": "78.5138 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. & J.B. Starnes, J.R. & P. Shute, D. Lindquist",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small/ large stream, upland/lowland, swamp; beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "text": "W.C. STARNES COLLECTIONS\nColl# 1085\nDrainage/System: Peedee Waccamaw, N. Co. Columbus\nLocality: Lake Waccamaw S shore 0.2 mi E of dam\nDate: 6/6/79\nTime: 1430-1630\nColl'rs: W.C.S., R.P. Shute, Lindquist\nMethod: ?\nH2O Temp: 80 Current: 0\nWidth: ? Depth: 1-2\nSubstrate: ? Veget: ?\nColor: ? Shore: ?\nComments: Dentetail mottles from beach - 0.5 mi E of dam (species list attached)",
+    "Coll.#": "1085",
+    "Drainage/System": "Peedee Waccamaw",
+    "Locality": "Lake Waccamaw S shore 0.2 mi E of dam",
+    "Date": "6/6/79",
+    "Time": "1430-1630",
+    "Coll'rs": "W.C.S., R.P. Shute, Lindquist",
+    "Method": "Unknown",
+    "H2O Temp": "80",
+    "Current": "0",
+    "Width": "",
+    "Depth": "1-2",
+    "Substrate": "",
+    "Veget": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "Dentetail mottles from beach - 0.5 mi E of dam (species list attached)"
+  },
+  "page_3": {
+    "Coll#": "1085",
+    "Species List": [
+      {
+        "number": "01",
+        "name": "Notropis petersoni",
+        "count": "6",
+        "notes": ""
+      },
+      {
+        "number": "02",
+        "name": "Noturus gyrinus",
+        "count": "3",
+        "notes": "(beer cans)"
+      },
+      {
+        "number": "03",
+        "name": "Noturus sp. (broadtail)",
+        "count": "1",
+        "notes": "( beer cans )"
+      },
+      {
+        "number": "04",
+        "name": "Fundulus waccamensis",
+        "count": "6",
+        "notes": ""
+      },
+      {
+        "number": "05",
+        "name": "Menidia extensa",
+        "count": "51",
+        "notes": "(10 - UT)"
+      },
+      {
+        "number": "06",
+        "name": "Etheostoma perlongum",
+        "count": "1",
+        "notes": "(LLS=54, A=II-10, nape part naked)"
+      }
+    ]
+  }
+}

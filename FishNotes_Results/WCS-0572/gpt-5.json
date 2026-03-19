@@ -1,0 +1,69 @@
+{
+  "page_1": {
+    "card_type": "Species list card",
+    "Header": "TENNESSEE/LITTLE R.",
+    "Coll#": "572",
+    "Locality": "Little R. at US 411 E Maryville, Blount Co., Tn.",
+    "Date": "18 Apr 1976",
+    "Collectors": "W & L Starnes",
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Etheostoma blennioides",
+        "count": "20+",
+        "notes": "(observed)*"
+      },
+      {
+        "number": "02",
+        "name": "E. cinereum",
+        "count": "25+",
+        "notes": "( \" )(1 ret)"
+      },
+      {
+        "number": "03",
+        "name": "E. simoterum",
+        "count": "50+",
+        "notes": "\""
+      },
+      {
+        "number": "04",
+        "name": "Percina aurantiaca",
+        "count": "10+",
+        "notes": "\""
+      },
+      {
+        "number": "05",
+        "name": "P. macrocephala",
+        "count": "3+",
+        "notes": "\""
+      }
+    ],
+    "Notes": "*snorkeling obsv.",
+    "Marginal notes": "Leon Bern 8/81"
+  },
+  "page_2": {
+    "form_type": "W.C. STARNES COLLECTIONS",
+    "Coll. Act.#": "572",
+    "Continent": "N. Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Tenn./ Little",
+    "Ocean-Region/Const.": "",
+    "ST": "Tn.",
+    "Co": "Blount",
+    "Locality": "Little R. US 411 E Maryville",
+    "Date": "18 Apr 1976",
+    "Time": "",
+    "Coll'rs": "W. & L. Starnes",
+    "Method": "handnet",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "boulder",
+    "Veget.": "",
+    "Environs": "pool-run - rip bank.",
+    "Comments": "1 - E. cinereum ret. / 5 sp. observed (see sp. list)"
+  },
+  "TRANSCRIPTION NOTES": "Page 1 is a typed species list card with header and location line; quotes (\") in the notes column denote ditto marks as printed and were transcribed literally. A marginal handwritten note 'Leon Bern 8/81' appears at right. Page 2 is a W.C. STARNES COLLECTIONS card. Some handwriting was difficult: the collecting 'Method' appears to read 'handnet' (could be misread as 'handset'); the 'Environs' line was interpreted as 'pool-run - rip bank.' (likely meaning rip-rap bank)."
+}

@@ -1,0 +1,61 @@
+{
+  "TRANSCRIPTION NOTES": "All handwritten text is mostly legible, but signatures in COLLECTORS and PERMIT fields are hard to decipher (appears to be 'Sue 2184' and 'Sue 2184'). In the METHOD CAPTURE field, the number before 'semi' is likely '12', but could be mistakenly read due to handwriting. For the field labeled 'CONTINENT', it appears as 'N. Am.', and the word 'North' may have been abbreviated. The field 'BASIN' has 'Tenn./Miss.' — taken as written. Field 'RIVER SUBBASINS' lists 'Ohio/Tenn./Duck' divided by slashes, faithfully transcribed. For “COUNTY”, the handwriting looks like 'Bedford'. In 'LOCALITY', the parenthetical '0.6 mi above Duck R.' contains an abbreviation, interpreted as 'River'. 'PERMIT' and 'COLLECTORS' fields look like 'Sue 2184' and 'Sue 2189', but handwriting is ambiguous. In 'METHOD CAPTURE', '12' is likely '12', 'semi' could be 'seine', but appears clearly written. 'GENERAL HABITAT' is interpreted as 'large upland creek', and in 'BOTTOM TYPE', the semicolons separate substrate types as listed. Field 'CURRENT' is 'mod', as abbreviated (moderate). Field 'COLOR' is 'muddy'. All free fields transcribed exactly. On page 2, the page is completely blank.",
+  "page_1": {
+    "FORM TYPE": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "5 June 2000",
+    "TIME": "13-1400",
+    "FIELD#": "WCS-2195",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "0616-130",
+        "BASIN (entering sea)": "Tenn./Miss.",
+        "RIVER SUBBASINS": "Ohio/Tenn./Duck",
+        "COUNTRY": "USA",
+        "ST/PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Bedford",
+      "MAP SHEET": "",
+      "LOCALITY": "Garrison Fork at Haley Rd. 6.6 mi E Shelbyville (0.6 mi above Duck R.)",
+      "LAT": "35.4863",
+      "LONG": "86.3352",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Sue 2184",
+      "COLLECTORS": "Sue 2189",
+      "METHOD CAPTURE": "12' semi",
+      "DEPTH CAPTURE": "to 2.5'",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large upland creek",
+      "(small/large stream, upland/lowland, swamp, beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "40-50'",
+      "MAX DEPTH": "4'+",
+      "CURRENT": "mod",
+      "COLOR": "muddy",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "boulder, rubble, silt/sand",
+      "VEGETATION": "algae",
+      "SHORE TYPE": "field/brush"
+    },
+    "ACC.#": "6431",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "text": ""
+  }
+}

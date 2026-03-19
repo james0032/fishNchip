@@ -1,0 +1,101 @@
+{
+  "page_1": {
+    "Form type": "Species list card",
+    "Heading": "PAMLICO/TAR",
+    "Coll#": "1093",
+    "Locality": "Coon Cr. - Rt 1609, @ 4 mi SE Oxford, Granville Co., N.C.",
+    "Date": "7 July 1979",
+    "Collectors": "W. & L. Starnes",
+    "Species list": [
+      {
+        "number": "01",
+        "name": "Clinostomus funduloides",
+        "count": "4",
+        "notes": ""
+      },
+      {
+        "number": "02",
+        "name": "Nocomis leptocephalus",
+        "count": "14",
+        "notes": ""
+      },
+      {
+        "number": "03",
+        "name": "Notropis albeolus",
+        "count": "39",
+        "notes": ""
+      },
+      {
+        "number": "04",
+        "name": "N. analostanus",
+        "count": "7",
+        "notes": ""
+      },
+      {
+        "number": "05",
+        "name": "N. ardens",
+        "count": "4",
+        "notes": ""
+      },
+      {
+        "number": "06",
+        "name": "N. procne",
+        "count": "5",
+        "notes": ""
+      },
+      {
+        "number": "07",
+        "name": "Catostomus commersoni",
+        "count": "1",
+        "notes": "juv"
+      },
+      {
+        "number": "08",
+        "name": "Hypentelium nigricans",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "09",
+        "name": "Etheostoma nigrum",
+        "count": "3",
+        "notes": ""
+      },
+      {
+        "number": "10",
+        "name": "Percina peltata",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "11",
+        "name": "P. roanoka",
+        "count": "4",
+        "notes": ""
+      }
+    ],
+    "Det": "WCS 12/79"
+  },
+  "page_2": {
+    "Form type": "W.C. STARNES COLLECTIONS card",
+    "Coll#": "1093",
+    "Drainage/System": "Tar",
+    "St": "NC",
+    "Co": "Granville",
+    "Locality": "Coon Cr. - RT 1609, 4 mi SE Oxford",
+    "Date": "7 July 1979",
+    "Time": "",
+    "Coll'rs": "W. & L.S.",
+    "Method": "seine",
+    "H2O Temp": "~70°",
+    "Current": "mod - slug",
+    "Width": "15'",
+    "Depth": "1-2'",
+    "Color": "",
+    "Substrate": "sand, rubble, muddy",
+    "Veget.": "",
+    "Shore": "dead - pine",
+    "Comments": "(species list attached)"
+  },
+  "TRANSCRIPTION NOTES": "Page 1 is a typed species list card. 'Det WCS 12/79' interpreted as determination by WCS in December 1979. Species 07 includes '(juv)' noted as 'juv' in the notes field. Species 11 is spelled 'P. roanoka' on the card and was transcribed exactly as written. Page 2 is a W.C. Starnes Collections card. Some handwritten items were abbreviated; 'Current' read as 'mod - slug' (moderate to sluggish). 'Width' shows a prime symbol for feet; transcribed as 15'. 'Shore' reads 'dead - pine' though handwriting was slightly unclear. 'Coll'rs' appears as 'W. & L.S.'; interpreted as initials for W. & L. Starnes but kept as written. Locality on page 2 matches page 1; minor uncertainty whether an '@' symbol was present; transcribed without '@'."
+}

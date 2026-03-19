@@ -1,0 +1,115 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 identified as a species list card. Page 2 identified as a W.C. Starnes Collections card. Width on page 2 read as '10/15\\'' (feet), Current as 'mod' (moderate). Coll'rs abbreviated as 'W. & L. S.'. 'Veget.' field blank. All handwritten text transcribed; overall legibility good.",
+  "page_1": {
+    "form_type": "Species list",
+    "Drainage/System/Subsyst.": "OHIO/GREEN",
+    "Coll#": "852",
+    "Locality": "Trace Fork at Labascus by Rt 501 3.3 mi E US 127 jct, Casey Co., Ky.",
+    "Date": "23 Oct 1977",
+    "Coll'rs": "W. & L. Starnes",
+    "speciesList": [
+      {
+        "number": "01",
+        "species": "Campostoma anomalum",
+        "count": "1",
+        "notes": "d/c"
+      },
+      {
+        "number": "02",
+        "species": "Hyopsis amblops",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "03",
+        "species": "Notropis ardens",
+        "count": "2",
+        "notes": "d/c"
+      },
+      {
+        "number": "04",
+        "species": "N. cornutus",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "05",
+        "species": "N. leuciodus",
+        "count": "4",
+        "notes": ""
+      },
+      {
+        "number": "06",
+        "species": "Moxostoma erythrurum",
+        "count": "2",
+        "notes": "d/c"
+      },
+      {
+        "number": "07",
+        "species": "Noturus elegans",
+        "count": "3",
+        "notes": ""
+      },
+      {
+        "number": "08",
+        "species": "Etheostoma barbouri",
+        "count": "19",
+        "notes": ""
+      },
+      {
+        "number": "09",
+        "species": "E. bellum",
+        "count": "3",
+        "notes": ""
+      },
+      {
+        "number": "10",
+        "species": "E. blenniodes",
+        "count": "1",
+        "notes": "d/c"
+      },
+      {
+        "number": "11",
+        "species": "E. caeruleum",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "12",
+        "species": "E. flabellare",
+        "count": "7",
+        "notes": "Det WCS 6/81"
+      },
+      {
+        "number": "13",
+        "species": "E. (Ulocentra) sp.",
+        "count": "2",
+        "notes": ""
+      }
+    ]
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll. Act. #": "852",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Ohio",
+    "Ocean-Region/Const.": "Green",
+    "ST": "Ky.",
+    "Co": "Casey",
+    "Locality": "Trace Fork at Labascus by Rt 501 3.3 mi E US 127",
+    "Date": "23 Oct 1977",
+    "Time": "1900",
+    "Coll'rs": "W. & L. S.",
+    "Method": "seine",
+    "H2O Temp": "55°",
+    "Current": "mod",
+    "Width": "10/15'",
+    "Depth": "1-2'",
+    "Color": "clear",
+    "Substrate": "bedrock, scattered gravel",
+    "Veget.": "",
+    "Environs": "ripar. brush",
+    "Comments": "abundance along ground - bedrock interface (only 2 seen)"
+  }
+}

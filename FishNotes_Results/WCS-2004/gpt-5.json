@@ -1,0 +1,185 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "11 Oct 1977",
+    "TIME": "18-1900 / 23-2400",
+    "FIELD#": "WCS 2004",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "0601-147",
+        "BASIN (entering sea)": "Miss. R.",
+        "RIVER SUBBASINS": "Ohio/Tenn/ Hiwassee/ Valley",
+        "COUNTRY": "USA",
+        "ST./PROV.": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Cherokee",
+      "MAP SHEET": "Peachtree 7.5",
+      "LOCALITY": "Valley R. at Riverbend Campground, by US 19-24, 2 mi (ca. 3.5) NE Murphy",
+      "LAT": "35.1276 N",
+      "LONG": "83.9822 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NCMC 059?",
+      "COLLECTORS": "W.C. Starnes, K.D. Fitzpatrick, R.E. Jenkins, A.G. Gendron, A.B. Branc___, M.C. Clements",
+      "METHOD CAPTURE": "bp shocker; 12' nite seine, light trap",
+      "DEPTH CAPTURE TO": "2'",
+      "PRESERVATIVE": "Formalin"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland river in wide valley (small/large stream, upland/lowland, swamp, beach, etc.)",
+      "ELEV.": "",
+      "STREAM WIDTH": "30–40'",
+      "MAX DEPTH": "5–6'",
+      "CURRENT": "fast/slow",
+      "COLOR": "Clear",
+      "TEMP": "18 C",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "bedrock, cobble, gravel, sand",
+      "VEGETATION": "podostemon",
+      "SHORE TYPE": "riparian trees, fields"
+    },
+    "ACC.#": "97-11-3",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "see back"
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "name": "Lux. coccogenis",
+        "count": "17",
+        "notes": ""
+      },
+      {
+        "name": "Cyp. galactura",
+        "count": "3",
+        "notes": "nt."
+      },
+      {
+        "name": "Campostoma",
+        "count": "20+",
+        "notes": "11 nt."
+      },
+      {
+        "name": "Hybope ambops",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "Nocomis micropogon",
+        "count": "30+",
+        "notes": "(11 nt.)"
+      },
+      {
+        "name": "Notropis leuciodus",
+        "count": "8",
+        "notes": "nt"
+      },
+      {
+        "name": "N. rubellus",
+        "count": "3",
+        "notes": ""
+      },
+      {
+        "name": "N. spectrunculus",
+        "count": "28",
+        "notes": "14"
+      },
+      {
+        "name": "Ambloplites rupestris",
+        "count": "6+",
+        "notes": "(12 nt.)"
+      },
+      {
+        "name": "Lepomis auritus",
+        "count": "4–5",
+        "notes": "(1 ll)"
+      },
+      {
+        "name": "Etheostoma blennioides",
+        "count": "4–5",
+        "notes": "3\""
+      },
+      {
+        "name": "E. rufilineatum",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "name": "specimen wider",
+        "count": "3",
+        "notes": ""
+      },
+      {
+        "name": "Percina aurantiaca",
+        "count": "5–6",
+        "notes": "Sec. gri (2 ret)"
+      },
+      {
+        "name": "M. dolomieu",
+        "count": "2–3",
+        "notes": "(1 ret)"
+      },
+      {
+        "name": "M. salmoides",
+        "count": "1",
+        "notes": "n/re"
+      },
+      {
+        "name": "Cottus spp.",
+        "count": "39",
+        "notes": "ret."
+      },
+      {
+        "name": "Hypentelium",
+        "count": "4",
+        "notes": "NCSM"
+      }
+    ],
+    "herps": [
+      {
+        "name": "Sternotherus odoratus",
+        "count": "1",
+        "notes": "n/kc"
+      },
+      {
+        "name": "Eurycea sp.",
+        "count": "1",
+        "notes": "n/kc"
+      },
+      {
+        "name": "Regina septemvittata",
+        "count": "1",
+        "notes": "n/kc"
+      },
+      {
+        "name": "Thamnophis sp.",
+        "count": "1",
+        "notes": "n/kc"
+      }
+    ],
+    "light_trap_overnite": [
+      {
+        "entry": "H. amblops - 1, 4"
+      },
+      {
+        "entry": "N. spectr. - 11 (30-38)"
+      },
+      {
+        "entry": "N. telescopus - 1, 41"
+      }
+    ],
+    "text": "Mox. sp. listed as also swimming: several unidentified (2–3 adults). Right margin notes include Mox. – CP drag? – 4 (50.2–55.7 m); M. erythr. 6 (33.8–48.0); M. sp. (slabform) 2 44.7, 38.4; H. nigr? 2 44.3, 58.8. ‘w/ REJ’ noted."
+  },
+  "TRANSCRIPTION NOTES": "Form type on page 1 is the NCSM Aquatic/Marine Field Data Sheet; page 2 is a handwritten species list with additional notes. Several items were difficult to read due to handwriting: DATE looks like “11 Oct 1977” but had overwriting; TIME appears to be two intervals (“18-1900 / 23-2400”). Principal drainage code read as “0601-147” but digits may differ. LAT/LONG decimals and trailing digits were hard to confirm; transcribed as 35.1276 N and 83.9822 W. Permit number last digit unclear (“NCMC 059?”). Collector names after R.E. Jenkins are partially illegible; transcribed as written with blanks/underscores. Method capture line had multiple items; included all text. Ecological data: stream width had both “30–40'” and a single value; entered the range. Many species names on page 2 are abbreviated; kept as written without expanding. Some counts annotated with “nt.” or “ret.”; included these as notes when not clear. The right margin contains additional Moxostoma notes with measurements that were difficult to read; captured in the free-text ‘text’ field."
+}

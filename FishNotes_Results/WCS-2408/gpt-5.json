@@ -1,0 +1,158 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "30 Apr 2013",
+    "TIME": "0940-1045",
+    "FIELD#": "WCS-2408",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "0060 - 013 Pee Dee",
+        "RIVER SUBBASINS": "Uwharrie",
+        "COUNTRY": "USA",
+        "ST/PROV": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": "Ecol. Assessment Team * Env. Serv. Sec."
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Montgomery",
+      "MAP SHEET": "",
+      "LOCALITY": "Uwharrie R., 1/4 mi reach above NC 109; Ca. 8.5 air mi NW Troy",
+      "LAT": "35.4327 N",
+      "LONG": "80.0196 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NC 0599",
+      "COLLECTORS": "W.C. Starnes, Jim Sweeney? & V.E. Stancil",
+      "METHOD CAPTURE": "boat elec",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small veg Piedmont river",
+      "ELEV.": "",
+      "STREAM WIDTH": "36 m",
+      "MAX DEPTH": "3 m +",
+      "CURRENT": "mod.",
+      "COLOR": "murky",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "bedrock, sandy silt",
+      "VEGETATION": "Justicia sp.",
+      "SHORE TYPE": "wooded"
+    },
+    "ACC.#": "11383",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "on back →"
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "taxon": "L. osseus",
+        "count": "30+",
+        "notes": ""
+      },
+      {
+        "taxon": "D. cepedianum",
+        "count": "1",
+        "notes": "DOB"
+      },
+      {
+        "taxon": "N. leptocephalus",
+        "count": "1",
+        "notes": "n/c"
+      },
+      {
+        "taxon": "E. oblongus (juv.)",
+        "count": "1",
+        "notes": "ret"
+      },
+      {
+        "taxon": "M. collapsum",
+        "count": "30+",
+        "notes": "n/e; Spent ♂"
+      },
+      {
+        "taxon": "Scart. sp.",
+        "count": "200+",
+        "notes": ""
+      },
+      {
+        "taxon": "A. catus",
+        "count": "1",
+        "notes": "ret."
+      },
+      {
+        "taxon": "A. brunneus",
+        "count": "20+",
+        "notes": "1 ret."
+      },
+      {
+        "taxon": "Ambloplites",
+        "count": "3-4",
+        "notes": "ret."
+      },
+      {
+        "taxon": "L. auritus",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "taxon": "L. macroch.",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "taxon": "L. microlop.",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "taxon": "M. dolomieu",
+        "count": "15+",
+        "notes": "2-3 ret+"
+      },
+      {
+        "taxon": "M. salmoides",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "taxon": "P. nigromac.",
+        "count": "11",
+        "notes": ""
+      },
+      {
+        "taxon": "darter",
+        "count": "1",
+        "notes": "seen; ?"
+      }
+    ],
+    "text": "V, 14/04"
+  },
+  "TRANSCRIPTION NOTES": [
+    "Form type on page 1 identified as 'NCSM Aquatic/Marine Field Data Sheet'.",
+    "Some handwriting difficult to read. Principal drainage code preceding 'Pee Dee' interpreted as '0060 - 013'.",
+    "Collectors: read as 'W.C. Starnes, Jim Sweeney? & V.E. Stancil' — the second surname and initials are uncertain; final letters of 'Stancil' also faint.",
+    "Method capture written as 'boat elec' (assumed shorthand for electrofishing boat).",
+    "General habitat phrase read as 'Small veg Piedmont river' — the word 'veg' is uncertain; could be another abbreviation.",
+    "Vegetation read as 'Justicia sp.' (water willow); handwriting consistent but not perfectly clear.",
+    "Marine ST/PROV field contains marginal note 'Ecol. Assessment Team * Env. Serv. Sec.'; included verbatim as written adjacent to that field.",
+    "Species page (page 2) is a free-form list. Several abbreviated generic/specific names retained as written:",
+    "- 'L. osseus' (likely Lepisosteus osseus);",
+    "- 'D. cepedianum' (gizzard shad);",
+    "- 'N. leptocephalus' (bluehead chub) — note after count read as 'n/c' but uncertain;",
+    "- 'E. oblongus (juv.)' interpretation uncertain due to messy handwriting;",
+    "- 'M. collapsum' with side note 'Spent ♂';",
+    "- 'Scart. sp.' left as written; exact genus uncertain;",
+    "- 'P. nigromac.' left as written; count read as '11' but could be 'II'.",
+    "Top-of-page scribble on page 2 transcribed as 'V, 14/04' (uncertain)."
+  ]
+}

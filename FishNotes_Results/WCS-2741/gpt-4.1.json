@@ -1,0 +1,111 @@
+{
+  "TRANSCRIPTION NOTES": "Some fields had overwritten or crossed-out text, which has been omitted as per instructions. Some handwritten species and locality information was moderately hard to interpret; these are transcribed to the best of my ability with ambiguous characters in double quotes or with possible interpretations. A couple of species/genus names and handwritten labels are best guesses, notably 'Awaous' and 'Sicydium punctatum'. Unclear abbreviations like '2 bp' under METHOD CAPTURE were included exactly as written. The structure for Page 1 follows the 'NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET' (NCSM form). Page 2 appears to be a free-form or notes-style species tally.",
+  
+  "page_1": {
+    "DATE": "25 Jul, 2009",
+    "TIME": "1020-1045",
+    "FIELD#": "WCS-2741",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "Puerto Rico",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Mun.: Patillas",
+      "MAP SHEET": "",
+      "LOCALITY": "Trib to Rio Jacaboa (from mouth to 75m upstream), ~100 m above (N of) Rt 7755 (off Rt 758), 3.2 air mi ESE Patillas",
+      "LAT": "17.9846 N",
+      "LONG": "65.9661 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Same as 2720",
+      "METHOD CAPTURE": "2 bp / Shallow",
+      "DEPTH CAPTURE": "0.1m",
+      "PRESERVATIVE": "ethanol"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Very small upland creek",
+      "ELEV.": "",
+      "STREAM WIDTH": "2m",
+      "MAX DEPTH": "0.3m",
+      "CURRENT": "mod",
+      "COLOR": "Clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "Small cobble, gravel, sand",
+      "VEGETATION": "",
+      "SHORE TYPE": "Small settlement"
+    },
+    "ACC.#": "12344",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+
+  "page_2": {
+    "species_list": [
+      {
+        "name": "Agonostomus",
+        "count": "",
+        "notes": "common"
+      },
+      {
+        "name": "Awaous",
+        "count": "",
+        "notes": "\"II\""
+      },
+      {
+        "name": "Dormitator",
+        "count": "",
+        "notes": "few"
+      },
+      {
+        "name": "Eleotris",
+        "count": "",
+        "notes": "\"II\""
+      },
+      {
+        "name": "Gobiomorus",
+        "count": "",
+        "notes": "few"
+      },
+      {
+        "name": "Sicydium punctatum?",
+        "count": "",
+        "notes": "very common"
+      },
+      {
+        "name": "Sicydium sp.?",
+        "count": "",
+        "notes": "few"
+      }
+    ],
+    "Vial #s": [
+      {
+        "range": "G-60 – 79",
+        "species": "Sicydium punctatum? (mostly blue males)"
+      },
+      {
+        "range": "G90 - 81",
+        "species": ""
+      },
+      {
+        "range": "H11 - H18",
+        "species": "Sicydium sp.?"
+      }
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1: the printed label 'LOCALITY' entry 'Bankwater area of Appomattox R.' might be 'Backwater'; collectors list 'GM Hixon, MG Gaston' uncertain on spelling; 'backes up from L. Chesdin' may read 'backs up from L. Chesdin'.",
+    "Page 2: many abbreviated species names are ambiguous (e.g. 'D. cepeda', 'Kh. glabous', 'Gambroacia holbrooki'); notation 'rett'd' and 'abundy' are unclear transcriptions of handwritten shorthand."
+  ],
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "5 Sept 2013",
+    "TIME": "1200-1330",
+    "FIELD#": "WCS-3015",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "Chesapeake Bay",
+        "RIVER SUBBASINS": "James / Appomattox",
+        "COUNTRY": "USA",
+        "ST/PROV.": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Chesterfield",
+      "MAP SHEET": "photos 53-60 / waypoints 32+33",
+      "LOCALITY": "Bankwater area of Appomattox R. (\"The Stump Field\") 9.4-9.8 air mi NW of Sutherland",
+      "LAT": "37.27967 / 37.30128 N",
+      "LONG": "77.63888 / 77.67777 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "VBGIF",
+      "COLLECTORS": "WC Starnes, GM Hixon, MG Gaston, L. A. Weaver (driver)",
+      "METHOD CAPTURE": "EF Boat (L. Allan Weaver)",
+      "DEPTH CAPTURE": "to 1 m",
+      "PRESERVATIVE": "Formalin etc."
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large flooded backwater area",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "1 m",
+      "CURRENT": "0",
+      "COLOR": "mod. turbid",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "silt",
+      "VEGETATION": "abundant SAV",
+      "SHORE TYPE": "wooded"
+    },
+    "ACC.#": "12926",
+    "ADD. NOTES/SPECIES LISTS ETC.": "backes up from L. Chesdin"
+  },
+  "page_2": {
+    "form_type": "Free‐form species list",
+    "species_list": [
+      {
+        "species": "D. cepeda",
+        "notes": "abundant"
+      },
+      {
+        "species": "C. carpio",
+        "notes": "common"
+      },
+      {
+        "species": "Not. crysoleucas",
+        "notes": "''"
+      },
+      {
+        "species": "A. catus",
+        "notes": "few 2 rett'd (1 clear D. Neely photo)"
+      },
+      {
+        "species": "A. nebulosus",
+        "notes": "''"
+      },
+      {
+        "species": "Exog region",
+        "notes": "common"
+      },
+      {
+        "species": "Gambroacia holbrooki",
+        "notes": "1"
+      },
+      {
+        "species": "Kh. glabous",
+        "notes": "2 obsvd"
+      },
+      {
+        "species": "L. macro",
+        "notes": "about"
+      },
+      {
+        "species": "L. microlepidus",
+        "notes": "1"
+      },
+      {
+        "species": "Perca flavescens",
+        "notes": "few"
+      },
+      {
+        "species": "E. fusiform",
+        "notes": "1 (ret'd)"
+      },
+      {
+        "species": "M. salmoides",
+        "notes": "abundy"
+      },
+      {
+        "species": "P. nigromac",
+        "notes": "few"
+      }
+    ]
+  }
+}

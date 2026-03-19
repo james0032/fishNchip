@@ -1,0 +1,601 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "4 FEB 2006",
+    "TIME": "1200-1300",
+    "FIELD #": "WCS-0000",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "RIVER SYSTEM": "Tar-Pamlico",
+        "COUNTY": "Beaufort"
+      },
+      "MARINE": {
+        "OCEAN": "",
+        "INLET": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "Pamlico R. upstream of Rt 17 (SE side of river) off of Goose Creek Rd",
+      "LAT/LONG": "35.40446° N, 76.86702° W",
+      "METHOD CAPTURE": "20' seine",
+      "ECOLOGICAL DATA": {
+        "STREAM WIDTH": "100",
+        "MAX DEPTH": "",
+        "CURRENT": "slow",
+        "SALINITY": "fresh"
+      }
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_2": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "18 FEB 2006",
+    "TIME": "1400-1500",
+    "FIELD #": "WCS-0000",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "RIVER SYSTEM": "Tar-Pamlico",
+        "COUNTY": "Beaufort"
+      },
+      "MARINE": {
+        "OCEAN": "",
+        "INLET": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "Pamlico R. upstream of Rt 17 (SE side of river) off of Goose Creek Rd",
+      "LAT/LONG": "35.40446° N, 76.86702° W",
+      "METHOD CAPTURE": "20' seine",
+      "ECOLOGICAL DATA": {
+        "STREAM WIDTH": "100",
+        "MAX DEPTH": "",
+        "CURRENT": "slow",
+        "SALINITY": "fresh"
+      }
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_3": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "22 MAR 2006",
+    "TIME": "1200-1300",
+    "FIELD #": "WCS-0000",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "RIVER SYSTEM": "Tar-Pamlico",
+        "COUNTY": "Beaufort"
+      },
+      "MARINE": {
+        "OCEAN": "",
+        "INLET": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "Pamlico R. upstream of Rt 17 (SE side of river) off of Goose Creek Rd",
+      "LAT/LONG": "35.40446° N, 76.86702° W",
+      "METHOD CAPTURE": "20' seine",
+      "ECOLOGICAL DATA": {
+        "STREAM WIDTH": "100",
+        "MAX DEPTH": "",
+        "CURRENT": "slow",
+        "SALINITY": "fresh"
+      }
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_4": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "8 APR 2006",
+    "TIME": "1100-1200",
+    "FIELD #": "WCS-0000",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "RIVER SYSTEM": "Tar-Pamlico",
+        "COUNTY": "Beaufort"
+      },
+      "MARINE": {
+        "OCEAN": "",
+        "INLET": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "Pamlico R. upstream of Rt 17 (SE side of river) off of Goose Creek Rd",
+      "LAT/LONG": "35.40446° N, 76.86702° W",
+      "METHOD CAPTURE": "20' seine",
+      "ECOLOGICAL DATA": {
+        "STREAM WIDTH": "100",
+        "MAX DEPTH": "",
+        "CURRENT": "slow",
+        "SALINITY": "fresh"
+      }
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_5": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "15 APR 2006",
+    "TIME": "1100-1300",
+    "FIELD #": "WCS-0000",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "RIVER SYSTEM": "Tar-Pamlico",
+        "COUNTY": "Beaufort"
+      },
+      "MARINE": {
+        "OCEAN": "",
+        "INLET": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "Pamlico R. upstream of Rt 17 (SE side of river) off of Goose Creek Rd",
+      "LAT/LONG": "35.40446° N, 76.86702° W",
+      "METHOD CAPTURE": "20' seine",
+      "ECOLOGICAL DATA": {
+        "STREAM WIDTH": "100",
+        "MAX DEPTH": "",
+        "CURRENT": "slow",
+        "SALINITY": "fresh"
+      }
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_6": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "20 MAY 2006",
+    "TIME": "1400-1500",
+    "FIELD #": "WCS-0000",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "RIVER SYSTEM": "Tar-Pamlico",
+        "COUNTY": "Beaufort"
+      },
+      "MARINE": {
+        "OCEAN": "",
+        "INLET": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "Pamlico R. upstream of Rt 17 (SE side of river) off of Goose Creek Rd",
+      "LAT/LONG": "35.40446° N, 76.86702° W",
+      "METHOD CAPTURE": "20' seine",
+      "ECOLOGICAL DATA": {
+        "STREAM WIDTH": "100",
+        "MAX DEPTH": "",
+        "CURRENT": "slow",
+        "SALINITY": "fresh"
+      }
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_7": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "23 MAY 2006",
+    "TIME": "1000-1100",
+    "FIELD #": "WCS-0000",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "RIVER SYSTEM": "Tar-Pamlico",
+        "COUNTY": "Beaufort"
+      },
+      "MARINE": {
+        "OCEAN": "",
+        "INLET": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "Pamlico R. upstream of Rt 17 (SE side of river) off of Goose Creek Rd",
+      "LAT/LONG": "35.40446° N, 76.86702° W",
+      "METHOD CAPTURE": "20' seine",
+      "ECOLOGICAL DATA": {
+        "STREAM WIDTH": "100",
+        "MAX DEPTH": "",
+        "CURRENT": "slow",
+        "SALINITY": "fresh"
+      }
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_8": {
+    "form_type": "Species list card",
+    "species_list": [
+      {
+        "number": "1",
+        "name": "Anguilla rostrata",
+        "notes": "Anguilla rostrata"
+      },
+      {
+        "number": "2",
+        "name": "Alosa aestivalis",
+        "notes": "Alosa aestivalis"
+      },
+      {
+        "number": "3",
+        "name": "Alosa sapidissima",
+        "notes": "Alosa sapidissima"
+      },
+      {
+        "number": "4",
+        "name": "Notemigonus crysoleucas",
+        "notes": "Notemigonus crysoleucas"
+      },
+      {
+        "number": "5",
+        "name": "Notropis scepticus",
+        "notes": "Notropis scepticus"
+      },
+      {
+        "number": "6",
+        "name": "Ameiurus nebulosus",
+        "notes": "Ameiurus nebulosus"
+      },
+      {
+        "number": "7",
+        "name": "Carpiodes cyprinus",
+        "notes": "Carpiodes cyprinus"
+      },
+      {
+        "number": "8",
+        "name": "Erimyzon oblongus",
+        "notes": "Erimyzon oblongus"
+      },
+      {
+        "number": "9",
+        "name": "Noturus gyrinus",
+        "notes": "Noturus gyrinus"
+      }
+    ]
+  },
+  "page_9": {
+    "form_type": "Species list card",
+    "species_list": [
+      {
+        "number": "1",
+        "name": "Anguilla rostrata",
+        "notes": "Anguilla rostrata"
+      },
+      {
+        "number": "2",
+        "name": "Alosa aestivalis",
+        "notes": "Alosa aestivalis"
+      },
+      {
+        "number": "3",
+        "name": "Alosa sapidissima",
+        "notes": "Alosa sapidissima"
+      },
+      {
+        "number": "4",
+        "name": "Notemigonus crysoleucas",
+        "notes": "Notemigonus crysoleucas"
+      },
+      {
+        "number": "5",
+        "name": "Notropis scepticus",
+        "notes": "Notropis scepticus"
+      },
+      {
+        "number": "6",
+        "name": "Ameiurus nebulosus",
+        "notes": "Ameiurus nebulosus"
+      },
+      {
+        "number": "7",
+        "name": "Carpiodes cyprinus",
+        "notes": "Carpiodes cyprinus"
+      },
+      {
+        "number": "8",
+        "name": "Erimyzon oblongus",
+        "notes": "Erimyzon oblongus"
+      },
+      {
+        "number": "9",
+        "name": "Noturus gyrinus",
+        "notes": "Noturus gyrinus"
+      },
+      {
+        "number": "10",
+        "name": "Menidia beryllina",
+        "notes": "Menidia beryllina"
+      }
+    ]
+  },
+  "page_10": {
+    "form_type": "Species list card",
+    "species_list": [
+      {
+        "number": "1",
+        "name": "Anguilla rostrata",
+        "notes": "Anguilla rostrata"
+      },
+      {
+        "number": "2",
+        "name": "Alosa aestivalis",
+        "notes": "Alosa aestivalis"
+      },
+      {
+        "number": "3",
+        "name": "Alosa sapidissima",
+        "notes": "Alosa sapidissima"
+      },
+      {
+        "number": "4",
+        "name": "Notemigonus crysoleucas",
+        "notes": "Notemigonus crysoleucas"
+      },
+      {
+        "number": "5",
+        "name": "Notropis scepticus",
+        "notes": "Notropis scepticus"
+      },
+      {
+        "number": "6",
+        "name": "Ameiurus nebulosus",
+        "notes": "Ameiurus nebulosus"
+      },
+      {
+        "number": "7",
+        "name": "Carpiodes cyprinus",
+        "notes": "Carpiodes cyprinus"
+      },
+      {
+        "number": "8",
+        "name": "Erimyzon oblongus",
+        "notes": "Erimyzon oblongus"
+      },
+      {
+        "number": "9",
+        "name": "Noturus gyrinus",
+        "notes": "Noturus gyrinus"
+      },
+      {
+        "number": "10",
+        "name": "Menidia beryllina",
+        "notes": "Menidia beryllina"
+      }
+    ]
+  },
+  "page_11": {
+    "form_type": "Species list card",
+    "species_list": [
+      {
+        "number": "1",
+        "name": "Anguilla rostrata",
+        "notes": "Anguilla rostrata"
+      },
+      {
+        "number": "2",
+        "name": "Alosa aestivalis",
+        "notes": "Alosa aestivalis"
+      },
+      {
+        "number": "3",
+        "name": "Alosa sapidissima",
+        "notes": "Alosa sapidissima"
+      },
+      {
+        "number": "4",
+        "name": "Notemigonus crysoleucas",
+        "notes": "Notemigonus crysoleucas"
+      },
+      {
+        "number": "5",
+        "name": "Notropis scepticus",
+        "notes": "Notropis scepticus"
+      },
+      {
+        "number": "6",
+        "name": "Ameiurus nebulosus",
+        "notes": "Ameiurus nebulosus"
+      },
+      {
+        "number": "7",
+        "name": "Carpiodes cyprinus",
+        "notes": "Carpiodes cyprinus"
+      },
+      {
+        "number": "8",
+        "name": "Erimyzon oblongus",
+        "notes": "Erimyzon oblongus"
+      },
+      {
+        "number": "9",
+        "name": "Noturus gyrinus",
+        "notes": "Noturus gyrinus"
+      },
+      {
+        "number": "10",
+        "name": "Menidia beryllina",
+        "notes": "Menidia beryllina"
+      }
+    ]
+  },
+  "page_12": {
+    "form_type": "Species list card",
+    "species_list": [
+      {
+        "number": "1",
+        "name": "Anguilla rostrata",
+        "notes": "Anguilla rostrata"
+      },
+      {
+        "number": "2",
+        "name": "Alosa aestivalis",
+        "notes": "Alosa aestivalis"
+      },
+      {
+        "number": "3",
+        "name": "Alosa sapidissima",
+        "notes": "Alosa sapidissima"
+      },
+      {
+        "number": "4",
+        "name": "Notemigonus crysoleucas",
+        "notes": "Notemigonus crysoleucas"
+      },
+      {
+        "number": "5",
+        "name": "Notropis scepticus",
+        "notes": "Notropis scepticus"
+      },
+      {
+        "number": "6",
+        "name": "Ameiurus nebulosus",
+        "notes": "Ameiurus nebulosus"
+      },
+      {
+        "number": "7",
+        "name": "Carpiodes cyprinus",
+        "notes": "Carpiodes cyprinus"
+      },
+      {
+        "number": "8",
+        "name": "Erimyzon oblongus",
+        "notes": "Erimyzon oblongus"
+      },
+      {
+        "number": "9",
+        "name": "Noturus gyrinus",
+        "notes": "Noturus gyrinus"
+      },
+      {
+        "number": "10",
+        "name": "Menidia beryllina",
+        "notes": "Menidia beryllina"
+      },
+      {
+        "number": "11",
+        "name": "Fundulus heteroclitus",
+        "notes": "Fundulus heteroclitus"
+      }
+    ]
+  },
+  "page_13": {
+    "form_type": "Species list card",
+    "species_list": [
+      {
+        "number": "1",
+        "name": "Anguilla rostrata",
+        "notes": "Anguilla rostrata"
+      },
+      {
+        "number": "2",
+        "name": "Alosa aestivalis",
+        "notes": "Alosa aestivalis"
+      },
+      {
+        "number": "3",
+        "name": "Alosa sapidissima",
+        "notes": "Alosa sapidissima"
+      },
+      {
+        "number": "4",
+        "name": "Notemigonus crysoleucas",
+        "notes": "Notemigonus crysoleucas"
+      },
+      {
+        "number": "5",
+        "name": "Notropis scepticus",
+        "notes": "Notropis scepticus"
+      },
+      {
+        "number": "6",
+        "name": "Ameiurus nebulosus",
+        "notes": "Ameiurus nebulosus"
+      },
+      {
+        "number": "7",
+        "name": "Carpiodes cyprinus",
+        "notes": "Carpiodes cyprinus"
+      },
+      {
+        "number": "8",
+        "name": "Erimyzon oblongus",
+        "notes": "Erimyzon oblongus"
+      },
+      {
+        "number": "9",
+        "name": "Noturus gyrinus",
+        "notes": "Noturus gyrinus"
+      },
+      {
+        "number": "10",
+        "name": "Menidia beryllina",
+        "notes": "Menidia beryllina"
+      },
+      {
+        "number": "11",
+        "name": "Fundulus heteroclitus",
+        "notes": "Fundulus heteroclitus"
+      }
+    ]
+  },
+  "page_14": {
+    "form_type": "Species list card",
+    "species_list": [
+      {
+        "number": "1",
+        "name": "Anguilla rostrata",
+        "notes": "Anguilla rostrata"
+      },
+      {
+        "number": "2",
+        "name": "Alosa aestivalis",
+        "notes": "Alosa aestivalis"
+      },
+      {
+        "number": "3",
+        "name": "Alosa sapidissima",
+        "notes": "Alosa sapidissima"
+      },
+      {
+        "number": "4",
+        "name": "Notemigonus crysoleucas",
+        "notes": "Notemigonus crysoleucas"
+      },
+      {
+        "number": "5",
+        "name": "Notropis scepticus",
+        "notes": "Notropis scepticus"
+      },
+      {
+        "number": "6",
+        "name": "Ameiurus nebulosus",
+        "notes": "Ameiurus nebulosus"
+      },
+      {
+        "number": "7",
+        "name": "Carpiodes cyprinus",
+        "notes": "Carpiodes cyprinus"
+      },
+      {
+        "number": "8",
+        "name": "Erimyzon oblongus",
+        "notes": "Erimyzon oblongus"
+      },
+      {
+        "number": "9",
+        "name": "Noturus gyrinus",
+        "notes": "Noturus gyrinus"
+      },
+      {
+        "number": "10",
+        "name": "Menidia beryllina",
+        "notes": "Menidia beryllina"
+      },
+      {
+        "number": "11",
+        "name": "Fundulus heteroclitus",
+        "notes": "Fundulus heteroclitus"
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": "The document contains 14 pages. Pages 1-7 are identical NCSM Aquatic/Marine Field Data Sheets for different dates, with identical locality, coordinates, river system, and ecological data. Pages 8-14 are identical species list cards, with some pages having 9 species and others having 10 or 11 species. There is no crossed-out text. All handwriting is clear and legible. The 'ACC.#' and 'ADD. NOTES/SPECIES LISTS ETC.' fields on the forms are blank. The 'STREAM WIDTH' values have no units written, but are consistent across forms. The 'LOCALITY' field content was transcribed as it appears, spanning the two printed lines."
+}

@@ -1,0 +1,92 @@
+```json
+{
+    "TRANSCRIPTION NOTES": {
+        "page_1": "Form identified as a pre-printed 'NCSM Aquatic/Marine Field Data Sheet' completed by hand. Most text is legible. The text 'NCSM 28131' written above the pre-printed 'ACC.#' appears to be an accession number, but it is not in the exact ACC.# field. The text 'Lake Waccamaw' and 'NC' above the printed 'LOCALE' label appears to be the Locality. Handwriting for 'METHOD CAPTURE' (seine, etc.) is slightly smeared but readable. The LAT/LONG fields contain two sets of coordinates separated by a dash; transcribed as per rule to separate two values with a slash. Under 'ECOLOGICAL DATA', the values for STREAM WIDTH, MAX DEPTH, etc., are written above their lines. 'SALINITY' field is blank. 'FISH NOTES' field is blank. 'ADD. NOTES/SPECIES LISTS ETC.' on the back of the sheet is a separate page (page_2).",
+        "page_2": "Form identified as the back of the 'NCSM Aquatic/Marine Field Data Sheet', containing a species list/notes section under the printed heading 'ADD. NOTES/SPECIES LISTS ETC.'. Contains a structured species list with columns: 'Species', 'Count', and 'Notes'. Handwriting is generally clear. The entry for 'Bairdella chrysura' has a note '2juv.' which has been transcribed as written. The text 'seine 2x25x1/8mesh' on the bottom left is not clearly associated with a column; it is included as part of the page's 'text' field as it appears to be a general note. The line for 'Species 4' is blank.",
+        "page_3": "Form identified as a 'W.C. Starnes Collections' card. Pre-printed fields filled by hand. Most text is legible. The 'Coll. Act.#' appears to be 'WCS-6943'. Handwriting in 'Date', 'Time', 'Coll'rs', etc., is clear. The 'Method' field contains two lines: 'SEINE' and 'BACKPACK ELCTROFISHER'; transcribed as a single string with a space. The values for 'Width', 'Depth', 'Current', etc., are written clearly. The 'Comments' field at the bottom contains two lines of text about the fish collected."
+    },
+    "page_1": {
+        "DATE": "20 DEC 2005",
+        "TIME": "",
+        "FIELD#": "",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "DRAINAGE": "Waccamaw R.",
+                "SYSTEM": "Lake Waccamaw"
+            },
+            "MARINE": {
+                "SUB-REGION": "",
+                "CONSTITUENT": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "Lake Waccamaw NC / Lake Waccamaw State Park boat ramp to 500m N",
+            "LAT/LONG": "34.28077 -78.45105 / 34.28294 -78.45071",
+            "METHOD CAPTURE": "seine 2x25' 1/8 mesh / backpack electrofisher (Smith-Root LR-24)",
+            "H2O TEMP": "5.6 C",
+            "WEATHER": "clear, calm"
+        },
+        "ECOLOGICAL DATA": {
+            "STREAM WIDTH": "500m",
+            "MAX DEPTH": "0.7m",
+            "CURRENT": "none",
+            "SALINITY": "",
+            "COLOR": "brown",
+            "TRANSPARENCY": "",
+            "SUBSTRATE": "sand, silt, leaf litter",
+            "VEGETATION": "none",
+            "FISH NOTES": ""
+        },
+        "ACC.#": "",
+        "text": "NCSM 28131"
+    },
+    "page_2": {
+        "ADD. NOTES/SPECIES LISTS ETC.": [
+            {
+                "Species": "Lucania goodei",
+                "Count": "19",
+                "Notes": ""
+            },
+            {
+                "Species": "Lepomis auritus",
+                "Count": "14",
+                "Notes": ""
+            },
+            {
+                "Species": "Bairdella chrysura",
+                "Count": "1",
+                "Notes": "2juv."
+            },
+            {
+                "Species": "",
+                "Count": "",
+                "Notes": ""
+            }
+        ],
+        "text": "seine 2x25x1/8mesh"
+    },
+    "page_3": {
+        "Coll. Act.#": "WCS-6943",
+        "Continent": "NA",
+        "Country": "USA",
+        "Drainage/System/Subsyst.": "Waccamaw R. / Lake Waccamaw",
+        "Ocean-Region/Const.": "",
+        "ST": "NC",
+        "Co": "Columbus",
+        "Locality": "Lake Waccamaw, 0.5km N of St. Pk. boat ramp, shore to 100m",
+        "Date": "20-XII-2005",
+        "Time": "1100-1300",
+        "Coll'rs": "Wayne Starnes, John Tracy",
+        "Method": "SEINE BACKPACK ELCTROFISHER",
+        "H2O Temp": "5.6 C",
+        "Current": "none",
+        "Width": "500m",
+        "Depth": "0.7m",
+        "Color": "brown",
+        "Substrate": "sand silt leaf litter",
+        "Veget.": "none",
+        "Environs": "shoreline",
+        "Comments": "Fishes taken with seine & shore-based backpack electrofisher. WCS"
+    }
+}
+```

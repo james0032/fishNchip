@@ -1,0 +1,118 @@
+{
+  "TRANSCRIPTION NOTES": "All handwriting was difficult to read and some values were unclear. Most field entries were legible, but some specific data points required guesses. Identified forms include NCSM Aquatic/Marine Field Data Sheet and W.C. Starnes Collections card.",
+  "page_1": {
+    "DATE": "13 Jun 1998",
+    "TIME": "1400-2000",
+    "FIELD#": "WCS-0912",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": "Am. Samoa"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I. South Shore, Pago Pago Harbor in Pago Pago",
+      "LAT": "14.2250 / 170.68680",
+      "LONG": "",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "See 0897",
+      "COLLECTORS": "W.C. & L.B. Starnes, P. Batty",
+      "METHOD CAPTURE": "angling",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small/large stream, upland/lowland, swamp, beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "276",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Drainage/System": "Pacific O.",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "Tutuila I. South Shore, Pago Pago",
+    "Date": "6/13/98",
+    "Time": "19:00",
+    "Coll'rs": "W.C. Starnes, P. Batty",
+    "Method": "angling",
+    "H2O Temp": "15",
+    "Current": "",
+    "Width": "",
+    "Depth": "1 / 1.5",
+    "Substrate": "sand rubble",
+    "Veget.": "",
+    "Shore": "",
+    "Comments": "",
+    "No. Spns.": "",
+    "Species": "",
+    "No. Spns.": "",
+    "Species": "1 - Therapon jarbua - reg. spn. cont."
+  },
+  "page_3": {
+    "Species": [
+      {
+        "name": "Apogon kallopterus",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Lutjanus fulvues",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Therapon",
+        "count": "",
+        "notes": ""
+      }
+    ],
+    "text": ""
+  },
+  "page_4": {
+    "Species": [
+      {
+        "name": "Apogon kallopterus",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Lutjanus fulvues",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Therapon",
+        "count": "",
+        "notes": ""
+      }
+    ],
+    "text": ""
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Form type on page_1 identified as NCSM Aquatic/Marine Field Data Sheet.",
+    "Locality field contained additional illegible scribbles near US highways, these were omitted.",
+    "Shore Type 'rip- & understrand' is an uncertain reading.",
+    "Species names on page_2 'Lagetra appendic?', 'Hy. ancivis', 'N. telescopus', and 'Eth. smutzer' are uncertain transcriptions."
+  ],
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "9 Nov 2011",
+    "TIME": "1730-1800",
+    "FIELD#": "WCS-2969",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N.-Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Miss./Ohio",
+          "RIVER SUBBASINS": "Tenn./Little"
+        },
+        "COUNTRY": "USA",
+        "ST./PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Blount",
+      "MAP SHEET": "",
+      "LOCALITY": "Little R shoal area 50-150 m below 5.3 air mi. CHZ. of Maryville",
+      "LAT": "35.7865",
+      "LONG": "-83.8932",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "TWRA 1189",
+      "COLLECTORS": "See 2967",
+      "METHOD CAPTURE": "bp shocker / 12' seine",
+      "DEPTH CAPTURE": "to 1 m+",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "small upland river",
+      "ELEV.": "25-50 m",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "2 m",
+      "CURRENT": "very strong",
+      "COLOR": "murky",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "small rubble, cobble, large of gravel/sand/silt",
+      "VEGETATION": "",
+      "SHORE TYPE": "rip- & understrand"
+    },
+    "ACC.#": "12642",
+    "ADD. NOTES/SPECIES LISTS ETC.": "up to 1 ft. collecting somewhat difficult"
+  },
+  "page_2": {
+    "form_type": "Handwritten species tally",
+    "species_list": [
+      {
+        "species": "Lagetra appendic?",
+        "count": "1"
+      },
+      {
+        "species": "Campostoma anomalum",
+        "count": "common few"
+      },
+      {
+        "species": "Hy. ancivis",
+        "count": "few"
+      },
+      {
+        "species": "Notropis leuciodus",
+        "count": "11"
+      },
+      {
+        "species": "N. telescopus",
+        "count": "10"
+      },
+      {
+        "species": "others?",
+        "count": ""
+      },
+      {
+        "species": "Hypentelium nigricans",
+        "count": "few"
+      },
+      {
+        "species": "Not. altus",
+        "count": "2"
+      },
+      {
+        "species": "Cottus carolinae",
+        "count": "few"
+      },
+      {
+        "species": "Eth. jessiae",
+        "count": "few"
+      },
+      {
+        "species": "Eth. ruf.",
+        "count": "common"
+      },
+      {
+        "species": "Eth. smutzer",
+        "count": "few"
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "page_1": {
+    "type": "Species list card",
+    "header": "SACREMENTO/PIT",
+    "Coll#": "1379",
+    "Locality and date": "Hat Creek ¼ mi above Cal 299 @ 10 mi W Fall River Mills, Shasta Co., Cal. 17 June 1981. W & L Starnes",
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Lampetra lethophaga ?",
+        "count": "5",
+        "notes": "(ammocoetes)"
+      },
+      {
+        "number": "02",
+        "name": "Catostomus occidentalis",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "03",
+        "name": "Cottus klamathensis",
+        "count": "26",
+        "notes": "(19 juv)"
+      }
+    ],
+    "Determination": "Det WCS 12/81"
+  },
+  "page_2": {
+    "form_type": "W. C. STARNES COLLECTIONS",
+    "Coll. Act.#": "1379",
+    "Continent": "N. Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Sacramento/",
+    "Ocean-Region/Const.": "Pit ?",
+    "ST": "Cal.",
+    "Co": "Shasta",
+    "Locality": "Hat Cr. 1/4 mi above Cal. 299 @ 10 mi W Fall R. Mills",
+    "Date": "17 June 1981",
+    "Time": "",
+    "Coll'rs": "W + L S.",
+    "Method": "12' seine",
+    "H2O Temp": "62°",
+    "Current": "fast",
+    "Width": "40-50",
+    "Depth": "2-5'",
+    "Color": "clear",
+    "Substrate": "gravel-sand, boulder",
+    "Veget.": "varied submergt.",
+    "Environs": "field, bluff, sparse riparian vegt.",
+    "Comments": "Cottus from vegt."
+  },
+  "TRANSCRIPTION NOTES": "Page 1 is a typed species list card. The header intentionally transcribed as 'SACREMENTO/PIT' (misspelling matches the card). Page 2 is a W. C. Starnes Collections card. The entry for 'Ocean-Region/Const.' appears to read 'Pit ?'—the character after 'Pit' is unclear. Locality uses '@' before '10 mi W Fall R. Mills'; this symbol may represent 'at/about'; handwriting could also be read as 'c'. 'Method' reads as '12' seine' (assumed 12-foot seine, but unit not specified). 'H2O Temp' recorded as '62°' without specifying F or C. 'Current' appears as 'fast' with possible overwritten text underneath. 'Veget.' written as 'varied submergt.' and 'vegt.' abbreviations were preserved as written."
+}

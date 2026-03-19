@@ -1,0 +1,62 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "general": "Page 1 is a W.C. Starnes Collections card, partially handwritten. Page 2 is a handwritten species list card with additional field info.",
+    "page_1": "Some handwriting is slightly difficult but mostly legible. 'Swift CR' interpreted as 'Swift Creek'. Water temperature not given. Some abbreviations interpreted (e.g., 'MUD' for substrate, 'O' for current).",
+    "page_2": "Species names handwritten, some letters unclear but best interpreted with fish species knowledge. 'L' abbreviations interpreted as 'L.' (genus or shorthand). Some overwriting and strikethroughs ignored as per instructions. Date confirmed from first card. 'Data 7/2/75' handwritten at bottom interpreted as data entry or verification date."
+  },
+  "page_1": {
+    "Coll. Act.#": "386",
+    "Continent": "NAm",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "Neuse",
+    "ST": "N.C.",
+    "Co": "Pitt",
+    "Locality": "Swift Cr at Co. Rd. 1126",
+    "Date": "6/27/75",
+    "Time": "",
+    "Coll'rs": "Starnes, Betson",
+    "Method": "Seine",
+    "H2O Temp": "",
+    "Current": "O",
+    "Width": "5-20",
+    "Depth": "2'",
+    "Color": "",
+    "Substrate": "Mud",
+    "Veget.": "",
+    "Environs": "Old channel / woods",
+    "Comments": "List flow O; isolated pools, fish concentrated"
+  },
+  "page_2": {
+    "System": "Neuse",
+    "Date": "6/27/75",
+    "Collection #": "NU.1",
+    "Locality": "Swift Cr. at Co. Rd. 1126",
+    "Co.": "Pitt",
+    "St.": "N.C.",
+    "Depth": "2'",
+    "Width": "5-20'",
+    "Current": "O",
+    "Shore": "Old channel / woods",
+    "Temp": "",
+    "Substrate": "Mud",
+    "Collectors": "Starnes, Betson",
+    "Notes": "Flow O, isolated pools, fish concentrated",
+    "Collection Data": [
+      {"No.": "1", "Species": "Esox americanus americanus", "No. coll'd": "3", "Cat. #": ""},
+      {"No.": "2", "Species": "Notemigonus crysoleucas", "No. coll'd": "10", "Cat. #": ""},
+      {"No.": "3", "Species": "Eumingus collenys", "No. coll'd": "6", "Cat. #": ""},
+      {"No.": "4", "Species": "Ictalur natalis", "No. coll'd": "7", "Cat. #": ""},
+      {"No.": "5", "Species": "I. nebulosus", "No. coll'd": "1", "Cat. #": ""},
+      {"No.": "6", "Species": "Gambrus affinis", "No. coll'd": "18", "Cat. #": ""},
+      {"No.": "7", "Species": "Aphredoderus sayanus", "No. coll'd": "1", "Cat. #": ""},
+      {"No.": "8", "Species": "Centrachus marginatus", "No. coll'd": "1", "Cat. #": ""},
+      {"No.": "9", "Species": "Enneacanthus gloriosus", "No. coll'd": "3", "Cat. #": ""},
+      {"No.": "10", "Species": "Seyomii anitor", "No. coll'd": "5", "Cat. #": ""},
+      {"No.": "11", "Species": "L. gibbosum", "No. coll'd": "8", "Cat. #": ""},
+      {"No.": "12", "Species": "L. gulosem", "No. coll'd": "3", "Cat. #": ""},
+      {"No.": "13", "Species": "L. iracinthum", "No. coll'd": "4", "Cat. #": ""}
+    ],
+    "Additional Notes": "Released: 13\" Ictalum, 5-6 foot, many Seyomii, Gambrus, Notemigonus; Data 7/2/75; 2/6/83"
+  }
+}

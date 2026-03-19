@@ -1,0 +1,117 @@
+{
+    "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet. All handwriting is relatively clear. The METHOD CAPTURE line has '20' and '2 person' written above and below the line; all text was transcribed. The REGIONAL DATA, FRESHWATER section is blank. Page 2 is a free-form species list. The list is written in a tabular format on a grid. Most species entries are clear; notes for Cyprinella galactura (line 12) are smudged and difficult to read. The 'Species Name' and 'Count' headings were transcribed as written in the first row, but the rest of the entries appear under 'species' and 'count' keys in the array. Some entries lack a count. The bottom-left text 'Mud' and 'Gravel' could not be associated with a specific column and are included in the 'notes' for the final two entries. The final line 'Misc. fish and larvae' is also treated as a species list entry.",
+    "page_1": {
+        "DATE": "22 APR 1994",
+        "TIME": "0930-1130",
+        "FIELD#": "WCS-1405",
+        "REGIONAL DATA": {
+            "FRESHWATER": {},
+            "MARINE": {
+                "CONTINENT": "",
+                "OCEAN": "",
+                "COUNTRY": "USA",
+                "SEA": "",
+                "STATE": "NC",
+                "COUNTY": "SWAIN"
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "NANTAHALA RIVER JUST BEFORE BRIDGE",
+            "LAT/LONG": "35.3033  /  35.3026",
+            "METHOD CAPTURE": "20' SEINE, 2 PERSON",
+            "STREAM WIDTH": "25m",
+            "MAX DEPTH": "1.0m",
+            "CURRENT": "FAST",
+            "SALINITY": "",
+            "BOTTOM": "ROCK, GRAVEL",
+            "VEGETATION": "NONE",
+            "COLLECTORS": "WAYNE STARNES, MIKE PIERSON",
+            "AIR TEMP": "",
+            "WATER TEMP": "12C",
+            "HABITAT": "RUN"
+        },
+        "ECOLOGICAL DATA": {
+            "ACC.#": "",
+            "ADD. NOTES/SPECIES LISTS ETC.": "SEE BACK"
+        }
+    },
+    "page_2": {
+        "species_list": [
+            {
+                "Species Name": "SPECIES NAME",
+                "Count": "COUNT",
+                "notes": ""
+            },
+            {
+                "species": "Cyprinella galactura",
+                "count": "10",
+                "notes": "all > 40mm SL"
+            },
+            {
+                "species": "Clinostomus funduloides",
+                "count": "1",
+                "notes": "70mm SL"
+            },
+            {
+                "species": "Hyperteilium etowanum",
+                "count": "12",
+                "notes": "5 > 60mm SL"
+            },
+            {
+                "species": "Rhinichthys cataractae",
+                "count": "8",
+                "notes": ""
+            },
+            {
+                "species": "Semotilus atromaculatus",
+                "count": "6",
+                "notes": ""
+            },
+            {
+                "species": "Noturus insignis",
+                "count": "1",
+                "notes": ""
+            },
+            {
+                "species": "Percina aurantiaca",
+                "count": "2",
+                "notes": ""
+            },
+            {
+                "species": "Etheostoma rufilineatum",
+                "count": "4",
+                "notes": ""
+            },
+            {
+                "species": "Cottus bairdi",
+                "count": "3",
+                "notes": ""
+            },
+            {
+                "species": "Moxostoma sp.",
+                "count": "2",
+                "notes": "larvae (very small)"
+            },
+            {
+                "species": "Cyprinella galactura",
+                "count": "",
+                "notes": "4 juv. (?) 20mm SL"
+            },
+            {
+                "species": "Mud",
+                "count": "7",
+                "notes": ""
+            },
+            {
+                "species": "Gravel",
+                "count": "1",
+                "notes": ""
+            },
+            {
+                "species": "Misc. fish and larvae",
+                "count": "",
+                "notes": ""
+            }
+        ]
+    }
+}

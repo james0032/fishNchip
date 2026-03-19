@@ -1,0 +1,89 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1 identified as NCSM Aquatic/Marine Field Data Sheet; uncertain parsing of LAT/LONG minute notation and exact punctuation",
+    "Locality description on page 1 is lengthy and partially abbreviated ('Pale lagoon at S airport')",
+    "Collector names abbreviated as 'W.C. Starnes, P. Batty'; space/time fields blank",
+    "Page 2 identified as W.C. Starnes Collections card; width and environs blank, 'Shore' noted as 'grassy (airport)'",
+    "Page 3 is a free‐form handwritten note card; printed dot‐matrix text on that card was illegible beyond the two fish names",
+    "Page 4 is a free‐form typed species note; header '0917 x' and two species names"
+  ],
+  "page_1": {
+    "DATE": "14 Jul 1978",
+    "TIME": "",
+    "FIELD#": "WCS-0917",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I., east shore, ca. 3.5 air mi SW Pago Pago, entrance channel to Pale lagoon at S airport",
+      "LAT": "14° 33.30 S",
+      "LONG": "176° 7080 W",
+      "OTHER COORDS": "",
+      "VESSEL": "52",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "SU 0917",
+      "COLLECTORS": "W.C. Starnes, P. Batty",
+      "METHOD CAPTURE": "angling",
+      "DEPTH CAPTURE": "7 m +",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Drainage/System": "Pacific O.",
+    "W.C. STARNES": "",
+    "Collr.#": "0917",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "Tutuila I., E. shore, Pala lagoon entrance channel",
+    "Date": "6/14/78",
+    "Time": "",
+    "Coll'rs": "W.C. Starnes, P. Batty",
+    "Method": "angling",
+    "H2O Temp.": "28°",
+    "Current": "strong tidal",
+    "Width": "",
+    "Depth": "20+ ft",
+    "Substrate": "rocky",
+    "Veget.": "",
+    "Shore": "grassy (airport)",
+    "Environs": "",
+    "Comments": ""
+  },
+  "page_3": {
+    "text": "Epinephelus merra ?\nApogon exostigma"
+  },
+  "page_4": {
+    "text": "0917 x\nEpinephelus merra?\nApogon exostigma"
+  }
+}

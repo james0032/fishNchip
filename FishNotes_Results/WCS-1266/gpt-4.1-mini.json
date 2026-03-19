@@ -1,0 +1,107 @@
+{
+  "page_1": {
+    "Coll. Act.#": "1266",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Everglades",
+    "Ocean-Region/Const.": "Broward",
+    "ST": "Fla.",
+    "Co": "Palm Beach",
+    "Locality": "N-S canal just above Hillsboro Canal",
+    "Date": "20 Aug 1980",
+    "Time": "",
+    "Coll'rs": "W & L S., J. Taylor & S. Dial (FAD)",
+    "Method": "seine",
+    "H2O Temp": "85",
+    "Current": "",
+    "Width": "50-75",
+    "Depth": "1-6'",
+    "Color": "dark",
+    "Substrate": "sand, rocks, concrete",
+    "Veget.": "turbentid",
+    "Environs": "spillway pool, high sandy banks w/ brush",
+    "Comments": "26.3284 n   80.1287 w Agonostomus from below spillway - black water - fast water"
+  },
+  "page_2": {
+    "DATE": "20 Aug 1980",
+    "TIME": "",
+    "FIELD#": "WCS-1266",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Fla. Minor",
+        "RIVER SUBBASINS": "coast Hillsboro (0071-015)",
+        "COUNTRY": "USA",
+        "ST./PROV.": "FL"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Palm Beach",
+      "MAP SHEET": "",
+      "LOCALITY": "North-South Canal by S Military Trail (SE 8800) Sp hist below water control structure ca 200 m N Hillsboro Canal in SW Boca Raton",
+      "LAT": "26.3284 N",
+      "LONG": "80.1284 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W C Starnes, LB Starnes, J. Taylor, S Dial",
+      "METHOD CAPTURE": "12' Seine",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "just N of Deerfield Lakes area",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "But the time of this col. Military TR ended ca 1000 ft S with Railroad col N at SW 18th Ave"
+  },
+  "page_3": {
+    "species": [
+      {"number": "01", "name": "Gaumbusia affinis", "count": 6, "notes": ""},
+      {"number": "02", "name": "Heterandria formosa", "count": 1, "notes": ""},
+      {"number": "03", "name": "Labidesthes sicculus", "count": 9, "notes": ""},
+      {"number": "04", "name": "Menidia berylinna", "count": 126, "notes": ""},
+      {"number": "05", "name": "Centropomus undecimalis", "count": 1, "notes": "juv"},
+      {"number": "06", "name": "Lepomis macrochirus", "count": 1, "notes": ""},
+      {"number": "07", "name": "Diapterus plumieri", "count": 3, "notes": ""}
+    ]
+  },
+  "page_4": {
+    "species_continued": [
+      {"number": "08", "name": "Eucinostomus argenteus", "count": 19, "notes": ""},
+      {"number": "09", "name": "Agonostomus monticola", "count": 2, "notes": ""},
+      {"number": "10", "name": "Lophogobius cyprinoides", "count": 1, "notes": ""}
+    ],
+    "Det.": "WCS 1/81"
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Some cursive handwriting was difficult to fully distinguish but was transcribed as accurately as possible. 'Turbentid' in Veget. may be 'turbentid' or an unclear word.",
+    "page_2": "Multi-line locality and notes sections combined. Small edits and overwriting on locality and coordinates made exact transcription challenging but rechecked for best accuracy. No time was given.",
+    "page_3 and page_4": "Species list was typed clearly, no legibility issues.",
+    "form_types": {
+      "page_1": "W.C. Starnes Collections card",
+      "page_2": "NCSM Aquatic/Marine Field Data Sheet",
+      "page_3": "Species list card",
+      "page_4": "Species list card continued"
+    }
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "18 July 2009",
+    "TIME": "1415-1615",
+    "FIELD#": "WCS-2731",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "Puerto Rico",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Atlantic",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": "Puerto Rico"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Mun.: Luquillo",
+      "MAP SHEET": "",
+      "LOCALITY": "Northeast coast; Luquillo at Playa Azul (by Calle Luquillo Blvd)",
+      "LAT": "18.386 N",
+      "LONG": "65.7163 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Same as 2720"
+    },
+    "METHOD CAPTURE": "snorkel and hand net; 30' seine bag",
+    "DEPTH CAPTURE TO (m)": "to 1 m",
+    "PRESERVATIVE": "",
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Beach area w/ open sand swale, grass bed and old fringe reef ~100 m off shore",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "1.5 m",
+      "CURRENT": "",
+      "COLOR": "Cloudy",
+      "TEMP": "",
+      "SALINITY": "full sea",
+      "TIDE": "rising",
+      "BOTTOM TYPE": "sandy, coral rubble, some coral",
+      "VEGETATION": "",
+      "SHORE TYPE": "beach w/ pipe + sea-wall"
+    },
+    "ACC.#": "12344",
+    "ADD. NOTES/SPECIES LISTS ETC.": "Reef coral largely dead; grass bed severely degraded. #1 seine haul yielded single juv. (anchovy?). on back ->"
+  },
+  "page_2": {
+    "form_type": "Notes/species list (back of NCSM Field Data Sheet)",
+    "text": "2-3 juv., wrasses & parrotfish plus below",
+    "species_list": [
+      {
+        "vial_tag_numbers": "55-56",
+        "species": "Acanthurus",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "vial_tag_numbers": "57-58",
+        "species": "Thalassoma?",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "vial_tag_numbers": "59",
+        "species": "Stegastes?",
+        "count": "",
+        "notes": "blue/yellow juv"
+      },
+      {
+        "vial_tag_numbers": "60",
+        "species": "Sparisoma?",
+        "count": "",
+        "notes": "juv"
+      },
+      {
+        "vial_tag_numbers": "61-63",
+        "species": "Stegastes?",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "vial_tag_numbers": "64-67",
+        "species": "H. bivittatus",
+        "count": "",
+        "notes": "y"
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": [
+    "Form identified as NCSM Aquatic/Marine Field Data Sheet (front and back).",
+    "Top right of page 1 has a handwritten check mark/date '8/3/09' not tied to any field; omitted.",
+    "LOCALITY text before/after the clearly legible parts was partially illegible; only readable portions were transcribed ('Northeast coast; Luquillo at Playa Azul (by Calle Luquillo Blvd)').",
+    "LAT/LONG: LAT clearly reads '18.386 N'. LONG interpreted as '65.7163 W' but some digits were faint.",
+    "METHOD CAPTURE: read as 'snorkel and hand net; 30' seine bag' — first word 'snorkel' was abbreviated on the sheet.",
+    "ECOLOGICAL DATA: Several entries are uncertain due to handwriting. 'SHORE TYPE' interpreted as 'beach w/ pipe + sea-wall', though the second word may be 'concrete wall'. 'TIDE' interpreted as 'rising'.",
+    "ACC.# interpreted as '12344' though final digit could be ambiguous.",
+    "ADD. NOTES on page 1 had additional hard-to-read phrasing; transcribed the clearest parts about coral being largely dead, grass bed degraded, and a single juvenile caught.",
+    "Page 2 heading 'Vial/tag #'s' used as the basis for the species list. Species names with question marks are as written by the author. The final entry reads 'H. bivittatus y' — the 'y' was preserved literally."
+  ]
+}

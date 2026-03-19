@@ -1,0 +1,72 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a W.C. Starnes Collections card; some handwritten place-names and the drainage/system line were difficult to read and are transcribed as they appear. The county abbreviation and the “82 air” notation are uncertain. Page 2 is free-form notes referencing a Delorme map and GoogleEarth; text is transcribed verbatim. Page 3 is a species list card; several count annotations for N. girardi are ambiguous, and the signature at bottom is illegible. Form types: page_1 = W.C. Starnes Collections card, page_2 = free-form notes, page_3 = species list card.",
+  "page_1": {
+    "Collection": {
+      "W.C. STARNES COLLECTIONS": "WCS-0813",
+      "Coll#": "AK/CM-1813"
+    },
+    "Drainage/System": "Pleuvey/cinnamon Stn Sta. Co. Knopfisher 82 air",
+    "Locality": "Cinnamon R. at Rte. 51, 7.4 mi. E. of Oberne",
+    "Date": "22 July 1977",
+    "Time": "1800",
+    "Coll'rs": "W.C.S.",
+    "Method": "12 seines",
+    "H2O Temp": "68°F",
+    "Current": "mod.",
+    "Width": "50-100'",
+    "Depth": "1-4'",
+    "Substrate": "sand & mud",
+    "Veget.": "",
+    "Color": "turbid",
+    "Shore": "field",
+    "Comments": "36.11550 N 98.16849 (Google) — Appear highway has been relocated since 1977"
+  },
+  "page_2": {
+    "text": "Delorme map still shows older routes. Coordinates taken at the old crossing site (now called \"20 Road\" according to GoogleEarth). W. Starnes 12/1/2013"
+  },
+  "page_3": {
+    "header": {
+      "Coll#": "AK/CM-1",
+      "RecordDate": "WCS 12/2013"
+    },
+    "species_list": [
+      {
+        "species": "Hybognathus placitus",
+        "qualifier": "✓",
+        "notes": "105"
+      },
+      {
+        "species": "Notropis bairdi",
+        "qualifier": "✓",
+        "notes": "58 (10=UT)"
+      },
+      {
+        "species": "N. girardi",
+        "qualifier": "",
+        "notes": "9 8 (10=UT) 46-mesn"
+      },
+      {
+        "species": "N. percobromus ? athelniodes ?",
+        "qualifier": "",
+        "notes": "3"
+      },
+      {
+        "species": "Fundulus kansae ✓ stat.",
+        "qualifier": "",
+        "notes": "10 / 7"
+      },
+      {
+        "species": "Gambusia affinis ✓",
+        "qualifier": "",
+        "notes": "2"
+      },
+      {
+        "species": "Lepomis juv. morriclirus - ? ✓",
+        "qualifier": "",
+        "notes": "1"
+      }
+    ],
+    "Determination": "Det. WCS 1/Feb/1979",
+    "signature": "/ Indoral"
+  }
+}

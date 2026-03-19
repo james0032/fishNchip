@@ -1,0 +1,100 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a North Carolina State Museum of Natural Sciences Aquatic/Marine Field Data Sheet, with some handwritten and some printed fields. Some handwritten field and locality notes have lines connecting them across the form (handled as continuations). Several locations have semi-legible names due to handwriting: 'Lows', 'lower', 'Lowa', etc. (appears to be 'Lower' for 'Lower tidal portions'). Several species/genus codes (e.g., 'L.', 'M.', 'F.', 'Pom.') on page 2 may refer to common scientific abbreviations; transcribed as written. Some species names are hard to read but best guesses are used where possible—uncertain readings are flagged below. Handwriting for three species is ambiguous ('Chanan', 'F. dimph.'), but structure clearly indicates a list format. No information was omitted except for crossed-out text. No free text or species data was missed. Page 2 appears to be the back of the field sheet, devoted to a species list/no Hybognathus, Erimyzon, or M. str.' annotation, and some notes.",
+  
+  "page_1": {
+    "HEADER": {
+      "Institution": "North Carolina State Museum of Natural Sciences",
+      "Form Type": "AQUATIC/MARINE FIELD DATA SHEET",
+      "DATE": "4 Sept 2013",
+      "TIME": "0730-1130",
+      "FIELD#": "WCS-3012"
+    },
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Chesapeake Bay",
+          "RIVER SUBBASINS": "Potomac"
+        },
+        "COUNTRY": "USA",
+        "ST/PROV.": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "photos": "14-33",
+      "waypoints": "24-27",
+      "COUNTIES": "Fairfax–Prince William",
+      "MAP SHEET": "",
+      "LOCALITY": "Powell's Cr. lower tidal portions, Kane Co. (downriver reach), and Belmont Bay area S.E. of Home R. & adjacent Potomac, 2.5.2.1 mi. ESE. etc. Woodbridge",
+      "LAT": "38.64900 / 38.6382",
+      "LONG": "77.19647 / 77.27278",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "VDGIF",
+      "COLLECTORS": "See: 3010",
+      "METHOD CAPTURE": "EF boat",
+      "DEPTH CAPTURE TO": "2m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "tidal creek + adjacent embayment",
+      "(small/ large stream, upland/lowland, swamp, beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "2-3 m",
+      "CURRENT": "slg.",
+      "COLOR": "Very clear",
+      "TEMP": "",
+      "SALINITY": "low",
+      "TIDE": "",
+      "BOTTOM TYPE": "silt/sand",
+      "VEGETATION": "emerg. hyd., lil., some coontail, & other",
+      "SHORE TYPE": "Wooded"
+    },
+    "ACC.#": "12926",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+
+  "page_2": {
+    "Notes": "Same as 3010",
+    "Species Notes": "Except: No Hybognathus, Erimyzon, M. str.",
+    "species_list": [
+      {
+        "species": "L. macro.",
+        "notes": "Common"
+      },
+      {
+        "species": "L. gulosus",
+        "notes": "\""
+      },
+      {
+        "species": "L. microlepid.",
+        "notes": "few"
+      },
+      {
+        "species": "M. salmonides",
+        "notes": "abundant"
+      },
+      {
+        "species": "Chanan",
+        "notes": ""
+      },
+      {
+        "species": "F. dimph.",
+        "notes": "abund."
+      },
+      {
+        "species": "Pom. nigro.",
+        "notes": "Common"
+      }
+    ]
+  }
+}

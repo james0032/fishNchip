@@ -1,0 +1,119 @@
+```json
+{
+    "TRANSCRIPTION NOTES": {
+        "page_1": {
+            "form_type": "NCSM Aquatic/Marine Field Data Sheet (front)",
+            "notes": [
+                "DATE field includes 'May' which is overwritten with a scribble, transcribed as 'May' as it appears to be the intended month.",
+                "LAT/LONG values are clearly written. Dashes indicate start and end points, transcribed with a forward slash as per instructions.",
+                "METHOD CAPTURE includes 'slightly' written above the line, transcribed as part of the field value.",
+                "STREAM WIDTH, MAX DEPTH, TEMP, SALINITY, OXYGEN, and pH values are written above their respective lines.",
+                "In ECOLOGICAL DATA, checkboxes are clearly marked for 'Freshwater' and 'Day'.",
+                "All other fields are clear and legible."
+            ]
+        },
+        "page_2": {
+            "form_type": "NCSM Aquatic/Marine Field Data Sheet (back) & Species List Card",
+            "notes": [
+                "Page appears to be a combination of the back of the NCSM form and a separate species list card taped or attached to it.",
+                "The 'COLLECTING INFORMATION' section at the top matches the back of the NCSM form. Fields are clear.",
+                "The section below is a standard species list card. Column headers are 'SPECIES' and 'COUNT'. 'NOTES' column is present but not used.",
+                "Species names are clearly written. 'F. diaphanus' is a known abbreviation for *Fundulus diaphanus*.",
+                "The numeral '3' in the count for *Fundulus heteroclitus* is slightly stylized but unambiguous.",
+                "All checkboxes on the species list card are unchecked."
+            ]
+        }
+    },
+    "page_1": {
+        "DATE": "10-13 May 1993",
+        "TIME": "0830-1100",
+        "FIELD#": "WCS-1253",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "CONTINENT": "No. America",
+                "COUNTRY": "U.S.A.",
+                "STATE": "N.C.",
+                "COUNTY": "Carteret",
+                "DRAINAGE": "Newport R."
+            },
+            "MARINE": {
+                "CONTINENT": "",
+                "COUNTRY": "",
+                "STATE": "",
+                "COUNTY": "",
+                "DRAINAGE": ""
+            }
+        },
+        "LOCALITY": "Rte 101 crossing, about 1/2 mi. E of junction with Rte 24\nca. 2 mi E of sea-level canal on Rte 101.",
+        "LAT_LONG": "34.73667 N - 34.73630 N / 76.74033 W - 76.74033 W",
+        "METHOD CAPTURE": "Seine, 6.1 m slightly saline",
+        "STREAM_WIDTH": "5-6 mt",
+        "MAX_DEPTH": "0.8 mt",
+        "TEMP": "22.5 C",
+        "SALINITY": "slight",
+        "OXYGEN": "7.6 ppm",
+        "pH": "7.3",
+        "ECOLOGICAL_DATA": {
+            "HABITAT_TYPE": {
+                "Marine": false,
+                "Freshwater": true,
+                "Brackish": false
+            },
+            "SAMPLING_PERIOD": {
+                "Day": true,
+                "Night": false
+            },
+            "CURRENT": "sluggish",
+            "BOTTOM": "mud",
+            "COVER": "",
+            "VEGETATION": "none",
+            "WEATHER": "sunny",
+            "REMARKS": ""
+        },
+        "ACC#": "",
+        "ADD._NOTES_SPECIES_LISTS_ETC.": ""
+    },
+    "page_2": {
+        "COLLECTING_INFORMATION": {
+            "ACC.#_ASSIGNED": "",
+            "CATALOGED_BY": "",
+            "DATE_CATALOGED": "",
+            "NO._OF_SPECIMENS": "",
+            "FIXATIVE": "",
+            "OTHER_DATA": ""
+        },
+        "SPECIES_LIST": [
+            {
+                "SPECIES": "Menidia beryllina",
+                "COUNT": "50",
+                "NOTES": ""
+            },
+            {
+                "SPECIES": "F. heteroclitus",
+                "COUNT": "3",
+                "NOTES": ""
+            },
+            {
+                "SPECIES": "F. diaphanus",
+                "COUNT": "3",
+                "NOTES": ""
+            }
+        ],
+        "SPECIES_LIST_CARD_FIELDS": {
+            "TOTAL_NO._FISH": "",
+            "TOTAL_NO._SPECIES": "",
+            "SALINITY_ZONE": {
+                "OLIGOHALINE": false,
+                "MESOHALINE": false,
+                "POLYHALINE": false,
+                "EHALINE": false
+            },
+            "SAMPLER": {
+                "SEINE": false,
+                "TRAWL": false,
+                "OTHER": false
+            }
+        }
+    }
+}
+```

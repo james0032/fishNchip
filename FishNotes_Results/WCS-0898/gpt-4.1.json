@@ -1,0 +1,125 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a North Carolina State Museum of Natural Sciences Aquatic/Marine Field Data Sheet. Some text is handwritten on top of printed fields and a few corrections/overwrites were present but mostly legible. On Page 2, the locality blurs into 'S. shore' and 'behind Rainmaker Hotel', but these are fairly clear; handwriting is cramped but decipherable. The line for 'Current' on Page 2 is abbreviated as 'tidal'. Page 3 handwritten species list is faint. 'Adiorx' and 'Flammee' may be slightly misspelled or archaic names, but this is what is visible. Page 4 is a neatly handwritten species list, but writing out 'Adiorx' may be an alternate spelling or misspelling of 'A. diadema'.",
+  "page_1": {
+    "FORM_TYPE": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "7 Jun 1978",
+    "TIME": "1900-2000",
+    "FIELD#": "WCS-0898",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Amer. Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "S. shore,",
+      "LOCALITY": "Tutuila I., Pago Pago Harbor at Utulei \n(behind Rainmaker Hotel)",
+      "LAT": "14.2349 S",
+      "LONG": "170.6840 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W. & S. 11",
+      "METHOD CAPTURE": "angling",
+      "DEPTH CAPTURE": "to 5m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "(small/large stream, upland/lowland, swamp; beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "FORM_TYPE": "W.C. Starnes Collections card",
+    "Coll. Act.#": "0898",
+    "Continent": "",
+    "Country": "Am. Samoa",
+    "Drainage/System/Subsyst.": "Pacific O.",
+    "Ocean-Region/Const.": "",
+    "ST": "",
+    "Co": "",
+    "Locality": "Tutuila I., S. coast Pago Pago Bay at Utulei, behind Rainmaker Hotel",
+    "Date": "6/7/78",
+    "Time": "19-2000",
+    "Coll'rs": "W. & S.",
+    "Method": "angling",
+    "H2O Temp": "85°",
+    "Current": "tidal",
+    "Width": "",
+    "Depth": "1-15'",
+    "Color": "",
+    "Substrate": "rocky",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "- Jack in large open cont."
+  },
+  "page_3": {
+    "Species list": [
+      {
+        "species": "Cheilodipterus macrodon",
+        "additional": ""
+      },
+      {
+        "species": "Caranx sexfasciatus",
+        "additional": ""
+      },
+      {
+        "species": "Adiorx diadema (black dorsal)",
+        "additional": ""
+      },
+      {
+        "species": "A. tieris?",
+        "additional": ""
+      },
+      {
+        "species": "Flammee sammara",
+        "additional": ""
+      }
+    ]
+  },
+  "page_4": {
+    "Species list": [
+      {
+        "species": "Cheilodipterus macrodon"
+      },
+      {
+        "species": "Caranx sexfasciatus"
+      },
+      {
+        "species": "Adiorx diadema"
+      },
+      {
+        "species": "A. tieris?"
+      },
+      {
+        "species": "Flammee sammara"
+      }
+    ]
+  }
+}

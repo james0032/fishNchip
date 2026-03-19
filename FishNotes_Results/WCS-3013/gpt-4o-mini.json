@@ -1,0 +1,57 @@
+{
+  "TRANSCRIPTION NOTES": "Form type: NCSM Aquatic/Marine Field Data Sheet. Some entries are difficult to read due to handwriting. The second page contains mixed notes related to the first page's collection data.",
+  "page_1": {
+    "DATE": "Sept. 2013",
+    "TIME": "2150-1300",
+    "FIELD#": "WCS-3013",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Chesapeake Bay",
+          "RIVER SUBBASINS": "Potomac"
+        },
+        "COUNTRY": "USA",
+        "ST. PROV.": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Prince William",
+      "MAP SHEET": "W & E",
+      "LOCALITY": "Powells Qy, Lower 3rd reach 88 OF CSX RR\nbridge on m. ENE Dumfries",
+      "LAT": "38.58325 / 38.5845 N",
+      "LONG": "77.2485 / 77.2647",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "VDGIF",
+      "COLLECTORS": "See 3010",
+      "METHOD CAPTURE": "EF boat",
+      "DEPTH CAPTURE": "to 2 m",
+      "PRESERVATIVE": "eth."
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large tidal creek",
+      "ELEV.": "",
+      "STREAM WIDTH": "2 m",
+      "MAX DEPTH": "low / med. high",
+      "CURRENT": "sl. ug. color",
+      "TIDE": "",
+      "BOTTOM TYPE": "silt, sand, etc.",
+      "VEGETATION": "SAV",
+      "SHORE TYPE": "wooded"
+    },
+    "ACC.#": "129216",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "text": "Same as 3010\nexcept:\nNo Hybopsis, E. simpson, M. sax.\n\nplus\nChannel - 3 (1 catfish)\nE. olmstade - 3 ret'd etc.\nFund. diaphanous - abundant."
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Field# is unclear due to smudging. Some text looks overwritten.",
+    "page_2": "Some letters or numbers might be misread due to the handwriting."
+  },
+  "page_1": {
+    "DATE": "15 May 1990",
+    "TIME": "",
+    "FIELD#": "WCS-0082",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "010-163",
+        "BASIN (entering sea)": "Miss.",
+        "RIVER SUBBASINS": "Little"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "COUNTRY": "USA",
+        "ST/PROV": "TN"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Blount",
+      "LOCALITY": "Little R. at US 411, 5.1 mi ENE of Maryville",
+      "LAT": "35.966 N",
+      "LONG": "83.8839 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, D.A. Stiner, R.A. Kucera",
+      "METHOD CAPTURE": "seine",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "small upland river",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "0062",
+      "Drainage/System": "Tenn. Little.",
+      "ST": "Blount",
+      "Locality": "Little R. at US 411",
+      "Date": "15 May 1990",
+      "Time": "",
+      "Coll'rs": "W.C. Starnes, D.A. Stiner, R.A. Kucera",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Color": "",
+      "Shore": "",
+      "Comments": "F. monophylla - 1 (species list attached)"
+    }
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "page_1": {
+    "form_type": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES - AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "22 Oct 1977",
+    "TIME": "",
+    "FIELD#": "WCS0850",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "No. Am.",
+        "PRINCIPAL DRAINAGE": "Miss.",
+        "BASIN (entering sea)": "Ohio",
+        "RIVER SUBBASINS": "Green",
+        "COUNTRY": "USA",
+        "ST./PROV.": "Ky"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Casey",
+      "MAP SHEET": "",
+      "LOCALITY": "Green R. at Rt 1640, 0.5 mi N of US 127 & Dunnville, 9.1 mi SSW Liberty",
+      "LAT": "37.2061 N",
+      "LONG": "85.0068 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W. & L. Starnes",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2174"
+  },
+  "page_2": {
+    "form_type": "Species list card header",
+    "header": {
+      "System": "Ohio/Green",
+      "Co.": "Casey",
+      "St.": "Ky.",
+      "Name": "W.C. STARNES",
+      "Date": "10/22/??",
+      "Time": "14:50",
+      "Coll#": "WCS 850",
+      "Locality": "Green R. at Ky 1640 1/2 mi N of US 127 & Dunnville",
+      "Coll'rs.": "W. & L. S.",
+      "Method": "seine",
+      "H2O Temp": "55",
+      "Current": "strong - mod",
+      "Width": "75",
+      "Depth": "1-3'",
+      "Substrate": "chert gravel",
+      "Veget.": "",
+      "Shore": ""
+    },
+    "species_list": [],
+    "text": "To 3x5 12/83"
+  },
+  "page_3": {
+    "form_type": "W. C. STARNES COLLECTIONS card",
+    "Coll. Act.#": "858",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "",
+    "Continent": "N. AM",
+    "Country": "USA",
+    "ST": "KY",
+    "Co": "CASEY",
+    "Locality": "GREEN RIVER AT KY 1640 1/2 MI N OF US 127 AND DUNNVILLE",
+    "Date": "10/22/??",
+    "Time": "14-1500",
+    "Coll'rs": "W & L S",
+    "Method": "SEINE",
+    "H2O Temp": "~55",
+    "Current": "STRONG - MOD",
+    "Width": "75",
+    "Depth": "1-3'",
+    "Color": "",
+    "Substrate": "CHERT GRAVEL",
+    "Veget.": "",
+    "Environs": "BRUSH - WOODS",
+    "Comments": ""
+  },
+  "page_4": {
+    "form_type": "Species list card",
+    "header": "OHIO/GREEN    Coll# 850",
+    "locality_and_date": "Green R. at Ky Rt 1640 1/2 mi N of US 27 & Dunnville, Casey Co., Ky. 22 Oct 1981. W. & L. Starnes",
+    "species_list": [
+      {
+        "no": "01",
+        "species": "Campostoma anomalum",
+        "count": "9",
+        "notes": "d/c"
+      },
+      {
+        "no": "02",
+        "species": "Notropis cornutus",
+        "count": "2",
+        "notes": "\""
+      },
+      {
+        "no": "03",
+        "species": "N. spilopterus",
+        "count": "7",
+        "notes": ""
+      },
+      {
+        "no": "04",
+        "species": "Hypentelium nigricans",
+        "count": "1",
+        "notes": "d/c"
+      },
+      {
+        "no": "05",
+        "species": "Noturus elegans",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "no": "06",
+        "species": "Etheostoma bellum",
+        "count": "13",
+        "notes": ""
+      },
+      {
+        "no": "07",
+        "species": "E. caeruleum",
+        "count": "14",
+        "notes": ""
+      },
+      {
+        "no": "08",
+        "species": "E. zonale",
+        "count": "",
+        "notes": "handwritten \"bellum\" next to entry; original count appears crossed out"
+      },
+      {
+        "no": "09",
+        "species": "E. zonale",
+        "count": "1",
+        "notes": "d/c Det WCS 6/81"
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": [
+    "Page 1 is the NCSM Aquatic/Marine Field Data Sheet. Several small marginal notes were present but not clearly tied to a specific field (e.g., 'Data copied 9/00' near the ST./PROV. area and a tiny string that looks like '0101-24..' near LOCALE). These were not placed into specific fields.",
+    "Page 1 year was difficult to read; it appears as '1977'. Other pages list the date as 10/22/?? and a typed species card (page 4) states 22 Oct 1981; discrepancy retained as written on each page.",
+    "Page 1 collectors handwriting looked like 'W.C. r L.B. Starnes'; interpreted from accompanying cards as 'W. & L. Starnes'.",
+    "Page 2 (species card header) had faint/overwritten handwriting. 'System' interpreted as 'Ohio/Green'. Date shows '10/22/??' (final two digits not legible).",
+    "Page 2 included a non-field note at bottom right: 'To 3x5 12/83'.",
+    "Page 3 (W. C. Starnes Collections card) shows Coll. Act.# '858', while the other pages refer to Coll#/Field# 850. Both values are preserved as written on their respective pages.",
+    "Page 3 date shows '10/22/??' (final digits illegible). Time recorded as '14-1500'.",
+    "Page 4 (typed species list) uses 'US 27' in the locality, whereas pages 1–3 have 'US 127'; transcribed exactly as each page shows.",
+    "On page 4, line 08 had 'E. zonale' with a handwritten 'bellum' beside it and the typed count appears struck out; the count was left blank and the note recorded. Line 09 lists 'E. zonale 1 d/c' with 'Det WCS 6/81'."
+  ]
+}

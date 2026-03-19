@@ -1,0 +1,80 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 identified as W.C. Starnes Collections card; unclear reading of 'Time' field (entered as 'ft. min.'); possible mis-reading of Ocean-Region/Const. ('Coosa/Flatlands') and Veget. ('present'). Page 2 identified as NCSM Aquatic/Marine Field Data Sheet; circled number '6093-016' not part of printed fields and thus ignored; handwritten 'ori' in locality likely 'air' mi but transcribed as seen; MAP SHEET and ecological fields left blank on form.",
+  "page_1": {
+    "form_type": "W.C. Starnes Collections",
+    "Coll. Act.#": "1424",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Mobile/pla.",
+    "Ocean-Region/Const.": "Coosa/Flatlands",
+    "ST": "TN",
+    "Co": "Polk",
+    "Locality": "Conasauga R. - Mineewanga G. c. 4 mi E US411",
+    "Date": "11 May 1981",
+    "Time": "ft. min.",
+    "Coll'rs": "W.C.S. - G. Joswiak - L. Ostrowski",
+    "Method": "seine",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "40 ft",
+    "Depth": "1-4 ft",
+    "Color": "clear",
+    "Substrate": "gravel-cobble, bedrock",
+    "Veget.": "present",
+    "Environs": "",
+    "Comments": "seined w/ first orange band - BD"
+  },
+  "page_2": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "11 May 1981",
+    "TIME": "",
+    "FIELD#": "WCS-1424",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Mobile",
+        "RIVER SUBBASINS": "Atl. coastal. Conasauga",
+        "COUNTRY": "USA",
+        "ST./PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Polk",
+      "MAP SHEET": "",
+      "LOCALITY": "Conasauga R. + Mineewanga C. + ca 2.6 ori mi E US 411, 11.5 air mi S Benton",
+      "LAT": "35.0042°N",
+      "LONG": "84.6905°W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. & L.B. Starnes, G. Joswiak, L. Ostrowski",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1: Typed species list card titled 'PUGET SOUND/L. WASHINGTON'.",
+    "Page 2: W.C. STARNES COLLECTIONS card. 'H2O Temp' marked '~65°'; two times '*1800' and '2000' interpreted as '1800 / 2000'.",
+    "Page 3: Free-form notes; uncertain spelling 'Mylocephalus', and truncated 'Oncorh-'."
+  ],
+  "page_1": {
+    "title": "PUGET SOUND/L. WASHINGTON",
+    "Coll#": "1413",
+    "Locality": "Lake Washington at Sandy Point & Swamp Creek, King Co., Wash.",
+    "Date": "3 July 1981",
+    "Collectors": "W & L Starnes",
+    "Species List": [
+      {
+        "No": "01",
+        "Name": "Oncorhynchus kisutch",
+        "Count": "1"
+      },
+      {
+        "No": "02",
+        "Name": "O. tshawytscha",
+        "Count": "1"
+      },
+      {
+        "No": "03",
+        "Name": "Gasterosteus aculeatus",
+        "Count": "1"
+      },
+      {
+        "No": "04",
+        "Name": "Cottus asper",
+        "Count": "22"
+      }
+    ],
+    "Det": "WCS 8/81"
+  },
+  "page_2": {
+    "form_type": "W. C. STARNES COLLECTIONS",
+    "Coll. Act.#": "1413",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Puget Sound / L. Wash.",
+    "Ocean-Region/Const.": "",
+    "ST": "Wa.",
+    "Co": "King",
+    "Locality": "Lake Washington - Sandy Pt. & Swamp Cr.",
+    "Date": "3 July 1981",
+    "Time": "1800 / 2000",
+    "Coll'rs": "W. & L. S.",
+    "Method": "25' seine",
+    "H2O Temp": "65°",
+    "Current": "",
+    "Width": "",
+    "Depth": "1-4+'",
+    "Color": "clear",
+    "Substrate": "grey rubble, rip-rap",
+    "Veget.": "some algae",
+    "Environs": "grass, shore rip-rap, bush",
+    "Comments": "seining very difficult due to rubble & clarity. Nite seining got no better results. (over)"
+  },
+  "page_3": {
+    "text": "Mylocephalus - apparently in deeper water??\nAlso seined trib. to Swamp Cr.: Oncorh- Salmon smelts & Salmo sp. - N/R"
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "COUNTIES field uncertain: transcript '2 Municipios Canóvanas' based on handwritten '2 Municipio Cañovanas'",
+    "LOCALITY partially obscured; interpreted as 'Rio Canóvanas off rd RT 185, 4.25 miles S Canóvanas'",
+    "PERMIT field unclear; reads 'PR DNR to NCSM'",
+    "COLLECTORS list uncertain after 'E.N.B.'; transcribed as 'Buttermore'",
+    "METHOD CAPTURE uncertain; reads '2 bp shocker'",
+    "PRESERVATIVE uncertain; reads 'formol ethanol'",
+    "CURRENT ambiguous; reads 'torrent / mod'",
+    "BOTTOM TYPE included multiple substrates; combined into one string",
+    "Species names on page 2 uncertain: 'Dliwonus', 'Gobiomorus', 'Awaous'; copied handwritten text",
+    "ID ranges on page 2 partly illegible, transcribed '38-4b' as seen",
+    "Misc handwritten 'A-1 - [crossed out] A-37' included under preliminary_ID_notes"
+  ],
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "15 July 2005",
+    "TIME": "1130-1200",
+    "FIELD#": "WCS-2720",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Rio Grande",
+          "RIVER SUBBASIN": "de Loiza"
+        },
+        "COUNTRY": "Puerto Rico",
+        "ST/PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "2 Municipios Canóvanas",
+      "MAP SHEET": "OFF",
+      "LOCALITY": "Rio Canóvanas off rd RT 185, 4.25 miles S Canóvanas",
+      "LAT": "18.3166 N",
+      "LONG": "65.8886 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "PR DNR to NCSM",
+      "COLLECTORS": "W.C. Starnes, G.M. Hayes, P.B. Cooney & E.N.B. Buttermore",
+      "METHOD CAPTURE": "2 bp shocker",
+      "DEPTH CAPTURE": "to 1 m",
+      "PRESERVATIVE": "formol ethanol"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large high gradient creek",
+      "ELEV.": "",
+      "STREAM WIDTH": "20-30",
+      "MAX DEPTH": "2 m +",
+      "CURRENT": "torrent / mod",
+      "TEMPERATURE": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "bouldery, cobbly, coarse gravel, sand/silt",
+      "VEGETATION": "algae",
+      "SHORE TYPE": "riprap / trash",
+      "COLOR": "clear"
+    },
+    "ACC.#": "12344",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "NCSM SITE #1E"
+  },
+  "page_2": {
+    "form_type": "Free-form notes / species tally",
+    "initial_species_counts": [
+      {
+        "species": "Anguilla",
+        "count": "3-4"
+      },
+      {
+        "species": "Agonostomus",
+        "count": "20-30"
+      },
+      {
+        "species": "Dliwonus",
+        "count": "1-2"
+      },
+      {
+        "species": "Gobiomorus",
+        "count": "3-4"
+      },
+      {
+        "species": "Sicydium spp.",
+        "notes": "Extremely abundant"
+      }
+    ],
+    "invertebrates": [
+      {
+        "species": "Xiphocaraus elongatus"
+      },
+      {
+        "species": "Red claw crayfish"
+      },
+      {
+        "species": "snails"
+      }
+    ],
+    "preliminary_ID_notes": [
+      "A-1 - [crossed out] A-37"
+    ],
+    "notes": "Electric blue-green sheen to bi punctatum (esp A-23 & A-24); DNA vials/tags; tissue samples",
+    "dna_sample_assignments": [
+      {
+        "ID_range": "A-1-2",
+        "species": "Agonostomus"
+      },
+      {
+        "ID_range": "A-3-4",
+        "species": "Gobiomorus"
+      },
+      {
+        "ID_range": "A-5",
+        "species": "Awaous"
+      },
+      {
+        "ID_range": "A-6-16",
+        "species": "large Sicydium"
+      },
+      {
+        "ID_range": "17-26",
+        "species": "small Sicydium"
+      },
+      {
+        "ID_range": "27-34",
+        "species": "large Sicydium"
+      },
+      {
+        "ID_range": "35",
+        "species": "small Sicydium"
+      },
+      {
+        "ID_range": "36-37",
+        "species": "Anguilla"
+      },
+      {
+        "ID_range": "38-4b",
+        "species": "large Sicydium"
+      },
+      {
+        "ID_range": "47",
+        "species": "1 punctatum & C. blue"
+      }
+    ]
+  }
+}

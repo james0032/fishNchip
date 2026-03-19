@@ -1,0 +1,112 @@
+{
+  "page_1": {
+    "NCSM AQUATIC / MARINE FIELD DATA SHEET": {
+      "DATE": "21 Nov 2017",
+      "TIME": "0900-1600",
+      "FIELD#": "WCS-19760",
+      "REGIONAL DATA": {
+        "FRESHWATER": {
+          "STATE/PROV.": "TN",
+          "COUNTY": "Scott",
+          "DRAINAGE": "Cumberland"
+        },
+        "MARINE": {
+          "OCEAN": "",
+          "REGION": "",
+          "SECTOR": ""
+        }
+      },
+      "LOCALE DATA / COLLECTING INFORMATION": {
+        "LOCALITY": "Clear Fork, New River, at Hwy 297, along Ramp Rd., 2.8 mi SE Robbins",
+        "LAT./LONG.": "36.31965° / -84.54173°",
+        "ACCESS": "bridge on Ramp Rd. W of Hwy 297",
+        "METHOD CAPTURE": "100' seine",
+        "COLLECTORS": "R. D. B. , M. S. H."
+      },
+      "ECOLOGICAL DATA": {
+        "STREAM WIDTH": "10-15 m",
+        "MAX DEPTH": "0.5 m",
+        "CURRENT": "slow-moderate",
+        "SUBSTRATE": "grav-sand-bould",
+        "VEGETATION": "none",
+        "SALINITY": "",
+        "H2O TEMP.": "",
+        "CONDUCTIVITY": "",
+        "pH": "",
+        "COLOR": "clear"
+      },
+      "ACC.#": "WCS-19760"
+    },
+    "text": ""
+  },
+  "page_2": {
+    "Species List": [
+      {
+        "Number": "1",
+        "Species": "Campostoma sp.",
+        "Count": "",
+        "Notes": ""
+      },
+      {
+        "Number": "2",
+        "Species": "Etheostoma rufilineatum",
+        "Count": "2",
+        "Notes": ""
+      },
+      {
+        "Number": "3",
+        "Species": "Etheostoma stigmaeum",
+        "Count": "",
+        "Notes": ""
+      },
+      {
+        "Number": "4",
+        "Species": "Percina caprodes",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "Number": "5",
+        "Species": "Rhinichthys atratulus",
+        "Count": "",
+        "Notes": ""
+      },
+      {
+        "Number": "6",
+        "Species": "Rhinichthys cataractae",
+        "Count": "2",
+        "Notes": ""
+      },
+      {
+        "Number": "7",
+        "Species": "Semotilus atromaculatus",
+        "Count": "",
+        "Notes": ""
+      },
+      {
+        "Number": "8",
+        "Species": "Luxilus chrysocephalus",
+        "Count": "",
+        "Notes": ""
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "identified_form_type": "NCSM Aquatic/Marine Field Data Sheet",
+      "notes": [
+        "The LAT./LONG. field contains two values separated by a slash, possibly indicating start and end points, but the form only has one set of coordinate lines. The two values are transcribed as written, separated by ' / '. The METHOD CAPTURE field ('100' seine') is clear, though the apostrophe after '100' may indicate feet.",
+        "Handwritten initials for COLLECTORS are partially uncertain. They appear to be 'R. D. B.' and 'M. S. H.'.",
+        "In ECOLOGICAL DATA, 'SUBSTRATE' is abbreviated as 'grav-sand-bould'.",
+        "All other empty fields on the form were left blank."
+      ]
+    },
+    "page_2": {
+      "identified_form_type": "Species list card",
+      "notes": [
+        "Handwritten species list with 'Number', 'Species', 'Count', and 'Notes' columns. Only a few species have counts filled in. All 'Notes' fields are blank. The species names appear to be standard scientific names and are transcribed as written.",
+        "Number '1' is listed as 'Campostoma sp.'."
+      ]
+    }
+  }
+}

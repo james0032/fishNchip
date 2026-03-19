@@ -1,0 +1,92 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1 identified as NCSM Aquatic/Marine Field Data Sheet.",
+    "DATE field '1 Jun 1978' legibility assumed, last digit of year smudged.",
+    "LOCALITY 'Tutuila I., Bsouth shore, Pago Pago Harbor at oil jetty' – letter before 'south' unclear (B vs S).",
+    "ACC.# handwritten '2176' could alternatively be '2/76'.",
+    "Page 2 identified as W.C. Starnes Collections card.",
+    "Coll.# on page 2 transcribed as '0921-25' (dash and '25' annotation present but ambiguous).",
+    "Co. field on page 2 'Am. Samoa' – 'Co.' treated as Country here.",
+    "Coll'rs on page 2 transcribed as 'W.C. & S.' – letters unclear.",
+    "Depth field on page 2 '20 ft' – handwritten '20t' interpreted as '20 ft'.",
+    "Substrate field on page 2 'rock & ?' – second substrate type unreadable.",
+    "Free‐form scribble '14.2721 170.6910' at bottom of page 2 not tied to any printed field.",
+    "Page 3 appears to be a free‐form species tally note."
+  ],
+  "page_1": {
+    "DATE": "1 Jun 1978",
+    "TIME": "",
+    "FIELD#": "WCS-0921",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I., Bsouth shore, Pago Pago Harbor at oil jetty",
+      "LAT": "14.2370",
+      "LONG": "170.680",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "See 6857",
+      "COLLECTORS": "W.C. & B. Starnes",
+      "METHOD CAPTURE": "angling",
+      "DEPTH CAPTURE TO": "to 2 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": "",
+      "ACC.#": "2176",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  },
+  "page_2": {
+    "Drainage/System": "Pacif. O.",
+    "Coll.#": "0921-25",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "Tutuila I., Pago Pago Harbor, oil jetty",
+    "Date": "6/1/78",
+    "Time": "",
+    "Coll'rs": "W.C. & S.",
+    "Method": "angling",
+    "H2O Temp": "85°",
+    "Current": "",
+    "Width": "",
+    "Depth": "20 ft",
+    "Substrate": "rock & ?",
+    "Veget.": "",
+    "Shore": "",
+    "Comments": "",
+    "text": "14.2721 170.6910"
+  },
+  "page_3": {
+    "text": "0921v\n2 Caranx"
+  }
+}

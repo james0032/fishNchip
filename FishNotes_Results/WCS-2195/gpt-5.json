@@ -1,0 +1,61 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "5 June 2000",
+    "TIME": "1300-1400",
+    "FIELD#": "WCS-2195",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "OCEAN": "",
+        "PRINCIPAL DRAINAGE": "061-130",
+        "BASIN (entering sea)": "Tenn. Miss.",
+        "RIVER SUBBASINS": "Ohio/Tenn./Duck",
+        "COUNTRY": "USA",
+        "ST/PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Bedford",
+      "MAP SHEET": "",
+      "LOCALITY": "Garrison Fork at Haley Rd 6.6 mi E Shelbyville (0.6 mi above Duck R.)",
+      "LAT": "35.4863",
+      "LONG": "86.3352",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "See 2184",
+      "COLLECTORS": "Sw 2k9",
+      "METHOD CAPTURE": "12' seine",
+      "DEPTH CAPTURE": "to 2.5'",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large upland creek",
+      "ELEV.": "",
+      "STREAM WIDTH": "40-50'",
+      "MAX DEPTH": "4' +",
+      "CURRENT": "mod",
+      "COLOR": "muddy",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "bouldery, cobbles, silt/sand",
+      "VEGETATION": "algae",
+      "SHORE TYPE": "field/bush"
+    },
+    "ACC.#": "6431",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "text": ""
+  },
+  "TRANSCRIPTION NOTES": "Form identified as NCSM Aquatic/Marine Field Data Sheet. Several handwritten items were difficult to read: (1) 'PRINCIPAL DRAINAGE' appears to read '061-130' but the first characters were faint; (2) 'COLLECTORS' entry was unclear and transcribed as 'Sw 2k9'—may represent initials or a note; (3) 'PERMIT' reads 'See 2184' but the second digit could be misread; (4) Margin note 'Lo GPS' near the LAT/LONG area was not assigned to a specific field; (5) BOTTOM TYPE words interpreted as 'bouldery, cobbles, silt/sand'. Page 2 was blank."
+}

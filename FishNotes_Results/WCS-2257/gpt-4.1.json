@@ -1,0 +1,60 @@
+{
+  "TRANSCRIPTION NOTES": "Most handwritten content was legible, but certain handwritten words were challenging, particularly for collector names, locality continuation, stream descriptors, and some marginalia. The field \"Principal Drainage\" included a string of numbers (0101-164) with unclear context, but these were transcribed as written. Some abbreviations and shorthand (e.g., \"lo\" above LAT/LONG) were preserved as seen. Species name on page 2 could be read as 'rathorsa' or possibly 'nathorsa', but 'rathorsa' is transcribed per legibility. Page 1 is a pre-printed NCSM Aquatic/Marine Field Data Sheet; page 2 is free-form species notes.",
+  "page_1": {
+    "FORM TYPE": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "1 Apr 2001",
+    "TIME": "1645-1745",
+    "FIELD#": "WCS-2257 - MER-2001-01",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "0101-164",
+        "BASIN (entering sea)": "Miss.",
+        "RIVER SUBBASINS": "Ohio / Tenn / French Broad",
+        "COUNTRY": "USA",
+        "ST/PROV.": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Madison",
+      "MAP SHEET": "",
+      "LOCALITY": "Spring Cr. in Hot Springs, 100 m above NC 209 (Bridge St.) crossing",
+      "LAT": "35.8925",
+      "LONG": "82.8525 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NC-0595",
+      "COLLECTORS": "W.C. Starnes, M.E. Raley",
+      "METHOD CAPTURE": "bp. shocker / \"C. seine\"",
+      "DEPTH CAPTURE TO": "1 m",
+      "PRESERVATIVE": "formalin"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large upland Creek",
+      "ELEV.": "",
+      "STREAM WIDTH": "10 m",
+      "MAX DEPTH": "1.5 m",
+      "CURRENT": "fast, slug",
+      "COLOR": "muddy",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "large to small rock, rubble, bedrock",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "7410",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "stream appears to receive scant silt, still siltation & some nutrients. Very little silty sand."
+  },
+  "page_2": {
+    "text": "Reps. of all spp. Voucher extant vithora w/ secol. \n\n1 - rathorsa Seem (sp.?)"
+  }
+}

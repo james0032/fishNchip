@@ -1,0 +1,37 @@
+{
+  "page_1": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "*573",
+      "Drainage/System": "Cumb. (upper)",
+      "St": "",
+      "Co.": "Campbell",
+      "Locality": "No Business G. - US 25W",
+      "Date": "*9 Apr 1976",
+      "Time": "",
+      "Coll'rs": "L.B. Starnes - TVA",
+      "Method": "Electrofished",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Color": "",
+      "Shore": "",
+      "Comments": "Ag'd @ 4/20/76 3 - E. sogtha (species list attached)"
+    }
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "W.C. Starnes Collections card",
+      "notes": [
+        "Date includes asterisk before date number",
+        "Coll# includes an asterisk before the number",
+        "Some handwritten elements were written between or above printed labels",
+        "Method is handwritten as 'Electrofished' with notable pen crossout on letters 'td'",
+        "Comments field contains abbreviations and shorthand: 'Ag'd @ 4/20/76 3 - E. sogtha'",
+        "Several fields were left blank on form"
+      ]
+    }
+  }
+}

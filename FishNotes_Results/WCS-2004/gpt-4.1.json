@@ -1,0 +1,92 @@
+{
+  "TRANSCRIPTION NOTES": "Some handwritten species names and collector signatures were challenging to interpret due to penmanship. Some text in the species list on page 2 had abbreviations or partially illegible names; best interpretations are given. The field method and some collector names were hard to parse. On the field data sheet (page 1), there were slight variations in the writing that made placement with fields challenging (for instance, locality continues on both pre-printed lines). The main form was the NCSM Aquatic/Marine Field Data Sheet (page 1); page 2 is a free-form species tally and notes list.",
+  "page_1": {
+    "FORM_TYPE": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "11 Oct 1977 / 18, 1960",
+    "TIME": "23 - 2400",
+    "FIELD#": "WCS 2004",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "6101-147",
+        "BASIN (entering sea)": "Miss. R.",
+        "RIVER SUBBASINS": "Ohio/Tenn./Hiwassee/Valley",
+        "COUNTRY": "USA",
+        "ST./PROV.": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Cherokee",
+      "MAP SHEET": "Peachtree 7.5",
+      "LOCALITY": "Valley R. at Riverbend Campground, by Ll US 19-24, 2mi S (ca. 3.5km) NE Murphy",
+      "LAT": "35.1276 N",
+      "LONG": "83.9822 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NMNHC 0592",
+      "COLLECTORS": "W. C. Starnes, K. D. Fitzpatrick, R. E. Jenkins, H. L. D. G. Genderon, A. B. (possibly Branchant), N. C. Clements",
+      "METHOD CAPTURE": "Dp shocker / 12' nite seine, light trap",
+      "DEPTH CAPTURE TO": "2'",
+      "PRESERVATIVE": "formalin"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland river in wide valley",
+      "ELEV.": "",
+      "STREAM WIDTH": "40' (30-40')",
+      "MAX DEPTH": "5' - 6'",
+      "CURRENT": "Fast / S/ S/ Sluggish",
+      "COLOR": "Clear",
+      "TEMP": "18°C",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "bedrock/cobble/gravel/sand",
+      "VEGETATION": "podostemum",
+      "SHORE TYPE": "riparian trees, fields"
+    },
+    "ACC.#": "97-11-3",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "see back"
+  },
+  "page_2": {
+    "species_list": [
+      { "name": "Lux. coccagne", "count": "17", "notes": "" },
+      { "name": "Cyps. galactura", "count": "3", "notes": "mt." },
+      { "name": "Campostoma", "count": "20+", "notes": "11 mt." },
+      { "name": "Hypuga ambops", "count": "1", "notes": "" },
+      { "name": "Nocomis micropogon", "count": "30+", "notes": "(11 mt.)" },
+      { "name": "Notropis leuciodus", "count": "8", "notes": "mt." },
+      { "name": "N. rubellus", "count": "3", "notes": "" },
+      { "name": "N. spectrunculus", "count": "28", "notes": "14 mt." },
+      { "name": "Hyp. amblops", "count": "", "notes": "" },
+      { "name": "Phenacobius spp.", "count": "", "notes": "other memnor ssp" },
+      { "name": "Phoxinus cumberlandensis", "count": "", "notes": "" },
+      { "name": "Rhinichthys", "count": "", "notes": "" },
+      { "name": "Semotilus atromaculatus", "count": "", "notes": "" },
+      { "name": "Ambloplites rupestris", "count": "6+", "notes": "(12 mt.)" },
+      { "name": "Lepomis macrochirus", "count": "4-5", "notes": "(1 mt.)" },
+      { "name": "Etheostoma blenniodes", "count": "4-5", "notes": "(3 '')" },
+      { "name": "E. zonale", "count": "3", "notes": "" },
+      { "name": "E. rufilineatus", "count": "2", "notes": "" },
+      { "name": "Percina evides", "count": "3", "notes": "" },
+      { "name": "Percina aurantiaca", "count": "5-6", "notes": "Sec. grn (2 mt)" },
+      { "name": "M. dolomieu", "count": "2-3", "notes": "(1 mt.)" },
+      { "name": "M. salmoides", "count": "1", "notes": "mt." },
+      { "name": "Cottus spp.", "count": "39", "notes": "mt." },
+      { "name": "max. Cf. duquesnei adults-2 (NCSM)", "count": "", "notes": "" },
+      { "name": "Herps", "count": "", "notes": "" },
+      { "name": "Sternotherus odoratus", "count": "1", "notes": "mt./lc" },
+      { "name": "Eumeces sq.", "count": "1", "notes": "mt./lc" },
+      { "name": "Regina septemvittata", "count": "1", "notes": "mt./lc" },
+      { "name": "Thamnophis ssp.", "count": "1", "notes": "mt./lc" }
+    ],
+    "additional_notes": "Max. sp. 'dischotrion' 2-3 adults, M. quintatum, M. duquesnei. Mark recapture (w/ REJ). Min. Ergth. 6 (50.2-55.7m), M. ergtho. 6 (53.8 - 64.0), M. sp. (S. bilobata) 2 44.7, 73.8, H. nigrofascia 2 44.3, 58.8. Absent swimming.",
+    "light_trap_overnite": "p.l. amblops - 1, 4; n. spectr. - 11 (30-38); n. telescopus - 1, 41"
+  }
+}

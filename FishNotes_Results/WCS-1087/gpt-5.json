@@ -1,0 +1,48 @@
+{
+  "page_1": {
+    "header": {
+      "Heading": "PEEDEE/WACCAMAW R.",
+      "Coll#": "1087",
+      "Locality/Date/Collectors": "Lake Waccamaw - N shore at public beach, Columbus Co., N.C. 6 July 1979. Karen Tipton et al.",
+      "Determiner_and_date": "Det WCS 12/79"
+    },
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Menidia extensa",
+        "count": "16",
+        "notes": ""
+      }
+    ]
+  },
+  "page_2": {
+    "form_name": "W.C. STARNES COLLECTIONS",
+    "Coll#": "1087",
+    "Drainage/System/Subsyst.": "Peedee/Waccamaw",
+    "ST": "NC",
+    "Co": "Columbus",
+    "Locality": "Lake Waccamaw - N. shore - Public beach",
+    "Date": "6 July 1979",
+    "Time": "1600",
+    "Coll'rs": "KST? et al Karen Tipton",
+    "Method": "24' seine",
+    "H2O Temp": "80",
+    "Current": "0",
+    "Width": "",
+    "Depth": "",
+    "Color": "acid stain",
+    "Substrate": "sand",
+    "Veget.": "",
+    "Shore": "beach",
+    "Environs": "",
+    "Comments": "(species list attached)"
+  },
+  "TRANSCRIPTION NOTES": [
+    "Page 1 is a typed species list card; Page 2 is a W.C. Starnes Collections card.",
+    "Page 2 'Drainage/System/Subsyst.' handwriting appears to read 'Peedee/Waccamaw'; final characters after Waccamaw were unclear (could indicate river or system).",
+    "Page 2 'Coll'rs' line is difficult to read; transcribed as 'KST? et al Karen Tipton'. The initials preceding 'et al' are uncertain.",
+    "Page 2 'Method' had an unclear character before the length; only '24' seine' was confidently legible and recorded as such.",
+    "Page 2 'Date' had overwriting; interpreted as '6 July 1979' to match legible text and the typed species list.",
+    "Handwriting legibility issues: some letters are faint or overwitten (e.g., Drainage/System, Coll'rs, Method). All other fields were clear."
+  ]
+}

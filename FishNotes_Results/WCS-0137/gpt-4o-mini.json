@@ -1,0 +1,118 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Text under MAIN PHOTO SECTION was difficult to interpret due to smudging.",
+    "page_2": "Species list had some unclear numbers; some handwriting was hard to read.",
+    "page_3": "General handwriting was readable but some abbreviations are not standard."
+  },
+  "page_1": {
+    "DATE": "9 Aug 1973",
+    "TIME": "",
+    "FIELD#": "WCS-0137",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "N/A",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "USA",
+        "ST/PROV": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Hardeman",
+      "MAP SHEET": "",
+      "LOCALITY": "Hatchie R. at TN 18, 2 mi NE of Gates, Bolivar",
+      "LAT": "35.2774 N",
+      "LONG": "88.9764 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "ST#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Starnes - 0137",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": "",
+      "ECOLOGICAL DATA": {
+        "GENERAL HABITAT": "(small/large stream, upland/lowland, swamp, beach, etc.)",
+        "ELEV": "",
+        "STREAM WIDTH": "",
+        "MAX DEPTH": "",
+        "CURRENT": "",
+        "COLOR": "",
+        "TEMP": "",
+        "SALINITY": "",
+        "TIDE": "",
+        "BOTTOM TYPE": "",
+        "VEGETATION": "",
+        "SHORE TYPE": ""
+      },
+      "ACC.#": "2176"
+    },
+    "text": "ADD. NOTES/SPECIES LISTS ETC. on back"
+  },
+  "page_2": {
+    "FIELD NOTES": {
+      "STREAM LOCALITY": "Hatchie R. at Turn 8",
+      "COLLECTION NO.": "# 1532",
+      "COUNTY": "Hardeman",
+      "DATE": "8/9/72",
+      "NOTES": "DEPTH 2-6 WIDTH 30-46 CURRENT and SUBSTRATE and sand, stone.",
+      "SHORE": "natural woods"
+    },
+    "MISC": {},
+    "SPECIES COLLECTED": [
+      {"#": 1, "name": "E. Americanus", "count": "1", "notes": ""},
+      {"#": 2, "name": "L. gibbosus", "count": "2", "notes": ""},
+      {"#": 3, "name": "M. acuminatus", "count": "2", "notes": ""},
+      {"#": 4, "name": "P. vigilax", "count": "12", "notes": ""},
+      {"#": 5, "name": "P. notilus", "count": "1", "notes": ""},
+      {"#": 6, "name": "N. cyleus", "count": "1", "notes": ""},
+      {"#": 7, "name": "H. nuchalis", "count": "1", "notes": ""},
+      {"#": 8, "name": "P. zonatus", "count": "1", "notes": ""},
+      {"#": 9, "name": "H. selenops", "count": "16", "notes": ""},
+      {"#": 10, "name": "N. camurus", "count": "2", "notes": ""},
+      {"#": 11, "name": "N. jenningsi", "count": "6", "notes": ""},
+      {"#": 12, "name": "N. venustus", "count": "3", "notes": ""},
+      {"#": 13, "name": "N. unicolor", "count": "1", "notes": ""},
+      {"#": 14, "name": "I. bicolor", "count": "4", "notes": ""},
+      {"#": 15, "name": "I. tetras", "count": "2", "notes": ""},
+      {"#": 16, "name": "N. floridana", "count": "2", "notes": ""},
+      {"#": 17, "name": "N. miree", "count": "3", "notes": ""},
+      {"#": 18, "name": "N. phanus", "count": "3", "notes": ""},
+      {"#": 19, "name": "M. elegans", "count": "9", "notes": ""},
+      {"#": 20, "name": "A. sayanus", "count": "1", "notes": ""},
+      {"#": 21, "name": "F. dissimilis", "count": "1", "notes": ""},
+      {"#": 22, "name": "L. aquatica", "count": "2", "notes": ""},
+      {"#": 23, "name": "P. maracatus", "count": "7", "notes": ""},
+      {"#": 24, "name": "P. scaber", "count": "1", "notes": ""}
+    ],
+    "text": "Many longer released. \"Channel cat.\" 1 laymouth observed."
+  },
+  "page_3": {
+    "Coll. Act.#": "# 937",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "ST": "TN",
+    "Co": "Hardeman",
+    "Locality": "Hatchie R. at TN 18 near Bolivar",
+    "Date": "8/9/72",
+    "Time": "",
+    "Coll'rs": "",
+    "Method": "H2O",
+    "Temp": "",
+    "Current": "Moderate",
+    "Width": "30-46",
+    "Depth": "2-6",
+    "Color": "",
+    "Substrate": "sand/mud, stones",
+    "Veget.": "",
+    "Environs": "NATURAL WOODS",
+    "Comments": "30 species list"
+  }
+}

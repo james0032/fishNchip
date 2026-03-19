@@ -1,0 +1,85 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a W.C. Starnes Collections card. Some handwritten portions are difficult to decipher, especially the ‘Drainage/System/Subsyst.’ and ‘Ocean-Region/Const.’ fields, as well as the locality details. Page 2 is a species list card with a carbon copy overlay or bleed-through making some parts faint. Some scientific names and counts were hard to interpret (especially one species name may be 'E. swaini'). Labeled/typed sections are preserved verbatim. Page orientation of page 2 is rotated; transcription is aligned to printed fields. Crossed-out text was ignored. Handwritten notes about U Tenn Coll(ected) species partially obscured by overlay.",
+  "page_1": {
+    "Coll. Act.#": "601",
+    "Continent": "N. Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Tennessee",
+    "Ocean-Region/Const.": "Beech R. / Duck",
+    "ST": "MS",
+    "Co.": "Perry",
+    "Locality": "Tennessee C. at Hg 13\n0.9 mi N Richton",
+    "Date": "28 May 1976",
+    "Time": "",
+    "Coll'rs": "USC, L. Starnes\nU. Tenn. Regional Fauna 61055",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "SBR 5 YR",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "Spec. list → 5x8 file\n31.36238 Vol.\n88.13589"
+  },
+  "page_2": {
+    "System/drainage": "Beech / Duck",
+    "Co.": "Perry",
+    "ST": "MS",
+    "Locality": "Tennessee C. at Hg 13\n0.9 mi N Richton",
+    "H2O Temp.": "",
+    "Current": "",
+    "Width": "",
+    "Substrate": "sand, gravel",
+    "Veget.": "sparse",
+    "Shore": "",
+    "Coll'rs": "W.C. Starnes",
+    "Date": "28 May 76",
+    "Time": "",
+    "Coll. Act.#": "601",
+    "Species List": [
+      {
+        "No.": "4",
+        "Species": "Exoglossum laurae"
+      },
+      {
+        "No.": "3",
+        "Species": "Medidesthes vitreus"
+      },
+      {
+        "No.": "25",
+        "Species": "Notropis roseifrons"
+      },
+      {
+        "No.": "11",
+        "Species": "N. texanus"
+      },
+      {
+        "No.": "5",
+        "Species": "Opsopoeodus emiliae"
+      },
+      {
+        "No.": "52",
+        "Species": "Erimyzon tenuis"
+      },
+      {
+        "No.": "106",
+        "Species": "Noturus leptacanthus"
+      },
+      {
+        "No.": "20",
+        "Species": "Fundulus oliveaceus"
+      },
+      {
+        "No.": "12",
+        "Species": "F. notatus"
+      },
+      {
+        "No.": "8",
+        "Species": "Gambusia affinis"
+      }
+    ],
+    "Notes": "Most spp's in U Tenn Coll (selected spp's ret'd by WCS).\n'JP. Ignatius – NR'\nXP 345 1/95"
+  }
+}

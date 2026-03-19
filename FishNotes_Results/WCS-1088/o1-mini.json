@@ -1,0 +1,122 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "page_1 form type identified as Species list card (header and typed list)",
+    "page_2 continuation of Species list card",
+    "page_3 form type identified as W.C. Starnes Collections card",
+    "H2O Temp field on page_3 reads 'n25°', unclear if this is '~25°' or a numeral; transcribed exactly as 'n25°'",
+    "Substrate field on page_3 is ambiguous handwriting: transcribed as 'sand & w/ fine gravel dark acid stain'",
+    "Drainage/System on page_3 is unclear around 'South'; transcribed as 'Cape Fear/Black/South'"
+  ],
+  "page_1": {
+    "form_type": "Species list card",
+    "Drainage/System": "CAPE FEAR/BLACK/SOUTH R.",
+    "Coll#": "1088",
+    "Locality": "South R. - US 701, @ 16 mi S Clinton, Sampson Co., N.C.",
+    "Date": "6 July 1979",
+    "Collectors": "W. & L. Starnes",
+    "Species_list": [
+      {
+        "number": "01",
+        "species": "Esox americanus",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "02",
+        "species": "E. niger",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "03",
+        "species": "Anguilla rostrata",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "04",
+        "species": "Hybopsis sp.",
+        "count": "2",
+        "notes": "tub. males"
+      },
+      {
+        "number": "05",
+        "species": "Notropis cummingsae",
+        "count": "58",
+        "notes": ""
+      },
+      {
+        "number": "06",
+        "species": "Erimyzon oblongus",
+        "count": "1",
+        "notes": "y-o-y"
+      },
+      {
+        "number": "07",
+        "species": "Noturus insignis",
+        "count": "3",
+        "notes": "1 y-o-y"
+      },
+      {
+        "number": "08",
+        "species": "Enneacanthus chaetodon",
+        "count": "1",
+        "notes": ""
+      }
+    ]
+  },
+  "page_2": {
+    "form_type": "Species list continuation",
+    "Drainage/System": "CAPE FEAR/BLACK/SOUTH R.",
+    "Coll#": "1088 (cont'd)",
+    "Species_list": [
+      {
+        "number": "09",
+        "species": "Lepomis auritus",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "10",
+        "species": "Etheostoma elmstedi",
+        "count": "8",
+        "notes": ""
+      },
+      {
+        "number": "11",
+        "species": "E. serriferum",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "12",
+        "species": "Percina crassa",
+        "count": "7",
+        "notes": ""
+      }
+    ],
+    "Determined_by": "WCS",
+    "Determination_date": "12/79"
+  },
+  "page_3": {
+    "form_type": "W.C. Starnes Collections",
+    "Coll#": "1088",
+    "Drainage/System": "Cape Fear/Black/South",
+    "St.": "NC",
+    "Co.": "Sampson",
+    "Locality": "South R. US 701 16 mi. S. Clinton",
+    "Date": "6 July 1979",
+    "Time": "1930",
+    "Coll'rs": "W. & L. S.",
+    "Method": "seine",
+    "H2O Temp": "n25°",
+    "Current": "mod.",
+    "Width": "30-40'",
+    "Depth": "1-3'",
+    "Substrate": "sand & w/ fine gravel dark acid stain",
+    "Veget": "cattails etc",
+    "Color": "",
+    "Shore": "cypress etc",
+    "Comments": "Hybopsis & gravel run"
+  }
+}

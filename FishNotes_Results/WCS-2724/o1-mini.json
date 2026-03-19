@@ -1,0 +1,147 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet. Page 2 is free-form species/tray/photo notes. Uncertain readings: Principal drainage basin transcribed as “tanbon” from handwriting; MAP SHEET read as “PE 127” but illegible; COLLECTORS read as “Somn an 2720” but very unclear; METHOD CAPTURE heavily scribbled, transcribed as “2 ho shohan” but uncertain; PRESERVATIVE reads roughly “formalin + ethanol”; CURRENT abbreviated “mod”; BOTTOM TYPE paraphrased from illegible handwriting. On page 2, species/tray notes for B-78 and B-79 uncertain (“blue punctatatura ?”, “slight blue ??”); photos for Awaous, Sicydium (small blue), and Gobiomorus lack photo numbers/tray information.",
+  "page_1": {
+    "FORM TYPE": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "7 July 2009",
+    "TIME": "0945-1015",
+    "FIELD#": "WCS-2724",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "tanbon",
+          "RIVER SUBBASINS": ""
+        },
+        "COUNTRY": "Puerto Rico",
+        "ST/PROV": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Municipio Ponce",
+      "MAP SHEET": "PE 127",
+      "LOCALITY": "Rio Trabón at Hwy 14 on NE side of Coto Canal, 6.2 air mi NE of Ponce",
+      "LAT": "18.0499°",
+      "LONG": "66.5944°",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Somn an 2720",
+      "METHOD CAPTURE": "2 ho shohan",
+      "DEPTH CAPTURE": "to 0.5 m",
+      "PRESERVATIVE": "formalin + ethanol"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small lowland creek w/ riffle/pools",
+      "ELEV.": "",
+      "STREAM WIDTH": "10-15+",
+      "MAX DEPTH": "2 m",
+      "CURRENT": "mod",
+      "TIDE": "",
+      "SALINITY": "",
+      "BOTTOM TYPE": "cobbly gravel and hard clays",
+      "VEGETATION": "",
+      "SHORE TYPE": "grassland"
+    },
+    "ACC.#": "12344",
+    "ADD. NOTES/SPECIES LISTS ETC.": "NCSM site #25A"
+  },
+  "page_2": {
+    "FORM TYPE": "Free-form species and tray/photograph notes",
+    "species_abundance": [
+      {
+        "species": "Agonostomus",
+        "abundance": "abundant",
+        "notes": ""
+      },
+      {
+        "species": "Awaous",
+        "abundance": "common",
+        "notes": ""
+      },
+      {
+        "species": "Gobiomorus",
+        "abundance": "few",
+        "notes": ""
+      },
+      {
+        "species": "Sicydium",
+        "abundance": "absent",
+        "notes": "(2-3 spp.?)"
+      },
+      {
+        "species": "Tilapia?",
+        "abundance": "YOY",
+        "notes": "1"
+      }
+    ],
+    "vial_tray_numbers": [
+      {
+        "tray": "D-66-77",
+        "notes": "Sicydium"
+      },
+      {
+        "tray": "B-78",
+        "notes": "blue punctatatura ?"
+      },
+      {
+        "tray": "B-79",
+        "notes": "slight blue ??"
+      },
+      {
+        "tray": "B-80-81",
+        "notes": "Sicydium sp."
+      },
+      {
+        "tray": "C-01-23",
+        "notes": "Sicydium sp."
+      },
+      {
+        "tray": "C-24",
+        "notes": "Awaous"
+      },
+      {
+        "tray": "C-25-27",
+        "notes": "Sicydium"
+      },
+      {
+        "tray": "C-28",
+        "notes": "Gobiomorus"
+      }
+    ],
+    "photos": [
+      {
+        "subject": "Sicydium sp.",
+        "photo_numbers": "4392-4426",
+        "tray": "C-01"
+      },
+      {
+        "subject": "Bluish ? (not punctatatus?)",
+        "photo_numbers": "4427-4464",
+        "tray": "C-06"
+      },
+      {
+        "subject": "Awaous",
+        "photo_numbers": "",
+        "tray": ""
+      },
+      {
+        "subject": "Sicydium - small blue (not punctatatus?)",
+        "photo_numbers": "",
+        "tray": ""
+      },
+      {
+        "subject": "Gobiomorus",
+        "photo_numbers": "",
+        "tray": ""
+      }
+    ]
+  }
+}

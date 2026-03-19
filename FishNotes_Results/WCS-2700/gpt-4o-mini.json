@@ -1,0 +1,59 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 (NCSM Aquatic/Marine Field Data Sheet) had some crossed-out text ignored. Locality had symbols and abbreviations that were challenging to transcribe. Page 2 was handwritten, with some entries unclear.",
+  "page_1": {
+    "DATE": "02 Nov 2008",
+    "TIME": "1640-1735",
+    "FIELD#": "WCS-2700",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "M. R.",
+        "BASIN (entering sea)": "M. R.",
+        "RIVER SUBBASINS": "Sequatchie",
+        "COUNTRY": "U.S.A",
+        "ST.PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Sequatchie",
+      "MAP SHEET": "",
+      "LOCALITY": "Sequatchie R., about 300m above TN 111",
+      "LAT": "35.8494 N",
+      "LONG": "85.358 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, M.G. Paley, B.H. Tracy",
+      "METHOD CAPTURE": "seine",
+      "DEPTH CAPTURE": "0.7 m",
+      "PRESERVATIVE": "",
+      "ECOLOGICAL DATA": {
+        "GENERAL HABITAT": "Small upland river (small/large stream, upland/lowland, swamp, beach, etc.)",
+        "ELEV.": "",
+        "STREAM WIDTH": "20-30",
+        "MAX DEPTH": "1 m",
+        "CURRENT": "fast",
+        "COLOR": "clear",
+        "TEMP": "",
+        "SALINITY": "",
+        "TIDE": "",
+        "BOTTOM TYPE": "GRAVEL / VISIBLE SAND",
+        "VEGETATION": "",
+        "SHORE TYPE": "RIP / WASH"
+      },
+      "ACC.#": "12302",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": "Assessed from cleared area. Near Haydon Wilkerson Rd (or watch Lwr?), from E side of river (D. Solomon & G. Googleshit dessiger of D. Gozeman on road name)."
+    }
+  },
+  "page_2": {
+    "text": "L. chrysocephalus ?\nLx. lacustris - abun.\nL. iris? - fam\nNot. microneg.\nNot sp. ... 'Sunfin' - ?\nHyp. nigrinus - fam\nLob. siccatus - ,\nCot. cordarii - fam\nL. aeneus - fam\nE. blennies - comm\nE. stigmius? - fam\nE. tumensiums - ''\nE. newmanii - ''\nE. floridatum - abun\nE. zenda - fam\n- any fish? \n- snails"
+  }
+}

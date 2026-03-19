@@ -1,0 +1,64 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Form type: NCSM Aquatic/Marine Field Data Sheet",
+    "Uncertain reading of secondary capture method: '6p shocker'",
+    "Uncertain reading of vegetation: 'Pistia'",
+    "Uncertain reading of shore type: 'field/rip. trees'",
+    "Uncertain reading of ADD. NOTES text: '(input from Crooked Co.)'",
+    "Page 2 is blank"
+  ],
+  "page_1": {
+    "DATE": "6 Jun 2000",
+    "TIME": "12-1300",
+    "FIELD#": "WCS 2199",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "0101-163",
+        "BASIN (entering sea)": "Miss.",
+        "RIVER SUBBASINS": "Ohio/Tenn/ Little R",
+        "COUNTRY": "USA",
+        "ST./PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Blount",
+      "MAP SHEET": "",
+      "LOCALITY": "Little R. at US 411, 5 mi E Maryville",
+      "LAT": "35.7852",
+      "LONG": "83.8829",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "See 2189",
+      "COLLECTORS": "See 2189",
+      "METHOD CAPTURE": "12' seine / 6p shocker",
+      "DEPTH CAPTURE": "to 3'",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland river",
+      "ELEV.": "60-100'",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "5'+",
+      "CURRENT": "fast",
+      "COLOR": "turbid",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "gravel/pebbly sand/silt",
+      "VEGETATION": "Pistia",
+      "SHORE TYPE": "field/rip. trees"
+    },
+    "ACC.#": "6437",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "(input from Crooked Co.)"
+  },
+  "page_2": {}
+}

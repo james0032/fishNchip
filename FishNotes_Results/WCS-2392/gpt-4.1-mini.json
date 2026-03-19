@@ -1,0 +1,62 @@
+{
+  "page_1": {
+    "DATE": "1 Apr 2003",
+    "TIME": "1745-1845",
+    "FIELD#": "WCS-2392",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Savannah",
+        "RIVER SUBBASINS": "Stevens Co.",
+        "COUNTRY": "USA",
+        "ST./PROV.": "SC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Edgefield",
+      "MAP SHEET": "above",
+      "LOCALITY": "Beaverdam Cr. at SSR 51, 5.2 mi mi WNW Edgefield",
+      "LAT": "33.8137",
+      "LONG": "82.0358",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "SC-63-19",
+      "COLLECTORS": "See 2391",
+      "METHOD CAPTURE": "6 p d n. 12' seine",
+      "DEPTH CAPTURE": "to 3'",
+      "PRESERVATIVE": "EtH."
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "See 2002 notes",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "11363",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "text": ""
+  },
+  "TRANSCRIPTION NOTES": {
+    "General": "The form is an NCSM Aquatic/Marine Field Data Sheet.",
+    "Page_1": "Some handwritten parts were difficult to fully decipher but transcribed to the best ability (e.g. '6 p d n' for method capture was unclear, possibly '6 pdn' or similar). The locality line was extended across two printed lines with connection mark; both parts included. 'SSR 51, 5.2 mi mi WNW Edgefield' transcribed as written, including the double 'mi'.",
+    "Page_2": "Blank page with no visible content."
+  }
+}

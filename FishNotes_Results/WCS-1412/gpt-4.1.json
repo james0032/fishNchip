@@ -1,0 +1,55 @@
+{
+  "TRANSCRIPTION NOTES": "Handwriting was mostly clear, though some cursive text on page 2 could present minor ambiguities (e.g., the word 'vege.' could conceivably be read as 'vege.' or 'veget.', and 'rubble' could be mistaken for another word due to faded ink, but context fits 'rubble'). Form field 'Color' on page 2 reads as 'smudgy', which might also be interpreted as 'smoky' because of handwriting, but 'smudgy' appears more likely. The field method on page 2 is 'seine' though the word is cursive. The main method noted '25\'' on page 2 may refer to seine net length. There were no major legibility issues. Form types: Page 1 is a typed species list card with minimal hand annotations, page 2 is a W.C. Starnes Collections card (structured form with handwritten entries).",
+  "page_1": {
+    "Header": {
+      "Type": "PACIFIC/E NOR/Wash.",
+      "Coll#": "1412"
+    },
+    "Location": "Puget Sound-Bainbridge I. at Manitou Beach, Kitsap Co., Wa.",
+    "Date": "3 July 1981",
+    "Collectors": "W & L Starnes",
+    "Species List": [
+      {
+        "number": "01",
+        "name": "Gasterosteus aculeatus",
+        "count": "1"
+      },
+      {
+        "number": "02",
+        "name": "Leptocottus armatus",
+        "count": "1"
+      },
+      {
+        "number": "03",
+        "name": "Cymatogaster aggregata",
+        "count": "6"
+      }
+    ],
+    "Determiner": "Det WCS 7/81"
+  },
+  "page_2": {
+    "W. C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "1412",
+      "Continent": "N. Am.",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "Pacific/",
+      "Ocean-Region/Const.": "E North",
+      "ST": "Wa.",
+      "Co": "Kitsap",
+      "Locality": "Puget Sound - Bainbridge I. at Manitou Beach",
+      "Date": "3 July 1981",
+      "Time": "",
+      "Coll'rs": "W. & L.S.",
+      "Method": "seine 25'",
+      "H2O Temp": "65°",
+      "Current": "",
+      "Width": "",
+      "Depth": "1-4",
+      "Color": "smudgy",
+      "Substrate": "rubble - sand",
+      "Veget.": "seaweed",
+      "Environs": "sand - rubble beach, roadside grass",
+      "Comments": "seaweed, extremely dense. seining largely ineffective debris"
+    }
+  }
+}

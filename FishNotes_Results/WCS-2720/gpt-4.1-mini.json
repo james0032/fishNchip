@@ -1,0 +1,96 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "NCSM Aquatic/Marine Field Data Sheet. Many handwritten words with some abbreviations and scientific names. Some text crossed out and ignored accordingly. Some unclear handwritten locality details, e.g. 'Canóvanas' spelled with variations. LAT and LONG coordinates are a bit smudged but transcribed carefully. Method capture has two unclear words, checked for best fit. General habitat field includes multiple descriptive words and modifiers. Ecological data fields mostly filled, with some words written above and below lines. ACC.# and ADD. NOTES have additional field notes.",
+    "page_2": "Free-form handwritten notes with species names and their counts. Some species names are scientific and abbreviated (e.g., Anguilla, Agonostomus), with numbers or ranges following. Other annotations include 'Extremely abundant', 'Red claw crayfish', 'snails'. Notes about 'Electric blue green' colored specimen, reference to 'DNA vials/tags', and list of specimens split by codes like A-1-2, A 3-4, etc. Some areas with crossed-out words ignored. Handwriting varies in clarity but transcribed to best ability."
+  },
+  "page_1": {
+    "DATE": "15 July 2009",
+    "TIME": "1130-1200",
+    "FIELD#": "WCS-2720",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Río Grande",
+          "RIVER SUBBASINS": "de Loiza"
+        },
+        "COUNTRY": "Puerto Rico",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "2 Municipios Canóvanas",
+      "MAP SHEET": "OFF",
+      "LOCALITY": "Rio Canóvanas RT 185 4.25 air mi S Canóvanas",
+      "LAT": "18.3166 N",
+      "LONG": "65.8886 W",
+      "OTHER COORDS": "PR DNRE to NCSU",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, G.M. Hague, P.B. Cooney, E.N. Buttermore",
+      "METHOD CAPTURE": "2 bp shocker to 1 m small funnel shaped",
+      "ECOLOGICAL DATA": {
+        "GENERAL HABITAT": "large high gradient creek",
+        "ELEV.": "20-30",
+        "STREAM WIDTH": "",
+        "MAX DEPTH": "2 m+",
+        "CURRENT": "torrent fast",
+        "COLOR": "clear",
+        "TEMP": "",
+        "SALINITY": "",
+        "TIDE": "",
+        "BOTTOM TYPE": "boulders, cobbles, gravel, sand silt",
+        "VEGETATION": "algae",
+        "SHORE TYPE": "riparian transit"
+      },
+      "ACC.#": "12344",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": "NCSU site #1E"
+    }
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "species": "Anguilla",
+        "count": "3-4"
+      },
+      {
+        "species": "Agonostomus",
+        "count": "20-30"
+      },
+      {
+        "species": "Awaous",
+        "count": "1-2"
+      },
+      {
+        "species": "Gobomorus",
+        "count": "3-4"
+      },
+      {
+        "species": "Sicyidius spp.",
+        "notes": "Extremely abundant"
+      }
+    ],
+    "additional_species": [
+      "Atya",
+      "Macrobrachium"
+    ],
+    "notes": [
+      "Xiphocaris elongata",
+      "Red claw crayfish",
+      "snails"
+    ],
+    "sample_id": "A-1  A-37",
+    "text": "Electric blue green seen to be punctatum (eggs, A-23 & A-24) DNA vials/tags\nA-1-2 - Agonostomus\nA 3-4 - Gobomorus\nA-5 - Awaous\nA-6-16 - large Sicyidius\n17-26 - Small\n27-34 - large\n35 - small\n36-37 - Anguilla\n38-48 - large Sicyidius\n47- - 1 punctatum & Clobene",
+    "miscellaneous": {
+      "tissue samples": "noted on left margin"
+    }
+  }
+}

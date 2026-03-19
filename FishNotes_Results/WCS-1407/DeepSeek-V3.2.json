@@ -1,0 +1,102 @@
+```json
+{
+    "TRANSCRIPTION NOTES": {
+        "page_1": "Form identified as 'NCSM Aquatic/Marine Field Data Sheet' front page. All handwriting is legible and clearly associated with fields. Some values are written slightly above the printed lines (e.g., DATE, TIME, FIELD#, LAT/LONG, METHOD CAPTURE).",
+        "page_2": "Form identified as 'NCSM Aquatic/Marine Field Data Sheet' back page. Contains 'ADD. NOTES/SPECIES LISTS ETC.' section. Handwriting is legible. Species list uses a numbered format. There is also a 'COLL'D AT 2 STAS' section with a list of species, counts, and notes; it is transcribed as a separate structured object within the page. Some entries in the species list have scribbled-out text (ignored)."
+    },
+    "page_1": {
+        "DATE": "21 MAR 1994",
+        "TIME": "1400",
+        "FIELD#": "WCS-11087",
+        "REGIONAL DATA": {
+            "FRESH WATER": {
+                "BASIN": "Pamlico",
+                "STREAM": "Smith Creek"
+            },
+            "MARINE": ""
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "Smith Creek at SR 1705",
+            "LAT/LONG": "35.01133 / 76.44167",
+            "COUNTY": "Carteret Co.",
+            "STATE": "NC",
+            "METHOD CAPTURE": "Seine, dip net",
+            "STREAM WIDTH": "10-15 mt",
+            "MAX DEPTH": "1.0 m",
+            "CURRENT": "sluggish",
+            "WATER": {
+                "COLOR": "brown",
+                "TEMP": "14°C",
+                "SALINITY": "0.5 ppt"
+            },
+            "BOTTOM": "mud",
+            "COVER": "",
+            "VEGETATION": "none"
+        },
+        "ECOLOGICAL DATA": "Marsh. Collected from margin of creek along old corduroy bridge.",
+        "ACC.#": "",
+        "COLLECTORS": "J.D. McPhail, A.C. Lamb"
+    },
+    "page_2": {
+        "ADD. NOTES/SPECIES LISTS ETC.": {
+            "text": "COLL'D AT 2 STAS",
+            "species_list": [
+                {
+                    "number": "1",
+                    "name": "Etheostoma olmstedi",
+                    "count": "1",
+                    "notes": ""
+                },
+                {
+                    "number": "2",
+                    "name": "Lepomis gibbosus",
+                    "count": "2",
+                    "notes": "juv"
+                },
+                {
+                    "number": "3",
+                    "name": "Lepomis macrochirus",
+                    "count": "19",
+                    "notes": "juv"
+                },
+                {
+                    "number": "4",
+                    "name": "Lepomis microlophus",
+                    "count": "4",
+                    "notes": "juv"
+                },
+                {
+                    "number": "5",
+                    "name": "Enneacanthus gloriosus",
+                    "count": "1",
+                    "notes": "juv"
+                },
+                {
+                    "number": "6",
+                    "name": "Micropterus salmoides",
+                    "count": "4",
+                    "notes": "juv"
+                },
+                {
+                    "number": "7",
+                    "name": "Gambusia holbrooki",
+                    "count": "5",
+                    "notes": ""
+                },
+                {
+                    "number": "8",
+                    "name": "Lucania parva",
+                    "count": "5",
+                    "notes": "juv"
+                },
+                {
+                    "number": "9",
+                    "name": "Menidia beryllina",
+                    "count": "2",
+                    "notes": ""
+                }
+            ]
+        }
+    }
+}
+```

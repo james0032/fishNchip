@@ -1,0 +1,113 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: NCSM Aquatic/Marine Field Data Sheet. Uncertainty in some handwritten text, particularly locality coordinates and notes around locality. 'Neoscombrops pacificus' and 'triggerfish' partly unclear. 'Hard line' could possibly be 'hand line'.",
+    "page_2": "Form type: W.C. Starnes Collections card. Some overwriting and unclear abbreviations in 'Method' and 'Comments'. 'angling' method uncertain due to overwriting. Some difficulty with comments but read as 'purchased from fish market'.",
+    "page_3": "Form type: Free-form notes; very faint writing. Only 'Canthidermis maculatus - 1 (bat trigger)' was legible; rest is unreadable.",
+    "page_4": "Form type: Species list card. Some species names abbreviated or uncertain, e.g. 'P? b?' and 'Caranx ianobis?'."
+  },
+  "page_1": {
+    "DATE": "12 Jun 1978 night",
+    "TIME": "",
+    "FIELD#": "LES5-0910",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "",
+          "RIVER SUBBASINS": ""
+        },
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I., off Taema Bank 5 more km S of island Tutuila (No further coordinates) (14.3556 / 170.6666) date - purchased at Pago Pago fish market",
+      "LAT": "14.3556",
+      "LONG": "170.6666",
+      "OTHER COORDS": "6",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Comm. Fishermen",
+      "METHOD CAPTURE": "hard line (night)",
+      "DEPTH CAPTURE": "60-90 m / 2-300 m",
+      "PRESERVATIVE": "",
+      "ECOLOGICAL DATA": "1 - Neoscombrops pacificus -> USNM 1 - triggerfish acquired by W. Starnes 6/12/78",
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": "",
+      "ACC.#": "2176"
+    },
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Drainage/System": "Pacific O",
+    "W.C. STARNES": "",
+    "Coll#": "0910-15",
+    "Co.": "Am Samoa",
+    "St": "",
+    "Locality": "Tutuila I.",
+    "Fish Market": "Pago Pago",
+    "Date": "6/12/78",
+    "Time": "",
+    "Coll'rs": "",
+    "Method": "angling",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Shore": "",
+    "Comments": "purchased from fish market",
+    "Species Reported": "Reported caught off Taema bank 5 + km S of Tutuila",
+    "Species Comments": "Large cardinalfish-like spm. from 3-400' depth = Neoscombrops pacificus",
+    "Identified by": "W. Starnes & Mahmud 1982"
+  },
+  "page_3": {
+    "text": "Canthidermis maculatus - 1 (bat trigger)"
+  },
+  "page_4": {
+    "species_list": [
+      {"entry": "0910x"},
+      {"name": "Eel - ?"},
+      {"name": "Mugil vaigiensis"},
+      {"name": "M. seheh (small scales)"},
+      {"name": "Flammeo sammara"},
+      {"name": "Apogon laterata"},
+      {"name": "A. sp.? (4) (vert. bars)"},
+      {"name": "Cheilodipterus quinquelineatus"},
+      {"name": "Lutjanus monostignus"},
+      {"name": "L. fulvus"},
+      {"name": "Siganus spinus?"},
+      {"name": "Caranx ianobis?"},
+      {"name": "Scomberoides lysan -1"},
+      {"name": "Eupomacentrus albicasciatus"},
+      {"name": "Goby"},
+      {"name": "Mulloidichthys flavolineatus"},
+      {"name": "P? b? (cant read)"},
+      {"name": "Gerres oyena"},
+      {"name": "Bothus pantherinus (count)"},
+      {"name": "Surgeon?"},
+      {"name": "blenning - Petroscirtes mitratus (1=?)"}
+    ]
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form identified as NCSM Aquatic/Marine Field Data Sheet. Some handwriting unclear but mostly legible. Method capture line had handwriting above and below, transcribed as continuous. Latitude and longitude coordinates were written with a decimal and a superscript degree sign. Locality field contains a continuation line with location details spanning two lines. Acc.# was handwritten and possibly a numeric code.",
+    "page_2": "Form identified as W.C. Starnes Collections card. Several handwritten abbreviations and symbols; some short forms unclear but transcribed as-is. Vegetation and shore type handwritten and partially abbreviated. Coordinates handwritten separately below form fields.",
+    "page_3": "Handwritten species list card. Two columns of species listed. Handwriting is faded but legible. Some species have notes in parentheses; question marks present indicating uncertainty about correct ID.",
+    "page_4": "Printed species list with handwritten annotations. Handwriting is clear, with scientific names and some brief notes for certain species. One species has a question mark indicating uncertainty."
+  },
+  "page_1": {
+    "DATE": "16 Jan 1978",
+    "TIME": "2030-1100",
+    "FIELD#": "WCS-0919",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I., S shore ca 3.5 air mi SW Pago Pago Palo Lagoon (w bank) near airport",
+      "LAT": "14.3333° S",
+      "LONG": "170.5080° W",
+      "OTHER COORDS": "52",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Sec 0847",
+      "COLLECTORS": "WC & LB Starnes",
+      "METHOD CAPTURE": "25' seine nite seining",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_2": {
+    "Drainage/System": "Pacific a",
+    "Collector": "W.C. Starnes",
+    "Coll.#": "6919 -23",
+    "Co.": "",
+    "St.": "",
+    "Locality": "Tutuila I., Palo Lagoon",
+    "Date": "6/16/78",
+    "Time": "2030-1100",
+    "Coll'rs": "W. & L. S.",
+    "Method": "seine",
+    "H2O Temp": "75°",
+    "Current": "mod",
+    "Width": "",
+    "Depth": "1-3",
+    "Substrate": "sand, a.",
+    "Veget.": "scattered",
+    "Shore": "prot. mangrove",
+    "Comments": "",
+    "Coordinates": {
+      "Latitude": "14.3246",
+      "Longitude": "170.7125"
+    }
+  },
+  "page_3": [
+    {"Species": "Chororicthys sculptus (pipefish)"},
+    {"Species": "Flammeo sammara"},
+    {"Species": "Hepsetia pinguis (silverside)"},
+    {"Species": "Apogon lateralis"},
+    {"Species": "A. exostigma"},
+    {"Species": "A. variegatus"},
+    {"Species": "Parupenaeus barbarinus"},
+    {"Species": "Siganus spinus ?"},
+    {"Species": "Mugil vaigensis"},
+    {"Species": "M. troschelli ? = macrolysis"},
+    {"Species": "M. seheh (liver scaled)"},
+    {"Species": "Periophthalmus koelreuteri"},
+    {"Species": "Petroscirtes mitatus (blenning)"},
+    {"Species": "Amblygobius phalaena (vert. bars - caudal ocellus)"}
+  ],
+  "page_4": [
+    {"Species": "Chororicthys sculptus (pipefish)"},
+    {"Species": "Flammeo sammara"},
+    {"Species": "Hepsetia pinguis (Silverside)"},
+    {"Species": "Apogon lateralis"},
+    {"Species": "A. exostigma"},
+    {"Species": "A. variegatus"},
+    {"Species": "Parupenaeus barbarinus"},
+    {"Species": "Siganus spinus ?"},
+    {"Species": "Mugil vaigensis"},
+    {"Species": "M. troschelli? = macrolysis"},
+    {"Species": "M. seheh (liver scaled)"},
+    {"Species": "Periophthalmus koelreuteri"},
+    {"Species": "Petroscirtes mitatus (blenning)"},
+    {"Species": "Amblygobius phalaena (vert. bars - caudal ocellus)"}
+  ]
+}

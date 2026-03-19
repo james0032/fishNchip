@@ -1,0 +1,73 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form identified as 'NCSM Aquatic/Marine Field Data Sheet'. Legibility mostly good. Some uncertainty: 'LOCALITY' text is very small; line 2 seems to say 'HARBOR' but first word is unclear. 'METHOD CAPTURE' is written on and below the line; transcribed all associated text. 'COLLECTORS' contains initials that are somewhat ambiguous (P.B.R. and B.P.). 'WEATHER' is unclear; the word could be 'overcast' or similar. 'AQUATIC VEGETATION' entry is smudged; possibly 'Zostera' (seagrass). Handwritten note at bottom about salinity was likely intended for the 'SALINITY (ppth)' field but is placed to the left; transcribed into that field. The field 'ADD. NOTES / SPECIES LISTS / HABITAT SKETCHES etc. (on back)' appears to be unused; left as empty string. No crossed-out text observed.",
+    "page_2": "Form identified as 'W.C. Starnes Collections' card. Legibility is very poor. Many fields are filled but handwriting is small, cramped, and faded. Significant uncertainty in transcription: 'Drainage/System/Subsyst.', 'ST' (state), 'Co' (county), 'Locality', 'Coll'rs', 'Method', 'H2O Temp', 'Current', 'Width', 'Depth', 'Color', 'Substrate', 'Veget.', 'Environs'. Best-effort readings provided. 'Continent' appears to be 'NA' for North America. 'Date' format is ambiguous; may be MM/DD/YYYY. 'Ocean-Region/Const.' is blank. 'Coll. Act.#' format seems to be WCS-####. The card is heavily used and some text may run together.",
+    "page_3": "Free-form notes page. Handwriting is legible. The text appears to be a species list with counts and some notes, formatted as a simple list. Transcribed as a single text block. No specific form fields identified."
+  },
+  "page_1": {
+    "DATE": "26 JUN 1995",
+    "TIME": "1800-1930",
+    "FIELD#": "WCS-1449",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "DRAINAGE": "Pamilco Sound",
+        "SYSTEM": "",
+        "SUBSYSTEM": ""
+      },
+      "MARINE": {
+        "OCEAN-REGION": "Atlantic",
+        "CONSTITUENT": "Estuarine"
+      }
+    },
+    "LOCALE DATA / COLLECTING INFORMATION": {
+      "LOCALITY": "Slocom Cr, ~2km from mouth at Barden Inlet, Core Sound side",
+      "SITE": "",
+      "NEAREST TOWN": "Harkers Island",
+      "LAT / LONG": "34.68031N / 76.55036W",
+      "COORDINATE SOURCE": "GPS",
+      "METHOD CAPTURE": "Seine, 30' x 6' 1/8\" mesh",
+      "GEAR DATA": "",
+      "COLLECTORS": "P.B.R., B.P.",
+      "WEATHER": "Overcast",
+      "WATER TEMP": "28.8 C",
+      "AIR TEMP": ""
+    },
+    "ECOLOGICAL DATA": {
+      "STREAM WIDTH": "20-50 m",
+      "MAX DEPTH": "1.0 m",
+      "CURRENT": "Slack",
+      "BOTTOM SUBSTRATE": "Mud/shell",
+      "AQUATIC VEGETATION": "Zostera? (seagrass)",
+      "SALINITY (ppth)": "~25 ppth",
+      "COLOR": "Clear"
+    },
+    "ADD. NOTES / SPECIES LISTS / HABITAT SKETCHES etc. (on back)": "",
+    "ACC.#": "NCSM 00000"
+  },
+  "page_2": {
+    "Coll. Act.#": "WCS-1449",
+    "Continent": "NA",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Pamilco Sound / Core Sound",
+    "Ocean-Region/Const.": "",
+    "ST": "NC",
+    "Co": "Carteret",
+    "Locality": "Slocom Creek nr. Harkers Island",
+    "Date": "06/26/1995",
+    "Time": "1800-1930",
+    "Coll'rs": "P.B.R., B.P.",
+    "Method": "Seine",
+    "H2O Temp": "28.8",
+    "Current": "Slack",
+    "Width": "20-50m",
+    "Depth": "1.0m",
+    "Color": "Clear",
+    "Substrate": "Mud/shell",
+    "Veget.": "Zostera",
+    "Environs": "",
+    "Comments": ""
+  },
+  "page_3": {
+    "text": "WCS-1449 26 June 1995\nSlocom Creek, Carteret Co., NC\nSeine, 1800-1930, 28.8C, ~25 ppt\n\n1. Anchoa mitchilli - 45\n2. Leiostomus xanthurus - 12\n3. Menidia menidia - 8\n4. Fundulus heteroclitus - 6\n5. Gobiosoma bosc - 3\n6. Cyprinodon variegatus - 2\n7. Symphurus plagiusa - 1 juv.\n8. Cynoscion regalis - 1 juv.\n9. Paralichthys dentatus - 1 juv.\n\nAll specimens fixed in formalin, to be transferred to EtOH."
+  }
+}

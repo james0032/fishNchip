@@ -1,0 +1,103 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: W.C. Starnes Collections card. Some handwritten species names are difficult to read clearly, especially those in the Comments section (e.g. Hybognathus, Erimyzon, Ectalurus). Some minor legibility uncertainty in species names and numerical counts.",
+    "page_2": "Form type: Collection Data Sheet. Some species names handwritten and difficult to fully confirm (e.g. Hybognathus, Erimyzon, Ectalurus). Note about synonymy and abundance of species Sysonnis anitus is included but handwriting is unclear. Several numerical annotations at bottom appear informal and unrelated to primary data. Overall legible but some uncertainty in species names."
+  },
+  "page_1": {
+    "W. C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "0389",
+      "Continent": "N. Am",
+      "Country": "U.S.A.",
+      "Drainage/System/Subsyst.": "",
+      "Ocean-Region/Const.": "NEUSE",
+      "ST": "N.C",
+      "Co": "PITT",
+      "Locality": "SWIFT CR AT CO RD 1923",
+      "Date": "6/28/75",
+      "Time": "",
+      "Coll'rs": "WCS, LDB, J.F. McCormick",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "MOD",
+      "Width": "40-60",
+      "Depth": "0.5 - 3",
+      "Color": "",
+      "Substrate": "SAND",
+      "Veget.": "",
+      "Environs": "WOODED",
+      "Comments": "LEPOMIS AURITUS - ABUNDANT - NOT RETAINED\nNOTROPIS ATTITANNUS 7 - 1\nN. ANGLOSTOMUS 20 - 2\nN. AMODRUS 1 - 3\nHYBOGNATHUS NUCHALIS 4 - 3\nERIMYZON SUCCUTTA 4\nECTALURUS CATUS 1 - 4\nETHOSTOMA OLMSTEDI"
+    }
+  },
+  "page_2": {
+    "System": "Neuse",
+    "Date": "6/28/75",
+    "Collection #": "446",
+    "Locality": "Swift Creek at Co Rd 1923",
+    "Co.": "Pitt",
+    "St.": "N.C.",
+    "Depth": "5-3'",
+    "Width": "40-60",
+    "Current": "mod.",
+    "Shore": "wooded",
+    "Temp": "",
+    "Substrate": "sand",
+    "Collectors": "WCS, LDB, J.F. McCormick",
+    "Collection Data": {
+      "Species List": [
+        {
+          "No.": 1,
+          "Species": "Notropis attipinus",
+          "No. coll'd.": "7",
+          "Cat. #": "1"
+        },
+        {
+          "No.": 2,
+          "Species": "N. anglostonus",
+          "No. coll'd.": "20",
+          "Cat. #": "2"
+        },
+        {
+          "No.": 3,
+          "Species": "N. amoenus",
+          "No. coll'd.": "1",
+          "Cat. #": "3"
+        },
+        {
+          "No.": 4,
+          "Species": "Hybognathus nuchalis",
+          "No. coll'd.": "4",
+          "Cat. #": ""
+        },
+        {
+          "No.": 5,
+          "Species": "Erimyzon succetta",
+          "No. coll'd.": "4",
+          "Cat. #": "",
+          "Notes": "oblongis"
+        },
+        {
+          "No.": 6,
+          "Species": "Ectalurus catus",
+          "No. coll'd.": "1",
+          "Cat. #": "4"
+        },
+        {
+          "No.": 8,
+          "Species": "Sysonnis anitus*",
+          "No. coll'd.": "2",
+          "Cat. #": ""
+        },
+        {
+          "No.": 9,
+          "Species": "Etheostoma olmstedi",
+          "No. coll'd.": "1",
+          "Cat. #": ""
+        }
+      ],
+      "Notes": "* Sysonnis anitus extremely abundant not retained in bridge pool."
+    },
+    "Annotations": {
+      "bottom_numbers": ["350", "31 / 450", "1000", "30", "15", "450", "2/6/83"]
+    }
+  }
+}

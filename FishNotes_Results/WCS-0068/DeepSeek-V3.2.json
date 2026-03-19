@@ -1,0 +1,113 @@
+{
+  "page_1": {
+    "DATE": "4 Apr 2002",
+    "TIME": "",
+    "FIELD#": "WCS-4042",
+    "REGIONAL DATA": {
+      "freshwater": {
+        "CONTINENT": "N. America",
+        "PROV/STATE": "VA",
+        "COUNTY": "Grayson",
+        "DRAINAGE": "New River"
+      },
+      "marine": {
+        "OCEAN": "",
+        "REGION": "",
+        "SUBREGION": "",
+        "ISLAND/ATOL": "",
+        "DEPTH": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "Big Reed Island Creek at Rt. 744 bridge, 0.6 km SSE of Mouth of Wilson and 3.2 km N of Graysontown.",
+      "LATITUDE (DECIMAL DEGREES)": "",
+      "LONGITUDE (DECIMAL DEGREES)": "",
+      "LAT / LONG": "36.61333°N / 81.01222°W",
+      "METHOD OF CAPTURE": "Seine (30'), electroshocker, snorkel, observed",
+      "STREAM WIDTH (m)": "3-6m",
+      "MAX DEPTH (m)": "0.5",
+      "CURRENT": "slow",
+      "SALINITY": "",
+      "SUBSTRATE": "boulder, cobble, gravel, sand",
+      "VEGETATION (TYPE & %)": "",
+      "COLOR": "clear",
+      "OTHER": ""
+    },
+    "ECOLOGICAL DATA": {
+      "TEMPERATURE (°C)": "13°",
+      "HABITAT": "low gradient, small to medium creek",
+      "ASSOCIATED FAUNA/FLORA": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "See reverse side. All fishes deposited as cataloged vouchers to NCSM."
+  },
+  "page_2": {
+    "SPECIES LIST": [
+      {
+        "NUMBER": "1",
+        "NAME": "Cottus bairdi",
+        "COUNT": "30",
+        "NOTES": "common, several pairs on nests, large adults 85-90mm SL"
+      },
+      {
+        "NUMBER": "2",
+        "NAME": "Cottus carolinae",
+        "COUNT": "2",
+        "NOTES": "both juv."
+      },
+      {
+        "NUMBER": "3",
+        "NAME": "Campostoma anomalum",
+        "COUNT": "15",
+        "NOTES": "common, some large adults"
+      },
+      {
+        "NUMBER": "4",
+        "NAME": "Luxilus cerasinus",
+        "COUNT": "25",
+        "NOTES": "common"
+      },
+      {
+        "NUMBER": "5",
+        "NAME": "Rhinichthys atratulus",
+        "COUNT": "30",
+        "NOTES": "common"
+      },
+      {
+        "NUMBER": "6",
+        "NAME": "Semotilus atromaculatus",
+        "COUNT": "4",
+        "NOTES": ""
+      },
+      {
+        "NUMBER": "7",
+        "NAME": "Micropterus dolomieu",
+        "COUNT": "2",
+        "NOTES": "1 adult, 1 juv."
+      },
+      {
+        "NUMBER": "8",
+        "NAME": "Notropis photogenis",
+        "COUNT": "1",
+        "NOTES": ""
+      },
+      {
+        "NUMBER": "9",
+        "NAME": "Phoxinus oreas",
+        "COUNT": "100",
+        "NOTES": "very abundant"
+      },
+      {
+        "NUMBER": "10",
+        "NAME": "Clinostomus funduloides",
+        "COUNT": "12",
+        "NOTES": ""
+      }
+    ],
+    "NOTES": ""
+  },
+  "TRANSCRIPTION NOTES": [
+    "Page 1: Form identified as 'NCSM Aquatic/Marine Field Data Sheet'. All fields transcribed directly from the form. 'LAT / LONG' field format exactly as written. 'STREAM WIDTH (m)' appears as '3-6m'. 'TEMPERATURE (°C)' appears as '13°'. Legibility good overall.",
+    "Page 2: Form identified as a species list card/continuation of NCSM sheet. Transcribed as an array of objects. Legibility good."
+  ]
+}

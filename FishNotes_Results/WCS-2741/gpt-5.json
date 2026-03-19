@@ -1,0 +1,102 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "25 Jul 2009",
+    "TIME": "1020-1045",
+    "FIELD#": "WCS-2781",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "Puerto Rico",
+        "ST/PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Mun.: Patillas",
+      "MAP SHEET": "",
+      "LOCALITY": "Trib to Rio Jacaboa (from mouth to 75 m upstream) at ~100 m above (N of) Rt 7755 (off Rt 758)",
+      "LAT": "17.9846 N",
+      "LONG": "65.966 W",
+      "OTHER COORDS": "3.2 air mi ESE Patillas",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Same as 2770",
+      "METHOD CAPTURE": "2 bp; Shocker",
+      "DEPTH CAPTURE": "0.1 m",
+      "PRESERVATIVE": "ethanol / tank"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Very small upland creek",
+      "ELEV.": "",
+      "STREAM WIDTH": "2 m",
+      "MAX DEPTH": "0.3 m",
+      "CURRENT": "mod.",
+      "COLOR": "Clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "small cobble, gravel, sand",
+      "VEGETATION": "✓",
+      "SHORE TYPE": "small settlement"
+    },
+    "ACC.#": "12344",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "on back →"
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "name": "Anguilla",
+        "abundance_notes": "few"
+      },
+      {
+        "name": "Agonostomus",
+        "abundance_notes": "common"
+      },
+      {
+        "name": "Eleotris",
+        "abundance_notes": "1"
+      },
+      {
+        "name": "Gobiomorus",
+        "abundance_notes": "few"
+      },
+      {
+        "name": "Awaous",
+        "abundance_notes": "1"
+      },
+      {
+        "name": "Sicydium punctatum?",
+        "abundance_notes": "very common"
+      },
+      {
+        "name": "Sicydium sp.?",
+        "abundance_notes": "few"
+      }
+    ],
+    "vial_numbers": [
+      {
+        "range": "G60-79",
+        "notes": "Sicydium punctatum? (mostly blue males)"
+      },
+      {
+        "range": "G80-81",
+        "notes": ""
+      },
+      {
+        "range": "H1-H18",
+        "notes": "Sicydium sp.?"
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": "Form type on page 1 is the NCSM Aquatic/Marine Field Data Sheet. Several handwritten items were difficult to read. FIELD# was interpreted as WCS-2781 (the last two digits were faint). LAT appeared as 17.9846 N and LONG as 65.966 W, but the exact decimals were not perfectly clear. The LOCALITY line had strikeouts; crossed-out text was omitted and remaining text consolidated. COLLECTORS reads 'Same as 2770' but the final digit might be 0 or 2. METHOD CAPTURE shows '2 bp' with 'Shocker' written nearby; interpreted as part of the same field. PRESERVATIVE has 'ethanol' with 'tank' scribbled—kept both. VEGETATION only had a check mark. On page 2 (free-form notes), species names are best-effort readings of cursive: first line read as 'Anguilla'; another line as 'Gobiomorus'. Abundance terms (few/common/very common) are transcribed as written; '1' indicates a single individual. Vial ranges are transcribed as 'G60-79', 'G80-81', and 'H1-H18'; the association of 'Sicydium punctatum? (mostly blue males)' appears to refer to the first range, but the manuscript placement was ambiguous."
+}

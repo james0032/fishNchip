@@ -1,0 +1,95 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: The handwritten locality description is dense; some words are difficult, but the main locality and coordinates are clear. The permit number seems to read 'Sea 0897'. Collector names: some letters are ambiguous, but 'W.C.B. Starnes' and 'P. Batty' are recognizable. Method Capture: likely 'Angling'. Depth capture: looks like '6-3 m' or '6.3 m', but interpret as written '6 3 m'. Species list reference directs to back, which is Page 2. Page 2: Form type is a W.C. Starnes Collections card; locality/location notes are scattered and some abbreviations/handwriting are hard to parse, but best effort made. Card's 'Species' field has almost completely faded/illegible text, except for a clearly written note 'Caught on squid bait.' Page 3: The species name is clearly 'Lethrinus harak', one line. All pages are recognized standard field, collections, and species list cards as described.",
+  "page_1": {
+    "FORM_TYPE": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "8 Jan 1976",
+    "TIME": "2000",
+    "FIELD#": "WCS-0902",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific O.",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I. s shore, Palo Lagoon (w bank) about 3.5 mi. WSW Pago Pago near airport",
+      "LAT": "14.33335",
+      "LONG": "170.78080 w",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Sea 0897",
+      "COLLECTORS": "W.C.B. Starnes, P. Batty",
+      "METHOD CAPTURE": "Angling",
+      "DEPTH CAPTURE": "6 3 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "→"
+  },
+  "page_2": {
+    "FORM_TYPE": "W.C. STARNES Collections card",
+    "Drainage/System": "Pacific O.",
+    "W.C. STARNES": "",
+    "WCS#": "902",
+    "Coll#": "",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "Tutuila I. South shore - Palo Lagoon (west bank)",
+    "Date": "6/8/76",
+    "Time": "2000",
+    "Coll'rs": "W.C.B.S., Peter Batty",
+    "Method": "angling, mites",
+    "H2O Temp": "85",
+    "Current": "",
+    "Width": "",
+    "Depth": "1'–10'",
+    "Color": "",
+    "Substrate": "sand, mud, rocks",
+    "Veget.": "filamentous algae",
+    "Shore": "rocky beach",
+    "Environs": "",
+    "Comments": "",
+    "Species list": [
+      {
+        "No. Spns.": "",
+        "Species": "",
+        "Comments": "Caught on squid bait"
+      }
+    ]
+  },
+  "page_3": {
+    "Species list": [
+      {
+        "0902x": "Lethrinus harak"
+      }
+    ]
+  }
+}

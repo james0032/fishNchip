@@ -1,0 +1,61 @@
+{
+  "TRANSCRIPTION NOTES": "Both pages identified as W.C. Starnes Collections cards. Some handwriting is slightly unclear but generally legible. All fields have been transcribed as accurately as possible.",
+  "page_1": {
+    "Coll. Act.#": "354",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Tenn./Fr. Brd.",
+    "Ocean-Region/Const.": "L. Pigeon",
+    "ST": "Tn",
+    "Co": "Sevier",
+    "Locality": "Road Prong (trib. W Prong L. Pigeon R.) @ ½ mi above mouth, & 7 air mi S Gatlinburg, GSMNP",
+    "Date": "26 Apr. 1975",
+    "Time": "",
+    "Coll'rs": "W. & L. Starnes",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "",
+    "Species list": [
+      {
+        "01": "Salvelinus fontinalis",
+        "Count": "1"
+      }
+    ]
+  },
+  "page_2": {
+    "Coll. Act.#": "0354",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "L. Pigeon",
+    "ST": "Tn",
+    "Co": "Sevier",
+    "Locality": "Road Prong @ ½ mi S Gatlinburg (GSMNP)",
+    "Date": "26 Apr. 1976",
+    "Time": "",
+    "Coll'rs": "W. & L. Starnes",
+    "Method": "Angle",
+    "H2O Temp": "55°",
+    "Current": "sluggish",
+    "Width": "6-10",
+    "Depth": ".5-2",
+    "Color": "clear",
+    "Substrate": "boulder, sand",
+    "Veget.": "",
+    "Environs": "mountain veget. rocky area",
+    "Comments": "Taken in pool about 100' above vapor mount Chimney Trail crossing",
+    "Species list": [
+      {
+        "01": "Salvelinus fontinalis",
+        "Count": "1"
+      }
+    ]
+  }
+}

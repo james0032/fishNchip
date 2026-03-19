@@ -1,0 +1,91 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a W.C. Starnes Collections card, partially handwritten with some overwriting and minor smudging, but most fields are readable. Some individual names are not fully clear (appearing as 'W.C Starnes,' 'J. Couton' or 'J. Couton,' 'N. Burkhead' or similar); names were transcribed as best as legible. Small note in upper left (possibly 'Laurel Fk?') is included in the first line. Page 2 is a species data card with a standard two-column species list. Some species names are hard to decipher—transcribed as closely as possible. Page 3 is a W.C. Starnes Collections card; all handwriting is generally clear. For all pages, crossed-out/scribbled-out text was ignored as instructed; ambiguous field mapping is noted in comments. Smearing or cramped writing occurs in a few places: page 2, near the Nocomis entries; page 1, comments section.",
+  "page_1": {
+    "Form Type": "W.C. Starnes Collections",
+    "Coll. Act.#": "454 / 454-454 (top right, unclear)",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "Big South Fork",
+    "ST": "TN",
+    "Co": "Scott",
+    "Locality": "BIG SOUTH FORK CUMBERLAND RIVER\nAt NORTH STATION CAMP",
+    "Date": "10/4/75",
+    "Time": "",
+    "Coll'rs": "W.C. Starnes, J.Couton, N. Burkhead",
+    "Method": "Seine",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "200'",
+    "Depth": "2-3'",
+    "Color": "",
+    "Substrate": "BOULDER",
+    "Veget.": "NONE",
+    "Environs": "WOOD",
+    "Comments": "SPECIES LIST\nE. (Catonotus) from sluggish to slack water along E. bank 15-20 ft from shore; 1-2' deep / large boulder, rubble bottom.",
+    "Additional Notes": {
+      "Coordinates/notes at bottom": "36.5965 N    84.6650 N (leads to possible confusion—both N, but the second may be W; both transcribed as given)"
+    }
+  },
+  "page_2": {
+    "Form Type": "Species list/collection card",
+    "Header": {
+      "System": "Cumberland",
+      "Coll. Act.#": "454",
+      "Date": "10/4/75",
+      "Locality": "Big South Fork Cumberland R. at Station Camp, pt 2451",
+      "Method": "",
+      "Shore": "wood"
+    },
+    "Species List": [
+      {"No": "9", "Species": "Nocomis micropogon", "Cat#": ""},
+      {"No": "2", "Species": "Notropis galacturus", "Cat#": ""},
+      {"No": "2", "Species": "N. spilopterus", "Cat#": ""},
+      {"No": "56", "Species": "N. rubellus", "Cat#": ""},
+      {"No": "2", "Species": "N. telescopus", "Cat#": ""},
+      {"No": "1", "Species": "N. stramineus", "Cat#": ""},
+      {"No": "114", "Species": "Etheostoma camurum", "Cat#": ""},
+      {"No": "84", "Species": "E. maculatum sanguafluim", "Cat#": ""},
+      {"No": "10", "Species": "E. caeruleum", "Cat#": ""},
+      {"No": "7", "Species": "E. tippecanoe", "Cat#": ""},
+      {"No": "5", "Species": "E. blennioides", "Cat#": ""},
+      {"No": "24", "Species": "E. zonale", "Cat#": ""},
+      {"No": "5", "Species": "E. stigmaeum", "Cat#": ""},
+      {"No": "6", "Species": "E. (Ulocentra) sp.", "Cat#": ""},
+      {"No": "3", "Species": "E. (Catonotus) sp.", "Cat#": "165-2C-12"},
+      {"No": "4", "Species": "Percina copelandi", "Cat#": ""},
+      {"No": "7", "Species": "P. caprodes", "Cat#": ""},
+      {"No": "2", "Species": "P. maculata", "Cat#": ""}
+    ],
+    "Notes": [
+      "E. (Catonotus) from sluggish, slack water, 1-2' dep, large locked rubble",
+      "To 3x5, .01/95",
+      "Starnes 12/17/15",
+      "UT-73-32"
+    ]
+  },
+  "page_3": {
+    "Form Type": "W.C. Starnes Collections card",
+    "Coll. Act.#": "454",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Cumb./BS.Fk",
+    "Ocean-Region/Const.": "",
+    "ST": "TN",
+    "Co": "Scott",
+    "Locality": "Big South Fk. at Station Camp Cr., pt 2451",
+    "Date": "10/4/75",
+    "Time": "",
+    "Coll'rs": "WCS, L. Betson, J. Couton, N. Burkhead",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "See SPP",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "sppr 1st -> 5x8"
+  }
+}

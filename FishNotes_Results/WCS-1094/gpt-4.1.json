@@ -1,0 +1,190 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: Some handwritten county names are somewhat unclear, but 'Franklin/Vance' is the most probable interpretation. The locality includes several slashes, but all text is included verbatim. Some abbreviations (e.g., 'WC', 'LB Starnes') are transcribed as written. Page 2: Some text is closely packed; the substrate, comments, and method fields are crowded but all words are legible. For 'Coll#', the variant form 'Coll. #' and 'Coll. Act.#' (not present here) is noted. Page 3: Handwriting is cursive and tightly spaced; all text written is included. Some common species or abbreviations are written in shorthand (e.g., 'A. carinatum'), transcribed exactly. Page 4 and 5: Typed species lists are clear, but there's ambiguity whether 'P. roanoka Crassa?' means both 'roanoka' and 'crassa' were present. Page 5: The numbering appears as '19', with '12' specimens for that row (P. roanoka/Crassa?). All field labels, structure, and sections preserved as printed or typed on the form.",
+  "page_1": {
+    "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET": {
+      "DATE": "7 July 1979",
+      "TIME": "1940 - 2200",
+      "FIELD#": "WCS-1094",
+      "REGIONAL DATA": {
+        "FOR FRESHWATER ONLY": {
+          "CONTINENT": "N. Am.",
+          "PRINCIPAL DRAINAGE": "0085-003",
+          "BASIN (entering sea)": "Pamlico",
+          "RIVER SUBBASINS": "Tar",
+          "COUNTRY": "USA",
+          "ST./PROV.": "NC"
+        },
+        "FOR MARINE ONLY": {
+          "OCEAN": "",
+          "OCEAN SUBBASIN": "",
+          "COUNTRY (if coastal collection)": "",
+          "ST./PROV.": ""
+        }
+      },
+      "LOCALE DATA/COLLECTING INFORMATION": {
+        "COUNTIES": "Franklin/Vance",
+        "MAP SHEET": "(Corrison Rd)",
+        "LOCALITY": "Tar R. @ at Rt 1101, Franklin-Granville-Vance co line corner, 1.1 mi SSW Henderson",
+        "LAT": "36.1751 N",
+        "LONG": "78.4970 W",
+        "OTHER COORDS": "",
+        "VESSEL": "",
+        "CRUISE": "",
+        "STA#": "",
+        "PERMIT": "NCWRC",
+        "COLLECTORS": "WC + LB Starnes",
+        "METHOD CAPTURE": "2' seine",
+        "DEPTH CAPTURE": "to 1m",
+        "PRESERVATIVE": ""
+      },
+      "ECOLOGICAL DATA": {
+        "GENERAL HABITAT": "",
+        "ELEV.": "",
+        "STREAM WIDTH": "",
+        "MAX DEPTH": "",
+        "CURRENT": "",
+        "COLOR": "",
+        "TEMP": "",
+        "SALINITY": "",
+        "TIDE": "",
+        "BOTTOM TYPE": "",
+        "VEGETATION": "",
+        "SHORE TYPE": ""
+      },
+      "ACC.#": "2176",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "1094",
+      "Drainage/System": "Pamlico / Tar",
+      "St.": "NC",
+      "Co": "Vance, Franklin",
+      "Locality": "Tar R.: RT 1101 - Vance, Franklin - Granville Co. line corner",
+      "Date": "7 July 1979",
+      "Time": "19 - 2200",
+      "Coll'rs": "W. & L. S.",
+      "Method": "seine",
+      "H2O Temp": "75°",
+      "Current": "mod.",
+      "Width": "40'+",
+      "Depth": "1-5'+",
+      "Color": "",
+      "Substrate": "sand, detritus, some gravel, turbidity",
+      "Veget.": "",
+      "Environs": "",
+      "Comments": "N. procne from gravel area ~20 ft above bridge (w/ detritus) (over) (species list attached)"
+    }
+  },
+  "page_3": {
+    "text": "A. carinatum n detrital clumps in 1' deep area w/ current\n\nSand removal operation 200 yds upstream of bridge may have impacted gravel habitat. Did not have time to check above dredge hole.\n- Large Moxostoma - bucket (w/ plastic strips thru gills) L. m. cillipsum"
+  },
+  "page_4": {
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Nocomis leptocephalus",
+        "count": "2"
+      },
+      {
+        "number": "02",
+        "name": "Notropis albeolus",
+        "count": "4"
+      },
+      {
+        "number": "03",
+        "name": "N. amoenus",
+        "count": "2"
+      },
+      {
+        "number": "04",
+        "name": "N. analostanus",
+        "count": "18"
+      },
+      {
+        "number": "05",
+        "name": "N. ardens",
+        "count": "4"
+      },
+      {
+        "number": "06",
+        "name": "N. procne",
+        "count": "17"
+      },
+      {
+        "number": "07",
+        "name": "Hypentelium nigricans",
+        "count": "3"
+      },
+      {
+        "number": "08",
+        "name": "Moxostoma anisurum",
+        "count": "2",
+        "notes": "(1 jug, 1 large spn cont.)"
+      }
+    ]
+  },
+  "page_5": {
+    "species_list": [
+      {
+        "number": "09",
+        "name": "Moxostoma papilloseum",
+        "count": "1"
+      },
+      {
+        "number": "10",
+        "name": "Noturus furiosus",
+        "count": "1",
+        "notes": "(98 mm SL)"
+      },
+      {
+        "number": "11",
+        "name": "N. insignis",
+        "count": "5"
+      },
+      {
+        "number": "12",
+        "name": "Ambloplites cavifrons",
+        "count": "3"
+      },
+      {
+        "number": "13",
+        "name": "Lepomis auritus",
+        "count": "7"
+      },
+      {
+        "number": "14",
+        "name": "L. macrochirus",
+        "count": "4"
+      },
+      {
+        "number": "15",
+        "name": "Micropterus salmoides",
+        "count": "1",
+        "notes": "(juv)"
+      },
+      {
+        "number": "16",
+        "name": "Etheostoma nigrum",
+        "count": "2"
+      },
+      {
+        "number": "17",
+        "name": "E. vitreum",
+        "count": "5"
+      },
+      {
+        "number": "18",
+        "name": "Percina peltata",
+        "count": "2"
+      },
+      {
+        "number": "19",
+        "name": "P. roanoka Crassa?",
+        "count": "12"
+      }
+    ],
+    "Det.": "WCS 12/79"
+  }
+}

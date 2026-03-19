@@ -1,0 +1,58 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 form identified as Species list card. Page 2 form identified as W.C. Starnes Collections card. Uncertain readings: Page 2 'Time' field reads 'foot' – could be miswritten or refer to 'foot survey'; 'Method' reads 'angle' – likely 'angling'; 'Current' is abbreviated 'mod.' for moderate; 'Environs' reads 'Conif. forest' abbreviated; Comments 'several S. gairdneri n/r.' unclear meaning of 'n/r'.",
+  "page_1": {
+    "Form Type": "Species list card",
+    "Drainage/System": "CHEHALIS/BLACK",
+    "Coll#": "1408",
+    "Locality": "Waddell Cr. 3 mi NW Littlerock, Thurston Co., Wa.",
+    "Date": "2 July 1981",
+    "Collectors": "W & L Starnes",
+    "Species List": [
+      {
+        "No": "01",
+        "Species": "Salmo clarki clarki",
+        "Count": "4"
+      },
+      {
+        "No": "02",
+        "Species": "S. gairdneri",
+        "Count": "2"
+      },
+      {
+        "No": "03",
+        "Species": "Cottus gulosus",
+        "Count": "4"
+      },
+      {
+        "No": "04",
+        "Species": "C. rhotheus",
+        "Count": "5"
+      }
+    ],
+    "Determiner": "WCS 8/81"
+  },
+  "page_2": {
+    "Form Type": "W.C. Starnes Collections card",
+    "Coll. Act.#": "1408",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Chehalis/Black",
+    "Ocean-Region/Const.": "",
+    "ST": "Wa.",
+    "Co": "Thurston",
+    "Locality": "Waddell Cr. 3 mi NW Littlerock",
+    "Date": "2 July 1981",
+    "Time": "foot",
+    "Coll'rs": "W. & L. S.",
+    "Method": "angle",
+    "H2O Temp": "65°",
+    "Current": "mod.",
+    "Width": "12-15'",
+    "Depth": ".5-3'",
+    "Color": "Clear",
+    "Substrate": "Cobble-gravel-sand",
+    "Veget.": "",
+    "Environs": "Conif. forest",
+    "Comments": "several S. gairdneri n/r."
+  }
+}

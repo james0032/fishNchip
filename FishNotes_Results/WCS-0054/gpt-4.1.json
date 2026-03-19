@@ -1,0 +1,77 @@
+{
+  "TRANSCRIPTION NOTES": "Some handwritten names and abbreviations were somewhat difficult to read, particularly the river basin/subbasin labels and some collector names. Field 'Ph. tennesseensis' may refer to a species but is abbreviated. On the W.C. Starnes Collections card, the abbreviation 'Tenn./Clinch' is interpreted as Tennessee/Clinch and 'Trib. to Bear Cr. at TN 95' is used as written. No sections or fields were skipped, all fields that were blank are given as \"\". Form types: Page 1 is the NCSM Aquatic/Marine Field Data Sheet. Page 2 is a W.C. Starnes Collection card.",
+  "page_1": {
+    "FORM_TYPE": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "20 Apr 1991",
+    "TIME": "",
+    "FIELD#": "WCS-0054",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Miss.",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "Ohio/Tenn./Clinch"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": ""
+      },
+      "COUNTRY": "USA",
+      "ST/PROV.": "TN"
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Roane",
+      "MAP SHEET": "",
+      "LOCALITY": "Trib. to Bear Cr. at TN 95, 0.88 air mi E jct. w/ TN 581, 10.5 air mi NE Kingston",
+      "LAT": "35.9453 N",
+      "LONG": "84.3877 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, D.A. Starnes, M.A. Perry",
+      "METHOD CAPTURE": "Seine",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland branch",
+      "(small/ large stream, upland/lowland, swamp; beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "3 - Ph. tennesseensis"
+  },
+  "page_2": {
+    "FORM_TYPE": "W.C. Starnes Collections card",
+    "Coll#": "0054.01.1",
+    "Drainage/System/Subsyst.": "Tenn./Clinch",
+    "ST": "TN",
+    "Co": "Roane",
+    "Locality": "Trib. to Bear Cr. at TN 95",
+    "Date": "4/20/91",
+    "Time": "",
+    "Coll'rs": "W.C. Starnes, D.A. Starnes, M. Perry",
+    "Method": "",
+    "H2O Temp.": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "P. tennesseensis - 3 (species list attached)"
+  }
+}

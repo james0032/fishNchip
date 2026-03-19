@@ -1,0 +1,76 @@
+{
+  "page_1": {
+    "DATE": "25 July 2009",
+    "TIME": "",
+    "FIELD#": "WCS-2744",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "* (on Rio Puerto Nuevo)",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Rio Piedras",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "Puerto Rico",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Mun. San Juan",
+      "MAP SHEET": "",
+      "LOCALITY": "Tris. to Rio Piedras / Puerto Nuevo near Calle Matadero along PR Rt. 22, in W-central San Juan",
+      "LAT": "18.4179° N",
+      "LONG": "66.05975° W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Augustin Engman, Martin Perales",
+      "METHOD CAPTURE": "bp shocker",
+      "DEPTH CAPTURE": "?",
+      "PRESERVATIVE": "small ethanol"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "lower reach of coastal river",
+      "ELEV.": "",
+      "STREAM WIDTH": "~ 18 ft",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "1-5",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "* There is question in the collectors’ minds about the precise name Dormitator - 4 sqms (some photos) Trial it Puerto Nuevo prototipe not washed"
+  },
+  "page_2": {
+    "text": "Vial/tag #s\nH 33 - 36 - Dormitator"
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "uncertainties": [
+        "Part of the locality field had multiple crossed-out scribbles",
+        "Some notes in ADD. NOTES have heavy crossing-outs and are partially difficult to transcribe cleanly",
+        "The 'METHOD CAPTURE' depth noted as '?'",
+        "The 'CURRENT', 'COLOR', 'TEMP', 'TIDE', 'BOTTOM TYPE', 'VEGETATION', 'SHORE TYPE' fields left blank"
+      ],
+      "legibility": "Handwriting generally legible but with many crossed out and overwritten sections",
+      "form_type": "NCSM Aquatic/Marine Field Data Sheet"
+    },
+    "page_2": {
+      "uncertainties": [
+        "None, simple note about vial/tag numbers"
+      ],
+      "legibility": "Clear handwriting",
+      "form_type": "Free-form notes"
+    }
+  }
+}

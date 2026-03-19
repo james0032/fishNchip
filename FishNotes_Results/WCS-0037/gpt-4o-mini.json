@@ -1,0 +1,76 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Several fields were filled in with unclear handwriting, especially in the 'LOCALITY' and 'COLLECTORS' sections. Some letters appear smudged. The form type is identified as 'NCSM Aquatic/Marine Field Data Sheet'.",
+    "page_2": "Handwriting for 'Dr drainage/System' and 'Locality' has unclear letters. The form type is identified as 'W.C. Starnes Collections card'."
+  },
+  "page_1": {
+    "DATE": "9 Jul 1962",
+    "TIME": "",
+    "FIELD#": "WCS-0037",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Miss.",
+        "BASIN (entering sea)": "Miss.",
+        "RIVER SUBBASINS": "Sequatchie"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "USA",
+        "ST/PROV.": "TN"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Hickman",
+      "MAP SHEET": "",
+      "LOCALITY": "Sequatchie R. upper locality",
+      "LAT": "35.7382 N",
+      "LONG": "85.0300 W",
+      "OTHER COORDS": "approx. 6.9 mi. nr. NAME",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "R. Bowdren",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small/ large stream, upland/lowland, swamp; beach, etc.)",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll.#": "0037",
+      "Drainage/System": "Sequatchie",
+      "St. Co.": "",
+      "Locality": "Sequatchie R.",
+      "Date": "7/12/69",
+      "Time": "",
+      "Coll'rs": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Color": "",
+      "Veget.": "",
+      "Comments": "(species list attached)"
+    }
+  }
+}

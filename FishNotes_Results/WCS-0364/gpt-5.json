@@ -1,0 +1,97 @@
+{
+  "page_1": {
+    "form_type": "W.C. STARNES COLLECTIONS card",
+    "Coll. Act.#": "0364",
+    "Continent": "N. Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "CATAWBA",
+    "ST": "N.C",
+    "Co": "MUHLENBURG",
+    "Locality": "MALLARD CREEK BT MALLARD CR ROAD",
+    "Date": "5/27/75",
+    "Time": "",
+    "Coll'rs": "STARNES, UT REC",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "MOD",
+    "Width": "10-15'",
+    "Depth": "0.5-2'",
+    "Color": "",
+    "Substrate": "SAND/GRAVEL",
+    "Veget.": "",
+    "Environs": "CHANNEL",
+    "Comments": "NOTROPIS CHLORISTIUS 16 JT\nN. CHLOROCEPHALUS 54 (UT-44)\nETHEOSTOMA OLMSTEDI MACULATUM 4 UT\nNOCOMIS LEPTOCEPHALUS 9\nCLINOSTOMUS FUNDULOIDES 2"
+  },
+  "page_2": {
+    "form_type": "W.C. STARNES COLLECTIONS card (small)",
+    "Coll.#": "364",
+    "Drainage/System": "",
+    "St": "NC",
+    "Co": "",
+    "Locality": "Mallard Cr.",
+    "Date": "5/27/75",
+    "Time": "",
+    "Coll'rs": "",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "(species list attached)"
+  },
+  "page_3": {
+    "form_type": "Species list sheet",
+    "System": "Catawba",
+    "Date": "5/27/75",
+    "Collection #": "CTZ",
+    "Locality": "Mallard Cr. at Mallard Cr. Rd",
+    "Co.": "Mecklenburg",
+    "St.": "N.C.",
+    "Depth": "0.5-2'",
+    "Width": "10-15'",
+    "Current": "mod",
+    "Shore": "channel",
+    "Temp": "",
+    "Substrate": "sand/gravel",
+    "Collectors": "Starnes, UT REC",
+    "Collection Data": [
+      {
+        "No.": "1",
+        "Species": "Notropis chloristius",
+        "No. coll'd.": "16",
+        "Cat. #": "UT"
+      },
+      {
+        "No.": "2",
+        "Species": "N. chlorocephalus",
+        "No. coll'd.": "54",
+        "Cat. #": "(44-UT)"
+      },
+      {
+        "No.": "3",
+        "Species": "Etheostoma olmstedi maculatum",
+        "No. coll'd.": "4",
+        "Cat. #": "UT"
+      },
+      {
+        "No.": "4",
+        "Species": "Nocomis leptocephalus",
+        "No. coll'd.": "9",
+        "Cat. #": ""
+      },
+      {
+        "No.": "5",
+        "Species": "Clinostomus funduloides",
+        "No. coll'd.": "2",
+        "Cat. #": ""
+      }
+    ],
+    "notes": "Initials/signature and date near bottom: 6/3/75"
+  },
+  "TRANSCRIPTION NOTES": "Forms identified: Page 1 and Page 2 are W.C. Starnes Collections cards; Page 3 is a handwritten species list sheet.\nUncertainties: Page 1 county appears as 'MUHLENBURG' (likely Mecklenburg); transcribed exactly as written. Locality on Page 1 reads 'BT' (possibly 'AT'); left as 'BT'. Collector abbreviation read as 'UT REC' on pages 1 and 3. Page 1 comment counts include marginal notes like 'JT' and '(UT-44)'; transcribed as seen. Page 3 'Collection #' appears to read 'CTZ' (could be 'CT2'); left as 'CTZ'. Species 3 on Page 3 interpreted as 'Etheostoma olmstedi maculatum'; handwriting was difficult but consistent with Page 1 comments. Signature/initials on Page 3 were not fully legible; only the date 6/3/75 is clear."
+}

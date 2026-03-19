@@ -1,0 +1,34 @@
+{
+  "page_1": {
+    "text": "myomeres = 54\ninferior lingual lamina - weakly bilobed\nCircum bicuspid: 8\nT.L./buccal = 14.0"
+  },
+  "page_2": {
+    "form_type": "W.C. STARNES COLLECTIONS",
+    "Coll#": "2373v",
+    "Drainage/System": "Tenn./ L. Tenn.",
+    "ST, Co": "Loudon",
+    "Locality": "Little Tennessee R., W. side, Tellico I. / c. 9 mi S. Lenoir City",
+    "Date": "8 June 1978",
+    "Time": "",
+    "Coll'rs": "W.C.S.",
+    "Method": "dip net",
+    "H2O Temp": "",
+    "Current": "mod.",
+    "Width": "300'",
+    "Depth": "1' - 3'",
+    "Substrate": "gravel - sand",
+    "Veget.": "",
+    "Color": "clear",
+    "Shore": "",
+    "Comments": "Ichthyomyzon castaneus? (one) (species list attached)"
+  },
+  "TRANSCRIPTION NOTES": [
+    "Page 1 is free‑form notes; handwriting partially unclear.",
+    "Uncertain words on page 1: 'inferior' (could be read as something else), 'Circum bicuspid' (endings not perfectly legible), and 'T.L./buccal = 14.0' (abbreviation uncertain).",
+    "Page 2 is a W.C. Starnes Collections card.",
+    "Coll# appears as '2373v'; there are crossed‑out numbers nearby which were ignored.",
+    "Drainage/System read as 'Tenn./ L. Tenn.'; the 'ST, Co' field shows only 'Loudon' (state not explicitly written).",
+    "Current written as 'mod.' (assumed abbreviation for moderate).",
+    "No entry seen for H2O Temp, Veget., Time, or Shore."
+  ]
+}

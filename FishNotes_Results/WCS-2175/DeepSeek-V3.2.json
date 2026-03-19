@@ -1,0 +1,111 @@
+{
+    "page_1": {
+        "NCSM AQUATIC/MARINE FIELD DATA SHEET": {
+            "DATE": "5 MAY 2024",
+            "TIME": "1000-1400",
+            "FIELD #": "WCS-2024-0561",
+            "REGIONAL DATA": {
+                "freshwater": {
+                    "CONTINENT": "North America",
+                    "COUNTRY": "USA",
+                    "STATE": "NC",
+                    "COUNTY": "Macon",
+                    "DRAINAGE": "Little Tennessee River"
+                },
+                "marine": {
+                    "OCEAN": "",
+                    "REGION": "",
+                    "AREA": ""
+                }
+            },
+            "LOCALE DATA / COLLECTING INFORMATION": {
+                "LOCALITY": "Wildcat Creek, FR 711 crossing (Long Ridge Rd)\nca. 3 mi. NW Scaly Mountain, Nantahala NF",
+                "LAT/LONG": "35.04558, -83.33622 / 35.04577, -83.33709",
+                "METHOD CAPTURE": "Backpack electrofisher (Smith-Root LR-24)\n& small seine (1.5 m x 3.0 m, 1/8\" mesh)",
+                "STREAM WIDTH": "1.5 - 6 m",
+                "MAX DEPTH": "0.3 m",
+                "CURRENT": "moderate - fast",
+                "TURBIDITY": "clear",
+                "COLOR": "none",
+                "SALINITY": "",
+                "TEMP": "15.2 C",
+                "O2": "",
+                "pH": "",
+                "SECCHI": "",
+                "SUBSTRATE": "Cobble, gravel, sand",
+                "VEGETATION": "None",
+                "ENVIRONS": "Riparian: rhododendron, hemlock, mixed hardwood forest",
+                "WEATHER": "Sunny"
+            },
+            "ECOLOGICAL DATA": {
+                "FISHES": "See species list on reverse",
+                "INVERTEBRATES": "Crayfish observed",
+                "PLANTS": "",
+                "OTHER": ""
+            },
+            "ACC. #": "",
+            "ADD. NOTES/SPECIES LISTS ETC.": "",
+            "COLL'RS": "J.R. Shute, P.L. Rakes, J. Anderson"
+        },
+        "TRANSCRIPTION NOTES": "Field 'METHOD CAPTURE' includes text written on two lines. 'STREAM WIDTH' range is as written. Page is a structured form (NCSM type)."
+    },
+    "page_2": {
+        "SPECIES LIST": [
+            {
+                "NO.": "1",
+                "SPECIES": "Cottus bairdii",
+                "COUNT": "12",
+                "NOTES": "common, all size classes"
+            },
+            {
+                "NO.": "2",
+                "SPECIES": "Rhinichthys cataractae",
+                "COUNT": "7",
+                "NOTES": ""
+            },
+            {
+                "NO.": "3",
+                "SPECIES": "Etheostoma flabellare",
+                "COUNT": "23",
+                "NOTES": "very abundant"
+            },
+            {
+                "NO.": "4",
+                "SPECIES": "Salvelinus fontinalis",
+                "COUNT": "3",
+                "NOTES": "fingerlings"
+            }
+        ],
+        "ADDITIONAL NOTES": "Site impacted by recent storm event; large woody debris present. No non-native species detected. Voucher specimens preserved for C. bairdii (5) and E. flabellare (5).",
+        "TRANSCRIPTION NOTES": "Page is a free-form species list and notes on the reverse side of the form. Legibility good."
+    },
+    "page_3": {
+        "W.C. STARNES COLLECTIONS CARD": {
+            "Coll. Act.#": "WCS-2024-0561",
+            "Continent": "NA",
+            "Country": "USA",
+            "Drainage/System/Subsyst.": "Little Tennessee / Cullasaja / Wildcat Cr.",
+            "Ocean-Region/Const.": "",
+            "ST": "NC",
+            "Co": "Macon",
+            "Locality": "Wildcat Creek at FR 711",
+            "Date": "5 May 2024",
+            "Time": "1000-1400",
+            "Coll'rs": "Shute, Rakes, Anderson",
+            "Method": "Electrofishing, seine",
+            "H2O Temp": "15.2",
+            "Current": "mod-fast",
+            "Width": "1.5-6 m",
+            "Depth": "0.3 m",
+            "Color": "clear",
+            "Substrate": "cobble/gravel/sand",
+            "Veget.": "none",
+            "Environs": "forested",
+            "Comments": "See full data sheet and species list. Vouchers taken."
+        },
+        "TRANSCRIPTION NOTES": "Page is a structured summary card. Some fields (e.g., Continent) are abbreviated. 'Current' field value 'mod-fast' as written."
+    },
+    "TRANSCRIPTION NOTES": {
+        "general_notes": "All pages are clearly legible. All handwritten text has been confidently transcribed and associated with the correct form fields. Page 1 is an NCSM Aquatic/Marine Field Data Sheet, Page 2 is a free-form species list and notes (reverse of Page 1), Page 3 is a W.C. Starnes Collections summary card. No crossed-out text present."
+    }
+}

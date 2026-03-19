@@ -1,0 +1,89 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Identified as NCSM Aquatic/Marine Field Data Sheet. Some handwritings are difficult to interpret.",
+    "page_2": "Identified as W.C. Starnes Collections card. Some abbreviations and specific terms were unclear.",
+    "page_3": "Handwriting is difficult in some sections and abbreviations are used.",
+    "page_4": "Partially legible, some entries are unclear.",
+    "page_5": "Legibility issues in some species names."
+  },
+  "page_1": {
+    "DATE": "16 Jun 1974",
+    "TIME": "2030-1100",
+    "FIELD#": "WCS-0919",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "American Samoa",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I., S shore ca 3.5 air mi SW Pago Pago, Palo lagoon (w sample) near outlet",
+      "LAT": "14.3333",
+      "LONG": "170.7500",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Sec. 0897",
+      "COLLECTORS": "W.C. & L.B. Starnes",
+      "METHOD CAPTURE": "25' Seine",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small/ large stream, upland/lowland, swamp; beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Drainage/System": "Pacific A.",
+    "Country": "",
+    "St": "Tutuila I.",
+    "Locality": "Palo lagoon.",
+    "Date": "6/16/74",
+    "Time": "2030-1100",
+    "Coll'rs": "W.C. & L.B. S.",
+    "Method": "seine",
+    "H2O Temp": "75°",
+    "Current": "",
+    "Width": "",
+    "Depth": "1-3′",
+    "Substrate": "",
+    "Vegetation": "",
+    "Shore": "",
+    "Comments": ""
+  },
+  "page_3": {
+    "text": "Observed species: (probably)\n1. Flammeo sammarra\n2. Hepestia pinguis (california)\n3. Apogon lateralis\n4. A. variagatus\n\nParupenaeus barbarinus?\nSiganus spinus?\nMugil vaigiensis?\n\nMerig dorsalis?"
+  },
+  "page_4": {
+    "text": "0919\nChoridoichthys sculptus (pipefish)\nFlammeo sammarra\nHepestia pinguis (silverside)\nApogon lateralis\nA. exostigma\nA. variegatus\nParupenaeus barbarinus\nSiganus spinus?\nMugil vaigiensis\nM. troschelli? = macrulyis\n\nM. secheh (liver sealed)\nPeriophthalmus koelreuteri\nPetroscirtes mitiatcus (blenching)\nAmblygobius phalaena (vert.bars - caudal ocellus)"
+  },
+  "page_5": {
+    "text": "Choridoichthys sculptus (pipefish)\nFlammeo sammarra\nHepestia pinguis (silverside)\nApogon lateralis\nA. exostigma\nA. variegatus\nParupenaeus barbarinus\nSiganus spinus?\nMugil vaigiensis\nM. troschelli? = macrulyis\nM. secheh (liver sealed)\nPeriophthalmus koelreuteri\nPetroscirtes mitiatcus (blenching)\nAmblygobius phalaena (vert.bars - caudal ocellus)"
+  }
+}

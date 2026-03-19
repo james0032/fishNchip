@@ -1,0 +1,87 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1 identified as NCSM Aquatic/Marine Field Data Sheet.",
+    "Page 2 identified as W.C. Starnes Collections card.",
+    "On page 1, a circled, unlabeled code '0161-15' appears beneath ST./PROV under Regional Data; included as 'UNLABELED CODE'.",
+    "LOCALITY on page 1 is partially crossed out; transcribed as 'Sequatchie R. (exact locality crossed out; undetermined) (approx. scale 0.8 mi)'.",
+    "Latitude/Longitude on page 1 are ambiguous: transcribed as '52 35.7312 N' and '85.0360 E', though likely 35.7312°N, 85.0360°W.",
+    "Collector’s name on page 1 read as 'R W Bouchard'.",
+    "Bottom note on page 1 read as 'agd 12/69'.",
+    "On page 2, Locality read as 'Sequatchie R.C.'.",
+    "Comments on page 2 read as 'Agd 12/69 (species list attached)'."
+  ],
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "9 JUL 1969",
+    "TIME": "",
+    "FIELD#": "WCS-0037",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Miss.",
+        "RIVER SUBBASINS": "Ohio/Tenn/Sequatchie",
+        "COUNTRY": "USA",
+        "ST./PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      },
+      "UNLABELED CODE": "0161-15"
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Bledsoe",
+      "MAP SHEET": "",
+      "LOCALITY": "Sequatchie R. (exact locality crossed out; undetermined) (approx. scale 0.8 mi)",
+      "LAT": "52 35.7312 N",
+      "LONG": "85.0360 E",
+      "OTHER COORDS": "(amended 2/4/88 as 13 air mi NE of Pikeville)",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "R W Bouchard",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC.": "agd 12/69"
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll.#": "0037",
+    "Drainage/System": "",
+    "St. Co.": "",
+    "Locality": "Sequatchie R.C.",
+    "Date": "12/1/69",
+    "Time": "",
+    "Coll'rs": "",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "Agd 12/69 (species list attached)"
+  }
+}

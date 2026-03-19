@@ -1,0 +1,80 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is the NCSM Aquatic/Marine Field Data Sheet. Some handwritten locality, river subbasin, and coordinates were partially ambiguous—in particular, the subbasin and specific segment names (e.g., 'Middle Branch', 'Triadelphia Rd.'), but all are transcribed to the best of my ability. A connecting caret in the locality field is used as a continuation. A unique form number is circled ('0652-0653'). Collector's name is handwritten. Small, lightly written text in the lower right corner (page 1) by 'add. notes/species list...' appears to have editing marks; best guess made. Page 2 is a W.C. Starnes Collections summary card. Some abbreviated terms (e.g., 'Evol.' in comments) are not fully expanded; species comments are abbreviated. No species list is present, just a note that one is attached.",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "4 Sep 1970",
+    "TIME": "",
+    "FIELD#": "WCS-0639",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Amer.",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Chesapeake Bay",
+        "RIVER SUBBASINS": "Patuxent / Little Patuxent",
+        "COUNTRY": "USA",
+        "ST/PROV.": "MD"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Howard",
+      "MAP SHEET": "",
+      "LOCALITY": "Middle Branch Patuxent R. at Triadelphia Rd. 6.5 mi minw the Columbia",
+      "LAT": "39.2820°",
+      "LONG": "76.9467°",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "(small/ large stream, upland/lowland, swamp; beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "0652-053 / species list attached"
+  },
+  "page_2": {
+    "form_type": "W.C. STARNES COLLECTIONS",
+    "Coll#": "0639",
+    "Drainage/System": "Patuxent",
+    "St.": "Md.",
+    "Co.": "Howard",
+    "Locality": "Middle Branc, Patuxent R. at Triadelphia Rd.",
+    "Date": "4.9.1970",
+    "Time": "",
+    "Coll'rs": "WCS",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Color": "",
+    "Shore": "",
+    "Environs": "",
+    "Comments": "Evol. / L. cornutus, N. procne etc.",
+    "species_list": "(species list attached)"
+  }
+}

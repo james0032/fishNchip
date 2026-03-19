@@ -1,0 +1,143 @@
+{
+  "page_1": {
+    "DATE": "12 Nov 2008",
+    "TIME": "1640-1730",
+    "FIELD#": "WCS-2706",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "Miss.",
+        "RIVER SUBBASINS": "Ohio / Tenn / Sequatchie",
+        "COUNTRY": "U SA",
+        "ST./PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Sequatchie C",
+      "MAP SHEET": "",
+      "LOCALITY": "Sequatchie R., shoal area ~ 300 m above TN 111 (~ km 49) 2.8 air mi NE Dunlap",
+      "LAT": "35.3049°",
+      "LONG": "85.3518°",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, M.G. Palacy, B.H. Tracey",
+      "METHOD CAPTURE": "6 p. seine 12' seine",
+      "DEPTH CAPTURE": "to 0.2 m",
+      "PRESERVATIVE": "formale + etoh"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "small upland river",
+      "ELEV.": "20-30",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "1 m +",
+      "CURRENT": "fast / slg",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "gravel, rubble, bedrock, sand districts",
+      "VEGETATION": "",
+      "SHORE TYPE": "rip. woods"
+    },
+    "ACC.#": "12302",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "* Accessed from deadend rd., off Hayden Wilson Rd (or Welch Ln?); E side of river (Delorme software & Google Earth disagree w/ Delorme Gaz map on road name)."
+  },
+  "page_2": {
+    "species": [
+      {
+        "name": "L. chrysocephalus",
+        "count": "?",
+        "notes": ""
+      },
+      {
+        "name": "L. coccogen",
+        "count": "-",
+        "notes": "abund."
+      },
+      {
+        "name": "L. lirris?",
+        "count": "-",
+        "notes": "few"
+      },
+      {
+        "name": "Noc. microgogn",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Notr. sp. \"sanfin\"",
+        "count": "-",
+        "notes": "?"
+      },
+      {
+        "name": "Hyp. nigriens",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "name": "Lab. siccetus",
+        "count": "-",
+        "notes": "1"
+      },
+      {
+        "name": "Cot. cordania",
+        "count": "-",
+        "notes": "few"
+      },
+      {
+        "name": "L. amitus",
+        "count": "-",
+        "notes": "few"
+      },
+      {
+        "name": "E. blennies",
+        "count": "-",
+        "notes": "common"
+      },
+      {
+        "name": "E. stymion?",
+        "count": "-",
+        "notes": "few"
+      },
+      {
+        "name": "E. tennesseensis",
+        "count": "-",
+        "notes": "''"
+      },
+      {
+        "name": "E. newmani",
+        "count": "-",
+        "notes": "''"
+      },
+      {
+        "name": "E. arcifluatus",
+        "count": "-",
+        "notes": "abund."
+      },
+      {
+        "name": "E. zonale",
+        "count": "-",
+        "notes": "few"
+      }
+    ],
+    "text": "- crayfish & snails"
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Legibility was good overall; 'C' in counties inferred from context; 'Sequatchie C' assumed to mean 'Sequatchie County'. Principal Drainage blank but basin and river subbasins filled. METHOD CAPTURE clarified by including both '6 p. seine' and '12' seine' from annotations above and below the line. CURRENT interpreted as 'fast / slg' where 'slg' presumably shorthand for sluggish. PRESERVATIVE includes 'formale + etoh' (likely formaldehyde and ethanol).",
+    "page_2": "Species names mostly abbreviated and some uncertain (e.g. 'L. lirris?', 'Notr. sp. \"sanfin\"'). Counts listed as '-', 'few', 'abund.', 'common', or numeric where clear. Some species names difficult to transcribe perfectly due to handwriting. Notes on crayfish and snails included as separate text."
+  },
+  "form_type": {
+    "page_1": "NCSM Aquatic/Marine Field Data Sheet",
+    "page_2": "Species list and free-form notes"
+  }
+}

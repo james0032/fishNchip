@@ -1,0 +1,115 @@
+{
+  "TRANSCRIPTION NOTES": "All information transcribed. Some letters were hard to read in the species list. Specific areas where handwritten text was unclear noted below.",
+  "page_1": {
+    "DATE": "25 Jul 2009",
+    "TIME": "1020-1045",
+    "FIELD#": "WCS-2747",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "COUNTRY": "Puerto Rico",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Portilles",
+      "MAP SHEET": "",
+      "LOCALITY": "This to Rio Jacaboa (from mouth to 75 m up stream)",
+      "LAT": "17.9846 N",
+      "LONG": "68.9661 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Same as 2270",
+      "METHOD CAPTURE": "2 hp",
+      "DEPTH CAPTURE": "0.1 m",
+      "PRESERVATIVE": "",
+      "ECOLOGICAL DATA": {
+        "GENERAL HABITAT": "Very small upland creek (small/large stream, upland/lowland, swamp, beach, etc.)",
+        "ELEV": "2 m",
+        "STREAM WIDTH": "",
+        "MAX DEPTH": "0.3 m",
+        "CURRENT": "mod.",
+        "TEMP": "",
+        "SALINITY": "",
+        "TIDE": "",
+        "BOTTOM TYPE": "small cobble, gravel, sand",
+        "VEGETATION": "",
+        "SHORE TYPE": "small settlement"
+      }
+    },
+    "ACC.#": "12344",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "text": "Drymoth - few\nAgonostomus - common\nElops - \"\nGalaxias - few\nAcosus - \"\nSicyonia punctata? - very common\nSicyonia sp.? - few",
+    "species_list": [
+      {
+        "number": "",
+        "name": "Drymoth",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "number": "",
+        "name": "Agonostomus",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "number": "",
+        "name": "Elops",
+        "count": "",
+        "notes": "\""
+      },
+      {
+        "number": "",
+        "name": "Galaxias",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "number": "",
+        "name": "Acosus",
+        "count": "\"",
+        "notes": ""
+      },
+      {
+        "number": "",
+        "name": "Sicyonia punctata?",
+        "count": "very common",
+        "notes": ""
+      },
+      {
+        "number": "",
+        "name": "Sicyonia sp.?",
+        "count": "few",
+        "notes": ""
+      }
+    ],
+    "vital_records": [
+      {
+        "G": "G-60",
+        "S": "79"
+      },
+      {
+        "G": "G-60",
+        "S": "81"
+      },
+      {
+        "G": "H1-H18",
+        "S": "Sicyonia sp.?"
+      }
+    ]
+  }
+}

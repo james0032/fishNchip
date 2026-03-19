@@ -1,0 +1,47 @@
+{
+  "TRANSCRIPTION NOTES": "Some handwriting was difficult to decipher due to over-writing and smudging, especially for field values in 'Locality', 'H2O Temp', 'Current', 'Width', and 'Substrate'. In the 'Locality' field, it appears crossed-out text was present but I omitted it as per instructions. The form is a W.C. Starnes Collections card. All relevant data elements were captured as per the handwritten form, with crossed-out text ignored.",
+  "page_1": {
+    "System": "Clarke",
+    "W.C. STARNES": "",
+    "Date": "7/18/77",
+    "Time": "2000",
+    "Coll#": "CO/VG-1",
+    "Locality": "Virgin R. ca. 1.5 mi. n. of Littlefield by US 15",
+    "Coll'rs": "W.H.S.",
+    "Method": "act. net",
+    "H2O Temp": "75",
+    "Current": "strong",
+    "Width": "25 ft",
+    "Depth": "2 ft",
+    "Substrate": "cobbles, sand, clay",
+    "Veget": "",
+    "Shore": "brush",
+    "Species List": [
+      {
+        "No.": "40",
+        "Species": "Lepidomeda mollispinis",
+        "Cat#": "(3-UT)"
+      },
+      {
+        "No.": "67",
+        "Species": "Rhinichthys osculus",
+        "Cat#": "(5- \")"
+      },
+      {
+        "No.": "11",
+        "Species": "Catostomus clarki",
+        "Cat#": "(2- \")"
+      },
+      {
+        "No.": "19",
+        "Species": "C. latipinnis",
+        "Cat#": "(3- \")"
+      }
+    ],
+    "Herp": [
+      {
+        "Species": "Bufo m. microscaphus"
+      }
+    ]
+  }
+}

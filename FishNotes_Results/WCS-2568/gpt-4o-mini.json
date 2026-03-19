@@ -1,0 +1,58 @@
+{
+  "TRANSCRIPTION NOTES": "The form is identified as 'NCSM Aquatic/Marine Field Data Sheet'. Some forms had legibility issues due to handwriting, particularly in the 'COLLECTORS' and 'METHOD CAPTURE' sections. There are uncertain characters in the 'BASIN' field and 'COLLECTORS' field. Some specific values could not be confidently transcribed due to overlaps or unclear handwriting.",
+  "page_1": {
+    "DATE": "26 Jul 2006",
+    "TIME": "1800-1910",
+    "FIELD#": "WCS-2568",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "L. P..",
+        "BASIN": "L. P... (entering sea)",
+        "RIVER SUBBASINS": "T...a...",
+        "COUNTRY": "U.S.A.",
+        "ST.PROV": "M.S."
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST.PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Pike",
+      "MAP SHEET": "",
+      "LOCALITY": "Tanigatha R. at Martin Rd, 46 mi. WSW of Cth. McComb",
+      "LAT": "37.2252 N",
+      "LONG": "96.360 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "MS-23 BWF",
+      "COLLECTORS": "W.C. Starnes, K.D. Ahmann",
+      "METHOD CAPTURE": "12 Seine",
+      "DEPTH CAPTURE TO": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Coastal plain, tannic-stained stream",
+      "ELEV.": "30-40 ft",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "2 ft",
+      "CURRENT": "sl.",
+      "COLOR": "tannic",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "sandy, silt",
+      "VEGETATION": "",
+      "SHORE TYPE": "wooded",
+      "ACC.#": "11979"
+    },
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "Fishes sparse; only a few L. magictis; released. (perhaps affected by restospecies retrained)"
+  },
+  "page_2": {
+    "text": ""
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "TRANSCRIPTION NOTES": "Page 2 (W.C. Starnes Collections card): The handwriting is generally clear, but the field 'Veget.' was somewhat ambiguous — interpreted as 'spathulash' but could be a variant spelling or abbreviation. The form types are: Page 1 - typed species list card; Page 2 - W.C. Starnes Collections handwritten card.",
+  "page_1": {
+    "PEEDEE/WACCAMAW R.": "",
+    "Coll#": "1086",
+    "Locality": "Lake Waccamaw - N shore, 1/4 mi W of public beach, Columbus Co., N.C.",
+    "Date": "6 July 1979",
+    "Collectors": "W. Starnes, R. Shute, K. Tipton",
+    "SpeciesList": [
+      {
+        "number": "01",
+        "name": "Etheostoma perlongum",
+        "count": "14"
+      },
+      {
+        "number": "02",
+        "name": "Perca flavescens",
+        "count": "1"
+      }
+    ],
+    "Det": "WCS 12/79"
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "1086",
+      "Drainage/System": "PeeDee/Waccamaw",
+      "ST": "NC",
+      "Co": "Columbus",
+      "Locality": "Lake Waccamaw - N. shore, 1/4 mi W. of public beach.",
+      "Date": "6 July 1979",
+      "Time": "1700",
+      "Coll'rs": "WCS, R. Shute, K. Tipton",
+      "Method": "seine",
+      "H2O Temp": "80°",
+      "Current": "0",
+      "Width": "",
+      "Depth": "1-2'",
+      "Substrate": "sand",
+      "Veget.": "spathulash",
+      "Color": "acid stain",
+      "Shore": "exposed - w/ loam lots",
+      "Comments": "E. perlongum in spathulash not seen (species list attached)"
+    }
+  }
+}

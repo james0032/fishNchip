@@ -1,0 +1,84 @@
+```json
+{
+    "TRANSCRIPTION NOTES": {
+        "page_1": [
+            "Form identified as 'NCSM Aquatic/Marine Field Data Sheet'. All printed text and handwriting is clear and legible. All text is associated with a field. No uncertain readings."
+        ],
+        "page_2": [
+            "Form identified as 'NCSM Aquatic/Marine Field Data Sheet' (reverse side). Field 'ACC.#' is not filled. Handwriting is clear. The species list is a structured tally table and has been transcribed as an array of objects."
+        ]
+    },
+    "page_1": {
+        "DATE": "26 JUN 1979",
+        "TIME": "0900-1030",
+        "FIELD#": "WCS-2036",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "PROV / STATE": "NC",
+                "COUNTY": "Carteret",
+                "DRAINAGE / SYSTEM / SUBSYSTEM": "White Oak River"
+            },
+            "MARINE": {
+                "OCEAN / REGION / CONSTITUENCY": "",
+                "ISLAND / ATOLL": ""
+            }
+        },
+        "LOCALE DATA / COLLECTING INFORMATION": {
+            "LOCALITY": "Ditch adjacent to SR 1206, 0.2 mile NW of jct. w/SR 1203, NE of town of Swansboro (NW of bridge over White Oak River).",
+            "LAT / LONG": "34.70300 /  -77.10600",
+            "METHOD CAPTURE": "3' x 12' seine",
+            "HABITAT": "Shallow ditch, connected to river channel. Water cloudy, brown stain. Muddy bottom."
+        },
+        "ECOLOGICAL DATA": {
+            "H2O TEMP": "26 C",
+            "pH": "",
+            "STREAM WIDTH": "1.5 m",
+            "MAX DEPTH": "0.4 m",
+            "CURRENT": "Sluggish",
+            "SALINITY": "Fresh",
+            "CONDUCTIVITY": "",
+            "TURBIDITY": "",
+            "SUBSTRATE": "Mud",
+            "VEGETATION": "Sparse aquatic veg. on edges; grasses overhanging.",
+            "ENVIRONS": "Ditch in roadside woods/pasture area."
+        },
+        "ADD. NOTES / SPECIES LISTS ETC. on back.": "Yes"
+    },
+    "page_2": {
+        "ACC.#": "",
+        "SPECIES LIST / TALLY": [
+            {
+                "No.": "1",
+                "NAME": "Fundulus olivaceus",
+                "NUMBER": "22",
+                "NOTES": "immatures to adults"
+            },
+            {
+                "No.": "2",
+                "NAME": "Gambusia affinis",
+                "NUMBER": "1",
+                "NOTES": "adult male"
+            },
+            {
+                "No.": "3",
+                "NAME": "Lepomis macrochirus",
+                "NUMBER": "1",
+                "NOTES": "juvenile"
+            },
+            {
+                "No.": "4",
+                "NAME": "Lepomis punctatus",
+                "NUMBER": "1",
+                "NOTES": "juvenile"
+            },
+            {
+                "No.": "5",
+                "NAME": "Lepomis microlophus",
+                "NUMBER": "1",
+                "NOTES": "juvenile"
+            }
+        ],
+        "text": ""
+    }
+}
+```

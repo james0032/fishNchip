@@ -1,0 +1,220 @@
+```json
+{
+    "TRANSCRIPTION NOTES": [
+        "Page 1: Handwritten card. Headings printed in caps. Handwriting is mostly legible. 'W. C. Starnes' is printed at top right. Some field labels are abbreviated (e.g., 'Coll'rs').",
+        "Page 2: Structured form titled 'NCSM Aquatic/Marine Field Data Sheet'. Front page has many printed sections. Handwriting is mostly clear. Some sections were left blank.",
+        "Page 3: Structured form titled 'NCSM Aquatic/Marine Field Data Sheet'. Back page has 'ADD. NOTES/SPECIES LISTS ETC.' section. Writing is in a table format with some unclear entries. Some text is very faded. The table headings appear to be: 'No.', 'SCIENTIFIC NAME', 'Ct.', 'T.L. (mm)' or similar, and 'NOTES'. The 'NOTES' column is mostly unclear. 'FWC' may refer to agency or group.",
+        "Legibility issues: Page 3 species list table entries are very light in places; readings for notes and counts are uncertain. 'Notropis' genus name may be abbreviated.",
+        "Uncertain associations: On Page 1, '20-25' and '3-5' appear above the 'Depth' label but may refer to it. 'mod' may be written under 'Current'."
+    ],
+    "page_1": {
+        "Card Type": "W.C. Starnes Collections card",
+        "Coll. Act.#": "WCS-135",
+        "Continent": "",
+        "Country": "USA",
+        "Drainage/System/Subsyst.": "Cape Fear",
+        "Ocean-Region/Const.": "",
+        "ST": "NC",
+        "Co": "Harnett",
+        "Locality": "Cape Fear R. at Lillington",
+        "Date": "17 Aug 1981",
+        "Time": "0930-1500",
+        "Coll'rs": "WCS",
+        "Method": "seine",
+        "H2O Temp": "29 C",
+        "Current": "mod",
+        "Width": "50 m",
+        "Depth": "20-25 cm/3-5 cm",
+        "Color": "clear",
+        "Substrate": "sand/gravel",
+        "Veget.": "mod",
+        "Environs": "",
+        "Comments": "seine 6.1x1.2 m; 1/4\" mesh"
+    },
+    "page_2": {
+        "Form Type": "NCSM Aquatic/Marine Field Data Sheet (Front)",
+        "DATE": "17 Aug 1981",
+        "TIME": "0930-1500",
+        "FIELD#": "WCS-135",
+        "REGIONAL DATA": {
+            "FRESH WATER": {
+                "Drainage": "Cape Fear"
+            },
+            "MARINE": {
+                "Water Body": "",
+                "Ocean Region": "",
+                "Constituent": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "Cape Fear R. at Lillington",
+            "COUNTY": "Harnett",
+            "STATE": "NC",
+            "LAT/LONG": "",
+            "METHOD CAPTURE": "seine 6.1x1.2 m, 1/4\" mesh",
+            "STREAM WIDTH": "50 m",
+            "MAX DEPTH": "20-25 cm / 3-5 cm",
+            "WATER TEMP.": "29° C",
+            "CURRENT": "mod",
+            "SALINITY": "",
+            "SUBSTRATE": "sand/gravel",
+            "VEGETATION": "mod",
+            "WATER COLOR": "clear",
+            "pH": "",
+            "CONDUCTIVITY": "",
+            "O2": "",
+            "TURBIDITY": "",
+            "TIDAL STAGE": "",
+            "WAVE ACTION": ""
+        },
+        "ECOLOGICAL DATA": {
+            "SHORE": "",
+            "BENTHIC": "",
+            "COLUMN": "",
+            "OTHER (INCL. COMMENTS)": ""
+        },
+        "ACC.#": ""
+    },
+    "page_3": {
+        "Form Type": "NCSM Aquatic/Marine Field Data Sheet (Back)",
+        "ADD. NOTES/SPECIES LISTS ETC.": {
+            "Species List": [
+                {
+                    "No.": "1",
+                    "SCIENTIFIC NAME": "Ameiurus nebulosus",
+                    "Ct.": "",
+                    "Size (mm)": "",
+                    "NOTES": ""
+                },
+                {
+                    "No.": "2",
+                    "SCIENTIFIC NAME": "Ameiurus natalis",
+                    "Ct.": "",
+                    "Size (mm)": "",
+                    "NOTES": ""
+                },
+                {
+                    "No.": "3",
+                    "SCIENTIFIC NAME": "Ameiurus platycephalus",
+                    "Ct.": "7",
+                    "Size (mm)": "43-70",
+                    "NOTES": "juv?"
+                },
+                {
+                    "No.": "4",
+                    "SCIENTIFIC NAME": "Notropis chrosomus",
+                    "Ct.": "2",
+                    "Size (mm)": "31-37",
+                    "NOTES": ""
+                },
+                {
+                    "No.": "5",
+                    "SCIENTIFIC NAME": "N. hudsonius",
+                    "Ct.": "",
+                    "Size (mm)": "",
+                    "NOTES": ""
+                },
+                {
+                    "No.": "6",
+                    "SCIENTIFIC NAME": "N. leuciodus",
+                    "Ct.": "",
+                    "Size (mm)": "",
+                    "NOTES": ""
+                },
+                {
+                    "No.": "7",
+                    "SCIENTIFIC NAME": "N. telescopus",
+                    "Ct.": "",
+                    "Size (mm)": "",
+                    "NOTES": ""
+                },
+                {
+                    "No.": "8",
+                    "SCIENTIFIC NAME": "Pimephales notatus",
+                    "Ct.": "8",
+                    "Size (mm)": "33-49",
+                    "NOTES": ""
+                },
+                {
+                    "No.": "9",
+                    "SCIENTIFIC NAME": "Campostoma anomalum",
+                    "Ct.": "15",
+                    "Size (mm)": "44-65",
+                    "NOTES": ""
+                },
+                {
+                    "No.": "10",
+                    "SCIENTIFIC NAME": "Semotilus atromaculatus",
+                    "Ct.": "",
+                    "Size (mm)": "",
+                    "NOTES": ""
+                },
+                {
+                    "No.": "11",
+                    "SCIENTIFIC NAME": "Etheostoma olmstedi",
+                    "Ct.": "7",
+                    "Size (mm)": "32-53",
+                    "NOTES": ""
+                },
+                {
+                    "No.": "12",
+                    "SCIENTIFIC NAME": "Etheostoma serriferum?",
+                    "Ct.": "",
+                    "Size (mm)": "",
+                    "NOTES": ""
+                },
+                {
+                    "No.": "13",
+                    "SCIENTIFIC NAME": "Lepomis auritus",
+                    "Ct.": "30+",
+                    "Size (mm)": "35-77",
+                    "NOTES": ""
+                },
+                {
+                    "No.": "14",
+                    "SCIENTIFIC NAME": "L. cyanellus",
+                    "Ct.": "4",
+                    "Size (mm)": "41-65",
+                    "NOTES": ""
+                },
+                {
+                    "No.": "15",
+                    "SCIENTIFIC NAME": "L. gulosus",
+                    "Ct.": "",
+                    "Size (mm)": "",
+                    "NOTES": ""
+                },
+                {
+                    "No.": "16",
+                    "SCIENTIFIC NAME": "L. macrochirus",
+                    "Ct.": "8",
+                    "Size (mm)": "35-51",
+                    "NOTES": ""
+                },
+                {
+                    "No."": "17",
+                    "SCIENTIFIC NAME": "L. punctatus",
+                    "Ct.": "7",
+                    "Size (mm)": "30-49",
+                    "NOTES": ""
+                },
+                {
+                    "No.": "18",
+                    "SCIENTIFIC NAME": "Micropterus salmoides",
+                    "Ct.": "3",
+                    "Size (mm)": "38-42",
+                    "NOTES": "juv?"
+                },
+                {
+                    "No.": "19",
+                    "SCIENTIFIC NAME": "Mugil cephalus",
+                    "Ct.": "",
+                    "Size (mm)": "",
+                    "NOTES": ""
+                }
+            ],
+            "General Notes": "FWC? Possibly data for Cape Fear R. System / FWC?"
+        }
+    }
+}
+```

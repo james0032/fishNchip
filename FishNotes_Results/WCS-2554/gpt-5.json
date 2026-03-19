@@ -1,0 +1,185 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "4 May 2006",
+    "TIME": "1100-1330",
+    "FIELD#": "WCS-2554",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "Pee Dee",
+        "RIVER SUBBASINS": "Little",
+        "COUNTRY": "USA",
+        "ST./PROV.": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Montgomery",
+      "MAP SHEET": "",
+      "LOCALITY": "Little R., 1.6 mi reach from 100 m below NC 24/27 downstream to Smitherman Dam just above Candor Rd - 2.8 air mi E Troy",
+      "LAT": "35.35? / 35.3739",
+      "LONG": "79.65? / 79.853?",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NC 1062",
+      "COLLECTORS": "W.C. Starnes, M.E. Raley, B.H. Tracy, R.E. Jenkins",
+      "METHOD CAPTURE": "boat shock; 10,023 secs pole time",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small piedmont river",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "mod/slg",
+      "COLOR": "mod. turbid",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "bedrock, sand, rubble, gravel",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "11979",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "→"
+  },
+  "page_2": {
+    "form_type": "Back of NCSM Aquatic/Marine Field Data Sheet (species notes)",
+    "species_list": [
+      {
+        "name": "Cyp. analostana ?",
+        "count_or_abundance": "",
+        "notes": ""
+      },
+      {
+        "name": "N. cornutus",
+        "count_or_abundance": "",
+        "notes": ""
+      },
+      {
+        "name": "Notemigonus",
+        "count_or_abundance": "common",
+        "notes": ""
+      },
+      {
+        "name": "N. hudsonius",
+        "count_or_abundance": "common",
+        "notes": ""
+      },
+      {
+        "name": "N. scepticus",
+        "count_or_abundance": "common",
+        "notes": ""
+      },
+      {
+        "name": "Catostomus",
+        "count_or_abundance": "1",
+        "notes": ""
+      },
+      {
+        "name": "Erimyzon",
+        "count_or_abundance": "common",
+        "notes": ""
+      },
+      {
+        "name": "Minytrema",
+        "count_or_abundance": "common",
+        "notes": ""
+      },
+      {
+        "name": "Mox. collapsum",
+        "count_or_abundance": "abundant",
+        "notes": "all sizes"
+      },
+      {
+        "name": "N. petersoni",
+        "count_or_abundance": "1",
+        "notes": "NBR"
+      },
+      {
+        "name": "Scart. sp.",
+        "count_or_abundance": "abundant",
+        "notes": ""
+      },
+      {
+        "name": "A. brunneus",
+        "count_or_abundance": "few",
+        "notes": ""
+      },
+      {
+        "name": "B. platygobio",
+        "count_or_abundance": "common",
+        "notes": ""
+      },
+      {
+        "name": "E. niger",
+        "count_or_abundance": "1",
+        "notes": ""
+      },
+      {
+        "name": "L. auritus",
+        "count_or_abundance": "common",
+        "notes": ""
+      },
+      {
+        "name": "L. macrochira",
+        "count_or_abundance": "few",
+        "notes": ""
+      },
+      {
+        "name": "L. gulosus",
+        "count_or_abundance": "few",
+        "notes": ""
+      },
+      {
+        "name": "L. cyanellus",
+        "count_or_abundance": "common",
+        "notes": ""
+      },
+      {
+        "name": "LMB",
+        "count_or_abundance": "few",
+        "notes": "largemouth bass"
+      },
+      {
+        "name": "E. olmstedi",
+        "count_or_abundance": "few",
+        "notes": ""
+      },
+      {
+        "name": "E. cf flab.",
+        "count_or_abundance": "few",
+        "notes": ""
+      },
+      {
+        "name": "P. crassa",
+        "count_or_abundance": "few",
+        "notes": ""
+      }
+    ],
+    "text": "2 additional Mox sp. observed.\nLeft margin notes: \"100 m above dam (35:35? 79:8521)\"; \"200 m ... (35:35? 79:852?)\"; \"below ... above dam (35:36? 79:854?)\" (coordinates partly illegible).\nMox. carolinae #515 TL 454?305B69 NBR; & #523 TL Recap 454?3?5B4? NSR; 209 TL rec'd HSR. Possible holotype?\nCheck mark dated 1/24/07."
+  },
+  "TRANSCRIPTION NOTES": [
+    "Form type on page_1 identified as NCSM Aquatic/Marine Field Data Sheet; page_2 is the reverse with species notes.",
+    "Many handwritten entries are abbreviated; some species names and coordinates were difficult to read. Question marks in values reflect characters present in the original.",
+    "DATE on page_1 appears as \"4 May 2006\"; a separate check mark near the top reads \"6/16/06\" but is not part of a labeled field and was not transcribed into any field.",
+    "LOCALITY line contains long narrative; best reading is \"Little R., 1.6 mi reach from 100 m below NC 24/27 downstream to Smitherman Dam just above Candor Rd - 2.8 air mi E Troy\"; several words were challenging (e.g., \"Smitherman\" and \"Candor\").",
+    "LAT/LONG show two sets; some digits uncertain due to smearing: recorded as \"35.35? / 35.3739\" and \"79.65? / 79.853?\".",
+    "METHOD CAPTURE reads \"boat shock\" with a note just below \"10,023 secs pole time\"; this was included with the method per instruction to include adjacent text.",
+    "CURRENT recorded as \"mod/slg\" (interpreted as moderate/sluggish). COLOR recorded as \"mod. turbid\".",
+    "BOTTOM TYPE list partially unclear; recorded as \"bedrock, sand, rubble, gravel\" though there may be an additional item (possibly silt).",
+    "Species list uncertainties on page_2 include: first item \"Cyp. analostana ?\" (likely Cyprinella analostana); items abbreviated (e.g., \"Scart. sp.\" for Scartomyzon sp., \"A. brunneus\" for Ameiurus brunneus, \"LMB\" for largemouth bass).",
+    "Several entries used ditto marks (\"\") to indicate same abundance as above; these were rendered as explicit \"few\" where clear, otherwise retained literally.",
+    "Free-form notes with catalog numbers and TL/recap codes (e.g., \"TL 454?305B69\") are partially illegible; transcribed as closely as possible with question marks where characters could not be resolved."
+  ]
+}

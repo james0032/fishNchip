@@ -1,0 +1,76 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is an 'NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET'. Several handwritten values are somewhat messy, especially collector names, river subbasins, and locality detail. Several names (e.g., Appomattox) and map sheet annotations are hard to parse fully. The method capture value has a superscript/annotation. Some coordinates contain overwritten numerals but appear clear on inspection. Some ecological fields (bottom type, temperature, etc.) are abbreviated. Page 2 is a handwritten species tally. Most species names are legible but some abbreviations (e.g., 'L.' or 'E.') could have alternate readings. The note for A. catus says 'D. Neely photo' which could be a person/reference. A few species are marked as 'retr'd' (possibly 'retrieved'). One check-mark present on the page is not clearly associated but appears to go with 'L. macro'.",
+  "page_1": {
+    "FORM TYPE": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "5 Sept 2013",
+    "TIME": "1200 - 1330",
+    "FIELD#": "WCS-3015",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Chesapeake Bay",
+          "RIVER SUBBASINS": "Jones / Appomattox"
+        },
+        "COUNTRY": "USA",
+        "ST./PROV.": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Chesterfield",
+      "MAP SHEET": "on N side",
+      "LOCALITY": "Backwater area of Appomattox R. (\"The Stump Field\") 9-4-98. Rd one mi NW of Sutherland",
+      "LAT": "37.29767/37.30138 N",
+      "LONG": "77.6388 - 77.6477 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "VDGIF",
+      "COLLECTORS": "WC Starnes, GM Hogue, MG Gadsen, L.A. Weaver",
+      "METHOD CAPTURE": "EBBoat\n(L.Allan Weaver)",
+      "DEPTH CAPTURE TO": "1m",
+      "PRESERVATIVE": "Ethanol"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "shallow/large flooded backwater area",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "1m",
+      "CURRENT": "0",
+      "COLOR": "turbid",
+      "TEMP": "mod.",
+      "SALINITY": "abundant SAV",
+      "TIDE": "",
+      "BOTTOM TYPE": "silt",
+      "VEGETATION": "abundant SAV",
+      "SHORE TYPE": "wooded"
+    },
+    "ACC.#": "12926",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "photos 53 - 60\nwaypoints 32 & 33\nbaches up from L. ches skin"
+  },
+  "page_2": {
+    "species_list": [
+      {"species": "D. cepedianum", "count": "abundant", "notes": ""},
+      {"species": "C. carpio", "count": "common", "notes": ""},
+      {"species": "Not. crysoleucas", "count": "", "notes": ""},
+      {"species": "A. catus", "count": "few 2 retr'd (1 for D. Neely photo)", "notes": ""},
+      {"species": "A. nebulosus", "count": "", "notes": ""},
+      {"species": "Esox niger", "count": "common", "notes": "Gambusia holbrooki = 1"},
+      {"species": "Morone americanus", "count": "about", "notes": ""},
+      {"species": "Lepomis gibbosus", "count": "2 obs.", "notes": ""},
+      {"species": "L. macrochirus", "count": "abundant", "notes": "✓"},
+      {"species": "L. microlophus", "count": "1", "notes": ""},
+      {"species": "Perca flavescens", "count": "few", "notes": ""},
+      {"species": "E. fusiforme", "count": "1 (retr'd)", "notes": ""},
+      {"species": "M. salmoides", "count": "abundant", "notes": ""},
+      {"species": "P. nigromaculatus", "count": "few", "notes": ""}
+    ]
+  }
+}

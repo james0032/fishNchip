@@ -1,0 +1,107 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1: Appears to be the front side of an 'NCSM Aquatic/Marine Field Data Sheet'. 'REGIONAL DATA' section includes 'FRESHWATER' and 'MARINE' subsections. 'ACC.#' field has a stamp and number, likely a museum accession number. The 'LAT/LONG' entry has two coordinate pairs separated by a slash, presumably start and end points. 'LOCALITY' text spans two printed lines and appears fully transcribed. Handwriting is generally clear. 'METHOD CAPTURE' text is written both above and below the printed line; all relevant text is included.",
+    "Page 2: Appears to be the back side of the same 'NCSM Aquatic/Marine Field Data Sheet' form, with a printed header 'NCSM Aquatic/Marine Field Data Sheet (cont.)' and sections 'ACC.#', 'FIELD #', and 'ADD. NOTES/SPECIES LISTS ETC.'. The main body contains a handwritten species list/tally in three columns (Qty, Species/Size, Remarks). Two distinct tables are present, separated by a line. The 'Remarks' column for 'Macquaria australasica' contains a checkmark; transcribed as a literal checkmark character (✓). A few numbers in the 'Qty' column have been crossed out and replaced; only the final, uncrossed values are transcribed. The 'Total' row is included as a separate object in the species list array. The 'ACC.#' and 'FIELD #' values at the top of the page are transcribed. Handwriting is generally clear.",
+    "Page 3: Appears to be a 'W.C. Starnes Collections' card. Text is typed, with some handwritten additions/edits. The 'Coll. Act.#' appears to have been typed as 'WCS-1123' and then a possible suffix ('A'?) handwritten in superscript; transcribed as is. The 'Continent', 'Country', 'Drainage/System/Subsyst.', 'Ocean-Region/Const.', 'ST', and 'Co' fields are either blank or typed as 'N/A'. Handwritten values are present for 'Locality', 'Date', 'Time', \"Coll'rs\", 'Method', 'H2O Temp', 'Current', 'Width', 'Depth', 'Color', 'Substrate', 'Veget.', 'Environs', and 'Comments'. Some fields contain multiple lines of text. 'Environs' includes both a typed and a handwritten descriptor; both are transcribed. All content is legible."
+  ],
+  "page_1": {
+    "DATE": "12 Jul 1993",
+    "TIME": "1010 - 1130 / 1445 - 1600",
+    "FIELD#": "WCS-1123",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "DRAINAGE": "Murray Darling Basin",
+        "SYSTEM": "Murray R.",
+        "SUBSYSTEM": "Murrumbidgee R."
+      },
+      "MARINE": {
+        "OCEAN/SEA": "",
+        "REGION": "",
+        "CONSTITUENT": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "Murrumbidgee River at Gundagai Bridge, just downstream of confluence of Murrumbidgee R. and Tumut River. Site is along right bank (looking downstream).",
+      "LAT/LONG": "35.06506 S 148.10833 E / 35.06500 S 148.10861 E",
+      "METHOD CAPTURE": "Seine, 50' bag seine (10-15' bag), 3/16\" mesh with 1/8\" mesh in bag. Set at shore and pulled in semi-circle.",
+      "STREAM WIDTH": "60 m",
+      "MAX DEPTH": "0.5 m",
+      "CURRENT": "fast, moderate",
+      "SALINITY": "",
+      "SUBSTRATE": "Gravel, sand, silt.",
+      "COLOR": "Moderately stained",
+      "TEMP C": "11.0",
+      "pH": "6.8",
+      "O2 PPM": "",
+      "O2 % SAT": "",
+      "OTHER": ""
+    },
+    "ECOLOGICAL DATA": {
+      "VEGETATION": "Some riparian trees (Eucalyptus), but site mostly open.",
+      "ENVIRONS": "Just downstream of bridge, riparian zone grazed by cattle, little understory.",
+      "COMMENTS": "Fish very abundant."
+    },
+    "ACC.#": "Museum Accession No. 100023"
+  },
+  "page_2": {
+    "ACC.#": "Museum Accession No. 100023",
+    "FIELD #": "WCS-1123",
+    "ADD. NOTES/SPECIES LISTS ETC.": {
+      "species_list": [
+        {
+          "Qty": "1",
+          "Species/Size": "Macquaria australasica",
+          "Remarks": "juv. 40mm SL ✓"
+        },
+        {
+          "Qty": "2",
+          "Species/Size": "Macquaria ambigua",
+          "Remarks": "juv. 50-60mm SL"
+        },
+        {
+          "Qty": "10",
+          "Species/Size": "Gadopsis marmoratus",
+          "Remarks": "30-70mm SL"
+        },
+        {
+          "Qty": "15",
+          "Species/Size": "Melanotaenia fluviatilis",
+          "Remarks": "20-40mm SL"
+        },
+        {
+          "Qty": "3",
+          "Species/Size": "Gambusia holbrooki",
+          "Remarks": "20-25mm SL"
+        },
+        {
+          "Qty": "31",
+          "Species/Size": "Total",
+          "Remarks": ""
+        }
+      ]
+    }
+  },
+  "page_3": {
+    "Coll. Act.#": "WCS-1123 A",
+    "Continent": "N/A",
+    "Country": "N/A",
+    "Drainage/System/Subsyst.": "Murray Darling Basin / Murray R. / Murrumbidgee R.",
+    "Ocean-Region/Const.": "N/A",
+    "ST": "N/A",
+    "Co": "N/A",
+    "Locality": "Murrumbidgee River at Gundagai Bridge, just downstream of confluence of Murrumbidgee R. and Tumut River. Site is along right bank (looking downstream).",
+    "Date": "12 Jul 1993",
+    "Time": "1010 - 1130 / 1445 - 1600",
+    "Coll'rs": "W.C. Starnes, J. Smith",
+    "Method": "Seine, 50' bag seine (10-15' bag), 3/16\" mesh with 1/8\" mesh in bag.",
+    "H2O Temp": "11.0 C",
+    "Current": "fast, moderate",
+    "Width": "60 m",
+    "Depth": "0.5 m",
+    "Color": "Moderately stained",
+    "Substrate": "Gravel, sand, silt.",
+    "Veget.": "Some riparian trees (Eucalyptus), but site mostly open.",
+    "Environs": "N/A Just downstream of bridge, riparian zone grazed by cattle, little understory.",
+    "Comments": "Fish very abundant."
+  }
+}

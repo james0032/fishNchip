@@ -1,0 +1,67 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a structured 'NCSM Aquatic/Marine Field Data Sheet' with pre-printed headings. All handwriting is clear and legible. Field numbers and times appear as ranges or dual entries.",
+  "page_1": {
+    "DATE": "05 Mar 2005",
+    "TIME": "1115-1210 / 1700-1805",
+    "FIELD#": "WCS-2005-0007",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "DRAINAGE": "White Oak",
+        "RIVER": "Trent"
+      },
+      "MARINE": {
+        "OCEAN": "",
+        "REGION": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "Potters Slough at NC HWY 58, 2.8 mi NW of Smyrna,\nCarteret County, NC",
+      "LAT/LONG": "34.75700 / -76.54102",
+      "ACC.#": "ACC. ICH 2005-001",
+      "METHOD CAPTURE": "10 m seine",
+      "STREAM WIDTH": "5 m",
+      "MAX DEPTH": "0.1 m",
+      "CURRENT": "slow",
+      "SALINITY": "brackish (slight)",
+      "WATER TEMP": "16 deg C",
+      "WATER CLARITY": "clear"
+    },
+    "ECOLOGICAL DATA": {
+      "SUBSTRATE": "silt/organic",
+      "SURROUNDING HABITAT": "salt marsh",
+      "COLL'RS": "W.C. Starnes",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": "See back"
+    }
+  },
+  "page_2": {
+    "TRANSCRIPTION": "This page is the reverse side of the 'NCSM Aquatic/Marine Field Data Sheet', containing a free-form species list and notes section. The heading 'ADD. NOTES/SPECIES LISTS ETC.' is printed at the top. The handwritten content consists of a numbered species list with counts and a concluding note.",
+    "ADD. NOTES/SPECIES LISTS ETC.": [
+      {
+        "Number": "1",
+        "Name": "Fundulus heteroclitus",
+        "Count": "1"
+      },
+      {
+        "Number": "2",
+        "Name": "Menidia sp.",
+        "Count": "2"
+      },
+      {
+        "Number": "3",
+        "Name": "Cyprinodon variegatus",
+        "Count": "20+"
+      },
+      {
+        "Number": "4",
+        "Name": "Trinectes maculatus",
+        "Count": "2"
+      },
+      {
+        "Number": "5",
+        "Name": "Menidia menidia",
+        "Count": "5"
+      }
+    ],
+    "text": "No gulf killifish (F. grandis) seen; water level low; access to sample spot across adjacent field; very shallow sheet of water about 5 m wide."
+  }
+}

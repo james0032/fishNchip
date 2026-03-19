@@ -1,0 +1,91 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: Some portions of the handwritten locality description were dense and hard to decipher, especially text above/below lines. One word near 'Roberts Rd' could be 'RM' or an abbreviation. The words after 'ledge rock' and before 'fields' in bottom/shore type sections were also difficult; best attempt was made. Page 2: Several species names are abbreviated or difficult to decipher; full scientific names could not always be inferred and have been transcribed as written. Spacing/formatting indents may separate information like count (abund., few, com.) from species name. Uncertain spellings include 'Fund. catenatus', 'N. chalybaeus', and a few others. Printed form on Page 1 is 'NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET'. Page 2 is a handwritten species list.",
+  "page_1": {
+    "DATE": "13 Nov 2011",
+    "TIME": "1310-1450",
+    "FIELD#": "WCS-2976",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Miss.",
+          "RIVER SUBBASINS": "Ohio / Tenn / Clinch"
+        },
+        "COUNTRY": "USA",
+        "ST/PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Hancock",
+      "MAP SHEET": "4",
+      "LOCALITY": "Clinch R. at Frost Ford by Tinnie (Roberts Rd (RM 104) above Patterson). 3.6 air mi E of Sneedville",
+      "LAT": "36.3802° N",
+      "LONG": "83.1509° W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "TNARTA",
+      "COLLECTORS": "Su 2967",
+      "METHOD CAPTURE": "bp sefa / 12' seine",
+      "DEPTH CAPTURE TO": "1 m",
+      "PRESERVATIVE": "formal eth."
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "med. Ridge valley river",
+      "(small/large stream, upland/lowland, swamp, beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "50 mt",
+      "MAX DEPTH": "2 m",
+      "CURRENT": "fast/mod.",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "gravel/sand, ledge rock/falls",
+      "VEGETATION": "podost.",
+      "SHORE TYPE": "fields & riparian trees etc."
+    },
+    "ACC.#": "12646",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "* Frost Ford is a local name, NOT found on most maps"
+  },
+  "page_2": {
+    "species_list": [
+      {"name": "Longnoses", "taxon": "Ichthyomyzon sp.", "notes": "2 clipped (placed w/ WCS-2728 to keep separate)"},
+      {"name": "Campostoma", "notes": "abund."},
+      {"name": "Hyp. ontops", "notes": "abund."},
+      {"name": "Camp. Cypr. galactaea", "notes": "few"},
+      {"name": "Lux. chrysocephalus", "notes": "few"},
+      {"name": "Nocomis micropogon", "notes": "com."},
+      {"name": "Notropis sp. (Sertin)", "notes": ""},
+      {"name": "N. telescopus", "notes": "abund."},
+      {"name": "N. leuciodus", "notes": "abund."},
+      {"name": "Phox. notatus", "notes": ""},
+      {"name": "Moxostoma duquesnei", "notes": "1"},
+      {"name": "Not. chalybaeus", "notes": "abund."},
+      {"name": "Fund. catenatus", "notes": "1"},
+      {"name": "Cottus carolinae", "notes": "com."},
+      {"name": "Lepomis auritus", "notes": "few"},
+      {"name": "Hab. rupestris", "notes": "few"},
+      {"name": "Micropterus dolomieu", "notes": "few"},
+      {"name": "Lepomis megalotis", "notes": "abund."},
+      {"name": "Etheostoma caeruleum", "notes": "few"},
+      {"name": "E. camurum", "notes": "few"},
+      {"name": "E. c. coecutiens", "notes": ""},
+      {"name": "E. r. rensoni", "notes": "few"},
+      {"name": "E. rufilineatum", "notes": "abund."},
+      {"name": "E. denoncourti", "notes": "com."},
+      {"name": "E. maculatum", "notes": "few"},
+      {"name": "Percina evides", "notes": "abund."},
+      {"name": "E. t. tenesensis", "notes": "com."},
+      {"name": "E. vulneratum", "notes": "2"},
+      {"name": "E. zonale", "notes": "com."}
+    ]
+  }
+}

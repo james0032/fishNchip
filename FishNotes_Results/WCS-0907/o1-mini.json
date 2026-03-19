@@ -1,0 +1,94 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: MAP SHEET field is heavily scribbled and illegible; FIELD# includes a checkmark and date '✓21/10/02'—unclear if part of the field; LAT/LONG hemisphere designators inferred from context. Page 2: Drainage/System reading 'Pacif. Tutuila' uncertain; Coll'rs line punctuation ambiguous; H2O Temp '~85' no units specified; Substrate last word presumed 'sand'. Page 3: Free‐form note '1 - ? melampygus by spear cont' species name and note partially illegible. Page 4: Handwritten species list with uncertain spellings ('Adenoryx microstomas', 'Scorpaenopsis ??'). Page 5: Code '0907x' purpose unclear; species name spellings may be approximate ('Adrieryx microstomas').",
+  "page_1": {
+    "DATE": "10 Jan 1978",
+    "TIME": "",
+    "FIELD#": "Fish-0907 ✓21/10/02",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "E. chmap bay, Pago Nea Nea",
+      "LOCALITY": "Tutuila I., south shore, Pago Nea Nea Bay near Pago Pago",
+      "LAT": "14.2600 S",
+      "LONG": "170.6700 W",
+      "OTHER COORDS": "",
+      "VESSEL": "53",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Sec 0897",
+      "COLLECTORS": "W.C. & C.B. Starnes",
+      "METHOD CAPTURE": "angling",
+      "DEPTH CAPTURE": "to 10 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Drainage/System": "Pacif. Tutuila",
+    "Coll.#": "6907",
+    "Co.": "Am. Somoa",
+    "St.": "",
+    "Locality": "S. South shore, Pago Nea Nea Bay",
+    "Date": "6/10/78",
+    "Time": "",
+    "Coll'rs": "W.C. & C.B. Starnes; R. Batty",
+    "Method": "angling",
+    "H2O Temp": "~85",
+    "Current": "tidal",
+    "Width": "",
+    "Depth": "2-30 ft",
+    "Color": "",
+    "Substrate": "coralline rock and sand",
+    "Veget.": "",
+    "Shore": "rocky beach",
+    "Comments": ""
+  },
+  "page_3": {
+    "text": "1 - ? melampygus by spear cont"
+  },
+  "page_4": {
+    "text": "Scorpaenopsis ?? (Schulz)\nHalichoeres centiquadrus\nAdenoryx microstomas\nLethrinus harak\nBalistapus undulatus\nL. filamentosus"
+  },
+  "page_5": {
+    "code": "0907x",
+    "species": [
+      "Adrieryx microstomas",
+      "Lethrinus harak",
+      "L. ? (species illegible)",
+      "Scorpaenopsis ?? (Schultz)",
+      "Halichoeres centiquadrus",
+      "Balistapus undulatus"
+    ]
+  }
+}

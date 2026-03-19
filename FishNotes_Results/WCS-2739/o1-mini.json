@@ -1,0 +1,59 @@
+{
+  "TRANSCRIPTION NOTES": "- Principal drainage 'Rio Grande de' uncertain if complete. - Locality line difficult to decipher exact PR route and abbreviation; 'Veat' uncertain. - Preservative scribble 'formac ether' uncertain. - 'cobble' may refer to substrate rather than water color. - Bottom type 'small/large rubble-cobble gravel, sand, silt' may be mis‐spaced. - Page 2 species names and counts contain many illegible abbreviations (e.g., 'Gobiomom', 'Alvaron', 'Sicyda'). - Handwritten arrows/carets (^) treated as continuations in locality. - Station number on accession 'NCSM stn # 42J' transcribed literally.",
+  "page_1": {
+    "DATE": "24 July 2009",
+    "TIME": "1020-1100",
+    "FIELD#": "WCS-2739",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "Rio Grande de",
+        "BASIN (entering sea)": "Manati",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "Puerto Rico",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Mun. Ciales",
+      "MAP SHEET": "",
+      "LOCALITY": "Rio Cialitos next PR 668 S1/4 W est of Veat -> to Ln Ciales ^ Cribt to Rio Manati ~100 m above mouth",
+      "LAT": "18.3428 N",
+      "LONG": "66.4010 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Same as 2720",
+      "METHOD CAPTURE": "2 bp shocker",
+      "DEPTH CAPTURE": "to 0.3 m",
+      "PRESERVATIVE": "formac ether"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland creek",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "cobble",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "small/large rubble-cobble gravel, sand, silt",
+      "VEGETATION": "~",
+      "SHORE TYPE": "incised, grassy"
+    },
+    "ACC.#": "NCSM stn # 42J",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_2": {
+    "text": "Anguilla – 4-5 n/b\nAgonostomus – common (~2 retained)\nLepomis auritis – 2-3 juveniles\nTilopia – 1-jv. - reted\nGobiomom – Common (few !!)\nAlvaron – 1, (!!)\nSicyda – 1, some restd\n\nVial/tag #3\n6-10-f.50 – Sycidinni sp. (1st 1-3 possibly punctatum)\n6-5 b – tilapia juv.\nG30 ~ possible 8 cf punctatum.2"
+  }
+}

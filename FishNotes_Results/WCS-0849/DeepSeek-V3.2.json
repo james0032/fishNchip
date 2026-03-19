@@ -1,0 +1,46 @@
+```json
+{
+    "TRANSCRIPTION NOTES": "Page 1 is a structured NCSM Aquatic/Marine Field Data Sheet with mostly typed pre-printed labels and a few handwritten entries, primarily in the ECOLOGICAL DATA section. Most form fields were left blank. The handwriting is clear. Page 2 is a free-form notes page with extensive, neat handwritten notes. There are no form fields; the content is transcribed as a single text block. No crossed-out text.",
+    "page_1": {
+        "DATE": "",
+        "TIME": "",
+        "FIELD#": "",
+        "REGIONAL DATA": {
+            "freshwater": {
+                "continent/country": "",
+                "state/prov.": "",
+                "county/district": "",
+                "drainage": ""
+            },
+            "marine": {
+                "ocean/sea": "",
+                "region": "",
+                "const.": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "",
+            "LAT/LONG": "",
+            "ELEVATION": "",
+            "METHOD CAPTURE": ""
+        },
+        "ECOLOGICAL DATA": {
+            "STREAM WIDTH": "1.5m",
+            "MAX DEPTH": "~ .5m",
+            "CURRENT": "moder. - slow",
+            "SUBSURATE": "silt",
+            "SALINITY": "",
+            "TURBIDITY": "",
+            "TEMPERATURE": "",
+            "VEGETATION": "",
+            "LIGHT": "",
+            "WEATHER": ""
+        },
+        "ACC.#": "",
+        "ADD. NOTES/SPECIES LISTS ETC.": ""
+    },
+    "page_2": {
+        "text": "Mouth of creek at Rt 701 bridge.\nNarrow, slow, silt & sand bottom.\nSome brush & trees ovr\nCreek. \nCreek passes under bridge, then into bay.\nArea collected: \n1)  in pools along W shore about\n     100 yds up-creek from bridge.\n2)  in pool & just upstream of pool\n    where creek runs parallel to & just\n    N of Rt. 701, about 50 yds. up\n    creek from 1)\n3)  in small pools & along W shore\n    about 50 yds. further up.\n4)  in pool about 50 yds. further up\n    where creek bends away from Rt 701.\n5)  in & just downstream of small\n    tributary entering creek from N,\n    about 50 yds. further up.\nSpecies taken:\n  Lepomis macrochirus (9) - most in 1)\n  Lepomis megalotis (1) - in 3)\n  Lepomis gulosus (2) - in 1) & 3)\n  Gambusia affinis (22) - in 1), 3) & 5)\n  Fundulus chrysotus (10) - in 1), 3) & 5)\n  Lucania parva (1) - in 1)\n  Heterandria formosa (9) - in 1) & 3)\n  Ameiurus natalis (1) - in 5)"
+    }
+}
+```

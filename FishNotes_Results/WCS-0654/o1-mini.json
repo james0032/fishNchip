@@ -1,0 +1,35 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Form type identified as W.C. Starnes Collections card.",
+    "Coll.# handwritten as '.654 V' with a check mark; exact format uncertain.",
+    "The line 'W N Atlantic / N.C.' appears above the printed 'Drainage/System' line and likely represents Continent/Country.",
+    "State abbreviated as 'NC' next to the 'St.' label; County written as 'Hyde?' with a question mark.",
+    "Date field reads 'Sept 1975'; the last digit is slightly ambiguous but appears to be a 5.",
+    "Time, Method, H2O Temp, Current, Width, Depth, Substrate, Veget., Color, and Shore were left blank.",
+    "Comments line contains two handwritten notes: 'Ap’d 9/76' and '1- S. barracuda'.",
+    "Printed note '(species list attached)' was not a data field but is included as status."
+  ],
+  "page_1": {
+    "Coll.#": ".654 V",
+    "Continent": "W N Atlantic",
+    "Country": "N.C.",
+    "Drainage/System": "",
+    "St.": "NC",
+    "Co.": "Hyde?",
+    "Locality": "Ocracoke Island - Silver Lake",
+    "Date": "Sept 1975",
+    "Time": "",
+    "Coll'rs": "Ed. Scott",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "Ap’d 9/76 1- S. barracuda",
+    "Species list attached": true
+  }
+}

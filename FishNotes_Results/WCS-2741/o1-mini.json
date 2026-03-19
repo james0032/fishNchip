@@ -1,0 +1,102 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: METHOD CAPTURE interpreted as '2 m seine', PRESERVATIVE interpreted as 'ethanol/formalin'; ambiguous entries for ELEV and STREAM WIDTH (STREAM_WIDTH recorded as '2+ m', ELEV left blank). Page 2: some taxon names and spellings uncertain (e.g., 'Agouetta'), vial lot ranges (e.g., 'G-60-79') uncertain. Form types: page 1 NCSM Aquatic/Marine Field Data Sheet, page 2 free-form species/vial notes.",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "25 Jul 2009",
+    "TIME": "1020-1045",
+    "FIELD#": "WCS-27#/1",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "Puerto Rico",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Mun. Patillas",
+      "MAP SHEET": "",
+      "LOCALITY": "Trib to Rio Jacaboa (from mouth to 75 m upstream) ~100 m above (N of) Rt 7755 (off Rt 758)",
+      "LAT": "17.9890 N",
+      "LONG": "65.9661 W",
+      "OTHER COORDS": "3.2 air mi ESE Patillas",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Same as 2770",
+      "METHOD CAPTURE": "2 m seine",
+      "DEPTH CAPTURE": "0.1 m",
+      "PRESERVATIVE": "ethanol/formalin"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Very small upland creek",
+      "ELEV.": "",
+      "STREAM WIDTH": "2+ m",
+      "MAX DEPTH": "0.3 m",
+      "CURRENT": "mod",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "small cobble, gravel, sand",
+      "VEGETATION": "",
+      "SHORE TYPE": "Small settlement"
+    },
+    "ACC.#": "12344"
+  },
+  "page_2": {
+    "form_type": "Free-form species and vial notes",
+    "species_notes": [
+      {
+        "taxon": "Agouetta",
+        "abundance": "few"
+      },
+      {
+        "taxon": "Agrostomus",
+        "abundance": "common"
+      },
+      {
+        "taxon": "Eleotris",
+        "abundance": "''"
+      },
+      {
+        "taxon": "Gobiomorus",
+        "abundance": "few"
+      },
+      {
+        "taxon": "Awaous",
+        "abundance": "''"
+      },
+      {
+        "taxon": "Sicydien punctatnm?",
+        "abundance": "very common"
+      },
+      {
+        "taxon": "Sicydien sp.?",
+        "abundance": "few"
+      }
+    ],
+    "vial_lots": [
+      {
+        "range": "G-60-79"
+      },
+      {
+        "range": "G80-81"
+      },
+      {
+        "range": "H11-H18",
+        "taxon": "Sicydien sp.?"
+      }
+    ],
+    "additional_notes": "Sicydien punctatum? (mostly blue males)"
+  }
+}

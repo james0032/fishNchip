@@ -1,0 +1,74 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a 'NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET'. Some handwritten entries were unclear: particularly in the locality description (words above the line); some species and collector names are written in a difficult-to-read script. Some words such as 'eth' (preservative) are abbreviated or unclear. There were some unclear abbreviations by the collector names. On Page 2, species names and notes feature handwriting ambiguity in places, especially in abbreviated or scientific names. Inclusion of a question mark or words with crossed-out text was avoided. Parenthetical notes and numbers are interpreted via context; certain shorthand or abbreviations in notes field (e.g., 'Verifies NC occurr.') may need taxonomic expertise for confirmation.",
+  "page_1": {
+    "DATE": "28 Aug 2009",
+    "TIME": "1730-1830",
+    "FIELD#": "WCS-2748",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "Miss R.",
+        "RIVER SUBBASINS": "Ohio / Tenn.",
+        "COUNTRY": "USA",
+        "ST/PROV.": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Madison",
+      "MAP SHEET": "",
+      "LOCALITY": "Shut-in Cr, lower 125m from just above RR crossing to mouth, by Lower Shut-in Rd., 3.0 air mi NW Hot Springs (SR 1303)",
+      "LAT": "35.9188 N",
+      "LONG": "82.9780 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NC 1062",
+      "COLLECTORS": "See W.C. Starnes, B.H. Tracy"
+    },
+    "METHOD CAPTURE": "6' seine",
+    "DEPTH CAPTURE": "to 0.5m",
+    "PRESERVATIVE": "ethanol",
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "small upland cr.",
+      "ELEV.": "",
+      "STREAM WIDTH": "3-4m",
+      "MAX DEPTH": "0.3m",
+      "CURRENT": "fast/mod",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "cobble / gravel / sand / silt riparian",
+      "VEGETATION": "",
+      "SHORE TYPE": "wooded"
+    },
+    "ACC.#": "12344",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "species_list": [
+      {"name": "Corydoma", "count": "", "notes": "Common"},
+      {"name": "Cy. galabura", "count": "21", "notes": ""},
+      {"name": "Hypso. amblops", "count": "11", "notes": ""},
+      {"name": "Noc. macropogon", "count": "11", "notes": ""},
+      {"name": "Not. Cacaque", "count": "11", "notes": ""},
+      {"name": "Not. photogen", "count": "", "notes": "few"},
+      {"name": "Not. leucedi", "count": "1-2", "notes": ""},
+      {"name": "Hyp. nigrica", "count": "1", "notes": ""},
+      {"name": "Mox. dig.", "count": "1", "notes": ""},
+      {"name": "Cat. carolinai", "count": "", "notes": "common (Verifies NC occurr.)"},
+      {"name": "E. ruf.", "count": "", "notes": "common"},
+      {"name": "E. chlorosomus", "count": "1", "notes": ""},
+      {"name": "E. tennesseensis", "count": "2", "notes": "first document NC rec.!"},
+      {"name": "E. blennus", "count": "", "notes": "few"}
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "TRANSCRIPTION NOTES": "Most handwriting was legible, but some portions of the locality description had tight script and abbreviations. The method capture field had text both above and beside the form line. For 'GENERAL HABITAT', some words appear abbreviated (e.g., 'cred' for creek). Form type: NCSM Aquatic/Marine Field Data Sheet on page 1. Page 2 is blank.",
+  "page_1": {
+    "FORM_TYPE": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "13 Apr 2001",
+    "TIME": "0845-0930",
+    "FIELD#": "LCS-2268 = MSR-2001-02",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "0101-121",
+        "BASIN (entering sea)": "MSs.",
+        "RIVER SUBBASINS": "Ohio/Tenn.",
+        "COUNTRY": "USA",
+        "ST/PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Perry",
+      "MAP SHEET": "",
+      "LOCALITY": "Crooked Cr. at Pineview Rd, off Crooked Cr. Rd, 9.4 air mi. W Lobelville",
+      "LAT": "35.8105",
+      "LONG": "87.9375",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "TWRA 1164",
+      "COLLECTORS": "WC Starnes, MSE Raley",
+      "METHOD CAPTURE": "'6' Seine",
+      "DEPTH CAPTURE": "to 1m",
+      "PRESERVATIVE": "formalin / ethanol"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "med-large upland creek",
+      "(small/ large stream, upland/lowland, swamp, beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "10-15 m",
+      "MAX DEPTH": "1m",
+      "CURRENT": "mod.",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "gravel, sand, small rubble",
+      "VEGETATION": "",
+      "SHORE TYPE": "rip, brushy, trees edge"
+    },
+    "ACC.#": "7810",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "text": ""
+  }
+}

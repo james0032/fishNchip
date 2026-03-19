@@ -1,0 +1,63 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Some fields were ambiguous or poorly written, especially localities and coordinates. Handwriting is difficult to read in certain areas causing uncertainty.",
+    "page_2": "Some species notes were handwritten and might not be clear.",
+    "page_1": "NCSM Aquatic/Marine Field Data Sheet",
+    "page_2": "W.C. Starnes Collections card"
+  },
+  "page_1": {
+    "DATE": "4 Sept 2013",
+    "TIME": "0730-1130",
+    "FIELD#": "WCS-3012",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "Chesapeake Bay",
+        "RIVER SUBBASINS": "Potomac"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "COUNTRY": "USA",
+        "ST/PROV": "VA"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Fairfax",
+      "MAP SHEET": "",
+      "LOCALITY": "Potomac River by House of Delegates portion, and Belmont Bay area.",
+      "LAT": "38.49100 / 38.68032",
+      "LONG": "77.19457 / 77.22778",
+      "OTHER COORDS": "etc. Woodbridge",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "VDGIF",
+      "COLLECTORS": "Sec. 3010",
+      "METHOD CAPTURE": "EF boat",
+      "DEPTH CAPTURE": "2m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "tidal creek & adjacent estuary (small/large stream, upland/lowland, swamp, beach, etc.)",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "2-3m",
+      "CURRENT": "sluggish",
+      "COLOR": "Very clear",
+      "TEMP": "",
+      "SALINITY": "low",
+      "TIDE": "",
+      "BOTTOM TYPE": "silty sand",
+      "VEGETATION": "Cattails, other",
+      "SHORE TYPE": "Wooded"
+    },
+    "ACC.#": "12926",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "text": "Same as 4 Sept 3010. \nExcerpt: No Hybopsis, Erimyzon, M. 54f. \nList plus: \nL. macrochirus - common \nL. gibbosus - 1 \nL. microdoph - few \nM. salmoides - abundant \nChanna - 2 \nF. diplochilus - abundant \nP. nigro - common"
+  }
+}

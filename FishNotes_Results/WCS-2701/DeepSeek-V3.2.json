@@ -1,0 +1,107 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: Form is an 'NCSM Aquatic/Marine Field Data Sheet' (pre-printed). Handwriting is mostly clear. The word 'Rapid' under the 'Freshwater' section is written very close to the 'Current' label, but it appears to be the value for 'Current'. The values for 'Max Depth' and 'Stream Width' are written above the lines in a small, clear hand. The locality text uses the pre-printed line continuations (caret symbols). 'Method Capture' includes text on and below the line, all transcribed. The second time interval is written as '1430' with a dash implied; transcribed as provided. Page 2: Form is a 'W.C. Starnes Collections' card (pre-printed). Handwriting is clear. The 'Date' field uses a '5' overwritten on a '3' for the day; transcribed as '5'. 'Locality' is written across two lines as a single entry. 'Method' includes text above and below the line. The 'ST' (State) abbreviation is likely 'NC' (North Carolina) but is ambiguous; transcribed exactly as written ('N C?'). Page 3: Form is a typed/handwritten species list on a blank card. The heading 'Collection Data' and the list are typed, with hand-written corrections/additions. The struck-through entry for 'Lepomis macrochirus (bluegill) 2' has been ignored. The handwritten correction changing the count for 'Hypentelium nigricans' from '1' to '2' has been applied. The abbreviation 'NCSM' is added in handwriting next to 'WCS-2106'; this is included in the 'FIELD NUMBER' value.",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "14 May 1976",
+    "TIME": "0830-1100 / 1430",
+    "FIELD#": "WCS-2106",
+    "REGIONAL DATA": {
+      "Freshwater": {
+        "STATE": "NC",
+        "COUNTY": "Columbus",
+        "DRAINAGE": "Waccamaw",
+        "STREAM": "Lake Waccamaw"
+      },
+      "Marine": {
+        "OCEAN": "",
+        "REGION": "",
+        "AREA": "",
+        "ISLAND": ""
+      }
+    },
+    "LOCALE DATA / COLLECTING INFORMATION": {
+      "LOCALITY": "Lake Waccamaw at state park ^ boat ramp, 1-2 m from shore, lake ^ surface to 1.5 m depth. Shoreline vegetation ^ includes Taxodium, Nuphar, Nymphaea, ^ Polygonum, Peltandra.",
+      "LAT / LONG": "34.29130 / -78.50713",
+      "METHOD CAPTURE": "4.6 m (15') bag seine, ^ 3.2 mm (1/8\") mesh",
+      "STREAM WIDTH (m)": "0.75",
+      "MAX DEPTH (m)": "1.5"
+    },
+    "ECOLOGICAL DATA": {
+      "Current": "Rapid",
+      "Salinity": "fresh",
+      "Bottom Type": "silty sand",
+      "Vegetation Type": "abundant",
+      "Water Color": "clear",
+      "Air Temp (C)": "",
+      "Water Temp (C)": "24",
+      "Weather": "",
+      "Light": ""
+    },
+    "ACC. #": "",
+    "ADD. NOTES / SPECIES LISTS ETC.": "Lake level moderately high. ^ Water turbidity nil. ^ Fish active."
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll. Act. #": "WCS-2106",
+    "Continent": "N. Amer.",
+    "Country": "U.S.A.",
+    "Drainage/System/Subsyst.": "Waccamaw R.",
+    "Ocean-Region/Const.": "",
+    "ST": "N C?",
+    "Co": "Columbus",
+    "Locality": "Lake Waccamaw at State Park boat ramp. Shoreline 1-2 m from shore, surface to 1.5 m depth.",
+    "Date": "14-V-1976",
+    "Time": "0830-1100, 1430",
+    "Coll'rs": "Starnes & Jones",
+    "Method": "4.6 m bag seine (1/8\" mesh)",
+    "H2O Temp": "24°C",
+    "Current": "rapid",
+    "Width": "0.75 m",
+    "Depth": "1.5 m",
+    "Color": "clear",
+    "Substrate": "silty sand",
+    "Veget.": "abundant (Taxodium, Nuphar, etc.)",
+    "Environs": "park shoreline",
+    "Comments": "Lake level mod. high. Water clarity excellent."
+  },
+  "page_3": {
+    "form_type": "Species list card",
+    "FIELD NUMBER": "WCS-2106 NCSM",
+    "LOCALITY": "Lake Waccamaw, Columbus Co., NC",
+    "DATE": "14 May 1976",
+    "species_list": [
+      {
+        "Species": "Esox americanus (redfin pickerel)",
+        "Count": "3"
+      },
+      {
+        "Species": "Notropis petersoni (coastal shiner)",
+        "Count": "10"
+      },
+      {
+        "Species": "Notemigonus crysoleucas (golden shiner)",
+        "Count": "1"
+      },
+      {
+        "Species": "Erimyzon sucetta (lake chubsucker)",
+        "Count": "2"
+      },
+      {
+        "Species": "Hypentelium nigricans (northern hogsucker)",
+        "Count": "2"
+      },
+      {
+        "Species": "Ameiurus nebulosus (brown bullhead)",
+        "Count": "1"
+      },
+      {
+        "Species": "Lepomis auritus (redbreast sunfish)",
+        "Count": "4"
+      },
+      {
+        "Species": "Lepomis gulosus (warmouth)",
+        "Count": "2"
+      }
+    ]
+  }
+}

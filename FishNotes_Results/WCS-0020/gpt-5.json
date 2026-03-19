@@ -1,0 +1,93 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "29 Dec 1979",
+    "TIME": "",
+    "FIELD#": "WCS-0020",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Miss.",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "Ohio/Tenn. / Fr. Brd/Pigeon",
+        "COUNTRY": "USA",
+        "ST/PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Cocke",
+      "MAP SHEET": "",
+      "LOCALITY": "Cosby Cr. at TN 32 6.5 mi mi S Newport",
+      "LAT": "35.8729 N",
+      "LONG": "83.2224 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, R. L. Braswell",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "(small/ large stream, upland/lowland, swamp; beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "272C",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll#": "0020 V",
+    "Drainage/System": "Tenn./Fr. Brd/Pign",
+    "ST": "Tn.",
+    "Co": "Cocke",
+    "Locality": "Cosby Cr. at TN 32",
+    "Date": "29 Dec. 1979",
+    "Time": "",
+    "Coll'rs": "W.C.S., R. Braswell",
+    "Method": "grabs",
+    "H2O Temp": "",
+    "Current": "",
+    "Wid'th": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Color": "",
+    "Shore": "",
+    "Environs": "",
+    "Comments": "0 (species list attached)"
+  },
+  "TRANSCRIPTION NOTES": [
+    "Both pages were handwritten; overall legibility fair but several fields were ambiguous.",
+    "Year on both pages difficult to read; interpreted as 1979 based on the handwriting. Uncertain.",
+    "Field number clearly 'WCS-0020'.",
+    "Regional data: 'RIVER SUBBASINS' appears to include two entries written on/above the line ('Ohio/Tenn.' and 'Fr. Brd/Pigeon'); both preserved separated by ' / '.",
+    "Locality line shows 'Cosby Cr. at TN 32' followed by text that appears to read '6.5 mi mi S Newport'; spacing and 'mi mi' are as written.",
+    "Latitude/Longitude read as '35.8729 N' and '83.2224 W' (decimal degrees).",
+    "Collectors on page 1 read as 'W.C. Starnes, R. L. Braswell'; middle initial uncertain but last name appears to be Braswell.",
+    "ACC.# on page 1 looks like '272C'; could be '276' or similar—handwriting unclear.",
+    "On the collections card (page 2), 'Drainage/System' read as 'Tenn./Fr. Brd/Pign'; 'Pign' presumed to be 'Pigeon' abbreviated; retained as written.",
+    "Method on page 2 is hard to decipher; interpreted as 'grabs' (possibly 'grab(s)'); uncertainty noted.",
+    "There is an unlabelled circled number near the 'LOCALE DATA' section on page 1 ('0101-171' or similar); not tied to a specific field, so not entered.",
+    "Form types identified: page 1 = NCSM Aquatic/Marine Field Data Sheet; page 2 = W.C. Starnes Collections card."
+  ]
+}

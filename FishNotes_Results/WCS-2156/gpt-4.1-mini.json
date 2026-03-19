@@ -1,0 +1,66 @@
+{
+  "page_1": {
+    "DATE": "6 Oct 1999",
+    "TIME": "17-1800",
+    "FIELD#": "WCS-2156",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Atlantic",
+        "OCEAN SUBBASIN": "Gulf Mexico",
+        "COUNTRY (if coastal collection)": "USA",
+        "ST./PROV.": "FL"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Pinellas",
+      "MAP SHEET": "(SR 686)",
+      "LOCALITY": "Clearwater Harbor, E end Causeway / W side Ballairs Bluffs",
+      "LAT": "27.9168 N",
+      "LONG": "82.8279 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "See 2153",
+      "COLLECTORS": "W.C. Starnes, K.D. Fitzpatrick, D.H. Alderman",
+      "METHOD CAPTURE": "12' seine",
+      "DEPTH CAPTURE": "2'",
+      "PRESERVATIVE": "form"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "back bay by causeway w/ beach",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "3' +",
+      "CURRENT": "",
+      "COLOR": "murky",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "mud / sand",
+      "VEGETATION": "grass",
+      "SHORE TYPE": "beach"
+    },
+    "ACC.#": "99-10-3",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "text": "Gopiids -- 100t n/hr\npipitess -- 50t n/hr\nmogarious -- 500t n/hr\n\nLutjanis gracios -- 10t n/hr\nLoydon -- 50t n/hr\nBondevilla -- 100t n/hr\nCharleston -- 5t n/hr"
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Some locality text spans two printed lines and includes a caret and crossing-out, handled as a continuous string excluding crossed-out text. PRESERVATIVE field contains crossed-out text 'form'.",
+    "page_2": "Species/local notes include multiple handwritten terms, some of which have unclear spelling (e.g. 'Gopiids', 'pipitess', 'mogarious', 'Loydon', 'Bondevilla', 'Charleston'). Values include counts/rates with suffix 't n/hr' or '~n/hr'. No species count columns present.",
+    "form_types": {
+      "page_1": "NCSM Aquatic/Marine Field Data Sheet",
+      "page_2": "Free-form notes"
+    }
+  }
+}

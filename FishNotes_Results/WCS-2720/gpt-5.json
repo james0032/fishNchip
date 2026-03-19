@@ -1,0 +1,160 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "5 July 2009",
+    "TIME": "1130-1200",
+    "FIELD#": "WCS-2720",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Rio Grande",
+        "RIVER SUBBASINS": "de Loiza",
+        "COUNTRY": "Puerto Rico",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Municipio Canovanas",
+      "MAP SHEET": "Canovanas (off rd)",
+      "LOCALITY": "Rio [illegible] at RT 185; 4.25 air mi S Canovanas",
+      "LAT": "18.3176 N",
+      "LONG": "65.8885 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "PR DNR to NCSU",
+      "COLLECTORS": "W.C. Starnes; G.M. Hogue; P.B. Cooney; [illegible]; Buttermore",
+      "METHOD CAPTURE": "2 bp",
+      "DEPTH CAPTURE": "to 1 m",
+      "PRESERVATIVE": "formalin / EtOH"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large high gradient creek",
+      "ELEV.": "",
+      "STREAM WIDTH": "20-30'",
+      "MAX DEPTH": "2 m",
+      "CURRENT": "torr/mod",
+      "COLOR": "clr",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "bedrock, bouldery, pebble/gravel, sand/silt",
+      "VEGETATION": "algae",
+      "SHORE TYPE": "riparian - forest"
+    },
+    "ACC.#": "12344",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "NCSU site #1E"
+  },
+  "page_2": {
+    "form_type": "Free-form notes/species list (back of field data sheet)",
+    "species_tally": [
+      {
+        "name": "Anguilla",
+        "count": "3-4",
+        "notes": ""
+      },
+      {
+        "name": "Agonostomus",
+        "count": "20-30",
+        "notes": ""
+      },
+      {
+        "name": "Awaous",
+        "count": "1-2",
+        "notes": ""
+      },
+      {
+        "name": "Gobiomorus",
+        "count": "3-4",
+        "notes": ""
+      },
+      {
+        "name": "Sicydium spp.",
+        "count": "",
+        "notes": "Extremely abundant"
+      }
+    ],
+    "other_aquatic_organisms": [
+      "Atya",
+      "Macrobrachium",
+      "Xiphocaris",
+      "Red-claw crayfish",
+      "snails"
+    ],
+    "text": "Electric blue green sheen to [illegible] (e.g., A-23 & A-24)\nDNA vials/tags",
+    "DNA_vials_tags": [
+      {
+        "range_or_id": "A-1-2",
+        "specimen": "Agonostomus",
+        "notes": ""
+      },
+      {
+        "range_or_id": "A-3-4",
+        "specimen": "Gobiomorus",
+        "notes": ""
+      },
+      {
+        "range_or_id": "A-5",
+        "specimen": "Awaous",
+        "notes": ""
+      },
+      {
+        "range_or_id": "A-6-16",
+        "specimen": "large Sicydium",
+        "notes": ""
+      },
+      {
+        "range_or_id": "A-17-26",
+        "specimen": "small",
+        "notes": ""
+      },
+      {
+        "range_or_id": "A-27-37",
+        "specimen": "large",
+        "notes": ""
+      },
+      {
+        "range_or_id": "A-35",
+        "specimen": "small",
+        "notes": ""
+      },
+      {
+        "range_or_id": "A-36-37",
+        "specimen": "Anguilla",
+        "notes": ""
+      },
+      {
+        "range_or_id": "A-38-48",
+        "specimen": "large Sicydium",
+        "notes": ""
+      },
+      {
+        "range_or_id": "A-47-",
+        "specimen": "1 [illegible] & (blue)",
+        "notes": ""
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": [
+    "Form type on page 1 is the NCSM Aquatic/Marine Field Data Sheet; page 2 is the handwritten back with species and DNA tag notes.",
+    "Several handwritten entries are faint/overwritten. Uncertain readings are marked as [illegible] within field values.",
+    "LOCALITY line on page 1: river name is unclear; appears to be 'Rio ____ at RT 185'; below that is '4.25 air mi S Canovanas'.",
+    "COLLECTORS: names after P.B. Cooney are difficult to read; one looks like initials 'S.N.' and the surname 'Buttermore'.",
+    "METHOD CAPTURE appears to read '2 bp' (likely two backpack electrofishers); the trailing word is mostly illegible.",
+    "PRESERVATIVE shows 'formalin / EtOH', with 'form' and 'EtOH' written on the line; spacing and punctuation uncertain.",
+    "ECOLOGICAL DATA: 'CURRENT' looks like 'torr/mod' (torrential to moderate). 'COLOR' abbreviated 'clr'.",
+    "BOTTOM TYPE was listed as a sequence including bedrock, boulders, and finer materials; some words partially illegible.",
+    "ACC.# looks like 12344; the final digit could be a 4 but is not perfectly clear.",
+    "Page 2 species names: 'Agonostomus' and 'Gobiomorus' inferred from clearer occurrences later in the list; initial bullets were less clear.",
+    "The line beginning 'Electric blue green sheen to ... (e.g., A-23 & A-24)' contains an unreadable species/term.",
+    "DNA tag ranges have some internal inconsistencies in the notes (e.g., '27-37 — large' followed by '35 — small'); transcribed exactly as seen.",
+    "Final entry 'A-47-' contains an unreadable word (possibly a specimen descriptor) followed by '(blue)'."
+  ]
+}

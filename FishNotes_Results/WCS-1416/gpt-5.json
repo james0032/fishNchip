@@ -1,0 +1,81 @@
+{
+  "page_1": {
+    "header": "CUMBERLAND (upper)",
+    "Coll#": "1416",
+    "locality": "Marsh Cr. (?) 0.2 mi S Rt 1240-Rt 592 jct 4 mi E Pine Knot, McCreary Co., Ky.",
+    "date": "25 July 1981",
+    "collectors": "W & L Starnes",
+    "species_list": [
+      {
+        "no": "01",
+        "name": "Notropis rubellus",
+        "count": "5",
+        "notes": "n/r"
+      },
+      {
+        "no": "02",
+        "name": "Catostomus commersoni",
+        "count": "5+",
+        "notes": "\""
+      },
+      {
+        "no": "03",
+        "name": "Hypentelium",
+        "count": "2",
+        "notes": "\""
+      },
+      {
+        "no": "04",
+        "name": "Ictalurus melas",
+        "count": "1",
+        "notes": "\""
+      },
+      {
+        "no": "05",
+        "name": "Lepomis macrochirus",
+        "count": "5+",
+        "notes": "\""
+      },
+      {
+        "no": "06",
+        "name": "Lepomis macrochirus x megalotis?",
+        "count": "1",
+        "notes": "\""
+      },
+      {
+        "no": "07",
+        "name": "Percina maculata",
+        "count": "3",
+        "notes": ""
+      }
+    ]
+  },
+  "page_2": {
+    "form_type": "W.C. STARNES COLLECTIONS",
+    "Coll. Act.#": "1416",
+    "Continent": "",
+    "Country": "",
+    "Drainage/System/Subsyst.": "Cumb (upr.)",
+    "Ocean-Region/Const.": "",
+    "ST": "Ky",
+    "Co": "McCreary",
+    "Locality": "Marsh C.? .2 mi S Rt 1470- 592 jct 4 mi E Pine Knot",
+    "Date": "25/ July 1981",
+    "Time": "",
+    "Coll'rs": "W.D. & L.S.",
+    "Method": "seine",
+    "H2O Temp": "25°",
+    "Current": "slow",
+    "Width": "*15'",
+    "Depth": "1-3'",
+    "Color": "muddy",
+    "Substrate": "sand-silt",
+    "Veget.": "",
+    "Environs": "rip. bush - grass - trees",
+    "Comments": "I. melas - 1 trib 3-4' ; 3 - P. maculata ; N. rubellus - 5 n/r ; L. macrochirus - 5 ... ; Hypentelium w/12 ; Catostomus n/r (over)"
+  },
+  "page_3": {
+    "text": "Exam'd Hayes C. - tiny & polluted w/domestic"
+  },
+  "TRANSCRIPTION NOTES": "Page 1 is a typed species list card; Page 2 is a W.C. Starnes Collections form; Page 3 is a free-form note. Several items were difficult to read: (1) The route number on page 1 looks like 'Rt 1240', but page 2 appears to show 'Rt 1470'; both are transcribed as seen on their respective pages. (2) Page 2 'Coll'rs' initials are written quickly; interpreted as 'W.D. & L.S.' (3) Page 2 'Width' has a leading asterisk '*15'' as written. (4) Page 2 Comments contain cramped annotations; some parts (especially after 'L. macrochirus - 5') and the parenthetical word after 'Catostomus n/r' are unclear; transcribed literally where legible and marked '...' where not. (5) Page 3 first word likely 'Exam'd' and the waterbody name likely 'Hayes C.'; handwriting uncertain. (6) On page 1, the notes column uses ditto marks; these are recorded as a single double-quote character (\"), and only the first line specifies 'n/r'."
+}

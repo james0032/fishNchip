@@ -1,0 +1,157 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "28 Aug 2009",
+    "TIME": "1305 - 1440",
+    "FIELD#": "WCS - 2747 = BHT-2009-28",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Miss. R.",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "Ohio/Tenn / French Brd/Swannanoa",
+        "COUNTRY": "USA",
+        "ST/PROV.": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Buncombe",
+      "MAP SHEET": "Gashes Cr./Azalea rds",
+      "LOCALITY": "Swannanoa R. below & above dam at Gashes Cr.; off NC 81, ca. 3.6 air mi E Ctr. Asheville",
+      "LAT": "35.5819 N",
+      "LONG": "82.4938 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NC 1062",
+      "COLLECTOR(S)": "W.C. Starnes, B.H. Tracy, E.M. Williams, G.L. Davidson"
+    },
+    "METHOD CAPTURE": "bp shocker + 12' seine (1112 secs)",
+    "DEPTH CAPTURE": "to 1 m",
+    "PRESERVATIVE": "formalin / ethanol",
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "small upland river",
+      "(small/ large stream, upland/lowland, swamp, beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "10-15 m",
+      "MAX DEPTH": "2 m",
+      "CURRENT": "fast/mod",
+      "COLOR": "murky",
+      "TEMP": "22.6 C",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "large rubble, silty sand, cobbles, bedrock",
+      "VEGETATION": "podostem / Justicia",
+      "SHORE TYPE": "grassy / rip. woods"
+    },
+    "ACC.#": "12384",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "species": "Hybop. amblops",
+        "abundance": "few",
+        "notes": "below dam only"
+      },
+      {
+        "species": "Cypr. galactura",
+        "abundance": "common",
+        "notes": ""
+      },
+      {
+        "species": "Campostoma",
+        "abundance": "common",
+        "notes": ""
+      },
+      {
+        "species": "Noc. micropogon",
+        "abundance": "common",
+        "notes": ""
+      },
+      {
+        "species": "Lux. coccogen",
+        "abundance": "common",
+        "notes": ""
+      },
+      {
+        "species": "Notr. leuciodus",
+        "abundance": "abund.",
+        "notes": "below dam only"
+      },
+      {
+        "species": "Not. rubricroceus",
+        "abundance": "common",
+        "notes": "above"
+      },
+      {
+        "species": "N. spectrunculus",
+        "abundance": "few",
+        "notes": "below"
+      },
+      {
+        "species": "Rh. cataractae",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "species": "H. nigricans",
+        "abundance": "common",
+        "notes": ""
+      },
+      {
+        "species": "Lux. duquesnei",
+        "count": "3",
+        "notes": ""
+      },
+      {
+        "species": "A. platycephala",
+        "count": "~3",
+        "notes": ""
+      },
+      {
+        "species": "Amblo. rupestris",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "species": "L. auritis",
+        "abundance": "Common",
+        "notes": ""
+      },
+      {
+        "species": "M. dolomieu",
+        "count": "3-4 YOY",
+        "notes": ""
+      },
+      {
+        "species": "E. blennioides",
+        "count": "~3",
+        "notes": "below dam only"
+      },
+      {
+        "species": "E. rufilineatum",
+        "abundance": "abund.",
+        "notes": "below dam only"
+      },
+      {
+        "species": "E. cf flab",
+        "count": "<1 below dam",
+        "notes": "common above"
+      },
+      {
+        "species": "P. evides",
+        "abundance": "few",
+        "notes": "below"
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": "Form type: NCSM Aquatic/Marine Field Data Sheet (page 1) with species list on reverse (page 2). Several handwritten items were difficult to read; uncertain or approximate readings are preserved literally. Map sheet likely reads 'Gashes Cr./Azalea rds'. Locality line contains multiple phrases; best reading given. Latitude/Longitude read as 35.5819 N and 82.4938 W; final decimals were faint. Method capture appears to read 'bp shocker' (backpack shocker) plus '12' seine', and '(1112 secs)' noted under method. Bottom type lists multiple substrates; punctuation retained. Vegetation reads 'podostem / Justicia' (interpreted as Podostemum and Justicia). Shore type likely 'grassy / rip. woods' (riparian). On page 2, species are written with abbreviations; spellings are transcribed as written without expansion. Some species names were difficult (e.g., 'Hybop. amblops', 'Lux. coccogen', 'Not. rubricroceus', 'A. platycephala'); counts/abundances noted as given. Quote ditto marks indicating 'same as above' were interpreted as 'common' or 'below dam only' where context indicated."
+}

@@ -1,0 +1,104 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a structured 'NCSM Aquatic/Marine Field Data Sheet' form, filled out in blue or black pen. Some entries are slightly cramped or cross into adjacent lines but are legible. The field for 'STREAM WIDTH / MAX DEPTH (m)' has an ambiguous value for depth; it appears to be '0.4' or possibly '0.1'. The text 'Fry 30-50 mm SL' and 'YOY 50-75 mm SL' appears in a blank area near the 'ECOLOGICAL DATA' section but is not clearly associated with a specific printed label, so it is included under 'ADDITIONAL NOTES/SPECIES LISTS ETC.' (the back of the form). The form type is identified as 'NCSM Aquatic/Marine Field Data Sheet'. Page 2 is a structured 'W.C. Starnes Collections' summary card, filled out in black pen. The 'Time' and 'Coll'rs' fields are partially smudged but legible. The form type is identified as 'W.C. Starnes Collections Card'. Page 3 is a free-form list of fish species with counts. It is a separate, handwritten page on graph paper. The first three entries are very clear. The fourth entry ('Etheostoma sp.') has a smudged or overwritten count, possibly '3' or '4'. The fifth entry ('Etheostoma zonale') is clear but slightly squeezed in. The sixth entry ('Percina sp.') is clear. The form type is identified as 'Handwritten Species List'.",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "7 JUL 1989",
+    "TIME": "0830-1100 / 1215-",
+    "FIELD#": "WCS-",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "DRAINAGE": "TAR R. Sys.",
+        "LOCALITY": "Trib. to Little River just below NC 42 crossing near Coon, Wk.",
+        "LAT/LONG": "35.70053 / 35.70101",
+        "H2O TEMP (C)": "20.0",
+        "COLLECTOR(S)": "B. Tracy, W. Starnes, T. Henry"
+      },
+      "MARINE": {
+        "DRAINAGE": "",
+        "LOCALITY": "",
+        "LAT/LONG": "",
+        "SALINITY": "",
+        "COLLECTOR(S)": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "METHOD CAPTURE": "Seine 4.57m",
+      "GEAR": "",
+      "SUBSTRATE": "sand silt, clay, bedrock; scattered gravel",
+      "VEGETATION": "heavy overhang. submergent & emergent",
+      "STREAM WIDTH / MAX DEPTH (m)": "2-3m / 0.4",
+      "CURRENT": "slow"
+    },
+    "ECOLOGICAL DATA": {
+      "ENVIRONS": "",
+      "COMMENTS": ""
+    },
+    "ACC.#": "",
+    "ADDITIONAL NOTES/SPECIES LISTS ETC.": "Fry 30-50 mm SL\nYOY 50-75 mm SL"
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections Card",
+    "Coll. Act.#": "890707-1",
+    "Continent": "N. A.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Tar R. Sys.",
+    "Ocean-Region/Const.": "",
+    "ST": "NC",
+    "Co": "Wake",
+    "Locality": "Trib. to Little River just below NC 42 crossing near Coon, N of Fuquay.",
+    "Date": "7 JUL 1989",
+    "Time": "0830-1100 / 1215-",
+    "Coll'rs": "B. Tracy, W. Starnes, T. Henry",
+    "Method": "Seine",
+    "H2O Temp": "20.0 C",
+    "Current": "slow",
+    "Width": "2-3 m",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "sand silt, clay, bedrock; gravel",
+    "Veget.": "heavy overhang, submergent & emergent",
+    "Environs": "",
+    "Comments": "Fry 30-50 mm SL\nYOY 50-75 mm SL"
+  },
+  "page_3": {
+    "form_type": "Handwritten Species List",
+    "species_list": [
+      {
+        "number": "1",
+        "name": "Esox americanus",
+        "count": "11",
+        "notes": ""
+      },
+      {
+        "number": "2",
+        "name": "Lepomis cyanellus",
+        "count": "9",
+        "notes": ""
+      },
+      {
+        "number": "3",
+        "name": "Lepomis macrochirus",
+        "count": "14",
+        "notes": ""
+      },
+      {
+        "number": "4",
+        "name": "Etheostoma sp.",
+        "count": "4",
+        "notes": ""
+      },
+      {
+        "number": "5",
+        "name": "Etheostoma zonale",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "6",
+        "name": "Percina sp.",
+        "count": "1",
+        "notes": ""
+      }
+    ]
+  }
+}

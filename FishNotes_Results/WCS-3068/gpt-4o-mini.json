@@ -1,0 +1,134 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Handwritten text was mostly legible, but there were some unclear characters. The form type was identified as NCSM Aquatic/Marine Field Data Sheet.",
+    "page_2": "Some species names and notes were difficult to read, especially where scribbles occurred. The form type appears to be a species list."
+  },
+  "page_1": {
+    "DATE": "7 Jun 2014",
+    "TIME": "1350-1430 / 1530-1630",
+    "FIELD#": "WCS-3068",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Chesapeake",
+        "BASIN (entering sea)": "Rockfish",
+        "RIVER SUBBASINS": "Rapidan",
+        "COUNTRY": "USA",
+        "ST/PROV": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Orange",
+      "MAP SHEET": "300 above Zion Rd (SR 611)",
+      "LOCALITY": "Mine Run off Raccoon Ford Rd (Gordons)",
+      "LAT": "38.34078 N",
+      "LONG": "77.85871 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "See 3059",
+      "METHOD CAPTURE": "seine",
+      "DEPTH CAPTURE": "to 1.5",
+      "PRESERVATIVE": "Formalin"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "large piedmont creek (small/ large stream, upland/ lowland, swamp, beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "12 m",
+      "MAX DEPTH": "to 1.5 m",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "sand, gravel, rubble",
+      "VEGETATION": "",
+      "SHORE TYPE": "wooded",
+      "ACC.#": "1364",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "Name": "Anguilla",
+        "Count": "",
+        "Notes": "Common"
+      },
+      {
+        "Name": "L. cornutus",
+        "Count": "",
+        "Notes": "Few"
+      },
+      {
+        "Name": "Comprosoma",
+        "Count": "",
+        "Notes": "Few"
+      },
+      {
+        "Name": "Noc. leptocephalus",
+        "Count": "",
+        "Notes": "Few"
+      },
+      {
+        "Name": "N. agrammus",
+        "Count": "",
+        "Notes": "Few"
+      },
+      {
+        "Name": "R. cataractae",
+        "Count": "",
+        "Notes": "Few"
+      },
+      {
+        "Name": "P. atralatus",
+        "Count": "",
+        "Notes": "Few"
+      },
+      {
+        "Name": "Semi. corporalis",
+        "Count": "",
+        "Notes": "Few"
+      },
+      {
+        "Name": "Cat. commersoni",
+        "Count": "",
+        "Notes": "1-2"
+      },
+      {
+        "Name": "A. rostris",
+        "Count": "",
+        "Notes": "1"
+      },
+      {
+        "Name": "L. acanthus",
+        "Count": "",
+        "Notes": "Common"
+      },
+      {
+        "Name": "L. macro",
+        "Count": "",
+        "Notes": "Few"
+      },
+      {
+        "Name": "L. cyanellus",
+        "Count": "",
+        "Notes": "Few"
+      },
+      {
+        "Name": "S. gibbosus",
+        "Count": "",
+        "Notes": "Few"
+      }
+    ],
+    "text": ""
+  }
+}

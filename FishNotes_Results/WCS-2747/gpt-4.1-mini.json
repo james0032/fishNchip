@@ -1,0 +1,159 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Handwritten cursive and print mix; partial smearing and overwriting in some fields. Form type: NCSM Aquatic/Marine Field Data Sheet.",
+    "page_2": "Handwritten species list with occasional abbreviations and uncertain species identifications; form type: NCSM Aquatic/Marine Field Data Sheet continuation species notes."
+  },
+  "page_1": {
+    "DATE": "28 Aug 2009",
+    "TIME": "1305-1440",
+    "FIELD#": "WCS-2747 = BHT-2009-28",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Miss. R.",
+          "RIVER SUBBASINS": "Ohio / Tennf / French. Brd / Suwannee",
+          "COUNTRY": "USA",
+          "ST./PROV.": "NC"
+        }
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Buncombe",
+      "MAP SHEET": "Gordons Cr. / Azalea Tds",
+      "LOCALITY": "Suwannanoa R. below & above dam at Gordons Rd. off NC 8th side of town, 36 air mi E etc. Asheville",
+      "LAT": "35.58194 N",
+      "LONG": "82.4933 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NC 1062",
+      "COLLECTORS": "W.C. Starnes, B.H. Tracy, E.M. Williams, G.L. Davidson",
+      "METHOD CAPTURE": "6' seine",
+      "DEPTH CAPTURE": "to 1 m",
+      "PRESERVATIVE": "formaldehyde (ethanol noted beside)",
+      "ECOLOGICAL DATA": {
+        "GENERAL HABITAT": "small upland river",
+        "ELEV.": "10-15 m",
+        "STREAM WIDTH": "fast / mudy",
+        "MAX DEPTH": "2 m",
+        "CURRENT": "fast / mudy",
+        "COLOR": "mudy",
+        "TEMP": "22.6 C",
+        "SALINITY": "",
+        "TIDE": "",
+        "BOTTOM TYPE": "large rubble, silty sand + debris, bedrock",
+        "VEGETATION": "podostem justicia",
+        "SHORE TYPE": "gross / sand / cip. woods"
+      },
+      "ACC.#": "12344",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  },
+  "page_2": {
+    "Species_List": [
+      {
+        "species": "Hydrop. ambrops",
+        "count": "few",
+        "notes": "below dam only"
+      },
+      {
+        "species": "Cyp. galactura",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "species": "Campostom",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "species": "Noc. micropage",
+        "count": "\"\"",
+        "notes": ""
+      },
+      {
+        "species": "Lux. coccogen",
+        "count": "\"\"",
+        "notes": ""
+      },
+      {
+        "species": "Notr. leuciodus",
+        "count": "absent",
+        "notes": "below dam only"
+      },
+      {
+        "species": "Notr. rubricroceus",
+        "count": "re-common",
+        "notes": "above dam"
+      },
+      {
+        "species": "N. spectrunculus",
+        "count": "few",
+        "notes": "below dam"
+      },
+      {
+        "species": "Rh. cataractae",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "species": "H. nigricans",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "species": "Mox. degraemi",
+        "count": "3",
+        "notes": ""
+      },
+      {
+        "species": "A. platycephala",
+        "count": "n3",
+        "notes": ""
+      },
+      {
+        "species": "Amblyo. rupestris",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "species": "L. auretus",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "species": "M. dolomieu",
+        "count": "3-4 y/g",
+        "notes": ""
+      },
+      {
+        "species": "E. blennioides",
+        "count": "n3",
+        "notes": "below dam only"
+      },
+      {
+        "species": "E. rufilineata",
+        "count": "absent",
+        "notes": ""
+      },
+      {
+        "species": "E. cf flab.",
+        "count": "<1",
+        "notes": "below dam common above"
+      },
+      {
+        "species": "P. eviodes",
+        "count": "few",
+        "notes": "below"
+      }
+    ]
+  }
+}

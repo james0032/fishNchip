@@ -1,0 +1,101 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "Sep.-Nov. 1978",
+    "TIME": "",
+    "FIELD#": "",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "American Samoa",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila Island (no further data)",
+      "LAT": "14.2350 S",
+      "LONG": "170.6666 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "to be shown 11/16/79",
+      "COLLECTORS": "P. Batty"
+    },
+    "METHOD CAPTURE": "angling",
+    "DEPTH CAPTURE": "",
+    "PRESERVATIVE": "",
+    "ECOLOGICAL DATA": "",
+    "GENERAL HABITAT": "Vanila coast",
+    "ELEV.": "",
+    "STREAM WIDTH": "",
+    "MAX DEPTH": "",
+    "CURRENT": "",
+    "COLOR": "",
+    "TEMP": "",
+    "SALINITY": "",
+    "TIDE": "",
+    "BOTTOM TYPE": "",
+    "VEGETATION": "",
+    "SHORE TYPE": "",
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. STARNES COLLECTIONS card",
+    "Collections#": "1158",
+    "Coll#": "WTP/SM-29",
+    "Drainage/System": "W. Trop. Pacific",
+    "Country": "Am. Samoa",
+    "ST": "",
+    "Co": "",
+    "Locality": "Tutuila Island",
+    "Date": "c. Sept. 1978",
+    "Time": "",
+    "Coll'rs": "Peter Batty",
+    "Method": "angling",
+    "H2O Temp.": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "Gift - recvd 1/16/79 (species list attached) * provisional filed 1/19/79"
+  },
+  "page_3": {
+    "form_type": "Species list card",
+    "Coll#": "WTP/SM-29",
+    "species_list": [
+      {
+        "name": "Variola louti",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "Cheilinus rhodochrous",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "Rhinecanthus rectangularus",
+        "count": "1",
+        "notes": ""
+      }
+    ],
+    "notes": "Det. Starnes 1/16/79"
+  },
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet. Much of the header contains crossed‑out or overwritten notes (e.g., former numbers, later annotations) which were not transcribed. FIELD# entry was illegible due to overwriting; left blank. DATE appears as “Sep.-Nov. 1978.” FOR MARINE ONLY OCEAN recorded as Pacific; coastal COUNTRY as American Samoa. Locality given as “Tutuila Island (no further data).” Coordinates were written as two values within a circled note; an “S” appeared beside the latitude—transcribed as LAT 14.2350 S and LONG 170.6666 W. PERMIT line reads “to be shown 11/16/79” (date circled on the sheet). General habitat phrase was difficult to read; interpreted as “Vanila coast” (possibly a place name; uncertain). Accession number read as 2176.\nPage 2 is a W.C. Starnes Collections summary card. Header shows “W.C. STARNES COLLECTIONS 1158” and “Coll# WTP/SM-29.” “Drainage/System” read as “W. Trop. Pacific.” “Country” appears as “Am. Samoa.” Date given as “c. Sept. 1978.” Comments include “Gift - recvd 1/16/79 (species list attached)” and a small note “* provisional filed 1/19/79.”\nPage 3 is a typed species list card for Coll# WTP/SM-29. Species names and counts transcribed verbatim; note that “Rhinecanthus rectangularus” is likely a misspelling of R. rectangulus but was copied exactly. Determination note reads “Det. Starnes 1/16/79.”"
+}

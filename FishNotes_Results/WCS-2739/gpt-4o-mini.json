@@ -1,0 +1,97 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Some handwritten text was difficult to read, especially across the top. The exact characters for some species names are ambiguous. Overall legibility is fair.",
+    "page_2": "Notes are mostly legible, but some entries have unclear characters and formatting."
+  },
+  "page_1": {
+    "DATE": "24 July 2009",
+    "TIME": "1020-1100",
+    "FIELD#": "WCS-2739",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "Rio Grande de Manatí",
+        "BASIN (entering sea)": "Manatí",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "Puerto Rico",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Ciales",
+      "LOCALITY": "Rio Cialitos near PR 668, 1 in Ciales",
+      "LAT": "18.3798 N",
+      "LONG": "66.9701 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Sam as 2720",
+      "METHOD CAPTURE": "2 bp",
+      "DEPTH CAPTURE": "6.3 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland creek",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "cobble",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "Small/large rubble, grow/sand",
+      "VEGETATION": "",
+      "SHORE TYPE": "incised, grassy"
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "NCSM # 425 J"
+  },
+  "page_2": {
+    "text": [
+      {
+        "species": "Anguilla",
+        "count": "4-5",
+        "notes": "mke"
+      },
+      {
+        "species": "Aguesteron",
+        "count": "Common",
+        "notes": "(n 2 retid)"
+      },
+      {
+        "species": "Lepomis aunitis",
+        "count": "2-3",
+        "notes": "juvenile"
+      },
+      {
+        "species": "Tilapia",
+        "count": "1",
+        "notes": "juv. - retid"
+      },
+      {
+        "species": "Gobionom",
+        "count": "Common",
+        "notes": "(Few)"
+      },
+      {
+        "species": "Awama",
+        "count": "",
+        "notes": "( )"
+      },
+      {
+        "species": "Sicydium",
+        "count": "",
+        "notes": "50 more"
+      }
+    ]
+  }
+}

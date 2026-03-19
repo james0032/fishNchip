@@ -1,0 +1,124 @@
+```json
+{
+    "TRANSCRIPTION NOTES": {
+        "page_1": "Form identified as 'NCSM Aquatic/Marine Field Data Sheet'. Most text is clear. The 'REGIONAL DATA' section is cleanly filled. The 'METHOD CAPTURE' field is a bit smudged; likely reads 'backpack electrofisher'. 'ECOLOGICAL DATA' fields have values written clearly above or on the lines.",
+        "page_2": "Form identified as the reverse side of the 'NCSM Aquatic/Marine Field Data Sheet', intended for 'ADD. NOTES/SPECIES LISTS ETC.'. The page contains a structured species list with columns for 'NO.', 'SPECIES', 'COUNT', and 'NOTES'. The handwritten numbers and species names are clear. Notes in the last column are abbreviated but legible.",
+        "page_3": "Form identified as a 'W.C. Starnes Collections' card. Handwriting is generally clear. 'LOCALITY' field spans multiple lines and includes an 'End Locality' specified. 'Date' field format is numeric (e.g., '20-IX-2010'). 'Method' is abbreviated but likely 'backpack electrofisher'. 'Width', 'Depth', and 'Current' fields are filled clearly. The 'Color' field contains the abbreviation 'M.T.' which is uncertain. 'Environs' field appears blank but has a faint mark."
+    },
+    "page_1": {
+        "DATE": "5 VII 2012",
+        "TIME": "1100-1200",
+        "FIELD#": "",
+        "REGIONAL DATA": {
+            "Freshwater": {
+                "CONTINENT": "North America",
+                "COUNTRY": "USA",
+                "STATEPROVINCE": "Tennessee",
+                "COUNTY": "Sevier",
+                "DRAINAGE": "Tennessee (French Broad)"
+            },
+            "Marine": {
+                "OCEAN": "",
+                "REGION": "",
+                "LOCALITY": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "W Prong Little Pigeon River at Twin Creeks Tr, just E of Park HQ and Gatlinburg, GSMNP",
+            "COORDINATES": "35.68006°N, -83.50563°W",
+            "METHOD CAPTURE": "backpack electrofisher",
+            "STREAM WIDTH": "2-5",
+            "MAX DEPTH": "1.0",
+            "CURRENT": "fast / mod",
+            "SALINITY": "",
+            "PHYSIOGRAPHY": "",
+            "ADDITIONAL": ""
+        },
+        "ECOLOGICAL DATA": {
+            "WATER TEMP": "18.0",
+            "AIR TEMP": "",
+            "pH": "7.5",
+            "D.O.": "",
+            "COND.": "",
+            "TURBIDITY": "clear",
+            "COLOR": "",
+            "SUBSTRATE": "rubble / gravel / sand",
+            "VEGETATION": "none",
+            "EMBEDDEDNESS": "",
+            "POOL/RIFFLE": "",
+            "OTHER": ""
+        },
+        "ACC.#": "",
+        "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    },
+    "page_2": {
+        "ADD. NOTES/SPECIES LISTS ETC.": [
+            {
+                "NO.": "1",
+                "SPECIES": "Cambarus bartonii",
+                "COUNT": "2",
+                "NOTES": "adults, 1 form I, 1 form II"
+            },
+            {
+                "NO.": "2",
+                "SPECIES": "Cottus bairdi",
+                "COUNT": "6",
+                "NOTES": "juv., 30-45 mm TL"
+            },
+            {
+                "NO.": "3",
+                "SPECIES": "Etheostoma rufilineatum",
+                "COUNT": "4",
+                "NOTES": "adults, 40-55 mm TL"
+            },
+            {
+                "NO.": "4",
+                "SPECIES": "Hypentelium nigricans",
+                "COUNT": "2",
+                "NOTES": "adults, ~80 mm TL"
+            },
+            {
+                "NO.": "5",
+                "SPECIES": "Nocomis leptocephalus",
+                "COUNT": "1",
+                "NOTES": "juv., ~50 mm TL"
+            },
+            {
+                "NO.": "6",
+                "SPECIES": "Rhinichthys atratulus",
+                "COUNT": "1",
+                "NOTES": "adult, ~50 mm TL"
+            },
+            {
+                "NO.": "7",
+                "SPECIES": "Semotilus atromaculatus",
+                "COUNT": "2",
+                "NOTES": "adults, 60-70 mm TL"
+            }
+        ]
+    },
+    "page_3": {
+        "Coll. Act.#": "WCS-2012.07.05A",
+        "Continent": "N. Amer.",
+        "Country": "USA",
+        "Drainage/System/Subsyst.": "Tennessee (French Broad)",
+        "Ocean-Region/Const.": "",
+        "ST": "TN",
+        "Co": "Sevier",
+        "Locality": "W Prong Little Pigeon River at Twin Creeks Tr, just E of Park HQ and Gatlinburg, GSMNP / End Locality: same",
+        "Date": "20-IX-2010",
+        "Time": "1100-1200",
+        "Coll'rs": "W.C. Starnes, B.J. Freeman",
+        "Method": "backpack elect.",
+        "H2O Temp": "18.0",
+        "Current": "fast / moderate",
+        "Width": "2-5",
+        "Depth": "1.0",
+        "Color": "M.T.",
+        "Substrate": "rubble / gravel / sand",
+        "Veget.": "none",
+        "Environs": "",
+        "Comments": ""
+    }
+}
+```

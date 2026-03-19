@@ -1,0 +1,61 @@
+{
+  "TRANSCRIPTION NOTES": "Form is 'NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET'. Some handwritten text, especially under 'VEGETATION', is not perfectly clear; 'flood/ rip. trees' is best estimate. '6 bp shocker' as additional method capture above line. There are abbreviations and shorthand (e.g., 'N. Am.', 'Miss.', 'Little R', 'upland'). Some fields have text continued with carets. No content on page 2.",
+  "page_1": {
+    "FORM TYPE": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "6 Jun 2000",
+    "TIME": "12-1300",
+    "FIELD#": "WCS 2199",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "0101-163",
+        "BASIN (entering sea)": "Miss.",
+        "RIVER SUBBASINS": "ohio/Tenn/ Little R",
+        "COUNTRY": "usa",
+        "ST/PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Blount",
+      "MAP SHEET": "",
+      "LOCALITY": "Little R. at US 411, 5 mi E Maryville",
+      "LAT": "35.7856",
+      "LONG": "83.8829",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Sec 2189",
+      "COLLECTORS": "Sec 2189",
+      "METHOD CAPTURE": "12' sein / 6 bp shocker",
+      "DEPTH CAPTURE TO": "3'",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland river",
+      "(small/ large stream, upland/lowland, swamp, beach, etc.)": "60-100",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "5'+",
+      "CURRENT": "fasty",
+      "COLOR": "turbid",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "gravel/ cobbly/ sand/ silt",
+      "VEGETATION": "floating",
+      "SHORE TYPE": "flood/ rip. trees"
+    },
+    "ACC.#": "6431",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "(*import from Cockeal Co.)"
+  },
+  "page_2": {
+    "text": ""
+  }
+}

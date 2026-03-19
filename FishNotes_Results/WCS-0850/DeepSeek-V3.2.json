@@ -1,0 +1,51 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a 'NCSM Aquatic/Marine Field Data Sheet'. Most text is handwritten in cursive. The 'DATE' format appears to be 'DD MMM YYYY' with '11' for the day, but the month is ambiguous: it could be 'May' or 'Mar' written hurriedly; it has been transcribed as 'May'. The 'FIELD#' format appears to be 'WCS-1991'. The latitude/longitude coordinates are partially cut off on the scan, leaving only the degrees and some decimal places visible. The 'SALINITY' value is written above and below the line, reading 'slight ?' with the final word unclear but likely 'salt' based on context; it has been transcribed as 'slight salt'. 'DEPOSITS' and 'POLLUTION' appear to be blank. The 'SPECIES LIST' entries are handwritten in cursive; the second species name is partly obscured by binding and appears to be 'Notropis ???'. The writing on the 'SP.' line for the third entry is ambiguous, possibly an abbreviation or a very short name. There is a stray, unrelated word 'Stout' written in cursive in the bottom left margin, not associated with any field. The 'ECOLOGICAL DATA' section notes appear to be 'Marsh creek at edge of road'. The rest of the entries are legible.",
+  "page_1": {
+    "DATE": "11 May 2005",
+    "TIME": "1100-1200",
+    "FIELD#": "WCS-1991",
+    "REGIONAL DATA": {
+      "DRAINAGE/SUBDRAINAGE": "Tarboro Creek",
+      "OCEAN": "",
+      "REGION": ""
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "Tarboro Creek, 0.2 mi E of jct with\nUS 17, S of Wilmington, New Hanover County, NC",
+      "LAT./LONG.": "34.2 / -77.9",
+      "METHOD CAPTURE": "15' bag seine",
+      "STREAM WIDTH": "3 mt",
+      "MAX DEPTH": "0.4 mt",
+      "SALINITY": "slight salt",
+      "CURRENT": "sluggish",
+      "DEPOSITS": "",
+      "POLLUTION": "",
+      "H20 TEMP": "24 C",
+      "pH": "",
+      "O2": "",
+      "CONDUCTIVITY": "",
+      "TURBIDITY": ""
+    },
+    "ECOLOGICAL DATA": "Marsh creek at edge of road",
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC.": {
+      "text": "Species list:",
+      "species_list": [
+        {
+          "No.": "1",
+          "Sp.": "Fundulus heteroclitus",
+          "Number": "1"
+        },
+        {
+          "No.": "2",
+          "Sp.": "Notropis ???",
+          "Number": "5"
+        },
+        {
+          "No.": "3",
+          "Sp.": "?",
+          "Number": "4"
+        }
+      ]
+    }
+  }
+}

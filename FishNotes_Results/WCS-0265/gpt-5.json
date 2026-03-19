@@ -1,0 +1,88 @@
+{
+  "page_1": {
+    "header": "TENNESSEE/CLINCH/EMORY",
+    "Coll#": "265",
+    "location": "Emory R. at Nemo @ 4 air mi WSW Wartburg, Morgan Co., Tn.",
+    "date": "24 July 1974.",
+    "collectors": "W. Starnes, G. Boronow, M. Hughes, G. Schuster.",
+    "species_list": [
+      {
+        "no.": "01",
+        "name": "Hybopsis monocha",
+        "count": "8",
+        "notes": ""
+      },
+      {
+        "no.": "02",
+        "name": "Notropis coccogenis",
+        "count": "4",
+        "notes": "d/c"
+      },
+      {
+        "no.": "03",
+        "name": "N. galacturus",
+        "count": "4",
+        "notes": ""
+      },
+      {
+        "no.": "04",
+        "name": "N. leuciodus",
+        "count": "20",
+        "notes": ""
+      },
+      {
+        "no.": "05",
+        "name": "N. photogenis",
+        "count": "23",
+        "notes": ""
+      },
+      {
+        "no.": "06",
+        "name": "N. telescopus",
+        "count": "3",
+        "notes": "d/c"
+      },
+      {
+        "no.": "07",
+        "name": "N. volucellus",
+        "count": "3",
+        "notes": ""
+      }
+    ],
+    "determination": "Det WCS 1/23/75"
+  },
+  "page_2": {
+    "- W. C. STARNES COLLECTIONS -": {
+      "Coll. Act.#": "265",
+      "Continent": "N. Am.",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "Tenn./ Clinch/ Emory",
+      "Ocean-Region/Const.": "",
+      "ST": "Tn.",
+      "Co": "Morgan",
+      "Locality": "Emory R.: Nemo @ 4 air mi WSW Wartburg",
+      "Date": "24 July 1974",
+      "Time": "",
+      "Coll'rs": "WCS, G. Boronow, M. Hughes, G. Schuster",
+      "Method": "",
+      "H2O Temp": "80°",
+      "Current": "fast",
+      "Width": "15-100",
+      "Depth": "to 4'",
+      "Color": "Clear",
+      "Substrate": "Boulder, sand, bedrock, gravel",
+      "Veget.": "",
+      "Environs": "gravel beach, bush",
+      "Comments": "H. monocha from head of pool at base of shute infed. observed (while seining) to concentrate in that area"
+    }
+  },
+  "TRANSCRIPTION NOTES": [
+    "Form types: page_1 is a typed species list card; page_2 is a W. C. Starnes Collections card.",
+    "Page_1, line 02 contained crossed-out text preceding 'coccogenis'; crossed-out text was ignored per instructions. Final species recorded as 'Notropis coccogenis'.",
+    "Species spellings transcribed exactly as written (e.g., 'Hybopsis monocha', 'photogenis').",
+    "Page_2: 'Method' field appears to have handwriting that may read 'seine', but it was not fully legible; left blank.",
+    "Page_2: 'Current' interpreted as 'fast'; handwriting legible but slightly faint.",
+    "Page_2: 'Depth' read as 'to 4'' (feet); the leading characters were faint.",
+    "Page_2 Comments contained difficult words: 'shute' (sic) and 'infed.' were transcribed literally as written."
+  ]
+}

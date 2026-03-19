@@ -1,0 +1,37 @@
+```json
+{
+  "TRANSCRIPTION NOTES": "The first page is a structured 'NCSM Aquatic/Marine Field Data Sheet'. The handwriting is generally clear. Field 'TIME' appears to have the times '1030' and '1530' written, but they are not clearly associated with start/end or an interval; they are transcribed in the order they appear. On the second line of 'LOCALITY', after 'Cove, W of', the word could be 'Hwy' or 'Haw', but 'Hwy' is more likely given context. In the 'METHOD CAPTURE' field, the phrase written above the line is partially obscured and transcribed as best as possible. The 'CURRENT' field has a possible checkmark next to 'sluggish' which is noted. The printed 'ECOLOGICAL DATA' header has a line connecting it to the 'STREAM WIDTH' and 'CURRENT' sections; this connection is preserved in the nested structure.",
+  "page_1": {
+    "NCSM Aquatic/Marine Field Data Sheet": {
+      "DATE": "9 JUN 1997",
+      "TIME": "1030 / 1530",
+      "FIELD#": "WCS-",
+      "REGIONAL DATA": {
+        "FRESHWATER": {
+          "Drainage": "Albemarle Sound",
+          "Stream": "Chowan River"
+        },
+        "MARINE": {
+          "Ocean/Sea": "",
+          "Subregion": ""
+        }
+      },
+      "LOCALE DATA/COLLECTING INFORMATION": {
+        "LOCALITY": "Devil's Gut, off Chowan R. about 1.2 km S of US 13 bridge to Colerain, in a small cove, W of Hwy",
+        "LAT/LONG": "36° 12.2'N / 076° 48.3'W",
+        "METHOD CAPTURE": "seine (~ 7 m) and dip net",
+        "STREAM WIDTH / MAX DEPTH": "~ 10 / 0.3 m",
+        "CURRENT": "sluggish (checkmark)",
+        "SALINITY": "freshwater"
+      },
+      "ECOLOGICAL DATA": {
+        "SUBSTRATE": "",
+        "VEGETATION": "sparse",
+        "OTHER": ""
+      },
+      "ACC.#": "",
+      "ADD. NOTES/SPECIES LISTS ETC.": ""
+    }
+  }
+}
+```

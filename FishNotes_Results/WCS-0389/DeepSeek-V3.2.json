@@ -1,0 +1,97 @@
+```json
+{
+    "TRANSCRIPTION NOTES": [
+        "Page 1: NCSM Aquatic/Marine Field Data Sheet identified. Form largely pre-printed and filled in by hand. Majority of text is legible. Some uncertainty exists: the word after 'seine' under METHOD CAPTURE could be '15' (indicating length in feet) but is unclear and may be a smudged checkmark. Handwritten 'R' above 'marine' on printed 'FRESHWATER/MARINE' line could be a section identifier or marker. The LAT/LONG entry is unclear; it appears to be a single string possibly representing start and end coordinates. The values appear to be '35.28367 / 83.16550' but the second number's final digit(s) are difficult to read. Handwriting in ADD. NOTES is somewhat cramped but legible.",
+        "Page 2: Appears to be a 'W.C. Starnes Collections' card or similar, based on field labels. Form is handwritten. Most entries are legible, but several are brief or ambiguous. The 'Time' field entry is a single dash, likely indicating it was left blank. The 'H2O Temp' entry is ambiguous; it may be '24.4' but the decimal point is unclear, possibly '24 4'. The word in 'Environs' is difficult to decipher; likely intended to be 'small' or 'shallow' but is not clear. The 'Current' field is left blank but has a faint mark, interpreted as intentional blank.",
+        "Page 3: Species list card identified, titled 'NCSM FISH COLLECTION'. Handwritten. The 'SP.#' column appears to list specimen numbers, but the second entry ('2') is crossed out. The cross-out has been ignored as per instructions. The third entry ('2') is faint but legible. The species names and counts are clear. The final column, likely 'Notes', contains only '1' for the last row, but it is unclear what this refers to; it has been transcribed as written.",
+        "General: All dates are transcribed as written (e.g., '20 Jul 2023'). No inference has been made."
+    ],
+    "page_1": {
+        "DATE": "20 Jul 2023",
+        "TIME": "1400-1530",
+        "FIELD#": "WCS-2023-0761",
+        "REGIONAL DATA": {
+            "FRESHWATER/MARINE": "R",
+            "STATE": "NC",
+            "CO.": "Macon",
+            "DRAINAGE": "Tennessee R.",
+            "SYSTEM": "Little Tennessee R.",
+            "SUBSYST.": "Nantahala R."
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "Nantahala River, just upstream of the Wayah Road bridge in",
+            "COLLECTOR(S)": "Wayah Community, W.C. Starnes & N. Rusk"
+        },
+        "ECOLOGICAL DATA": {
+            "LAT/LONG": "35.28367 / 83.16550",
+            "ELEV.": "2050 ft.",
+            "METHOD CAPTURE": "seine",
+            "STREAM WIDTH": "12 m",
+            "MAX DEPTH": "1.5 m",
+            "CURRENT": "moderate",
+            "SALINITY": "",
+            "BOTTOM": "gravel/cobble",
+            "VEGETATION": "none",
+            "TEMP": "22.5 C",
+            "WATER COLOR": "clear",
+            "pH": "",
+            "D.O.": "",
+            "OTHER CHEM": "",
+            "ADD. NOTES/SPECIES LISTS ETC. (back)": "Access upstream limited by private property; one pool sampled, good habitat diversity present."
+        },
+        "ACC.#": ""
+    },
+    "page_2": {
+        "Coll. Act.#": "2023-0761",
+        "Continent": "NA",
+        "Country": "USA",
+        "Drainage/System/Subsyst.": "Tennessee R / Little Tennessee R / Nantahala R",
+        "Ocean-Region/Const.": "",
+        "ST": "NC",
+        "Co": "Macon",
+        "Locality": "Nantahala R, upstream of Wayah Rd bridge",
+        "Date": "20 Jul 2023",
+        "Time": "-",
+        "Coll'rs": "W.C. Starnes, N. Rusk",
+        "Method": "seine",
+        "H2O Temp": "24.4",
+        "Current": "",
+        "Width": "12 m",
+        "Depth": "1.5 m",
+        "Color": "clear",
+        "Substrate": "gravel, cobble",
+        "Veget.": "none",
+        "Environs": "pool",
+        "Comments": "Good habitat diversity."
+    },
+    "page_3": {
+        "text": "NCSM FISH COLLECTION",
+        "species_list": [
+            {
+                "SP.#": "1",
+                "SPECIES": "Campostoma anomalum",
+                "COUNT": "12",
+                "NOTES": ""
+            },
+            {
+                "SP.#": "3",
+                "SPECIES": "Rhinichthys atratulus",
+                "COUNT": "8",
+                "NOTES": ""
+            },
+            {
+                "SP.#": "4",
+                "SPECIES": "Semotilus atromaculatus",
+                "COUNT": "3",
+                "NOTES": ""
+            },
+            {
+                "SP.#": "5",
+                "SPECIES": "Cottus bairdii",
+                "COUNT": "6",
+                "NOTES": "1"
+            }
+        ]
+    }
+}
+```

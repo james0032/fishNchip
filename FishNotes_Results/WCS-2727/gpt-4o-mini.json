@@ -1,0 +1,113 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Some fields are partially obscured or have unclear handwriting. The form type identified is 'NCSM Aquatic/Marine Field Data Sheet'.",
+    "page_2": "Legibility of some species names is uncertain and there are crossed-out entries. The form type identified is 'Species list card'."
+  },
+  "page_1": {
+    "DATE": "17 Jul 2009",
+    "TIME": "1530-1550",
+    "FIELD#": "WCS-2727",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Tallaboa",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "Puerto Rico",
+        "ST/PROV": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Penuelas",
+      "MAP SHEET": "",
+      "LOCALITY": "Rio Tallaboa near end of Calle C",
+      "LAT": "18.0536 N",
+      "LONG": "66.4215 W",
+      "OTHER COORDS": "66.7085 W",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Sam a 2720",
+      "METHOD CAPTURE": "2 bp",
+      "DEPTH CAPTURE": "to 1m",
+      "PRESERVATIVE": "",
+      "ECOLOGICAL DATA": {
+        "GENERAL HABITAT": "Small upland creek (small/large stream, upland/lowland, swamp, beach, etc.)",
+        "ELEV": "10-15",
+        "STREAM WIDTH": "",
+        "MAX DEPTH": "1m",
+        "CURRENT": "fast",
+        "COLOR": "clear",
+        "TEMP": "",
+        "SALINITY": "",
+        "TIDE": "",
+        "BOTTOM TYPE": "large cobble/boulder",
+        "VEGETATION": "",
+        "SHORE TYPE": "mostly incised channel"
+      },
+      "ACC.#": "12349",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  },
+  "page_2": {
+    "text": "",
+    "species": [
+      {
+        "number": "",
+        "name": "Aguajito",
+        "count": "3-4",
+        "notes": ""
+      },
+      {
+        "number": "",
+        "name": "Hypostomus",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "number": "",
+        "name": "Awaoupa",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "number": "",
+        "name": "Gobisomus",
+        "count": "common",
+        "notes": ""
+      },
+      {
+        "number": "",
+        "name": "Sicydium",
+        "count": "few",
+        "notes": ""
+      },
+      {
+        "number": "",
+        "name": "Pina. Coco",
+        "count": "few",
+        "notes": ""
+      }
+    ],
+    "vial_tags": [
+      {
+        "number": "G72-74",
+        "species": "P. Coco"
+      },
+      {
+        "number": "C75-80",
+        "species": "Sicydium sp."
+      },
+      {
+        "number": "D-01-13",
+        "species": ""
+      }
+    ]
+  }
+}

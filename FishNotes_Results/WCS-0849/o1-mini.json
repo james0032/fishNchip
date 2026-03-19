@@ -1,0 +1,128 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 and 2 are parts of a typed species list card (W.C. Starnes Collections). Page 3 is a W.C. Starnes Collections summary card. Uncertainty: the count for Moxostoma erythrurum on page 1 appears as a question mark. On page 3, the ST field shows crossed‐out text; only 'Ky.' is transcribed. The Date field on page 3 has two elements ('to 22 Oct' above, '1977' on the line) combined into 'to 22 Oct 1977'. 'sat.' is positioned above the Time line and is included in the Time field. No other illegible or crossed‐out text was transcribed.",
+  "page_1": {
+    "Form Type": "Species list card",
+    "Drainage/System": "OHIO/GREEN",
+    "Coll#": "849",
+    "Locality": "Big Cr. at Ky 61 3 mi NNW Greensburg, Green Co., Ky.",
+    "Date": "23 Oct 1977",
+    "Collectors": "W. & L. Starnes",
+    "Species": [
+      {
+        "Number": "01",
+        "Species": "Campostoma anomalum",
+        "Count": "4",
+        "Notes": ""
+      },
+      {
+        "Number": "02",
+        "Species": "Notropis ardens",
+        "Count": "15",
+        "Notes": ""
+      },
+      {
+        "Number": "03",
+        "Species": "N. cornutus",
+        "Count": "2",
+        "Notes": ""
+      },
+      {
+        "Number": "04",
+        "Species": "N. photogenis",
+        "Count": "23",
+        "Notes": ""
+      },
+      {
+        "Number": "05",
+        "Species": "N. rubellus",
+        "Count": "1",
+        "Notes": "d/c"
+      },
+      {
+        "Number": "06",
+        "Species": "N. spilopterus",
+        "Count": "1",
+        "Notes": "juv d/c"
+      },
+      {
+        "Number": "07",
+        "Species": "Moxostoma erythrurum",
+        "Count": "?",
+        "Notes": ""
+      },
+      {
+        "Number": "08",
+        "Species": "Fundulus catenatus",
+        "Count": "1",
+        "Notes": "juv d/c"
+      },
+      {
+        "Number": "09",
+        "Species": "Cottus carolinae",
+        "Count": "1",
+        "Notes": "d/c"
+      }
+    ]
+  },
+  "page_2": {
+    "Form Type": "Species list card continuation",
+    "Coll#": "849 (cont'd)",
+    "Species": [
+      {
+        "Number": "10",
+        "Species": "Etheostoma bellum",
+        "Count": "2",
+        "Notes": ""
+      },
+      {
+        "Number": "11",
+        "Species": "E. blennioides",
+        "Count": "2",
+        "Notes": "d/c"
+      },
+      {
+        "Number": "12",
+        "Species": "E. caeruleum",
+        "Count": "9",
+        "Notes": ""
+      },
+      {
+        "Number": "13",
+        "Species": "E. spectabile",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "Number": "14",
+        "Species": "E. zonale",
+        "Count": "4",
+        "Notes": ""
+      }
+    ],
+    "Det": "WCS 6/81"
+  },
+  "page_3": {
+    "Form Type": "W.C. Starnes Collections card",
+    "Coll. Act.#": "849",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Ohio/Green",
+    "Ocean-Region/Const.": "",
+    "ST": "Ky.",
+    "Co": "Green",
+    "Locality": "Big Cr. - Ky 61 3 mi NNW Greensburg",
+    "Date": "to 22 Oct 1977",
+    "Time": "11-1200 sat.",
+    "Coll'rs": "W. & L. S.",
+    "Method": "seine",
+    "H2O Temp": "55°",
+    "Current": "fast",
+    "Width": "20-30'",
+    "Depth": "1-3'",
+    "Color": "murky",
+    "Substrate": "bedrock, gravel, rubble",
+    "Veget.": "",
+    "Environs": "rip. bush-tree, fields",
+    "Comments": ""
+  }
+}

@@ -1,0 +1,179 @@
+```json
+{
+    "TRANSCRIPTION NOTES": "Page 1 appears to be a printed 'NCSM Aquatic/Marine Field Data Sheet' filled out by hand. All handwriting is legible and clearly associated with printed fields. No ambiguous characters or unassociated text. Page 2 appears to be a blank form of the same type, with no data entered. Page 3 is a form titled 'W.C. STARNES COLLECTIONS' filled out by hand, referencing species from the back. The handwriting is generally legible; however, the value for 'Date' includes an ambiguous character after '8', which is transcribed as '8[?]' indicating uncertainty. There is also an ambiguous, possibly handwritten or typed, line reading 'See back for species', which was added as a note. Page 4 is the back of the card from page 3, containing a handwritten species list. The handwriting is clear and legible. Page 5 contains handwritten free-form notes. The handwriting is legible. There is a single line at the top of the page reading 'E.S. (?)' which is transcribed as an ambiguous first annotation. Page 6 appears to be a printed data sheet but is blank.",
+    "page_1": {
+        "DATE": "7 OCT 2004",
+        "TIME": "0930-1130",
+        "FIELD#": "WCS-5900",
+        "REGIONAL DATA": {
+            "STATE": "NC",
+            "COUNTY": "Watauga",
+            "BODY OF WATER": "Cove Creek",
+            "FRESHWATER": {
+                "DRAINAGE": "New River",
+                "SYSTEM": "Watauga R.",
+                "SUBSYSTEM": ""
+            },
+            "MARINE": {
+                "OCEAN": "",
+                "REGION": "",
+                "CONSTITUENT": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "At first crossing upstream of USFS trail #263, about 4.8 air miles NE of Blowing Rock",
+            "LATITUDE": "36.15095",
+            "LONGITUDE": "-81.61455",
+            "METHOD CAPTURE": "3 seine pulls, 1 backpack shock",
+            "STREAM WIDTH": "4 m",
+            "MAX DEPTH": "0.5 m",
+            "CURRENT": "slow-moderate",
+            "BOTTOM": "slab, sand, gravel",
+            "COVER": "undercut banks",
+            "SALINITY": "",
+            "COLOR": "",
+            "TURBIDITY": "",
+            "VEGETATION": "moderate",
+            "SURF/BOTTOM": "",
+            "TEMP AIR": "",
+            "TEMP WATER": "13C"
+        },
+        "ECOLOGICAL DATA": {
+            "HABITAT": "sluggish pool with moderate current at head; depth 0.3-0.5 m",
+            "DIST FROM MOUTH": "",
+            "ELEVATION": "",
+            "ENVIRONS": ""
+        },
+        "ACC.#": "",
+        "ADD. NOTES / SPECIES LISTS ETC. (see back)": ""
+    },
+    "page_2": {
+        "DATE": "",
+        "TIME": "",
+        "FIELD#": "",
+        "REGIONAL DATA": {
+            "STATE": "",
+            "COUNTY": "",
+            "BODY OF WATER": "",
+            "FRESHWATER": {
+                "DRAINAGE": "",
+                "SYSTEM": "",
+                "SUBSYSTEM": ""
+            },
+            "MARINE": {
+                "OCEAN": "",
+                "REGION": "",
+                "CONSTITUENT": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "",
+            "LATITUDE": "",
+            "LONGITUDE": "",
+            "METHOD CAPTURE": "",
+            "STREAM WIDTH": "",
+            "MAX DEPTH": "",
+            "CURRENT": "",
+            "BOTTOM": "",
+            "COVER": "",
+            "SALINITY": "",
+            "COLOR": "",
+            "TURBIDITY": "",
+            "VEGETATION": "",
+            "SURF/BOTTOM": "",
+            "TEMP AIR": "",
+            "TEMP WATER": ""
+        },
+        "ECOLOGICAL DATA": {
+            "HABITAT": "",
+            "DIST FROM MOUTH": "",
+            "ELEVATION": "",
+            "ENVIRONS": ""
+        },
+        "ACC.#": "",
+        "ADD. NOTES / SPECIES LISTS ETC. (see back)": ""
+    },
+    "page_3": {
+        "form_type": "W.C. Starnes Collections card",
+        "Coll. Act.#": "5900",
+        "Continent": "NA",
+        "Country": "USA",
+        "Drainage/System/Subsyst.": "New R./Watauga R./Cove Creek",
+        "Ocean-Region/Const.": "",
+        "ST": "NC",
+        "Co": "Watauga",
+        "Locality": "At first crossing upstream of USFS trail #263, about 4.8 air mi NE of Blowing Rock",
+        "Date": "7 Oct 8[?] 2004",
+        "Time": "0930-1130",
+        "Coll'rs": "Tracy/Tracy",
+        "Method": "3 seine pulls, 1 BP shock",
+        "H2O Temp": "13C",
+        "Current": "slow-moderate",
+        "Width": "4m",
+        "Depth": "0.5m max",
+        "Color": "",
+        "Substrate": "sand/slab/gravel",
+        "Veget.": "moderate",
+        "Environs": "",
+        "Comments": "",
+        "NOTE": "See back for species"
+    },
+    "page_4": {
+        "form_type": "Species list",
+        "species_list": [
+            {
+                "No.": "1",
+                "Species": "Semotilus atromaculatus",
+                "Count": "9",
+                "Notes": ""
+            },
+            {
+                "No.": "2",
+                "Species": "Cyprinella galactura",
+                "Count": "4",
+                "Notes": ""
+            },
+            {
+                "No.": "3",
+                "Species": "Nocomis leptocephalus",
+                "Count": "23",
+                "Notes": ""
+            },
+            {
+                "No.": "4",
+                "Species": "Exoglossum laurae",
+                "Count": "11",
+                "Notes": ""
+            },
+            {
+                "No.": "5",
+                "Species": "Hypentelium nigricans",
+                "Count": "9",
+                "Notes": ""
+            },
+            {
+                "No.": "6",
+                "Species": "Cottus bairdii",
+                "Count": "2",
+                "Notes": ""
+            },
+            {
+                "No.": "7",
+                "Species": "Etheostoma flabellare",
+                "Count": "6",
+                "Notes": ""
+            },
+            {
+                "No.": "8",
+                "Species": "Micropterus dolomieu",
+                "Count": "1",
+                "Notes": ""
+            }
+        ]
+    },
+    "page_5": {
+        "text": "E.S. (?)\nHogs up creek at first major crossing\nUpstream of confluence with a trib. to the N.\nSmall pool under slab. \nFish: 1. Semotilus atromaculatus\n2. Cyprinella galactura\n3. Nocomis leptocephalus\n4. Exoglossum laurae\n5. Hypentelium nigricans\n6. Cottus bairdii\n7. Etheostoma flabellare\n8. Micropterus dolomieu\nField#: 5900\nNC Watauga Co\nCove Creek\nOct. 7, 2004\n3 seine pulls; 1 BP shock"
+    },
+    "page_6": {}
+}
+```

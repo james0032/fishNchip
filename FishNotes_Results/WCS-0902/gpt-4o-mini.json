@@ -1,0 +1,84 @@
+{
+  "TRANSCRIPTION NOTES": "Form types: NCSM Aquatic/Marine Field Data Sheet on Page 1; W.C. Starnes Collections card on Page 2; and a Species list card on Page 3. Minor legibility issues with some handwriting.",
+  "page_1": {
+    "DATE": "8 Jan 2000",
+    "TIME": "",
+    "FIELD#": "WCS-0902",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pac. Fr. O.",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "COUNTRY": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I, S shore, Palo lagoon (W bank) about 3.5 miles SW Pago Pago near airport",
+      "LAT": "14.33335",
+      "LONG": "170.7080 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "kes 0692",
+      "COLLECTORS": "W.C. Starnes, P. Batty",
+      "METHOD CAPTURE": "angling",
+      "DEPTH CAPTURE": "63 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small/large stream, upland/lowland, swamp; beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Drainage/System": "Pacific B.",
+    "Continent": "Am. Samoa",
+    "Co.": "",
+    "St.": "",
+    "Locality": "S. shore, Palo lagoon (west bank)",
+    "Date": "6/8/75",
+    "Time": "2000",
+    "Coll'rs": "W.C. Starnes, P. Batty",
+    "Method": "angling (baits)",
+    "H2O Temp": "85",
+    "Current": "",
+    "Width": "",
+    "Depth": "1-1/2 ft",
+    "Substrate": "sand/mud",
+    "Veget.": "P. marina",
+    "Shore": "rocky beach",
+    "Comments": "",
+    "No. Spns.": "",
+    "Species": ""
+  },
+  "page_3": {
+    "Species list": [
+      {
+        "No. Spns.": "",
+        "Species": "Lethrinus harak"
+      }
+    ]
+  }
+}

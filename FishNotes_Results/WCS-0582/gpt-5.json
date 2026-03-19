@@ -1,0 +1,22 @@
+{
+  "page_1": {
+    "form_type": "W.C. STARNES COLLECTIONS card",
+    "Coll#": "582",
+    "Drainage/System": "Mobile / Black Warrior; St. AL Co. Tuscaloosa",
+    "Locality": "Trib to Black Warrior R. at road 3.0 mi SE Rt 11 & 43 bridge over river",
+    "Date": "20 Apr 1976",
+    "Time": "",
+    "Coll'rs": "M. Hughes, B. Dinkins, N. Burkhead, G. Schuster, W. Wolfe",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": ""
+  },
+  "TRANSCRIPTION NOTES": "Form type identified as a W.C. Starnes Collections card. Several items were difficult to read: the Coll# appears as '582' with a small mark next to it (possibly a check or a 'v'); 'St. AL Co. Tuscaloosa' was written to the right of the Drainage/System line—interpreted as state/county information. Locality had additional notes written above/below the printed line; interpreted as '3.0 mi SE Rt 11 & 43 bridge over river'. Collector names were handwritten and somewhat unclear; best reading is 'M. Hughes, B. Dinkins, N. Burkhead, G. Schuster, W. Wolfe'. Fields not filled on the card were left as empty strings."
+}

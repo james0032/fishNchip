@@ -1,0 +1,60 @@
+{
+  "TRANSCRIPTION NOTES": "Form type for page_1 identified as NCSM Aquatic/Marine Field Data Sheet. The word in parentheses in Locality was heavily scratched and could be 'Cabins' or something similar – noted as uncertain. The abbreviation for Current was transcribed as 'slgt' but likely means 'sluggish'. Vegetation line included 'some SAV' above; combined into one field. Page_2 is free‐form notes; bullet symbol before 'M. sax., E. olmstedii' and check mark after 'absent.' interpreted as '*' and '✓'.",
+  "page_1": {
+    "DATE": "4 Sep 2013",
+    "TIME": "135-1345 / 1415-1515",
+    "FIELD#": "WC5-3014",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "Continent": "N. Am.",
+        "Principal Drainage": {
+          "Basin (entering sea)": "Chesapeake Bay",
+          "River Subbasins": "Potomac"
+        },
+        "Country": "USA",
+        "St./Prov.": "VA-MD"
+      },
+      "FOR MARINE ONLY": {
+        "Ocean": "",
+        "Ocean Subbasin": "",
+        "Country (if coastal collection)": "",
+        "St./Prov.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "Counties": "Prince William - Charles",
+      "Map Sheet": "",
+      "Locality": "Potomac R., W shore (Cabins?) near / Breslin Crossing 3.1 air mi ESE Dumfries",
+      "Lat": "38.55101N / 38.54803N",
+      "Long": "77.27222W / 77.22525W",
+      "Other Coords": "",
+      "Vessel": "",
+      "Cruise": "",
+      "STA#": "",
+      "Permit": "VDGIF",
+      "Collectors": "See 3010",
+      "Method Capture": "EFBoat + 12' Seine",
+      "Depth Capture": "to 2 m",
+      "Preservative": ""
+    },
+    "ECOLOGICAL DATA": {
+      "General Habitat": "Very large tidal river",
+      "Elev.": "",
+      "Stream Width": "1.8 mi",
+      "Max Depth": "?",
+      "Current": "slgt",
+      "Color": "turbid",
+      "Temp": "",
+      "Salinity": "slight",
+      "Tide": "",
+      "Bottom Type": "sand-silt",
+      "Vegetation": "predominantly hydrilla (some SAV)",
+      "Shore Type": ""
+    },
+    "ACC.#": "12926",
+    "ADD. NOTES/SPECIES LISTS ETC.": "* Area of SAV beds 214 & 215 in report of Hunter et al 2009 USGS"
+  },
+  "page_2": {
+    "text": "Some on 3016\nExcept.\nNo Channa, Hybogn., Erimyzon\n* M. sax., E. olmstedii\nPlus\n- F. disparum - absent. ✓"
+  }
+}

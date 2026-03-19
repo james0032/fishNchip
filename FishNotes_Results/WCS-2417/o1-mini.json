@@ -1,0 +1,60 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 form type identified as NCSM Aquatic/Marine Field Data Sheet. Uncertainties: METHOD CAPTURE reading ('DC shocker, 125 seine' interpreted from scribble), GENERAL HABITAT text ambiguous ('Small Natl. Basin / stream Rim' from overwritten handwriting), CURRENT recorded as 'fast / slugg' (sluggish abbreviated), COLOR recorded as 'slight murky' (legibility uncertain), BOTTOM TYPE includes 'balance' which may be mis-read. Page 2 is blank.",
+  "page_1": {
+    "FORM TYPE": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "29 May 2003",
+    "TIME": "1020-1145",
+    "FIELD#": "WCS-2417 =MER-2003-03",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "0101-187",
+        "BASIN (entering sea)": "Miss.",
+        "RIVER SUBBASINS": "Ohio / Cumb.",
+        "COUNTRY": "USA",
+        "ST./PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Smith",
+      "MAP SHEET": "",
+      "LOCALITY": "Dixon Creek at Dixon Springs Rd. ca 1/4 mi N TN 25 ca. 9 air mi NW Carthage",
+      "LAT": "36.3682 N",
+      "LONG": "86.0489 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "TWRA 1189",
+      "COLLECTORS": "W.C. Starnes, G.B. Hague, M.E. Raley, A.K. Howard, D.A. Hewitt",
+      "METHOD CAPTURE": "DC shocker, 125 seine",
+      "DEPTH CAPTURE": "to 1 m",
+      "PRESERVATIVE": "Formalin + EtOH"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small Natl. Basin / stream Rim",
+      "ELEV.": "to 20",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "to 4+",
+      "CURRENT": "fast / slugg",
+      "COLOR": "slight murky",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "gravel, balance, sand",
+      "VEGETATION": "",
+      "SHORE TYPE": "fields / rip-woods"
+    },
+    "ACC.#": "11363",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_2": {
+    "text": ""
+  }
+}

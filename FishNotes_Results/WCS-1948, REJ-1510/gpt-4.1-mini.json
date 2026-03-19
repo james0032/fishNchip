@@ -1,0 +1,50 @@
+{
+  "page_1": {
+    "SI-806a": "",
+    "Rev. 1-24-78": "",
+    "FIELD DATA RECORD": "",
+    "DATE": "20 Mar 1997",
+    "FIELD NO.": "WCS 1948",
+    "COLL. BY": "W.C. STARNES, R.S. Jenkins, K. Fitzpatrick, L. Tullbright, S. Fraley, TURBA crew",
+    "LONG.": "35.5456 ~ , 84.0591 W",
+    "LOCALITY": "TN, Blount-Munroe cos., Little Tennessee R., head of Tellico Res., ca. Cochran Cr. (Tenn./L. Tenn. dr.) 1070m ESE Vonore 001-155",
+    "ECOL. HABITAT": "flowing head of reservoir",
+    "VEGETATION": "",
+    "BOTTOM": "rocks, pt",
+    "TYPE SHORE": "",
+    "DIST. SHORE": "",
+    "AREA SAMPLED": "",
+    "WATER TEMP.": "",
+    "SALINITY": "",
+    "TURBIDITY": "",
+    "CURRENT": "mod.",
+    "TIDE": "",
+    "DEPTH WATER": "",
+    "METHOD CAPTURE": "electroshock boots",
+    "PRESERVATIVE": "formal",
+    "PHOTOGRAPHS": "yes - see rerun",
+    "GENERAL NOTES": "Lampotryon appendix + * - REJ J-1510\nCyprinus carpius sev. n/pr\nNocomis leptocephalus (pet) od notrops id's? alternaids?\nIotichus bubalus many n/pr\nI. nigen\nMox. anisurum 1 large & NCSM\nMox. cavinatum - 3-4 -> REJ\nMox. dusquennai many REJ & WCSM (12')\nM. erythrorum - sev. n/pr\nM. breviceps - 1 REJ\nCarpiodes cyprinus - 4 -> NCSM\nStizo. canadense - 3 -> NCSM\nS. vitreum - 7-8 - (1) NCSM\nPerca flavescens - 4 -> NCSM rest -> TURBA",
+    "WCC 97544": ""
+  },
+  "page_2": {
+    "text": "Photo\nCarpiodes cyprinus - 1 280 mm SL 2 10/5\n280 C. cyprinus ♂♂"
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1": [
+      "Uncertainty on spelling and species names in GENERAL NOTES due to handwriting and abbreviations.",
+      "'Lampotryon appendix' possibly misread, likely 'Lampotryon appendix?'.",
+      "'Iotichus bubalus' likely should be 'Ictiobus bubalus'.",
+      "Multiple shorthand and scientific names with uncertain annotations (NCSM, REJ, WCSM).",
+      "Abbreviations like 'sev. n/pr', 'n/pr', 'mpr' are unclear but transcribed as is.",
+      "Coordinates and locality details explicitly transcribed as written.",
+      "Some words and numbers cramped or overwritten but best effort made.",
+      "PHOTOGRAPHS field partly unclear ('see rerun' presumed from 'see rer'.).",
+      "Overall form identified as NCSM Aquatic/Marine Field Data Sheet."
+    ],
+    "page_2": [
+      "Single free-form notes with additional photo detail for Carpiodes cyprinus.",
+      "Species name and measurement clearly transcribed.",
+      "Form identified as continuation of species/photo notes from page 1."
+    ]
+  }
+}

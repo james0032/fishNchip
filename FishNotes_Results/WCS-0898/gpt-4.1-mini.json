@@ -1,0 +1,105 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "NCSM Aquatic/Marine Field Data Sheet. Date handwritten as 7 Jun 1978. Time range handwritten as 1900-2000. Field# is WCS-0898. Regional data for marine only, ocean 'Pacific', country 'Amer. Samoa'. Locality spans two lines: 'Tutuila I., At Pago Pago Harbor at Utulei (behind Rainmaker Hotel)'. Lat/Long coordinates given roughly as '14.23495 / 170.8??'. Method capture 'angling'. Depth capture 'to 5m'. Some handwriting is difficult to decipher but mostly legible. ACC.# 2176. No ecological data fields filled.",
+    "page_2": "W.C. Starnes Collections Card. Drainage/System: 'Pacific O.'. Location detailed as 'Tutuila, Pago Pago Bay at Utulei behind Rainmaker Hotel'. Collection date 6/7/78. Time 19-2000. Collectors abbreviated as 'W.C.S.'. Method 'angling'. Water temperature '85°'. Current 'tidal'. Depth '1-15 ft'. Substrate 'rocks'. Shore 'rock; rocky'. Few additional notes: 'Jack in large spn cont.'. Some text is cramped but readable.",
+    "page_3": "Handwritten free notes with species names and possible identifiers: 'Cheilodipterus macrodon', 'Caranx sexfaciatus', 'Adierx diadema', 'A. tieres?', 'Flammeo sammara'. Also includes '(black dorsal)' and '(black dorsal)' for Adierx diadema and 'Asbining dicdema' which appears to be a misspelling or alternate spelling.",
+    "page_4": "Species list card with species names: 'Cheilodipterus macrodon', 'Caranx sexfaciatus', 'Adierx diadema', 'A. tieres?', 'Flammeo sammara'. Species names on this page slightly clearer than page 3 but contain similar information."
+  },
+  "page_1": {
+    "DATE": "7 Jun 1978",
+    "TIME": "1900-2000",
+    "FIELD#": "WCS-0898",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Amer. Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "S. shore",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I., At Pago Pago Harbor at Utulei (behind Rainmaker Hotel)",
+      "map #": "14.23495 / 170.8??", 
+      "S1 LAT": "",
+      "LONG": "",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "to WCS",
+      "METHOD CAPTURE": "angling",
+      "DEPTH CAPTURE": "to 5m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC.": "on back ->"
+  },
+  "page_2": {
+    "Drainage/System": "Pacific O.",
+    "W.C. STARNES": "-0898",
+    "Coll#": "WTP/Sm-2",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "Tutuila, Pago Pago Bay at Utulei behind Rainmaker Hotel",
+    "Date": "6/7/78",
+    "Time": "19-2000",
+    "Coll'rs": "W.C.S.",
+    "Method": "angling",
+    "H2O Temp": "85°",
+    "Current": "tidal",
+    "Width": "",
+    "Depth": "1-15 ft",
+    "Substrate": "rocks",
+    "Veget.": "",
+    "Shore": "rock; rocky",
+    "Comments": "- Jack in large spn cont."
+  },
+  "page_3": {
+    "text": "Cheilodipterus macrodon\nCaranx sexfaciatus\nAdierx diadema (black dorsal)\nA. tieres?\nFlammeo sammara\nAsbining dicodema (black dorsal)"
+  },
+  "page_4": {
+    "species_list": [
+      {
+        "ID": "0898x",
+        "Species": "Cheilodipterus macrodon"
+      },
+      {
+        "Species": "Caranx sexfaciatus"
+      },
+      {
+        "Species": "Adierx diadema"
+      },
+      {
+        "Species": "A. tieres ?"
+      },
+      {
+        "Species": "Flammeo sammara"
+      }
+    ]
+  }
+}

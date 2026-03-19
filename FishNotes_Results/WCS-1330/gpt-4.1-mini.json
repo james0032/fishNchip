@@ -1,0 +1,60 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: Species list card. No uncertainty, legible typed text.",
+    "page_2": "Form type: W.C. Starnes Collections card. Some handwritten text was difficult due to crossing out and overwriting, but all legible text was transcribed. 'mobile-' above 'not' was ambiguous in meaning but transcribed as is."
+  },
+  "page_1": {
+    "header": "MOBILE/ALABAMA/COOSA/OOSTANAULA/CONASAUGA Coll# 1330",
+    "location": "Conasauga R. near Minnewauga Cr., Polk Co., Tn.",
+    "date": "Early June 1980",
+    "collector": "R. Bryant",
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Ichthyomyzon castaneus",
+        "count": "4"
+      },
+      {
+        "number": "02",
+        "name": "I. gagei",
+        "count": "1"
+      },
+      {
+        "number": "03",
+        "name": "Percina sp. (cf caprodes)",
+        "count": "2"
+      },
+      {
+        "number": "04",
+        "name": "P. sp. (cf carbonaria)",
+        "count": "1"
+      }
+    ],
+    "det": "WCS 1/81"
+  },
+  "page_2": {
+    "W. C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "1330*",
+      "Continent": "N. Am.",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "",
+      "Ocean-Region/Const.": "Mobile / Coosa / Oostanula / Conasauga",
+      "ST": "Tn.",
+      "Co": "Polk",
+      "Locality": "Conasauga R. near Minnewauga Cr.",
+      "Date": "early June 1980",
+      "Time": "",
+      "Coll'rs": "R. Bryant",
+      "Method": "mobile not",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Color": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Environs": "",
+      "Comments": "* ag'l - 1/6/81 - R. Bryant Ichthyomyzon castaneus, I. gagei Percina cf caprodes etc"
+    }
+  }
+}

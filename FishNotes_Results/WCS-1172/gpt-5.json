@@ -1,0 +1,24 @@
+{
+  "page_1": {
+    "form_type": "W.C. STARNES COLLECTIONS",
+    "Coll#": "1172",
+    "Drainage/System": "Pee Dee / Rocky",
+    "St": "NC",
+    "Co": "Mecklenburg",
+    "Locality": "Rocky R. tributary (** exact loc. unknown)",
+    "Date": "c 1973",
+    "Time": "",
+    "Coll'rs": "E. Menhinick et al",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "Acq'd - 12/73 - Cat'd 1/79 ** Gift - Menhinick (based on presence of E. rathbuni must be Rocky R. trib.) (species list attached)"
+  },
+  "TRANSCRIPTION NOTES": "Form type identified as W.C. Starnes Collections card. Several fields are blank on the card and were left as empty strings. Handwriting was faint/ambiguous in places: the drainage was read as 'Pee Dee / Rocky'; locality reads 'Rocky R. tributary' with a note '** exact loc. unknown'. The word 'Acq'd' (acquired) and 'Cat'd' (cataloged) in Comments were difficult to parse but appear as written. The species name in the comment '(based on presence of E. rathbuni ...)' is uncertain due to handwriting and may be misread. Coll# appears to be 1172. The printed note '(species list attached)' is included in the Comments because it appears with that field on the card."
+}

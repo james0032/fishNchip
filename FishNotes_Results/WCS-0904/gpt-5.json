@@ -1,0 +1,123 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "9 Jun 1978",
+    "TIME": "1300-1600",
+    "FIELD#": "WCS-0904",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I., S shore, W of Pago Pago / Faga'alu, rocky reef area",
+      "LAT": "14.26338 S",
+      "LONG": "170.6?? W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "see 0847",
+      "COLLECTORS": "WC & LB Starnes",
+      "METHOD CAPTURE": "hand/spear",
+      "DEPTH CAPTURE": "2 m +",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "",
+    "text": "2/14/80"
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll#": "904",
+    "Drainage/System": "Pacific O.",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "Faga'alu bay, rocky inshore",
+    "Date": "6/9/78",
+    "Time": "13-1600",
+    "Coll'rs": "W.C.S.",
+    "Method": "hand + spear; conditions calm",
+    "H2O Temp": "~85°",
+    "Current": "tidal",
+    "Width": "",
+    "Depth": "1-3",
+    "Substrate": "coral rock reef",
+    "Veget.": "",
+    "Shore": "rocky beach",
+    "Comments": "low tide ~1600"
+  },
+  "page_3": {
+    "species_list": [
+      {
+        "species": "Corythoichthys intestinalis?"
+      },
+      {
+        "species": "Amblygobius phalaena"
+      },
+      {
+        "species": "Apogon kallopterus"
+      },
+      {
+        "species": "Scorpaenodes guamensis?"
+      },
+      {
+        "species": "Eupomacentrus nigricans"
+      },
+      {
+        "species": "Praealticus natalis bny"
+      }
+    ]
+  },
+  "page_4": {
+    "species_list_id": "0904x",
+    "species_list": [
+      {
+        "species": "Corythoichthys intestinalis"
+      },
+      {
+        "species": "Amblygobius phalaena"
+      },
+      {
+        "species": "Apogon kallopterus"
+      },
+      {
+        "species": "Scorpaenodes guamensis"
+      },
+      {
+        "species": "Eupomacentrus nigricans"
+      },
+      {
+        "species": "Praealticus natalis (blenny)"
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": "Page 1 is the NCSM Aquatic/Marine Field Data Sheet. Handwriting is light in places. LAT/LONG are difficult to read; LAT appears as 14.26338 S and LONG as 170.6?? W; the last digits of longitude are illegible. A marginal notation '2/14/80' is written at the upper right; captured under page_1.text. '59' is written near the VESSEL/CRUISE/STA# area but has no clear field association and was omitted. PERMIT reads 'see 0847'. Method recorded as 'hand/spear' and depth capture '2 m +'. Page 2 is a W.C. Starnes collections card; some words are abbreviated and partly overwritten. Method line includes 'hand + spear; conditions calm'—last words are somewhat uncertain. H2O temperature looks like '~85°'. Depth noted as '1-3' with no units visible. Shore noted 'rocky beach'. Page 3 is a faint handwritten species list; several items had question marks and some crossed-out text was ignored. 'Praealticus natalis bny' likely abbreviates 'blenny'. Page 4 is a clearer rewritten species list labeled '0904x'; names transcribed as written."
+}

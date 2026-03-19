@@ -1,0 +1,76 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1 form type: Species list card.",
+    "Drainage/System on page 1 heading 'BEEDEE/LUMBER' assumed to represent the drainage.",
+    "Page 2 form type: W.C. Starnes Collections card.",
+    "Drainage/System on page 2 handwritten as 'Peelee/Lumber'; the exact spelling is uncertain.",
+    "On page 2, Substrate recorded as 'veget. muck' and Veget. as 'clean'; Color field is blank.",
+    "Comments on page 2 transcribed as 'appear to have received heavy sedimentation'."
+  ],
+  "page_1": {
+    "Form Type": "Species list card",
+    "Drainage/System": "BEEDEE/LUMBER",
+    "Coll#": "1080",
+    "Locality": {
+      "Habitat": "Stream - 0.5 mi N Pine Bluff on US 1",
+      "County": "Moore Co.",
+      "State": "N.C."
+    },
+    "Date": "5 July 1979",
+    "Collectors": "W. & L. Starnes",
+    "Species List": [
+      {
+        "No": "01",
+        "Scientific Name": "Esox americanus",
+        "Count": "1"
+      },
+      {
+        "No": "02",
+        "Scientific Name": "Notemigonus crysoleucas",
+        "Count": "1"
+      },
+      {
+        "No": "03",
+        "Scientific Name": "Notropis cummingsae",
+        "Count": "2"
+      },
+      {
+        "No": "04",
+        "Scientific Name": "Erimyzon succetta",
+        "Count": "4"
+      },
+      {
+        "No": "05",
+        "Scientific Name": "Enneacanthus gloriosus",
+        "Count": "4"
+      },
+      {
+        "No": "06",
+        "Scientific Name": "Etheostoma fusiforme",
+        "Count": "4"
+      }
+    ],
+    "Det": "WCS 12/79"
+  },
+  "page_2": {
+    "Form Type": "W.C. Starnes Collections",
+    "Coll#": "1080",
+    "Drainage/System": "Peelee/Lumber",
+    "State": "N.C.",
+    "County": "Moore",
+    "Locality": "Stream. 0.5 mi N Pine Bluff - US1",
+    "Date": "5 July 1979",
+    "Time": "1400",
+    "Coll'rs": "W. & L. S.",
+    "Method": "seine",
+    "H2O Temp": "",
+    "Current": "slug.",
+    "Width": "4-10'",
+    "Depth": "1-3'",
+    "Substrate": "veget. muck",
+    "Veget.": "clean",
+    "Color": "",
+    "Shore": "bush",
+    "Comments": "appear to have received heavy sedimentation"
+  }
+}

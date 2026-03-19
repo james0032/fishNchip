@@ -1,0 +1,96 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "6 Oct 1999",
+    "TIME": "12-1800",
+    "FIELD#": "WCS-2156",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Atlantic",
+        "OCEAN SUBBASIN": "Gulf Mexico",
+        "COUNTRY (if coastal collection)": "USA",
+        "ST/PROV.": "FL"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Pinellas",
+      "MAP SHEET": "Belleair (SR-686)",
+      "LOCALITY": "Clearwater Harbor, E end of Belleair Causeway / W side Bellaire Bluffs",
+      "LAT": "27.9168 N",
+      "LONG": "82.8279 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "See 2153",
+      "COLLECTORS": "W.C. Starnes, K.D. Fitzpatrick, D.H. Auman",
+      "METHOD CAPTURE": "12' seine",
+      "DEPTH CAPTURE": "2'",
+      "PRESERVATIVE": "form"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "back bay by causeway w/ beach",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "3'+",
+      "CURRENT": "",
+      "COLOR": "murky",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "mud/sand",
+      "VEGETATION": "grasses",
+      "SHORE TYPE": "beach"
+    },
+    "ACC.#": "99-10-3",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "->"
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "name": "Clupeids",
+        "count_or_estimate": "100+",
+        "notes": "n/12"
+      },
+      {
+        "name": "pinfish",
+        "count_or_estimate": "50+",
+        "notes": "n/12"
+      },
+      {
+        "name": "mugarrus",
+        "count_or_estimate": "50+",
+        "notes": "n/12"
+      },
+      {
+        "name": "Lutjanus griseus",
+        "count_or_estimate": "10+",
+        "notes": "n/12"
+      },
+      {
+        "name": "Lygdom",
+        "count_or_estimate": "5+",
+        "notes": "n/12"
+      },
+      {
+        "name": "Bairdiella",
+        "count_or_estimate": "100+",
+        "notes": "n/12"
+      },
+      {
+        "name": "Chaetodon",
+        "count_or_estimate": "5+",
+        "notes": "n/12"
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": "Form type on page 1 is the NCSM Aquatic/Marine Field Data Sheet. Several handwritten items were difficult to decipher. Map sheet appears to read 'Belleair (SR-686)'; locality includes 'E end of Belleair Causeway / W side Bellaire Bluffs'—the causeway and 'Belleair/Bellaire' spellings are uncertain due to handwriting. Collector third name interpreted as 'D.H. Auman' but handwriting could represent a different spelling. MAX DEPTH looks like '3'+' (3 feet plus). CURRENT field seemed blank; COLOR reads 'murky'. Preservative abbreviated as 'form' (likely formalin). Page 2 is a free-form species list; several generic/group names and spellings (e.g., 'mugarrus', 'Lygdom') are uncertain. The repeated notation 'n/12' at the end of each species entry is unclear but was transcribed literally."
+}

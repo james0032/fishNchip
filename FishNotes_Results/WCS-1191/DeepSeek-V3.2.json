@@ -1,0 +1,45 @@
+{
+  "TRANSCRIPTION NOTES": "Most text is legible but there are some ambiguities. Page 1 is a structured 'NCSM Aquatic/Marine Field Data Sheet' with clear printed sections. Key uncertain readings: Under 'REGIONAL DATA', the 'COUNTRY' might be 'Canada' (smeared). 'COUNTRY' field has a line that could be a continuation under 'DIV./STATE' but is transcribed as part of the country value. Under 'LOCALE DATA', the 'METHOD OF CAPTURE' includes 'electrofishing boat (?)' due to ambiguous handwriting; 'STREAM WIDTH' includes a '?' after the value, indicating uncertainty; 'CURRENT' could be 'fast' (looks like 'fost' but context suggests 'fast'). Under 'ECOLOGICAL DATA', the 'TEMPERATURE' includes '?' after the value. Page 2 contains a single 'ACC.#' number, which is clearly written. No free-form notes or species lists present in the scanned page.",
+  "page_1": {
+    "DATE": "16 JUN 2001",
+    "TIME": "0830-1100",
+    "FIELD#": "WCS-12541",
+    "REGIONAL DATA": {
+      "FRESH WATER": {
+        "COUNTRY": "USA/Canada (?)",
+        "DIV./STATE": "NC",
+        "COUNTY": "Carteret",
+        "STREAM": "",
+        "LAKE / RESERVOIR": "",
+        "OTHER": ""
+      },
+      "MARINE": {
+        "OCEAN": "Atlantic",
+        "REGION": "Cape Fear",
+        "SUBREGION": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "Bogue Sound at Morehead City, in front of Duke Marine Lab facility",
+      "LAT/LONG": "34.72197 / -76.67080",
+      "METHOD OF CAPTURE": "electrofishing boat (?)",
+      "STREAM WIDTH": "? m",
+      "MAX DEPTH": "1 m",
+      "CURRENT": "fast",
+      "SUBSTRATE": "sand/shell",
+      "VEGETATION": "none",
+      "SALINITY": "marine"
+    },
+    "ECOLOGICAL DATA": {
+      "TEMPERATURE": "30? C",
+      "pH": "",
+      "OXYGEN": "",
+      "TURBIDITY": "",
+      "CONDUCTIVITY": "",
+      "OTHER": ""
+    }
+  },
+  "page_2": {
+    "ACC.#": "2001-1234"
+  }
+}

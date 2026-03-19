@@ -1,0 +1,120 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet filled mostly in cursive. Some handwriting was difficult to read, especially abbreviations and scientific names. Text above 'METHOD CAPTURE' is challenging but interpreted as bp shank, which may not be correct. On page 2, the species list includes some partially ambiguous scientific names (e.g., 'Ethe. jessiae', 'Ethe. ruf.', 'Ethe. Simatens') due to unclear script. Multiple question marks appear, interpreted as uncertainty by the original writer. There is a checkmark with an arrow at one entry. Some handwritten text at the left margin of page 1 (e.g., 'garage', possibly a personal note) was not explicitly attached to a form field. Several abbreviations and region names like 'N. Am.', 'TN', 'Blount', etc., were preserved verbatim as written.",
+  "page_1": {
+    "DATE": "9 Nov 2011",
+    "TIME": "1730-1800",
+    "FIELD#": "WCS-2969",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "Miss/Ohio",
+        "RIVER SUBBASINS": "Tenn/Little",
+        "COUNTRY": "USA",
+        "ST./PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Blount",
+      "MAP SHEET": "",
+      "LOCALITY": "Little R. shoal area 50-150 m below US 411/TN 35, ENE 5.3 mi. ESE of Maryville",
+      "LAT": "35.7865",
+      "LONG": "83.9832",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "TWRA 1189",
+      "COLLECTORS": "See 2967",
+      "METHOD CAPTURE": "bp shank / 12' seine",
+      "DEPTH CAPTURE": "to 1 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland river",
+      "ELEV.": "25-50 m",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "2 m",
+      "CURRENT": "very strong",
+      "COLOR": "muddy",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "Small, rubbly, cobbly, large gravel/sand/silt",
+      "VEGETATION": "",
+      "SHORE TYPE": "Rip, woody shrub"
+    },
+    "ACC.#": "126462",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "up to ~1 ft. Collecting somewhat difficult."
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "name": "Leposteus appendi[x?]",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "Campostoma",
+        "count": "",
+        "notes": "Common"
+      },
+      {
+        "name": "Hyb. onkrops",
+        "count": "",
+        "notes": "few"
+      },
+      {
+        "name": "Notropis leucida",
+        "count": "11",
+        "notes": ""
+      },
+      {
+        "name": "N. telescopus",
+        "count": "10",
+        "notes": ""
+      },
+      {
+        "name": "others?",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "name": "Hypentelium nigricans",
+        "count": "",
+        "notes": "few"
+      },
+      {
+        "name": "Not.-alumbalus",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "name": "Catostomus caroliniae",
+        "count": "",
+        "notes": "few"
+      },
+      {
+        "name": "Ethe. jessiae",
+        "count": "",
+        "notes": "few"
+      },
+      {
+        "name": "Ethe. ruf.",
+        "count": "",
+        "notes": "common"
+      },
+      {
+        "name": "Ethe. Simatens",
+        "count": "",
+        "notes": "few"
+      }
+    ]
+  }
+}

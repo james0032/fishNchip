@@ -1,0 +1,118 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "W.C. Starnes Collections card",
+      "unclear_fields": [],
+      "illegible_text": [],
+      "legibility_issues": []
+    },
+    "page_2": {
+      "form_type": "Species list card",
+      "unclear_fields": [],
+      "illegible_text": [],
+      "legibility_issues": []
+    }
+  },
+  "page_1": {
+    "Coll. Act.#": "#392",
+    "Continent": "N. Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "Neuse",
+    "ST": "N.C",
+    "Co": "Pitt/Beaufort",
+    "Locality": "Creeping Swamp at NC 102",
+    "Date": "6/29/75",
+    "Time": "",
+    "Coll'rs": "Starnes, Betson",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "0",
+    "Width": "25'",
+    "Depth": "2'",
+    "Color": "",
+    "Substrate": "Mud",
+    "Veget.": "Myridphylm",
+    "Environs": "Cypress Swamp",
+    "Comments": {
+      "Gambusia affinis": "11",
+      "Umbra pygmaea": "6",
+      "Apheledoborus sayanus": "2",
+      "Fundulus leniobatus": "12",
+      "Chologaster cornuta": "2",
+      "Elassoma zonatum": "8",
+      "Enneacanthus gloriosus": "4",
+      "Ethostoma suriferum": "2"
+    }
+  },
+  "page_2": {
+    "System": "Neuse",
+    "Date": "6/29/75",
+    "Collection": "#NWN",
+    "Locality": "Creeping Swamp at NC 102",
+    "Co": "Pitt N.C.",
+    "Depth": "2'",
+    "Width": "25'",
+    "Current": "0",
+    "Temp": "",
+    "Substrate": "Myridphylm",
+    "Collectors": "W.C. Starnes",
+    "Collection Data": [
+      {
+        "No.": 1,
+        "Species": "Gambusia affinis",
+        "No. coll'd": "18",
+        "Cat. #": ""
+      },
+      {
+        "No.": 2,
+        "Species": "Umbra pygmaea",
+        "No. coll'd": "6",
+        "Cat. #": "1"
+      },
+      {
+        "No.": 3,
+        "Species": "Apheledoborus sayanus",
+        "No. coll'd": "2",
+        "Cat. #": ""
+      },
+      {
+        "No.": 4,
+        "Species": "Fundulus leniobatus",
+        "No. coll'd": "12",
+        "Cat. #": "2"
+      },
+      {
+        "No.": 5,
+        "Species": "Chologaster cornuta",
+        "No. coll'd": "2",
+        "Cat. #": "3"
+      },
+      {
+        "No.": 6,
+        "Species": "Elassoma zonatum",
+        "No. coll'd": "8",
+        "Cat. #": "4"
+      },
+      {
+        "No.": 7,
+        "Species": "Enneacanthus gloriosus",
+        "No. coll'd": "2",
+        "Cat. #": "N/R"
+      },
+      {
+        "No.": 8,
+        "Species": "E. disjunctum",
+        "No. coll'd": "4",
+        "Cat. #": "5"
+      },
+      {
+        "No.": 9,
+        "Species": "Ethostoma suriferum",
+        "No. coll'd": "2",
+        "Cat. #": "6"
+      }
+    ],
+    "text": "5 species abundant many N/R."
+  }
+}

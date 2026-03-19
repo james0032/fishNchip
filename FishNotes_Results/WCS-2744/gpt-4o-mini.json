@@ -1,0 +1,58 @@
+{
+  "TRANSCRIPTION NOTES": "Form type identified: NCSM Aquatic/Marine Field Data Sheet. Some characters are smudged, particularly in the LOCALITY section. The date is partially stamped; '2009' is inferred from the context.",
+  "page_1": {
+    "DATE": "25 July 2009",
+    "TIME": "",
+    "FIELD#": "WCS-2744",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "Rio Piedras",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "Rio Piedras",
+        "COUNTRY": "Puerto Rico",
+        "ST/PROV": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "San Juan",
+      "MAP SHEET": "",
+      "LOCALITY": "Rio Piedras near Calle Matadero and PR 22, W-central San Juan",
+      "LAT": "18.41979",
+      "LONG": "66.6975",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Augustin Engman, Martin Perales",
+      "METHOD CAPTURE": "bp shadow",
+      "DEPTH CAPTURE": "?",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "lower reach of Caguas river (small/large stream, upland/lowland, swamp, beach, etc.)",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "1.5 °C",
+      "SALINITY": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": "",
+      "ACC.#": "",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  },
+  "page_2": {
+    "Vial/tag #s": "H33-36 - Dormitator"
+  }
+}

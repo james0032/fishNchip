@@ -1,0 +1,48 @@
+{
+  "page_1": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "264"
+    },
+    "Drainage/System": "",
+    "St": "",
+    "Co": "",
+    "Locality": "Little R. Waller",
+    "Date": "",
+    "Time": "",
+    "Coll'rs": "",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "6/29 Pamonthonio? (species list attached)"
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "Form_type": "W.C. Starnes Collections card",
+      "Uncertain_fields": [
+        "Drainage/System (empty but dots present)",
+        "St (empty but dots present)",
+        "Co (empty but dots present)",
+        "Date (empty)",
+        "Time (empty)",
+        "Coll'rs (empty but dots present)",
+        "Method (empty but dots present)",
+        "H2O Temp (empty)",
+        "Current (empty)",
+        "Width (empty)",
+        "Depth (empty)",
+        "Substrate (empty)",
+        "Veget. (empty)",
+        "Color (empty)",
+        "Shore (empty)"
+      ],
+      "Uncertain_handwriting": "Pamonthonio? - handwriting unclear, last word in Comments",
+      "Legibility_issues": "The handwriting in 'Locality' and last comment word is faint and slightly unclear."
+    }
+  }
+}

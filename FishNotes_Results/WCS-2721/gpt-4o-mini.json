@@ -1,0 +1,105 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "form_type_page_1": "NCSM Aquatic/Marine Field Data Sheet",
+    "form_type_page_2": "Species list or tally",
+    "legibility_issues": "Some handwritten text is not completely clear; may contain ambiguities."
+  },
+  "page_1": {
+    "DATE": "15 Jul 2009",
+    "TIME": "1545-1630",
+    "FIELD#": "WCS-2721",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "Rio Espiritu",
+        "BASIN (entering sea)": "Rio Espiritu",
+        "RIVER SUBBASINS": "Santo",
+        "COUNTRY": "Puerto Rico",
+        "ST/PROV": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Maricao & Rio Grande",
+      "MAP SHEET": "",
+      "LOCALITY": "Rio Espiritu Santo at BBT 12 + 186 / -1 amin. 5 El Verde / 3 amin. SSE Rio Grande (town)",
+      "LAT": "18.34667 N",
+      "LONG": "-65.82876 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Sam as 2721",
+      "METHOD CAPTURE": "2 bp",
+      "DEPTH CAPTURE": "To 1m",
+      "PRESERVATIVE": "",
+      "ECOLOGICAL DATA": {
+        "GENERAL HABITAT": "large high gradient creek (small/large stream, upland/lowland, swamp, beach, etc.)",
+        "ELEV": "20-60",
+        "STREAM WIDTH": "26-60",
+        "MAX DEPTH": "2m",
+        "CURRENT": "slight",
+        "COLOR": "",
+        "TEMP": "",
+        "SALINITY": "",
+        "TIDE": "",
+        "BOTTOM TYPE": "",
+        "VEGETATION": "",
+        "SHORE TYPE": "riparian forest",
+        "ACC.#": "12364",
+        "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+      }
+    }
+  },
+  "page_2": {
+    "text": "",
+    "species_list": [
+      {
+        "species": "Anguilla",
+        "count": "few",
+        "notes": "4/ke"
+      },
+      {
+        "species": "Aguabonita",
+        "count": "1",
+        "notes": "retail"
+      },
+      {
+        "species": "Corydoras",
+        "count": "2",
+        "notes": "retail"
+      },
+      {
+        "species": "Sicyopterus sp.",
+        "count": "47",
+        "notes": "ratil"
+      },
+      {
+        "species": "Sicyopterus",
+        "count": "52",
+        "notes": ""
+      },
+      {
+        "species": "Sicyopterus",
+        "count": "53",
+        "notes": "Smaller blue Sicyopterus"
+      },
+      {
+        "species": "Sicyopterus",
+        "count": "69",
+        "notes": ""
+      },
+      {
+        "species": "Gobiosoma",
+        "count": "70",
+        "notes": ""
+      }
+    ]
+  }
+}

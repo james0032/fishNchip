@@ -1,0 +1,127 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 contains some unclear handwritten elements in the 'Comments' section. Page 2 has some crossed-out text, which was ignored. Page 3 had some legibility issues with the names and numbers that were somewhat smeared. Form types identified include W.C. Starnes Collections cards.",
+  "page_1": {
+    "Coll. Act.#": "4580456",
+    "Date": "08/01/86",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "Big South Fork",
+    "ST": "TN",
+    "Co": "Scott",
+    "Locality": "Big South Fork, Charit Creek River",
+    "Method": "STN",
+    "H2O Temp": "",
+    "Current": "sluggish",
+    "Width": "20'",
+    "Depth": "1-2'",
+    "Color": "",
+    "Substrate": "BOULDER",
+    "Veget.": "NONE",
+    "Environs": "WOOD",
+    "Comments": "E. (Cationotus) from sluggish slack water along bank 15-20' from shore, 1-2' depth, large boulder, rubble bottom."
+  },
+  "page_2": {
+    "W.C. STARNES": {
+      "Locality": "Big South Fork, Charit Creek, r.o. f. State Co. & Ck.",
+      "H2O Temp.": "",
+      "Current": "",
+      "Depth": "",
+      "Substrate": "",
+      "Species List": [
+        {
+          "No.": 1,
+          "Species": "Nocomis micropogon",
+          "Cat#": "3"
+        },
+        {
+          "No.": 2,
+          "Species": "Notropis galaciturus",
+          "Cat#": "4"
+        },
+        {
+          "No.": 3,
+          "Species": "N. spilopterus",
+          "Cat#": "2"
+        },
+        {
+          "No.": 4,
+          "Species": "N. rubelius",
+          "Cat#": "2"
+        },
+        {
+          "No.": 5,
+          "Species": "N. telescopus",
+          "Cat#": "2"
+        },
+        {
+          "No.": 6,
+          "Species": "N. stramineus",
+          "Cat#": "1"
+        },
+        {
+          "No.": 7,
+          "Species": "Etheostoma camurum",
+          "Cat#": "114"
+        },
+        {
+          "No.": 8,
+          "Species": "E. maculatum sanguafluim",
+          "Cat#": "84"
+        },
+        {
+          "No.": 9,
+          "Species": "E. caeruleum",
+          "Cat#": "10"
+        },
+        {
+          "No.": 10,
+          "Species": "E. tippecanoe",
+          "Cat#": "7"
+        },
+        {
+          "No.": 11,
+          "Species": "E. blennioides",
+          "Cat#": "5"
+        },
+        {
+          "No.": 12,
+          "Species": "E. zonale",
+          "Cat#": "24"
+        },
+        {
+          "No.": 13,
+          "Species": "E. stigmaeum",
+          "Cat#": "5"
+        },
+        {
+          "No.": 14,
+          "Species": "E. (Ulocentra) sp.",
+          "Cat#": "6"
+        }
+      ],
+      "text": "E. (Cationotus) from sluggish slack water, 1-2' deep, large boulder rubble bottom."
+    },
+    "page_3": {
+      "Coll. Act.#": "454",
+      "Continent": "N. Am.",
+      "Country": "USA",
+      "ST": "TN",
+      "Co": "Scott",
+      "Locality": "Big South Fl. at Station Camp",
+      "Date": "10/4/75",
+      "Time": "",
+      "Coll'rs": "WCS L. Betson, J. Luctor, N. Burkhead",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Color": "",
+      "Substrate": "See text",
+      "Veget.": "",
+      "Environs": "",
+      "Comments": "SPP 1st → 5 X 8"
+    }
+  }
+}

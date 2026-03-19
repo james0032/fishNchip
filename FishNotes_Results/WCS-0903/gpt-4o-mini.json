@@ -1,0 +1,80 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 has some text that is difficult to read due to handwriting. The locality section contains some handwritten notes. Page 2 may have legibility issues with the method capture field. The third page is written clearly.",
+  "page_1": {
+    "DATE": "4 Jan 1979",
+    "TIME": "",
+    "FIELD#": "WCS-0903",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila Island area (purchased at market at Pago Pago)",
+      "LAT": "14.83335",
+      "LONG": "-170.62660",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Comm. Fishermen",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small/large stream, upland/lowland, swamp, beach, etc.)",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Drainage/System": "Pacific",
+    "W.C. STARNES": "",
+    "Coll.#": "WCS-0903",
+    "Co": "Am. Samoa",
+    "St": "",
+    "Locality": "purchased at market at Pago Pago",
+    "Date": "6/8/78",
+    "Time": "",
+    "Coll'rs": "",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget": "",
+    "Shore": "",
+    "Comments": ""
+  },
+  "page_3": {
+    "0903 x": "",
+    "Decapterus macrosoma": ""
+  }
+}

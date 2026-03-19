@@ -1,0 +1,74 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Some fields were not fully legible due to the handwriting style. The field labels were derived from the printed parts of the form. The locality and habitat descriptions contain abbreviations that were retained as is.",
+    "page_2": "Handwritten entries for species names could be clearer. The numbers appear to reference counts but are not consistently formatted."
+  },
+  "page_1": {
+    "DATE": "8 Aug 2000",
+    "TIME": "",
+    "FIELD#": "WCS 2218",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "0161-155",
+        "BASIN (entering sea)": "N. 15. ",
+        "RIVER SUBBASINS": "Little Tn."
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      },
+      "COUNTRY": "U.S.A.",
+      "ST/PROV": "NC"
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Macon",
+      "MAP SHEET": "",
+      "LOCALITY": "Little Tennessee R. below Porters Bend\nDam 30 air mi N Franklin",
+      "LAT": "35.2219",
+      "LONG": "83.3725",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NC 0594",
+      "COLLECTORS": "S. 2216 & P.B. Jenkins, W. Cantrell",
+      "METHOD CAPTURE": "seine",
+      "DEPTH CAPTURE": "1-2",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "medium river",
+      "ELEV": "",
+      "STREAM WIDTH": "150",
+      "MAX DEPTH": "3",
+      "CURRENT": "fast",
+      "COLOR": "muddy",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "bedrock, rubble, sand",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "6431",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "text": "",
+    "species_list": [
+      {
+        "name": "C. manachro",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "M. brevicips",
+        "count": "1",
+        "notes": ""
+      }
+    ]
+  }
+}

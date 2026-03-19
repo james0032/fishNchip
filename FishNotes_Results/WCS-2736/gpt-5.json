@@ -1,0 +1,101 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "21 July 2009",
+    "TIME": "1630-1715",
+    "FIELD#": "WCS-2736",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Rio Yagüez",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "Puerto Rico",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "muni Mayaguez",
+      "MAP SHEET": "",
+      "LOCALITY": "Rio Yagüez + trib at PR Rt 106 crossing; along S side of PR Rt 106; ca. 1.8 km ENE Ctr. Mayaguez",
+      "LAT": "18.2087 N",
+      "LONG": "67.1152 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "See 2720",
+      "METHOD CAPTURE": "2 bp / shocker",
+      "DEPTH CAPTURE TO": "1 m",
+      "PRESERVATIVE": "ethanol"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "road upland creek + small tribs",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "clear, easily roiled",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "rubble cobble silt sand; bottom gravel",
+      "VEGETATION": "",
+      "SHORE TYPE": "riparian marsh"
+    },
+    "ACC.#": "12344",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "clog s.l."
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "name": "Anguilla",
+        "count": "",
+        "notes": "common"
+      },
+      {
+        "name": "Agonostoma",
+        "count": "",
+        "notes": "abund."
+      },
+      {
+        "name": "Pom. crocro",
+        "count": "",
+        "notes": "common"
+      },
+      {
+        "name": "Awaous",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "Gobionellus",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "name": "Sicydium",
+        "count": "1",
+        "notes": ""
+      }
+    ],
+    "notes": "(mostly small juvs)\nVial/Tag #15\nF04-723\nSicydium sp.\n1 - eel whole in invert ethanol bottle"
+  },
+  "TRANSCRIPTION NOTES": [
+    "Form type on page 1 is the NCSM Aquatic/Marine Field Data Sheet; page 2 is a handwritten species/notes sheet.",
+    "FIELD# last digit is difficult to read; interpreted as WCS-2736.",
+    "LOCALITY text was heavily edited with carets/notes; retained legible portions mentioning Rio Yagüez, PR Rt 106, south side of road, and ~1.8 km ENE of Mayagüez center.",
+    "LAT/LONG were written near the lines with previous values crossed out; interpreted as 18.2087 N and 67.1152 W. Latitude was somewhat unclear.",
+    "METHOD CAPTURE appears as '2 bp' on the line with 'shocker' below; interpreted as '2 bp / shocker' (likely two backpack shockers).",
+    "SHORE TYPE handwriting uncertain; read as 'riparian marsh'.",
+    "Bottom note on page 1 'clog s.l.' uncertain; copied as written.",
+    "Species spellings were transcribed as written (e.g., 'Agonostoma'); counts provided where numerals were present.",
+    "Top-right checkmark with '8/5/09' not associated with a printed field and was not entered into structured fields."
+  ]
+}

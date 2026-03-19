@@ -1,0 +1,77 @@
+{
+  "TRANSCRIPTION NOTES": "Form type identified: NCSM Aquatic/Marine Field Data Sheet on page 1, W.C. Starnes Collections card on page 2. Some handwritten details were unclear but transcribed as closely as possible.",
+  "page_1": {
+    "DATE": "27 Nov 1969",
+    "TIME": "",
+    "FIELD#": "WCS-0628",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Mobile",
+        "BASIN (entering sea)": "Mobile",
+        "RIVER/SUBBASINS": "Al./Coastal / Ocmulgee/Coosa",
+        "COUNTRY": "USA",
+        "ST./PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Bradley",
+      "MAP SHEET": "",
+      "LOCALITY": "Conasauga R. at TN 74 0.3 mi N GA state line",
+      "LAT": "34.9910 N",
+      "LONG": "84.735 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "D.A. Starnes & D.",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "(small/large stream, upland/lowland, swamp; beach, etc.)",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "A 12/69 - S. rapids"
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": ".028",
+      "Drainage/System": "",
+      "St.": "",
+      "Co": "",
+      "Locality": "Conasauga R. TN 74",
+      "Date": "12/69",
+      "Time": "",
+      "Coll'rs": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Veget": "",
+      "Color": "",
+      "Shore": ""
+    },
+    "Comments": "A 12/69 (species list attached)"
+  }
+}

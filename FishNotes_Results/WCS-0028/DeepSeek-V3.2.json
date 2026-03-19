@@ -1,0 +1,199 @@
+```json
+{
+    "TRANSCRIPTION NOTES": {
+        "page_1": "Form identified as 'NCSM Aquatic/Marine Field Data Sheet'. All text is typed and legible. No uncertainties.",
+        "page_2": "Form identified as a typed species list. All text is typed and legible. No uncertainties."
+    },
+    "page_1": {
+        "DATE": "22 MAY 2000",
+        "TIME": "",
+        "FIELD#": "WCS-3001",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "DRAINAGE/SYSTEM": "Neuse",
+                "STREAM": "South River"
+            },
+            "MARINE": {
+                "SHELF": "",
+                "ESTUARINE": "",
+                "REGION": "",
+                "SLOPE": "",
+                "OCEANIC": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "About 25-30m above US70 bridge, and about 20m below it. From a wide, shallow (max 0.3m deep) pool on inside of bend where road parallels river, down through swift narrow stretch.",
+            "STATE/COUNTRY": "NC",
+            "CO/ISLAND": "Carteret",
+            "LATITUDE": "34.94443 / 34.94443",
+            "LONGITUDE": "-76.96452 / -76.96452",
+            "DEPTH": "MAX 0.3m",
+            "OTHER": "MHHW",
+            "SALINITY": "",
+            "METHOD CAPTURE": "Seine, 15' (4mm mesh), electrofishing (backpack) in pool and just downstream, some hand picking.",
+            "STREAM WIDTH": "10m",
+            "MAX DEPTH": "0.3m",
+            "CURRENT": "Fast / sluggish",
+            "SALINITY": "",
+            "SUBSTRATE": "Sand and fine gravel",
+            "COLOR": "Stained",
+            "VEGETATION": "Some overhanging terrestrial",
+            "ENVIRONS": "Loblolly pine on banks",
+            "H2O TEMP": "23°C",
+            "pH": "6.5",
+            "O2": "",
+            "CONDUCTIVITY": ""
+        },
+        "ECOLOGICAL DATA": {
+            "HABITAT": "Inside of bend, wide shallow pool.",
+            "ASSOC. SPECIES": "See species list.",
+            "SIZE/SPECIMENS": "Specimens fixed in formalin, to be transferred to 40% IPA."
+        },
+        "ACC.#": "2000-07-001",
+        "ADD. NOTES/SPECIES LISTS ETC.": "Only about half of the fish captured are being kept. See list of species kept. Collectors: W.C. Starnes, A.K. Bulls, M.H. Sabaj, J.M. Long, J.R. Peoples. Air temp ~30°C, sunny, breezy."
+    },
+    "page_2": {
+        "text": "",
+        "species_list": [
+            {
+                "number": "1",
+                "name": "Enneacanthus gloriosus",
+                "count": "3",
+                "notes": ""
+            },
+            {
+                "number": "2",
+                "name": "Lepomis auritus",
+                "count": "1",
+                "notes": ""
+            },
+            {
+                "number": "3",
+                "name": "Lepomis gulosus",
+                "count": "1",
+                "notes": ""
+            },
+            {
+                "number": "4",
+                "name": "Lepomis macrochirus",
+                "count": "2",
+                "notes": ""
+            },
+            {
+                "number": "5",
+                "name": "Lepomis punctatus",
+                "count": "5",
+                "notes": ""
+            },
+            {
+                "number": "6",
+                "name": "Lepomis microlophus",
+                "count": "2",
+                "notes": ""
+            },
+            {
+                "number": "7",
+                "name": "Micropterus salmoides",
+                "count": "3",
+                "notes": ""
+            },
+            {
+                "number": "8",
+                "name": "Esox americanus",
+                "count": "2",
+                "notes": ""
+            },
+            {
+                "number": "9",
+                "name": "Umbra pygmaea",
+                "count": "1",
+                "notes": ""
+            },
+            {
+                "number": "10",
+                "name": "Fundulus waccamensis",
+                "count": "7",
+                "notes": ""
+            },
+            {
+                "number": "11",
+                "name": "Gambusia holbrooki",
+                "count": "18",
+                "notes": ""
+            },
+            {
+                "number": "12",
+                "name": "Lucania goodei",
+                "count": "2",
+                "notes": ""
+            },
+            {
+                "number": "13",
+                "name": "Lucania parva",
+                "count": "2",
+                "notes": ""
+            },
+            {
+                "number": "14",
+                "name": "Ameiurus natalis",
+                "count": "1",
+                "notes": ""
+            },
+            {
+                "number": "15",
+                "name": "Noturus insignis",
+                "count": "1",
+                "notes": ""
+            },
+            {
+                "number": "16",
+                "name": "Erimyzon sucetta",
+                "count": "1",
+                "notes": ""
+            },
+            {
+                "number": "17",
+                "name": "Cyprinella lutrensis",
+                "count": "11",
+                "notes": ""
+            },
+            {
+                "number": "18",
+                "name": "Notemigonus crysoleucas",
+                "count": "8",
+                "notes": ""
+            },
+            {
+                "number": "19",
+                "name": "Notropis chalybaeus",
+                "count": "9",
+                "notes": ""
+            },
+            {
+                "number": "20",
+                "name": "Pimephales vigilax",
+                "count": "4",
+                "notes": ""
+            },
+            {
+                "number": "21",
+                "name": "Etheostoma fusiforme",
+                "count": "13",
+                "notes": ""
+            },
+            {
+                "number": "22",
+                "name": "Etheostoma olmstedi",
+                "count": "2",
+                "notes": ""
+            },
+            {
+                "number": "23",
+                "name": "Percina nigrofasciata",
+                "count": "5",
+                "notes": ""
+            }
+        ]
+    }
+}
+```

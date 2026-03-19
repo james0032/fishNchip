@@ -1,0 +1,98 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1 is an NCSM Aquatic/Marine Field Data Sheet; date '14 Jun 1978' is assumed although the handwritten year is slightly ambiguous.",
+    "On page 1 the LOCALITY field was heavily overwritten; transcribed as 'Tutuila Is., south shore, W. of Pago Pago, Fagaalu'.",
+    "On page 1 VESSEL 'SV' is an abbreviation whose exact meaning is not specified.",
+    "Page 2 is a W.C. Starnes Collections Card; the header 'W.C. STARNES' is the preparer’s name, not a data field.",
+    "On page 2 the field 'Coll. #' is taken as '0913' although the card header layout is unusual.",
+    "On page 2 Coll'rs 'W.&L.S.' is abbreviated for W.C. & L.B. Starnes.",
+    "Page 3 is a blank back side with only bleed-through; no data transcribed.",
+    "Page 4 is a free-form species list on lined paper."
+  ],
+  "page_1": {
+    "HEADER": {
+      "DATE": "14 Jun 1978",
+      "TIME": "1100-1300",
+      "FIELD#": "WCS-0913"
+    },
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "",
+          "RIVER SUBBASINS": ""
+        },
+        "COUNTRY": "",
+        "ST/PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila Is., south shore, W. of Pago Pago, Fagaalu",
+      "LAT": "14.26.33",
+      "LONG": "170.6800",
+      "OTHER COORDS": "",
+      "VESSEL": "SV",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "See 0897",
+      "COLLECTORS": "W.C. & L.B. Starnes",
+      "METHOD CAPTURE": "angling handnets",
+      "DEPTH CAPTURE": "1 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_2": {
+    "Drainage/System": "Pacif. O.",
+    "Coll. #": "0913",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "Tutuila I. S. shore - Fagaalu",
+    "Date": "6/14/78",
+    "Time": "11:00",
+    "Coll'rs": "W.&L.S.",
+    "Method": "angling, handnet",
+    "H2O Temp": "85",
+    "Current": "tidal",
+    "Width": "",
+    "Depth": "1-3",
+    "Substrate": "rocky",
+    "Veget.": "",
+    "Shore": "rock wall & beach",
+    "Comments": ""
+  },
+  "page_3": {
+    "text": ""
+  },
+  "page_4": {
+    "species_list": [
+      { "text": "eel - key (key out)" },
+      { "text": "Acanthurus trilineata" },
+      { "text": "Salarias fasciatus" },
+      { "text": "Eviota or Trimma sp. - small gobie" }
+    ]
+  }
+}

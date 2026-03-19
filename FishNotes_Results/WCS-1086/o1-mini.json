@@ -1,0 +1,44 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: header fields inferred (Drainage/System, Locality, Date, Collectors) because the page is a typed species list without explicit field labels. Page 2: the Shore field reading (“spawn - w/home lots”) is uncertain, Color field reading (“acid stain”) is uncertain, Time reading “1900” is assumed, Comments text is partially ambiguous. Form type on page 1 identified as typed species list; page 2 identified as W.C. Starnes Collections card.",
+  "page_1": {
+    "Drainage/System": "PEEDEE/WACCAMAW R.",
+    "Coll#": "1086",
+    "Locality": "Lake Waccamaw - N shore, ¼ mi W of public beach, Columbus Co., N.C.",
+    "Date": "6 July 1979",
+    "Collectors": "W. Starnes, R. Shute, K. Tipton",
+    "Species List": [
+      {
+        "Number": "01",
+        "Species": "Etheostoma perlongum",
+        "Count": "14"
+      },
+      {
+        "Number": "02",
+        "Species": "Perca flavescens",
+        "Count": "1"
+      }
+    ],
+    "Det": "WCS 12/79"
+  },
+  "page_2": {
+    "Form Type": "W.C. Starnes Collections",
+    "Coll#": "1086",
+    "Drainage/System": "PeeDee/Waccamaw",
+    "ST": "NC",
+    "Co": "Columbus",
+    "Locality": "Lake Waccamaw - N shore ¼ mi W of public beach",
+    "Date": "6 July 1979",
+    "Time": "1900",
+    "Coll'rs": "WCS, R. Shute, K.S. Tipton",
+    "Method": "seine",
+    "H2O Temp": "80°",
+    "Current": "0",
+    "Width": "",
+    "Depth": "1-2'",
+    "Substrate": "sand",
+    "Vegetation": "spatterdock",
+    "Color": "acid stain",
+    "Shore": "spawn - w/home lots",
+    "Comments": "E. perlongum in spatterdock not near (species list attached)"
+  }
+}

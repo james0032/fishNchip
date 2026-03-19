@@ -1,0 +1,71 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Handwritten entries are sometimes cramped and slightly ambiguous but mostly legible; species feeding note at bottom of page is freeform and partially unclear.",
+    "page_2": "Second page is a handwritten species list and note on crayfish and shrimp species with some abbreviations and shorthand; legible but with potential ambiguity in some scientific names spelling (e.g. Chaenotrythis could be Chaetotrythis or similar). Form type: NCSM Aquatic/Marine Field Data Sheet (page 1), species list and notes (page 2)."
+  },
+  "page_1": {
+    "DATE": "1 Nov 1997",
+    "TIME": "16-1730",
+    "FIELD#": "WCS 2011",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": "0071-033",
+      "FOR MARINE ONLY": "",
+      "CONTINENT": "N. Am.",
+      "PRINCIPAL DRAINAGE": {
+        "BASIN (entering sea)": "Waccasassa",
+        "RIVER SUBBASINS": ""
+      },
+      "COUNTRY": "USA",
+      "ST./PROV.": "FL"
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Levy",
+      "MAP SHEET": "DeLorme Gaz. - FL",
+      "LOCALITY": "Otter Cr. at FL 24 1.0 mi SW of / US 98-19 jct + Otter Creek (town)",
+      "LAT": "29° 19' 10\" N",
+      "LONG": "82° 47' 30\" W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "w/ USGS BRD",
+      "COLLECTORS": "W.C. Starnes, K.D. Fitzpatrick, J.D. Williams",
+      "METHOD CAPTURE": "10' seine",
+      "DEPTH CAPTURE": "to 4 1/2",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "roadside ditches & main channel of lowland marsh-fed creek",
+      "ELEV.": "24°",
+      "STREAM WIDTH": "to 50",
+      "MAX DEPTH": "to 6 1/2",
+      "CURRENT": "mod",
+      "COLOR": "dark acid stain",
+      "TEMP.": "24°C",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "silty sand, veget.",
+      "VEGETATION": "varied",
+      "SHORE TYPE": "marshy, scrub forest"
+    },
+    "ACC.#": "97-11-3",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "gar feeding at surface (none caught)"
+  },
+  "page_2": {
+    "species_list": [
+      {"name": "Notemigonus", "count": "1"},
+      {"name": "Nottopis petersoni", "count": "1"},
+      {"name": "Elassoma zonatum", "count": "6"},
+      {"name": "Enotrachus mac.", "count": "1"},
+      {"name": "Chaenotrythis gulosus", "count": "7"},
+      {"name": "Lepomis auritus", "count": "4"},
+      {"name": "L. marginatus", "count": "4"},
+      {"name": "L. macrochirus", "count": "1"},
+      {"name": "Poecilia latipinna", "count": "17"},
+      {"name": "Gambusia holbrooki", "count": "24"},
+      {"name": "Heterandria formosa", "count": "28"},
+      {"name": "Jordanella floridae", "count": "27"}
+    ],
+    "notes": "Crayfish - Procam. paeninsulanus 1♂, 1♀\nShrimp - Palam. paludosus - 19\n(Det - Cooper 11/99)"
+  }
+}

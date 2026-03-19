@@ -1,0 +1,130 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Legibility mostly good though some abbreviations and scientific names slightly unclear, e.g. some species annotations. Form type: NCSM Aquatic/Marine Field Data Sheet.",
+    "page_2": "Handwritten species list with some question marks and abbreviations; some species names abbreviated or partially written. Uncertain about exact species spelling in a few cases."
+  },
+  "page_1": {
+    "DATE": "28 Aug 2009",
+    "TIME": "1760 / 1830",
+    "FIELD#": "WCS-2748",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Miss R.",
+          "RIVER SUBBASINS": "Ohio / Tenn / Ft. Broad"
+        },
+        "COUNTRY": "USA",
+        "ST./PROV.": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Madison",
+      "MAP SHEET": "",
+      "LOCALITY": "Shet-in Cr., (lower 125 m from just above RR crossing to mouth), by Lower Shet-in Rd., 3.0 air mi NW Hot Springs (SR 1303)",
+      "LAT": "35.9188° N",
+      "LONG": "82.8708° W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "NC 1062",
+      "COLLECTORS": "Sea W.C. Starnes, B.H. Tracey",
+      "METHOD CAPTURE": "bp shock / 1344 secs / to 0.5 m / eth formal",
+      "ECOLOGICAL DATA": {
+        "GENERAL HABITAT": "small upland a.",
+        "ELEV.": "",
+        "STREAM WIDTH": "3-4 m",
+        "MAX DEPTH": "0.3 m",
+        "CURRENT": "fast / mod",
+        "COLOR": "clear",
+        "TEMP": "",
+        "SALINITY": "",
+        "TIDE": "",
+        "BOTTOM TYPE": "cobble / rubble, sand, silt",
+        "VEGETATION": "riparian",
+        "SHORE TYPE": "wooded"
+      },
+      "ACC.#": "12344",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  },
+  "page_2": [
+    {
+      "species": "Campostoma",
+      "count": "common",
+      "notes": ""
+    },
+    {
+      "species": "Cyp. gobatora",
+      "count": "21",
+      "notes": ""
+    },
+    {
+      "species": "Hybops amblyops",
+      "count": "",
+      "notes": ""
+    },
+    {
+      "species": "Noc. micropogon",
+      "count": "",
+      "notes": ""
+    },
+    {
+      "species": "Lux. coccogen",
+      "count": "",
+      "notes": ""
+    },
+    {
+      "species": "Not. photogen ?",
+      "count": "few",
+      "notes": ""
+    },
+    {
+      "species": "Not. leucadia ?",
+      "count": "1-2",
+      "notes": ""
+    },
+    {
+      "species": "Hyp. nigrician",
+      "count": "1",
+      "notes": ""
+    },
+    {
+      "species": "Mox. dug. ?",
+      "count": "1",
+      "notes": ""
+    },
+    {
+      "species": "Cott. carolina",
+      "count": "common",
+      "notes": "verifies NC occurrence"
+    },
+    {
+      "species": "E. ruf.",
+      "count": "common",
+      "notes": ""
+    },
+    {
+      "species": "E. chlorobranchus",
+      "count": "1",
+      "notes": ""
+    },
+    {
+      "species": "E. tennesseensis",
+      "count": "2",
+      "notes": "first document, NC rec."
+    },
+    {
+      "species": "E. dilemma",
+      "count": "few",
+      "notes": ""
+    }
+  ]
+}

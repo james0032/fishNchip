@@ -1,0 +1,61 @@
+```json
+{
+    "TRANSCRIPTION NOTES": "Page 1 is a partially completed 'NCSM Aquatic/Marine Field Data Sheet'. Page 2 is a 'W.C. Starnes Collections' card. Some fields on page 1 were left blank. Legibility is generally good. Specific notes: On page 1, the handwriting for 'TIME' is somewhat smudged but appears to read '0900-1200'. The 'METHOD CAPTURE' entry is extensive and wraps onto a second line; all handwritten text on and around that line has been transcribed. On page 2, the 'Drainage/System/Subsyst.' field has a handwritten note above the printed line; this has been included. The 'ST' and 'Co' fields have a forward slash (/) which is transcribed verbatim. The locality description on page 2 is lengthy and runs onto a second line on the card.",
+    "page_1": {
+        "DATE": "6 Aug 1992",
+        "TIME": "0900-1200",
+        "FIELD#": "WCS-1229",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "DRAINAGE": "St. Lawrence"
+            },
+            "MARINE": {
+                "OCEAN_REGION": "",
+                "CONTINENTAL_SHELF": "",
+                "WATERSHED": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "Cove at mouth of Indian Brook, S shore of St. Lawrence River, ca. 1.7 air km W of Brockville, Leeds Co., ON",
+            "LAT/LONG": "44.59333 / 44.59333",
+            "METHOD CAPTURE": "seine, 6.1 m (20' bag), electrofishing boat w/ 5.0 GPP",
+            "STREAM WIDTH": ">100 m",
+            "MAX DEPTH": "0.5 m"
+        },
+        "ECOLOGICAL DATA": {
+            "CURRENT": "none",
+            "SALINITY": "",
+            "WATER TEMP": "",
+            "TIDAL STAGE": "",
+            "SUBSTRATE": "silt",
+            "VEGETATION": "abundant submergent & emergent",
+            "OTHER": ""
+        },
+        "ACC.#": "",
+        "ADD. NOTES/SPECIES LISTS ETC.": ""
+    },
+    "page_2": {
+        "Coll. Act.#": "WCS-1229",
+        "Continent": "N. Amer.",
+        "Country": "Canada",
+        "Drainage/System/Subsyst.": "St. Lawrence / above Montreal",
+        "Ocean-Region/Const.": "",
+        "ST": "ON/",
+        "Co": "Leeds/",
+        "Locality": "Cove at mouth of Indian Brook, S shore of St. Lawrence River, ca. 1.7 air km W of Brockville",
+        "Date": "6-VIII-1992",
+        "Time": "0900-1200",
+        "Coll'rs": "W.C. Starnes, M.H. Sabaj, K.J. Lazara, L.M. Page",
+        "Method": "seine & electrofishing",
+        "H2O Temp": "",
+        "Current": "none",
+        "Width": ">100 m",
+        "Depth": "0.5 m",
+        "Color": "",
+        "Substrate": "silt",
+        "Veget.": "abundant",
+        "Environs": "",
+        "Comments": ""
+    }
+}
+```

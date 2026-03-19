@@ -1,0 +1,70 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 identified as NCSM Aquatic/Marine Field Data Sheet. River Subbasins handwriting ambiguous; transcribed as 'Ohio/Tenn. / Duck / Buffalo'. Elevation marked '50.6'' (unclear units). Method capture text overlaps; interpreted as '12' seine / 6 ft electrosh.'. Color field read as 'slight murky' but handwriting is unclear. Stray scribbles 'to' and 'wg40' near Locality were not assigned to any field. Page 2 is free-form species notes; spelling of species (especially 'E. cinereum') is uncertain.",
+  "page_1": {
+    "DATE": "4 June 2000",
+    "TIME": "1630-1830",
+    "FIELD#": "WCS 2192",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "0101-131",
+        "BASIN (entering sea)": "Miss.",
+        "RIVER SUBBASINS": "Ohio/Tenn. / Duck / Buffalo",
+        "COUNTRY": "USA",
+        "ST./PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Lewis",
+      "MAP SHEET": "",
+      "LOCALITY": "Buffalo R. & Lower Grinders Cr. at TN 99 5.4 air mi S Hohenwald",
+      "LAT": "35.4630",
+      "LONG": "87.5347",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "See 2189",
+      "COLLECTORS": "See 2189",
+      "METHOD CAPTURE": "12' seine / 6 ft electrosh.",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "small upland river",
+      "ELEV.": "50.6'",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "6' +",
+      "CURRENT": "fast",
+      "COLOR": "slight murky",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "gravelly rubble, sand",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "6431",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "species": "C. monacha",
+        "count": "1",
+        "notes": "in river at foot of detritus deposit of arch"
+      },
+      {
+        "species": "E. cinereum",
+        "count": "1",
+        "notes": "large rocks along S shore below bridge"
+      }
+    ]
+  }
+}

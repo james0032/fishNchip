@@ -1,0 +1,73 @@
+```json
+{
+    "TRANSCRIPTION NOTES": [
+        "Page 1: NCSM Aquatic/Marine Field Data Sheet. Most handwriting is clear, though some field values are faint or written in tight spaces. The field 'LAT/LONG' has a caret (^) indicating continuation, which was transcribed as part of the same entry. The field 'TIME' appears to contain two time intervals separated by a slash; both were transcribed. The 'STREAM WIDTH / MAX DEPTH' field has a depth value written above the line, included. The 'OTHER EQUIP:' field has text written above the line. A faint 'H2O TEMP 28 C' is written near the 'ACC.#' field but does not appear to belong to a labeled field; it is noted under 'Unassociated text'.",
+        "Page 2: Free-form notes and species list. Contains a typed species list with six entries, a handwritten 'Remarks' section, and a partially smeared note about station location. The species list table header 'Tally' was transcribed as written; the final column is ambiguous but likely 'Notes'. The note 'Sta. 2' may be associated with a specific fish entry; it is transcribed as a separate note line.",
+        "Page 3: W.C. Starnes Collections card. The card is handwritten and some text is smeared, particularly the 'H2O Temp' and 'Veget.' fields. 'Coll'rs' appears to have the last name 'Starnes' and possibly a first initial 'W' or 'W.C.'; it was transcribed as written. The 'Current' field abbreviation is ambiguous but likely 'sluggish'. The 'Environs' field handwriting is difficult to read, and the final word is uncertain. The 'Comments' field contains a partial word and an abbreviation, transcribed as seen."
+    ],
+    "page_1": {
+        "DATE": "24 Jul 1989",
+        "TIME": "1000-1130 / 1300-1400",
+        "FIELD#": "WCS-1203",
+        "REGIONAL DATA": {
+            "Freshwater": {
+                "STATE": "NC",
+                "COUNTY": "Carteret",
+                "DRAINAGE": "White Oak River drainage"
+            },
+            "Marine": {
+                "OCEAN": "Atlantic",
+                "REGION": "S. Atlantic Bight",
+                "CONSTITUENCY": "nearshore"
+            }
+        },
+        "LOCALE DATA / COLLECTING INFORMATION": {
+            "LOCALITY": "Salters Cr., trib. To White Oak R., just off Hwy 24",
+            "LAT/LONG": "34°43'15\"N / 076°45'30\"W",
+            "METHOD CAPTURE": "seine (5' x 10') and dip net",
+            "OTHER EQUIP:": "bucket",
+            "STREAM WIDTH / MAX DEPTH": "2.5 m / 0.6 m",
+            "CURRENT": "slow",
+            "SALINITY": "slight",
+            "SUBSTRATE": "mud, sand",
+            "AQUATIC VEGETATION": "none",
+            "EMERGENT VEGETATION": "Spartina",
+            "LAND USE (RIPARIAN)": "road, salt marsh",
+            "TURBIDITY": "clear"
+        },
+        "ECOLOGICAL DATA": {
+            "WEATHER": "sunny",
+            "AIR TEMP": "32° C"
+        },
+        "ACC.#": "",
+        "ADD. NOTES / SPECIES LISTS ETC. (SEE BACK)": "",
+        "Unassociated text": "H2O TEMP 28 C"
+    },
+    "page_2": {
+        "text": "SPECIES LIST\nNo. Name Tally Notes\n1. Menidia menidia 2\n2. Lucania parva 17\n3. Fundulus majalis 2\n4. Cyprinodon variegatus 12\n5. Poecilia latipinna 6\n6. Gambusia holbrooki 4\nRemarks: small juveniles, no adults.\nSta. 2: backwater slough, 1.5 m deep, turbid."
+    },
+    "page_3": {
+        "Coll. Act. #": "1203",
+        "Continent": "N. Amer.",
+        "Country": "USA",
+        "Drainage/System/Subsyst.": "White Oak R.",
+        "Ocean-Region/Const.": "Atlantic/S. Atlantic Bight",
+        "ST": "NC",
+        "Co": "Carteret",
+        "Locality": "Salters Creek, trib. to White Oak R., Hwy 24",
+        "Date": "24 Jul 1989",
+        "Time": "1000-1130",
+        "Coll'rs": "Starnes",
+        "Method": "seine, dip net",
+        "H2O Temp": "28",
+        "Current": "slgg?",
+        "Width": "2.5 m",
+        "Depth": "0.6 m",
+        "Color": "clear",
+        "Substrate": "mud, sand",
+        "Veget.": "Spartina",
+        "Environs": "salt marsh, road",
+        "Comments": "slight sal. Juveniles."
+    }
+}
+```

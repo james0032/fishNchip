@@ -1,0 +1,144 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet. DATE '18-19 Jan' was transcribed; the year '1978' was crossed out and ignored. FIELD# is 'WCS-0916'. OCEAN 'Pacific O.' and COUNTRY 'Am. Samoa' were handwritten. LOCALITY wording spans two lines and was combined. LAT/LONG were read as '14.2700 S' and '170.6750 W'. VESSEL '3', PERMIT 'Sc 0897', COLLECTORS 'W.C. & L.B. Starnes' and METHOD CAPTURE 'beach seine / angling' are uncertain readings from heavy scribbles. DEPTH CAPTURE 'to 5 m' was clear. All ECOLOGICAL DATA fields were blank. ACC.# is '2176'.\nPage 2 is a W.C. Starnes collection card. Drainage/System 'Am. Pacific O.' and St 'Am. Samoa' were handwritten. Coll.# '20' was written at end of header; '0916' appears near the top but was treated as a repeat of the field number. Locality matches page 1. DATE '1/18/78', Coll'rs 'W.C.S.', METHOD 'hook & line' is a best reading. H2O Temp '85°', Current 'tidal', Depth '2-15', Substrate 'Coral rubble & sand', Shore 'rocky beach'. A set of coordinates '14.271 / 170.6794' appears unassociated and was placed under Notes. The blank two-column species table was left empty; a single species entry from the bottom ('Eviota afelei') was recorded. \nPage 3 contains free-form handwritten rough notes on species names; many words were smudged or overwritten. The entire page is captured under 'text'. \nPage 4 is a typed species list with clear entries; header '0916 x' was included and each species became an array element. Notes within species lines were captured in a 'Notes' field where present.",
+  "page_1": {
+    "DATE": "18-19 Jan",
+    "TIME": "",
+    "FIELD#": "WCS-0916",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "",
+          "RIVER SUBBASINS": ""
+        },
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific O.",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I., S shore, Pago Pago, Utulei beach",
+      "LAT": "14.2700 S",
+      "LONG": "170.6750 W",
+      "OTHER COORDS": "",
+      "VESSEL": "3",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Sc 0897",
+      "COLLECTORS": "W.C. & L.B. Starnes",
+      "METHOD CAPTURE": "beach seine / angling",
+      "DEPTH CAPTURE": "to 5 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC.": ""
+  },
+  "page_2": {
+    "Drainage/System": "Am. Pacific O.",
+    "Coll.#": "20",
+    "Co.": "",
+    "St.": "Am. Samoa",
+    "Locality": "Tutuila I. S shore Utulei Beach",
+    "Date": "1/18/78",
+    "Time": "",
+    "Coll'rs": "W.C.S.",
+    "Method": "hook & line",
+    "H2O Temp": "85°",
+    "Current": "tidal",
+    "Width": "",
+    "Depth": "2-15",
+    "Substrate": "Coral rubble & sand",
+    "Veget.": "",
+    "Shore": "rocky beach",
+    "Comments": "",
+    "Species Identified": [
+      {
+        "Species": "Eviota afelei",
+        "Count": "1",
+        "Notes": "(USNM 8/80) Det. S. Jewett"
+      }
+    ],
+    "Notes": "14.271 / 170.6794"
+  },
+  "page_3": {
+    "text": "Chaetodon pelewensis\nE. microdon/fuscoguttatus ?\nCorythoichthys hematopterus - intestinalis\nSalarias fasciatus\nEviota sp. ap.\nTripterygion (Enneapterygius) sp. (2 species)\nGlyphidodontops cyaneus ?\nAmphiprion melanopus\nDascyllus aruanus\nEupomacentrus nigricans\nPomacentrus vaiuli\nScorpaenodes guamensis ?\nArothron nigropunctatus - puffer\nRhinocanthus aculeatus\nCallogobius scatteri (big P's & saddles)\nAsterropteryx semipunctatus (2)\nBothus pantherinus"
+  },
+  "page_4": {
+    "Header": "0916 x",
+    "Species List": [
+      {
+        "Species": "Epinephelus microdon or fuscoguttatus"
+      },
+      {
+        "Species": "Corythoichthys hematopterus - intestinalis"
+      },
+      {
+        "Species": "Salarias fasciatus"
+      },
+      {
+        "Species": "Eviota sp."
+      },
+      {
+        "Species": "Tripterygion (Enneapterygius) Sp. (2 species)"
+      },
+      {
+        "Species": "Chaetodon pelewensis"
+      },
+      {
+        "Species": "Glyphidodontops cyaneus - get Allen's Damselfish book",
+        "Notes": "get Allen's Damselfish book"
+      },
+      {
+        "Species": "Amphiprion melanopus"
+      },
+      {
+        "Species": "Dascyllus aruanus"
+      },
+      {
+        "Species": "Eupomacentrus nigricans"
+      },
+      {
+        "Species": "Pomacentrus vaiuli"
+      },
+      {
+        "Species": "Scorpaenodes guamensis?"
+      },
+      {
+        "Species": "Arothron nigropunctatus"
+      },
+      {
+        "Species": "Rhinocanthus aculeatus"
+      },
+      {
+        "Species": "Callogobius scatteri (big Ps & saddles)"
+      },
+      {
+        "Species": "Asterropteryx semipunctatus (2)"
+      },
+      {
+        "Species": "Bothus pantherinus"
+      }
+    ]
+  }
+}

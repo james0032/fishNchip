@@ -1,0 +1,111 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: This page is a typed species list card. All text was clear and typed except for minor notations (n/r, +). Page 2: This is also a typed species list card with a column of species and counts; a handwritten 'X' appears by one species and noted as such. Page 3: This page is a hand-filled W.C. Starnes Collection card. Handwriting was generally legible; 'S.' is used as an abbreviation for Salmo or Salvelinus. Handwritten comments include some abbreviations and text spanning lines, which was transcribed together. 'conif.' and 'cofluent' are abbreviations. Minor uncertainty with 'juv.' (juvenile) in Page 2, but the text was clear. Parentheses and asterisks appear in comments and are included.",
+  
+  "page_1": {
+    "Header": "PUGET SOUND/PUYALLUP/CARBON",
+    "Coll#": "1405",
+    "Location_Notes": "Trib. Carbon R. @ 1 mi W Mt. Rainier Nat. Park boundary, Pierce Co., Wa.",
+    "Date": "1 July 1981",
+    "Collectors": "W & L Starnes",
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Salmo gairdneri",
+        "count": "2 (5+ n/r)"
+      },
+      {
+        "number": "02",
+        "name": "Salvelinus fontinalis",
+        "count": "3+ n/r"
+      }
+    ],
+    "Determined_By": "Det WCS 8/81"
+  },
+
+  "page_2": {
+    "Header": "CHEHALIS",
+    "Coll#": "1405",
+    "Location_Notes": "Chehalis R. & mouth Satsop R. 2 mi SSW Satsop, Grays Harbor Co., Wa.",
+    "Date": "1 July 1981",
+    "Collectors": "W & L Starnes",
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Oncorhynchus tshawytscha",
+        "count": "4"
+      },
+      {
+        "number": "02",
+        "name": "Prosopium williamsoni",
+        "count": "1"
+      },
+      {
+        "number": "03",
+        "name": "Salmo gairdneri X ?",
+        "count": "3"
+      },
+      {
+        "number": "04",
+        "name": "Ptychocheilus oregonensis",
+        "count": "4"
+      },
+      {
+        "number": "05",
+        "name": "Rhinichthys osculus",
+        "count": "7"
+      },
+      {
+        "number": "06",
+        "name": "Richardsonius balteatus",
+        "count": "5"
+      },
+      {
+        "number": "07",
+        "name": "Catostomus macrocheilus",
+        "count": "3 juv."
+      },
+      {
+        "number": "08",
+        "name": "Gasterosteus aculeatus",
+        "count": "20"
+      },
+      {
+        "number": "09",
+        "name": "Cottus asper",
+        "count": "16"
+      },
+      {
+        "number": "10",
+        "name": "C. rhotheus",
+        "count": "5"
+      }
+    ],
+    "Determined_By": "Det WCS 8/81"
+  },
+
+  "page_3": {
+    "Header": "W. C. STARNES COLLECTIONS",
+    "Coll. Act.#": "1405",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Puget Sound / Puyallup, Carbon",
+    "Ocean-Region/Const.": "Puyallup, Carbon",
+    "ST": "Wa.",
+    "Co": "Pierce",
+    "Locality": "Trib. B Carbon R. @ 1 mi W Mt. Rainier N.P.",
+    "Date": "1 July 1981",
+    "Time": "",
+    "Coll'rs": "W. & L. S.",
+    "Method": "angle",
+    "H2O Temp": "~ 58°",
+    "Current": "fast",
+    "Width": "6-15'",
+    "Depth": "1-3'",
+    "Color": "Clear",
+    "Substrate": "boulder cobble",
+    "Veget.": "",
+    "Environs": "Conif. forest",
+    "Comments": "Fished Carbon R. for S. confluentis w/ no result. Caught S. gairdneri 2 n/r (river entrance) + Sal. fontinalis 3 N/R. (mixed w/ glacial melt)",
+    "Collection_List_Note": "Collection Lists Filed Separately by Drainage/System, Ocean-Region/Const., Continent/Country/ST. (Territorials)."
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Some handwritten text had issues with legibility. 'Smith' under COUNTIES could not be confirmed if that's the intended spelling. The locality contains character overlaps but seems coherent. 'N. TN' is likely from a typical convention but could also be misread due to handwriting.",
+    "page_2": "No content available as the page is blank.",
+    "page_1_form_type": "NCSM Aquatic/Marine Field Data Sheet"
+  },
+  "page_1": {
+    "DATE": "29 May 2003",
+    "TIME": "1020-1145",
+    "FIELD#": "WCS-2417",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "0101-187",
+        "BASIN (entering sea)": "M.S.S.",
+        "RIVER SUBBASINS": "ah/ /camb",
+        "COUNTRY": "USA",
+        "ST/PROV": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Smith",
+      "MAP SHEET": "",
+      "LOCALITY": "Dixon Creek & Dixon Springs Rd. Ca. 1/4 mi n. TN 25 & 9 orn mi n. Corthage",
+      "LAT": "36.36682N",
+      "LONG": "86.04890W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "TWRA 1189",
+      "COLLECTORS": "W.C. Starnes, G.B. Hager, M.E. Raley, A.K. Howard, D.R. Hecath",
+      "METHOD CAPTURE": "seine",
+      "DEPTH CAPTURE": "to 1m",
+      "PRESERVATIVE": "formal + 12.5 s/e m"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small headwater N. Baring stream 12m (small/large stream, upland/lowland, swamp, beach, etc.)",
+      "ELEV.": "4-20 ft",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "to 4 ft",
+      "CURRENT": "sluggish",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "gravel, boulders, sand",
+      "VEGETATION": "",
+      "SHORE TYPE": "fields, rip. woods",
+      "ACC.#": "11363",
+      "ADD. NOTES/SPECIES LISTS ETC.": "on back"
+    }
+  },
+  "page_2": {}
+}

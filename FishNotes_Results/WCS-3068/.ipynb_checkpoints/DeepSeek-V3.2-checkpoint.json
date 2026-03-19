@@ -1,0 +1,107 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a pre-printed 'NCSM Aquatic/Marine Field Data Sheet' filled out in neat handwriting. The form is double-sided, so 'page_1' is the front and 'page_2' is the back of the same sheet. The handwriting is mostly clear. Some printed labels on the back are faint but legible. The 'ECOLOGICAL DATA' section has a large 'X' through the printed row labels, which is transcribed as written. On page 2, the 'ADD. NOTES/SPECIES LISTS ETC.' section contains a numbered species list in a semi-structured format; this has been represented as an array of objects. The printed label 'SPECIES' above this list is included as a key, as it is part of the form. The species names are all in capital letters per the original.",
+  "page_1": {
+    "form_title": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "1 Mar 1989",
+    "TIME": "1200-1630",
+    "FIELD#": "WCS-8923",
+    "REGIONAL DATA": {
+      "freshwater": {
+        "DRAINAGE": "Cape Fear",
+        "MAJOR SUB-BASIN": "Haw R.",
+        "STREAM / LAKE": "Mud Lick Creek"
+      },
+      "marine": {
+        "DRAINAGE": "",
+        "MAJOR SUB-BASIN": "",
+        "STREAM / LAKE": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "Mud Lick Creek, from the mouth of the first right-bank tributary upstream to a point 200 m upstream of US 15-501, at the 'old stone bridge'",
+      "LAT/LONG": "35.80083 / -79.07333",
+      "METHOD CAPTURE": "seine",
+      "STREAM WIDTH": "2-5",
+      "MAX DEPTH": "1.4",
+      "CURRENT": "slow",
+      "SALINITY": "",
+      "ENVIRONS": "",
+      "SUBSTRATE": "sand, mud, some gravel",
+      "VEGETATION": "sparse riparian",
+      "ADDITIONAL": ""
+    },
+    "ECOLOGICAL DATA": {
+      "air temperature": "15.5 C",
+      "water temperature": "15.0 C",
+      "pH": "",
+      "conductivity": "80 umhos",
+      "dissolved O2": "",
+      "turbidity": "slight",
+      "color": "slight brown",
+      "X": "X"
+    },
+    "ACC.#": "",
+    "COLLECTORS": "M.R. Thomas, W. Matthews"
+  },
+  "page_2": {
+    "form_title": "NCSM Aquatic/Marine Field Data Sheet (back)",
+    "ADD. NOTES/SPECIES LISTS ETC.": {
+      "SPECIES": [
+        {
+          "number": "1",
+          "species": "LEPOMIS AURITUS",
+          "count": "4",
+          "notes": ""
+        },
+        {
+          "number": "2",
+          "species": "LEPOMIS CYANELLUS",
+          "count": "1",
+          "notes": ""
+        },
+        {
+          "number": "3",
+          "species": "LEPOMIS GIBBOSUS",
+          "count": "24",
+          "notes": ""
+        },
+        {
+          "number": "4",
+          "species": "LEPOMIS MACROCHIRUS",
+          "count": "1",
+          "notes": ""
+        },
+        {
+          "number": "5",
+          "species": "LEPOMIS MARGINATUS",
+          "count": "1",
+          "notes": ""
+        },
+        {
+          "number": "6",
+          "species": "MICROPTERUS SALMOIDES",
+          "count": "1",
+          "notes": ""
+        },
+        {
+          "number": "7",
+          "species": "NOTROPIS CHRYSOCEPHALUS",
+          "count": "6",
+          "notes": ""
+        },
+        {
+          "number": "8",
+          "species": "SEMOTILUS ATROMACULATUS",
+          "count": "1",
+          "notes": ""
+        },
+        {
+          "number": "9",
+          "species": "COTTUS sp.",
+          "count": "1",
+          "notes": "juv."
+        }
+      ]
+    }
+  }
+}

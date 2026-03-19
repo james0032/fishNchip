@@ -1,0 +1,108 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "W.C. Starnes Collections card",
+      "notes": "County name is a combination 'PITT/BEAUFORT', somewhat ambiguous why co-listed. 'Current' marked as '0', Width and Depth marked in feet (25', 2'). Comments list multiple species with counts; handwritten species names sometimes difficult but legible. Some species names or notes separated by spacing are included in Comments field."
+    },
+    "page_2": {
+      "form_type": "Species list card",
+      "notes": "Species names handwritten with some corrections or scribbles corrected. Counts and Category # listed. Asterisk marked next to some species indicating '5 species abundant many N/R'. Collectors named 'W.C.S. CLD' or similar. Shore noted as 'Cypress Swamp' but written in two words on line. Date format consistent with page 1."
+    }
+  },
+  "page_1": {
+    "Coll. Act.#": "0392",
+    "Continent": "N. Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "NOUSE",
+    "ST": "N.C",
+    "Co": "PITT/BEAUFORT",
+    "Locality": "CREEPING SWAMP AT NC 102",
+    "Date": "6/29/75",
+    "Time": "",
+    "Coll'rs": "STARNES, BETSON",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "0",
+    "Width": "25'",
+    "Depth": "2'",
+    "Color": "",
+    "Substrate": "MUD",
+    "Veget.": "MYRIOPHYLUM",
+    "Environs": "CYPRESS SWAMP",
+    "Comments": "GAMBUSIA AFFINS 11 N/R  ENNEACANTHUS GLORIOSA 4\nUMBRA PYGMAEA 6  ETHOSTOMA SURIFERUM 2\nAPHEDODERUS SAYANOS 2\nFUNDCULUS LENULOTUM 12\nCHLOGASTER CORNUTA 2\nELASSOMA ZONATUM 8"
+  },
+  "page_2": {
+    "System": "Nouse",
+    "Date": "6/29/75",
+    "Collection #": "NU14",
+    "Locality": "Creeping Swamp at NC 102",
+    "Co.": "Pitt / Beaufort St. N.C.",
+    "Depth": "2'",
+    "Width": "25'",
+    "Current": "0",
+    "Shore": "Cypress Swamp",
+    "Temp": "",
+    "Substrate": "mud / Myriophyllum",
+    "Collectors": "W.C.S. CLD",
+    "Collection Data": [
+      {
+        "No.": "1",
+        "Species": "Gambusia affinis*",
+        "No. coll'd.": "18",
+        "Cat. #": ""
+      },
+      {
+        "No.": "2",
+        "Species": "Umbra pygmaea",
+        "No. coll'd.": "6",
+        "Cat. #": "1"
+      },
+      {
+        "No.": "3",
+        "Species": "Aphedoderus sayanos",
+        "No. coll'd.": "2",
+        "Cat. #": ""
+      },
+      {
+        "No.": "4",
+        "Species": "Fundulus lenalottum",
+        "No. coll'd.": "12",
+        "Cat. #": "2"
+      },
+      {
+        "No.": "5",
+        "Species": "Chlogaster cornuta",
+        "No. coll'd.": "2",
+        "Cat. #": "3"
+      },
+      {
+        "No.": "6",
+        "Species": "Elassoma zonatum",
+        "No. coll'd.": "8",
+        "Cat. #": "4"
+      },
+      {
+        "No.": "7",
+        "Species": "Enneacanthus gloriosa*",
+        "No. coll'd.": "2",
+        "Cat. #": "N/R"
+      },
+      {
+        "No.": "8",
+        "Species": "E. gloriosa",
+        "No. coll'd.": "4",
+        "Cat. #": "5"
+      },
+      {
+        "No.": "9",
+        "Species": "Ethostoma seriferum",
+        "No. coll'd.": "2",
+        "Cat. #": "6"
+      }
+    ],
+    "Notes": "* Species abundant many N/R.",
+    "Signature": "WCS 7/7/75",
+    "Additional Date": "2/6/83"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "TRANSCRIPTION NOTES": "All fields were legible. The first page is a typed species list card with a collecting locality, date, collectors, species list (number, name, count, notes). The second page is a W.C. Starnes Collections summary card with handwritten entries. No issues with ambiguous handwriting or field association.",
+  "page_1": {
+    "Header": {
+      "Collection": "PACIFIC/E NOR/Oregon",
+      "Coll#": "1397"
+    },
+    "Locality and Collection Info": {
+      "Locality": "Yaquina Head @ 3 mi N Newport, Lincoln Co., Ore.",
+      "Date": "26 June 1981",
+      "Collectors": "W & L. Starnes, C. Gilbert, G. Burgess"
+    },
+    "Species List": [
+      {
+        "number": "01",
+        "name": "Sebastes paucispinis",
+        "count": "1",
+        "notes": "d/c"
+      },
+      {
+        "number": "02",
+        "name": "Clinocottus embryum",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "03",
+        "name": "C. globiceps",
+        "count": "1",
+        "notes": ""
+      },
+      {
+        "number": "04",
+        "name": "Oligocottus maculosus",
+        "count": "11",
+        "notes": ""
+      },
+      {
+        "number": "05",
+        "name": "O. snyderi",
+        "count": "1",
+        "notes": ""
+      }
+    ],
+    "Determiner and Date": "Det WCS 8/81"
+  },
+  "page_2": {
+    "Header": {
+      "Collection": "W. C. STARNES COLLECTIONS",
+      "Coll. Act.#": "1397"
+    },
+    "Drainage/System/Subsyst.": {
+      "Drainage/System/Subsyst.": "Pacific/",
+      "Ocean-Region/Const.": "E North"
+    },
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "ST": "Ore.",
+    "Co": "Lincoln",
+    "Locality": "Yaquina Point @ 3 mi N Newport Head",
+    "Date": "26/June/1981",
+    "Time": "",
+    "Coll'rs": "W. & L. S. Starnes, C. Gilbert, G. Burgess",
+    "Method": "dip net",
+    "H2O Temp": "~60°+",
+    "Current": "wave",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "rock",
+    "Veget.": "kelp (feet), algae, un. seaweed",
+    "Environs": "- tide pools - rocky shore",
+    "Comments": "many sea lions present"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Some handwriting is cursive and somewhat difficult to read. The locality field spans two lines. Some fields are incomplete or ambiguous.",
+    "page_2": "Some handwriting is unclear, especially for the localities and notes regarding species."
+  },
+  "page_1": {
+    "DATE": "21 July 2009",
+    "TIME": "1630-1715",
+    "FIELD#": "WCS-2736",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "Río Yagüez",
+        "BASIN (entering sea)": "Río Yagüez",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "Puerto Rico",
+        "ST/PROV": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Mayagüez",
+      "MAP SHEET": "",
+      "LOCALITY": "Río Yagüez / 1.8 km ENE (etc. Mayagüez)",
+      "LAT": "18.2687",
+      "LONG": "67.1552",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "See 2720",
+      "METHOD CAPTURE": "2 Bp / depth captured 1 m / PRESERVATIVE",
+      "ECOLOGICAL DATA": {
+        "GENERAL HABITAT": "road upland and small trits",
+        "ELEV": "",
+        "STREAM WIDTH": "",
+        "MAX DEPTH": "",
+        "CURRENT": "",
+        "COLOR": "easily roiled",
+        "TEMP": "",
+        "SALINITY": "",
+        "TIDE": "",
+        "BOTTOM TYPE": "rubble cobble silt sand",
+        "VEGETATION": "",
+        "SHORE TYPE": "riparian marsh"
+      },
+      "ACC.#": "123.44",
+      "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+    }
+  },
+  "page_2": {
+    "text": [
+      "Anguilla - Common",
+      "Agarroba - abun.",
+      "P. Grasco - common",
+      "Awaars -  ",
+      "Gaguaneros -  ",
+      "Sicydium - (mostly small juvs)"
+    ],
+    "Viol/Tog#15": "",
+    "F04-723": {
+      "species": "Sicydium sp.",
+      "notes": "1 - eel whole in invert ethanol bottle"
+    }
+  }
+}

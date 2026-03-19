@@ -1,0 +1,80 @@
+{
+  "page_1": {
+    "DATE": "8 Jun 1970",
+    "TIME": "",
+    "FIELD#": "WCS-0050",
+    "REGIONAL DATA": {
+      "FRESHWATER ONLY": {
+        "CONTINENT": "N. Amer.",
+        "BASIN DRAINAGE (entering sea)": "Albemarle",
+        "SUBBASINS": "Roanoke / Fork R.",
+        "COUNTRY": "USA",
+        "ST/PROV": "VA",
+        "CODE": "54-033"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Montgomery",
+      "MAP SHEET": "",
+      "LOCALITY": "North Fork Roanoke R. off RT 603",
+      "CITY": "8-9 mi E Blacksburg",
+      "LATITUDE": "37.2334 N",
+      "LONGITUDE": "80.2556 W",
+      "OTHER COORDS": "",
+      "TRAVEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, R.W. Bouchard",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": "",
+      "TOTAL": "2176"
+    },
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll.#": "0050",
+      "Drainage/System": "Roanoke River",
+      "State": "Va.",
+      "County": "Montgomery",
+      "Locality": "North Fork Roanoke R. 1 mi off Rt 603",
+      "Date": "8 Jun 1970",
+      "Time": "",
+      "Coll'rs": "W.C., R. Bouchard",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Color": "",
+      "Shore": "",
+      "Comments": "(species list attached)"
+    }
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Handwritten cursive was mostly legible but some entries like CRUISE, STA#, PERMIT and METHOD CAPTURE were not filled. The 'TOTAL' field under ECOLOGICAL DATA is assumed to be the '2176' handwritten number. 'SUBBASINS' was partially crossed out but 'Roanoke / Fork R.' is transcribed as per instructions. The locality line spanned two lines and was joined. Some underlining marks were ignored.",
+    "page_2": "This is a W.C. Starnes Collections summary card confirming the same collection event. Some fields like Time, Method, H2O Temp, etc. were left blank. Minor handwriting legibility issues, but transcribed to best interpretation. The drainage/system was corrected to 'Roanoke River' from handwritten 'Roanoke R.'."
+  }
+}

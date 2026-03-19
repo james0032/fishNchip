@@ -1,0 +1,62 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1: Form identified as 'NCSM Aquatic/Marine Field Data Sheet'.",
+    "Page 1: Field number 'WCS-19125' has a faint, possibly crossed-out character after the '5', transcribed as 'WCS-19125'.",
+    "Page 1: 'LAT/LONG' field's second set of coordinates (end point?) was written vertically to the right of the '°' symbols. Transcribed as a single field per rules, using '/' separator.",
+    "Page 1: 'LAT/LONG' values transcribed as found, but '30 36.4'' on the first line could be intended as '30°36.4'N'. Handwriting for 'W 81°26.6' appears to be missing the minute symbol, transcribed as '81°26.6'W'.",
+    "Page 1: 'STREAM WIDTH / MAX DEPTH' values written above lines, transcribed as provided.",
+    "Page 1: 'ECOLOGICAL DATA' section 'CURRENT', 'SALINITY', and 'WEATHER' have values written on lines.",
+    "Page 1: 'METHOD CAPTURE' text is written above the line and continues on the next line (connected by a caret). 'EFFORT' value is written in the same area.",
+    "Page 1: 'LOCALE DATA/COLLECTING INFORMATION' section: 'LOCALITY' is on two lines. The final 'County, State' line appears to be left blank, as no text is clearly associated with those printed labels.",
+    "Page 1: 'ACC.#' field appears to have a value starting with '19' but is partially obscured by a stamp. The word 'CANCELLED' is stamped over this field and the 'DATE IN' field below it. The stamped text has been ignored per instructions.",
+    "Page 2: Form identified as back of 'NCSM Aquatic/Marine Field Data Sheet'.",
+    "Page 2: The entire page is free-form notes written in cursive. Transcribed verbatim.",
+    "Page 2: The word after 'G.R.' in the notes is ambiguous, possibly 'Harbor'. Transcribed as 'Harbor'.",
+    "Page 2: The phrase '3.3 ppt on Ref' is unclear; 'Ref' likely stands for 'Refractometer'.",
+    "Page 2: In the species list section, the second species name is 'Fundulus confluentus' or possibly 'confluentes' (common name 'Killifish' given). Transcribed as 'Fundulus confluentus'.",
+    "Page 2: Species entry for 'Bairdiela chrysura' has an unclear character in the count, possibly a '1', but could be a dot or stray mark. Transcribed as '1'.",
+    "Page 2: The final line 'Station is ...' is partially cut off at the bottom of the page."
+  ],
+  "page_1": {
+    "DATE": "30 JUN 1989",
+    "TIME": "1030-1300",
+    "FIELD#": "WCS-19125",
+    "REGIONAL DATA": {
+      "freshwater": {
+        "COUNTRY": "USA",
+        "DRAINAGE/STREAM": "Duwamish River"
+      },
+      "marine": {
+        "OCEAN/REGION": "",
+        "CONSTITUENT": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "1/4 mile off 16th Ave. S. Duwamish River, Seattle, King Co., WA",
+      "LAT/LONG": "47 30'36.4\" N, 122 19'48.2\" W / 47°30.4'N, 81°26.6'W",
+      "METHOD CAPTURE": "Seine 4.57 x 1.83 m, 6.35 mm mesh, (100 ft x 6 ft, 1/4\" mesh) ^ Effort: 12 hauls along shoreline 15-30 ft water depth",
+      "STREAM WIDTH / MAX DEPTH": "15-30 ft",
+      "COUNTY, STATE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "CURRENT": "sluggish",
+      "SALINITY": "slight",
+      "WEATHER": "sunny",
+      "SUBSTRATE": "",
+      "VEGETATION": "",
+      "AQUATIC VEGETATION": "",
+      "TEMPERATURE": "",
+      "pH": "",
+      "TURBIDITY": "",
+      "COLOR": "",
+      "CONDUCTANCE": "",
+      "O2 (PPM/SAT)": "",
+      "OTHER": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "See other side"
+  },
+  "page_2": {
+    "text": "30 June 1989 Seattle Washington Duwamish River adjacent to 16th Ave. S. Bridge, off G.R. Harbor. Lower intertidal mud and shell with rock rubble and some eelgrass. Water clear, slight salinity (3.3 ppt on Ref). Sunny. 12 seine hauls, 4.57 m x 1.83 m (100 ft x 6 ft) with 6.35 mm (1/4\") mesh. Water depth 15-30 ft.\nSpecies List:\n1. Cymatogaster aggregata - Shiner perch - 4 (3 juvs, 1 subadult)\n2. Fundulus confluentus - Killifish - 2 (adults)\n3. Bairdiela chrysura - Silver perch - 1 (subadult)\n4. Leptocottus armatus - Staghorn sculpin - 1 (adult)\nStation is ..."
+  }
+}

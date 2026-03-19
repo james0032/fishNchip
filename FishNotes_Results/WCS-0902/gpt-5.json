@@ -1,0 +1,95 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "8 Jun 1976",
+    "TIME": "2000",
+    "FIELD#": "WCS-0902",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pac. O.",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am - Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I., S shore, Pala Lagoon (w bank) about 3.5 mi. SW Pago Pago near airport",
+      "LAT": "14°.33335",
+      "LONG": "170°.7080° W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "No 0849",
+      "COLLECTORS": "W C B Starnes, P. Batty",
+      "METHOD CAPTURE": "angling",
+      "DEPTH CAPTURE": "6-? m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "(small/ large stream, upland/lowland, swamp; beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Drainage/System": "Pacific O.",
+    "Continent": "",
+    "Country": "Am. Samoa",
+    "Co.": "",
+    "St.": "",
+    "Locality": "Tutuila I., South shore, Pala Lagoon (west bank)",
+    "Date": "6/8/76",
+    "Time": "2000",
+    "Coll'rs": "W. C. L. S., Peter Batty",
+    "Method": "angling; jigs",
+    "H2O Temp": "85",
+    "Current": "nw",
+    "Width": "",
+    "Depth": "1' - 10'",
+    "Color": "",
+    "Substrate": "sand, mud, rocks",
+    "Veget.": "filamentous algae",
+    "Shore": "rocky beach",
+    "Environs": "",
+    "Comments": "Caught on squid bait",
+    "No. Spns. (left)": "",
+    "Species (left)": "",
+    "No. Spns. (right)": "",
+    "Species (right)": ""
+  },
+  "page_3": {
+    "species_list": [
+      {
+        "number": "0902x",
+        "species": "Lethrinus harak",
+        "count": "",
+        "notes": ""
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": "Form types: page_1 = NCSM Aquatic/Marine Field Data Sheet; page_2 = W.C. Starnes Collections card; page_3 = simple species list card. Some handwriting was difficult to interpret. Page_1: country written as “Am - Samoa”; locality and coordinates were hard to read—LAT appears as “14°.33335” and LONG as “170°.7080° W”; permit looks like “No 0849” but could be another number; collectors line reads “W C B Starnes, P. Batty” (initials uncertain); depth capture appears as “6-? m”. Page_2: collectors abbreviated as “W. C. L. S.” (likely W.C.S.) and “Peter Batty”; method looks like “angling; jigs” but second word uncertain; current noted as “nw” but not completely clear. Very faint pencil notes near the bottom of page_2 were illegible and omitted."
+}

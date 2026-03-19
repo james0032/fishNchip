@@ -1,0 +1,58 @@
+{
+  "page_1": {
+    "header": {
+      "Drainage/System": "SACREMENTO/PIT",
+      "Coll#": "1390"
+    },
+    "locality_and_date": "Thomas Cr. @ 8 mi NW Lakeview, Lake Co., Ore. 20 June 1981. W & L Starnes",
+    "species_list": [
+      {
+        "number": "01",
+        "name": "Rhinichthys osculus",
+        "count": "7",
+        "notes": ""
+      },
+      {
+        "number": "02",
+        "name": "Catostomus occidentalis",
+        "count": "7",
+        "notes": "(1 UT)"
+      }
+    ],
+    "other_notes": "Det. WCS 12/81"
+  },
+  "page_2": {
+    "form_type": "W. C. STARNES COLLECTIONS",
+    "Coll. Act.#": "1390",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Sacramento",
+    "Ocean-Region/Const.": "Pit",
+    "ST": "Ore.",
+    "Co": "Lake",
+    "Locality": "Thomas Cr. @ 8 mi NW Lakeview",
+    "Date": "20 June 1981",
+    "Time": "",
+    "Coll'rs": "W. & L. S.",
+    "Method": "seine",
+    "H2O Temp": "70+",
+    "Current": "mod.",
+    "Width": "12'",
+    "Depth": "-2'",
+    "Color": "Clear",
+    "Substrate": "sand-silt rocks",
+    "Veget.": "thick submergent",
+    "Environs": "conif. forest, meadow",
+    "Comments": ""
+  },
+  "TRANSCRIPTION NOTES": [
+    "Page 1 is a typed species list card with minimal printed labels; only 'Coll#' was labeled. The drainage/system text 'SACREMENTO/PIT' is reproduced exactly as typed (note the apparent misspelling of 'Sacramento').",
+    "Species 02 includes the note '(1 UT)' exactly as written; meaning not inferred.",
+    "Page 2 is a W. C. Starnes Collections card.",
+    "On page 2, 'Continent' was interpreted as 'N. Am.'; the handwriting could be read as 'N. Am.' or 'Ni Am.'—'N. Am.' was chosen.",
+    "Drainage/System/Subsyst. appears to read 'Sacramento' with 'Pit' entered under Ocean-Region/Const.",
+    "Locality line on page 2 reads 'Lakeview'; the handwriting could be mistaken for 'Lobeview' but 'Lakeview' matches page 1.",
+    "Depth field shows '-2''; the leading dash was transcribed literally.",
+    "Method is 'seine'; the 12' measurement is entered under 'Width'."
+  ]
+}

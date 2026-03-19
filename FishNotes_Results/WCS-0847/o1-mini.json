@@ -1,0 +1,193 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: Basin (entering sea) and River Subbasins scribbles ambiguous; scribble 'Ohio' present but circled 'Cumb./Big S.Fk./L.S.Fk.' used. Marine ST/PROV contains note 'data updated 9/60 WCS' uncertain if belongs to marine section. LOCALITY other coords '.8 c air mi NW Whitley City' reading uncertain. Page 2: Date '6/22/77' vs page 1 date '22 Oct 77' conflict; comments 'PEGIAS' uncertain spelling; current 'mod-fast' interpretation. Vegetation 'JUSTICIA' uncertain genus. Page 3/4: notes 'd/c' assumed meaning 'deposited/catalogued'. Form types identified per page.",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "22 Oct 77",
+    "TIME": "",
+    "FIELD#": "WCS-0847",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Miss.",
+          "RIVER SUBBASINS": "Cumb./Big S.Fk./L.S.Fk."
+        },
+        "COUNTRY": "USA",
+        "ST/PROV": "KY"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": "data updated 9/60 WCS"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "McCreary - Wayne",
+      "MAP SHEET": "",
+      "LOCALITY": "Little South Fk. R. at Freedom Church Ford, 2.1 air mi SSW confl. Little & Big South Fks.",
+      "LAT": "36.798°N",
+      "LONG": "88.5968°W",
+      "OTHER COORDS": ".8 c air mi NW Whitley City",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W. C. & C. B. Starnes",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2172",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collection card",
+    "Coll. Act.#": "847",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Cumb./B.S. Fk.",
+    "Ocean-Region/Const.": "",
+    "ST": "KY",
+    "Co": "Wayne/McCreary",
+    "Locality": "Little South Fork Cumb. R. at Freedom Church Ford, 14 air mi E of Monticello",
+    "Date": "6/22/77",
+    "Time": "",
+    "Coll'rs": "W & L Starnes",
+    "Method": "seine",
+    "H2O Temp": "52",
+    "Current": "mod-fast",
+    "Width": "20-80'",
+    "Depth": "2.5-4'",
+    "Color": "clear",
+    "Substrate": "Rubble-Gravel, Bedrock",
+    "Veget.": "Justicia",
+    "Environs": "Decid. forest",
+    "Comments": "PEGIAS occurring in top of riffles on W. side & deep mod. current on dark sand"
+  },
+  "page_3": {
+    "form_type": "Species List",
+    "title": "CUMBERLAND/BIG S FK/L S FK",
+    "Coll#": "847",
+    "site_info": "Little South Fork at Freedom Church Ford @ 14 air mi E Monticello, Wayne-McCreary cos., 22 Oct 1977. W & L Starnes",
+    "species": [
+      {
+        "number": "01",
+        "name": "Campostoma anomalum",
+        "count": "2",
+        "notes": "d/c"
+      },
+      {
+        "number": "02",
+        "name": "Notropis ardens",
+        "count": "17",
+        "notes": "d/c"
+      },
+      {
+        "number": "03",
+        "name": "N. atherinoides",
+        "count": "11",
+        "notes": ""
+      },
+      {
+        "number": "04",
+        "name": "N. cornutus",
+        "count": "6",
+        "notes": "d/c"
+      },
+      {
+        "number": "05",
+        "name": "N. galacturus",
+        "count": "17",
+        "notes": ""
+      },
+      {
+        "number": "06",
+        "name": "N. photogenis",
+        "count": "3",
+        "notes": ""
+      },
+      {
+        "number": "07",
+        "name": "N. rubellus",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "08",
+        "name": "N. telescopus",
+        "count": "8",
+        "notes": "d/c"
+      },
+      {
+        "number": "09",
+        "name": "N. sp. (cf procne)",
+        "count": "1",
+        "notes": ""
+      }
+    ]
+  },
+  "page_4": {
+    "form_type": "Species List (cont'd)",
+    "Coll#": "847",
+    "species": [
+      {
+        "number": "10",
+        "name": "Pimephales notatus",
+        "count": "8",
+        "notes": "d/c"
+      },
+      {
+        "number": "11",
+        "name": "Cottus carolinae",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "12",
+        "name": "Etheostoma blenniodes",
+        "count": "1",
+        "notes": "d/c"
+      },
+      {
+        "number": "13",
+        "name": "E. camurum",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "number": "14",
+        "name": "E. caeruleum",
+        "count": "5",
+        "notes": "d/c"
+      },
+      {
+        "number": "15",
+        "name": "E. maculatum",
+        "count": "5",
+        "notes": ""
+      },
+      {
+        "number": "16",
+        "name": "E. obeyense",
+        "count": "1",
+        "notes": "d/c"
+      }
+    ],
+    "Determination": "WCS 1977"
+  }
+}

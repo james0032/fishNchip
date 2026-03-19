@@ -1,0 +1,126 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: NCSM Aquatic/Marine Field Data Sheet. Some text on form extended by caret or connecting lines. Some words are challenging due to handwriting (e.g. locality details).",
+    "page_2": "Form type: W.C. Starnes Collections card. Handwriting is faint or partially obscured in some places (substrate, shore lines, comments).",
+    "page_3": "Free-form notes with multiple species names, some abbreviated or uncertain. Many scientific names abbreviated; some words are very faint and indistinct.",
+    "page_4": "Species list card, handwritten, informal. Some uncertainty on spelling and punctuation of scientific names; some words noted as illegible by original writer."
+  },
+  "page_1": {
+    "DATE": "15 Jun 1978",
+    "TIME": "1400",
+    "FIELD#": "WCS-0914",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I., sw shore, Leone Bay at Vailoatai, ^basaltic tidepools 14°35.80'S / 170°77.90''",
+      "LAT": "14 35.80'S",
+      "LONG": "170 77.90\"",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "See 0847",
+      "COLLECTORS": "W.C. & L.B. Starnes, P. Batty",
+      "METHOD CAPTURE": "notame dipnets",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Drainage/System": "Pacifid",
+    "W.C. STARNES": "0914",
+    "Coll#": "-18",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "Tutuila I - S shore - Vailoata - tidepool",
+    "Date": "6/15/78",
+    "Time": "1500",
+    "Coll'rs": "W.C. S., P. Batty",
+    "Method": "seine",
+    "H2O Temp": "85°",
+    "Current": "Tidal",
+    "Width": "5-6",
+    "Depth": "2'",
+    "Substrate": "lave flow rock",
+    "Veget.": "bar",
+    "Shore": "ro. basaltic rock",
+    "Comments": "wave inflow, flushed out mud - noterm"
+  },
+  "page_3": {
+    "text": "Arenmiygl annulatum\nKuhliomugil\nLutjanus monostignis ?\nGlyphidod leptopomus (blue + yellow)\nG. glaucus (dusty)\nAbudegg dud sording (juveniles)\nChaetodon lunula\nThalassoma quinquevittata\nA. t (species name illegible)\n3 sp. - small blennies ??\nXenistimus clara (tiny striped ? (word illegible)\nEntomocrdus decussatus (large blenny)\nSalarias faciatus"
+  },
+  "page_4": {
+    "Species List": [
+      {
+        "Species": "Crenimugil crenilabis"
+      },
+      {
+        "Species": "Kuhlia mugil"
+      },
+      {
+        "Species": "Lutjanus monostigmus ?"
+      },
+      {
+        "Species": "Glyphidod leucopomus (blue + yellow)"
+      },
+      {
+        "Species": "G. glaucus (dusty)"
+      },
+      {
+        "Species": "Abudegdug sordidus (juveniles)"
+      },
+      {
+        "Species": "Chaetodon lunula"
+      },
+      {
+        "Species": "Thalassoma quinquevittata"
+      },
+      {
+        "Species": "A. t (species name illegible)"
+      },
+      {
+        "Species": "3 sp. - small blennies ??"
+      },
+      {
+        "Species": "Xenisthmus clara (tiny striped ? (word illegible))"
+      },
+      {
+        "Species": "Entomacrodus decussatus (large blenny)"
+      },
+      {
+        "Species": "Salarias faciatus"
+      }
+    ]
+  }
+}

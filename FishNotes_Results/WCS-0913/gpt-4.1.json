@@ -1,0 +1,127 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: Form is a North Carolina State Museum of Natural Sciences Aquatic/Marine Field Data Sheet. All handwriting is mostly legible, though collector initials and a couple of small notations (especially permit number) required careful interpretation. Crossed-out field numbers ignored. Page 2: W.C. Starnes collection card. Handwriting on substrate and shore fields is mostly legible. Date matches page 1. Page 3: Handwritten species/taxa list, faint and some words are not perfectly clear; best interpretations given, especially for scientific names. Page 4: This is a direct transcription of the species list from the previous side, with slightly better clarity for some handwritten names. No ambiguity here. 'Eviota or Trimma sp. - small gobie' was interpreted as written.",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "14 Feb 1984",
+    "TIME": "1100-1300",
+    "FIELD#": "WCS-0913",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I., south shore, w. of Pago Pago, Fagaalu, American Samoa",
+      "LAT": "14.2693",
+      "LONG": "170.6800",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "See 0847",
+      "COLLECTORS": "WC, RLB, Starnes",
+      "METHOD CAPTURE": "Angling / handnets",
+      "DEPTH CAPTURE": "1 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "(small/ large stream, upland/lowland, swamp; beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collection Card",
+    "Coll. Act.#": "",
+    "Drainage/System": "Pacific O.",
+    "W.C. STARNES": "",
+    "Coll.#": "0913",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "E. Tutuila I., S. shore - Fagaalu",
+    "Date": "6/14/84",
+    "Time": "1100-1300",
+    "Coll'rs": "W.C. & S.",
+    "Method": "angle, handnet",
+    "H2O Temp": "",
+    "Current": "tidal",
+    "Width": "",
+    "Depth": "1-3",
+    "Substrate": "rocky",
+    "Color": "",
+    "Veget.": "",
+    "Environs": "",
+    "Shore": "sand, rubble beach",
+    "Comments": "",
+    "Species List": [
+      {
+        "No. Spns.": "",
+        "Species": "",
+        "No. Spns.": "",
+        "Species": ""
+      }
+    ],
+    "Coordinates": {
+      "Lat": "14.2917",
+      "Long": "170.6818"
+    }
+  },
+  "page_3": {
+    "species_list": [
+      {
+        "entry": "eel - key"
+      },
+      {
+        "entry": "Acanthurus tri... (illegible on this image; likely 'trilineata')"
+      },
+      {
+        "entry": "Salarias faciatus"
+      },
+      {
+        "entry": "Eviota or Trimma sp. - small gobie"
+      }
+    ],
+    "text": ""
+  },
+  "page_4": {
+    "species_list": [
+      {
+        "entry": "eel - key (key out)"
+      },
+      {
+        "entry": "Acanthurus trilineata"
+      },
+      {
+        "entry": "Salarias fasciatus"
+      },
+      {
+        "entry": "Eviota or Trimma sp. - small gobie"
+      }
+    ]
+  }
+}

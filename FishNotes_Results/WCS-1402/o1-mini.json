@@ -1,0 +1,91 @@
+{
+  "TRANSCRIPTION NOTES": "- Page 1: all text legible. No uncertainties.\n- Page 2: Comments field second line 'May add. spp. - CRG.' reading uncertain (first word could be 'May' or 'Many'); abbreviation 'spp.' noted. 'Current' field interpreted as 'fast'. Veget. field left blank. 'Drainage/System/Subsyst.' lists both 'Columbia' and 'Willamette'.",
+  "page_1": {
+    "Title": "COLUMBIA/WILLAMETTE",
+    "Coll#": "1402",
+    "Locality": "Willamette R. - E side Kiger I. off US 99W 2 mi S Corvallis, Benton Co., Ore.",
+    "Date": "28 June 1981",
+    "Collectors": "W & L Starnes, C. Gilbert",
+    "Species List": [
+      {
+        "No": "01",
+        "Species": "Oncorhynchus tshawytscha",
+        "Count": "1",
+        "Notes": "juv"
+      },
+      {
+        "No": "02",
+        "Species": "Prosopium williamsoni",
+        "Count": "3",
+        "Notes": "1 UT"
+      },
+      {
+        "No": "03",
+        "Species": "Ptychocheilus oregonensis",
+        "Count": "20",
+        "Notes": "5 UT"
+      },
+      {
+        "No": "04",
+        "Species": "Rhinichthys falcatus",
+        "Count": "40",
+        "Notes": "\" \""
+      },
+      {
+        "No": "05",
+        "Species": "R. osculus",
+        "Count": "8",
+        "Notes": ""
+      },
+      {
+        "No": "06",
+        "Species": "Richardsonius balteatus",
+        "Count": "14",
+        "Notes": "UT"
+      },
+      {
+        "No": "07",
+        "Species": "Catostomus columbianus",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "No": "08",
+        "Species": "C. macrocheilus",
+        "Count": "1",
+        "Notes": "nonp. male"
+      },
+      {
+        "No": "09",
+        "Species": "Cottus rhotheus",
+        "Count": "2",
+        "Notes": "juv. (UT)"
+      }
+    ],
+    "Det": "WCS 12/81"
+  },
+  "page_2": {
+    "Form": "W.C. Starnes Collections card",
+    "Coll. Act.#": "1402",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Columbia / Willamette",
+    "Ocean-Region/Const.": "",
+    "ST": "Ore.",
+    "Co": "Benton",
+    "Locality": "Willamette R. - E side\nKiger I. off US 99W 2 mi S Corvallis",
+    "Date": "28 June 1981",
+    "Time": "12-1600",
+    "Coll'rs": "W. & L.S. Starnes, C. Gilbert",
+    "Method": "seine",
+    "H2O Temp": "65°",
+    "Current": "fast",
+    "Width": "200 ft",
+    "Depth": "1-4 ft",
+    "Color": "clear",
+    "Substrate": "gravel",
+    "Veget.": "",
+    "Environs": "open field; rip. bush",
+    "Comments": "R. falcatus in shallow warmer water near margin\nMay add. spp. - CRG."
+  }
+}

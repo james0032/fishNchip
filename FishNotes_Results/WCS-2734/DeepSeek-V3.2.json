@@ -1,0 +1,36 @@
+```json
+{
+    "TRANSCRIPTION NOTES": "This PDF appears to contain a single form: an NCSM Aquatic/Marine Field Data Sheet. The page is a pre-printed form filled out by hand. The handwriting is generally clear. The following specific notes apply: 1) The word after 'MAX DEPTH' in the ECOLOGICAL DATA section is difficult to read; 'mt' for meters is inferred from context. 2) The final character of the ACC.# ('?') is written above the line and is less clear, possibly intended as a dash or checkmark; transcribed as written. 3) The writing in the ADD. NOTES/SPECIES LISTS ETC. section extends onto the second line; this is included in the 'text' value.",
+    "page_1": {
+        "DATE": "07 JAN 1993",
+        "TIME": "1345-1530",
+        "FIELD#": "WCS-93-1",
+        "REGIONAL DATA": {
+            "freshwater": {
+                "DRAINAGE/STREAM SYSTEM": "Neuse River System, Little River"
+            },
+            "marine": {
+                "OCEAN-REGION": ""
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "just above and below SR 1009 bridge, near Red Hill, Craven Co., NC.",
+            "LAT/LONG": "35.11068 / 35.11073",
+            "METHOD CAPTURE": "35.10995 / 35.10999 seine, 25' x 4' 1/8 mesh",
+            "STREAM WIDTH": "~10 m",
+            "MAX DEPTH": "~1 mt"
+        },
+        "ECOLOGICAL DATA": {
+            "CURRENT": "slow",
+            "SALINITY": "fresh",
+            "SUBASTRATE": "sand, silt, mud",
+            "H2O TEMP": "12°C",
+            "ADD. HABITAT/COMMENTS": ""
+        },
+        "ACC.#": "WCS-93-1?",
+        "ADD. NOTES/SPECIES LISTS ETC.": {
+            "text": "Salmonids; Oncorhynchus mykiss, brown & rainbow trout in stream"
+        }
+    }
+}
+```

@@ -1,0 +1,46 @@
+{
+  "TRANSCRIPTION NOTES": "The first page is a W.C. Starnes Collections card. Handwriting is mostly legible, but 'Kitsap' is partially obscured. The second page is a continuation of the collection card with some annotations in the comments section. Some text seems inconsistent in spacing.",
+  "page_1": {
+    "Coll. Act.#": "1412",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "ST": "WA",
+    "Co": "Kitsap",
+    "Locality": "Puget Sound - Bainbridge I. at Manitou Beach",
+    "Date": "3 July 1981",
+    "Time": "",
+    "Coll'rs": "W & L Starnes",
+    "Method": "seine",
+    "H2O Temp": "65°",
+    "Current": "",
+    "Width": "",
+    "Depth": "1 - 4",
+    "Color": "sandy",
+    "Substrate": "subble - sand",
+    "Veget.": "seaweed",
+    "Environs": "sand - rubble beach, rosidle grass",
+    "Comments": "seaweed extremely dense, largely ineffective"
+  },
+  "page_2": {
+    "PACIFIC/E NOR/Wash.": "",
+    "Collection #": "1412",
+    "Species": [
+      {
+        "number": "01",
+        "name": "Gasterosteus aculeatus",
+        "count": "1"
+      },
+      {
+        "number": "02",
+        "name": "Leptocottus armatus",
+        "count": "1"
+      },
+      {
+        "number": "03",
+        "name": "Cymatogaster aggregata",
+        "count": "6"
+      }
+    ],
+    "text": "Det WCS 7/81"
+  }
+}

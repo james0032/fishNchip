@@ -1,0 +1,120 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1 is a structured 'NCSM Aquatic/Marine Field Data Sheet' form. Most handwriting is clear.",
+    "The 'Lat' and 'Long' fields for the 'REGIONAL DATA' sections appear to have a second set of coordinates written to the right of the main entry, likely representing a stop/end point. These have been transcribed as two values separated by ' / '.",
+    "The 'Time' field under 'LOCALE DATA / COLLECTING INFORMATION' has two separate time ranges, transcribed as '0830-1100 / 1430-1730'.",
+    "The 'METHOD CAPTURE' field text extends above and below the printed line; all connected text has been included.",
+    "Under 'ECOLOGICAL DATA', the 'Other' field has multiple lines of handwriting that are transcribed as a single string.",
+    "The 'ADD. NOTES / SPECIES LISTS ETC.' field on the back (Page 2) is primarily a structured species list, which has been transcribed as an array of objects. Additional freeform notes at the top of the page are included in the 'text' key.",
+    "Page 2: The species list heading 'Pee Dee Drainage, NC & SC' appears to be a title for the list and is included in the 'species_list' array as the first entry with 'number' as '0'.",
+    "Page 2: The entry for number '4' is difficult to read. The species name appears to be 'Etheostoma serriferum' with a question mark. The count '4' and notes are legible.",
+    "Page 2: Entry number '7' has a long note that wraps; it has been transcribed as a single string.",
+    "Page 2: The final line 'Fish released unharmed' is included as the last entry in the 'species_list' array."
+  ],
+  "page_1": {
+    "DATE": "5 AUG 2002",
+    "TIME": "",
+    "FIELD #": "WCS-4892",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "State/Prov.": "NC",
+        "Co.": "Richmond",
+        "Drainage/System": "Pee Dee R.",
+        "Subsyst.": "Rocky R.",
+        "Locality": "just below Hwy 220 bridge at Derby",
+        "Lat": "34.95278 / 34.95278",
+        "Long": "-79.76395 / -79.76409"
+      },
+      "MARINE": {
+        "Ocean/Region": "",
+        "Const.": "",
+        "Locality": "",
+        "Lat": "",
+        "Long": ""
+      }
+    },
+    "LOCALE DATA / COLLECTING INFORMATION": {
+      "Time": "0830-1100 / 1430-1730",
+      "Method Capture": "backpack electrofisher, minnow traps, seining, angling",
+      "Collectors": "W.C. Starnes, M.H. Sabaj, B. Tate"
+    },
+    "ECOLOGICAL DATA": {
+      "Salinity": "fresh",
+      "Water Temp. (°C)": "26",
+      "Current": "sluggish",
+      "Stream Width (m)": "8",
+      "Max. Depth (m)": "1.0",
+      "Turbidity (m)": "clear",
+      "Substrate": "sand, silt, clay",
+      "Vegetation": "none",
+      "Other": "pool below low water bridge; bridge under construction; water low & warm; site will be destroyed by construction"
+    },
+    "ACC. #": "",
+    "ADD. NOTES / SPECIES LISTS ETC.": "see back"
+  },
+  "page_2": {
+    "text": "Pee Dee Drainage, NC & SC",
+    "species_list": [
+      {
+        "number": 0,
+        "name": "Pee Dee Drainage, NC & SC",
+        "count": "",
+        "notes": ""
+      },
+      {
+        "number": 1,
+        "name": "Notropis asperifrons",
+        "count": 8,
+        "notes": "dead"
+      },
+      {
+        "number": 2,
+        "name": "Notropis procne",
+        "count": 1,
+        "notes": "dead"
+      },
+      {
+        "number": 3,
+        "name": "Notropis altipinnis",
+        "count": 16,
+        "notes": ""
+      },
+      {
+        "number": 4,
+        "name": "Etheostoma serriferum?",
+        "count": 4,
+        "notes": "juv."
+      },
+      {
+        "number": 5,
+        "name": "Lepomis auritus",
+        "count": 9,
+        "notes": "3 dead"
+      },
+      {
+        "number": 6,
+        "name": "Lepomis gulosus",
+        "count": 1,
+        "notes": ""
+      },
+      {
+        "number": 7,
+        "name": "Lepomis punctatus",
+        "count": 23,
+        "notes": "some in preservative, 7+ dead, many juv., also 5 in formalin"
+      },
+      {
+        "number": 8,
+        "name": "Micropterus punctulatus",
+        "count": 6,
+        "notes": "released"
+      },
+      {
+        "number": 9,
+        "name": "Fish released unharmed",
+        "count": "",
+        "notes": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1 form type identified as 'NCSM Aquatic/Marine Field Data Sheet'.",
+    "Permit number on page 1 read as 'cm 0897'; uncertain if 'cm' or 'cn'.",
+    "ACC.# on page 1 marked '2'76'; unclear if this represents '2/76' or another notation.",
+    "Page 2 form type identified as 'W.C. Starnes Collections card'.",
+    "Co. field on page 2 read as 'Am. Samoa'; could also be 'Am-Samoa'.",
+    "H2O Temp '85' has no units specified (°F or °C).",
+    "Depth '1-10' on page 2 has no unit specified.",
+    "Substrate description 'sand, mud, rubble' may be incomplete or partially illegible.",
+    "Species entry on page 2 was very faint in pencil; associated note 'caught on squid bait'.",
+    "Page 3 form type identified as 'Species list card' with a single line entry.",
+    "The top‐of‐page scribble '0902 x' on page 3 may represent a catalog or specimen number."
+  ],
+  "page_1": {
+    "DATE": "8 Jan 1976",
+    "TIME": "2000",
+    "FIELD#": "WCS-0902",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific O.",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am-Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila I., S shore, Palo Lagoon (W bank) about 3.5 air mi. SW Pago Pago near airport",
+      "LAT": "14.3333 S",
+      "LONG": "170.7080 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "cm 0897",
+      "COLLECTORS": "W.C. Starnes, P. Batty",
+      "METHOD CAPTURE": "angling",
+      "DEPTH CAPTURE": "to 3 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2'76",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "Drainage/System": "Pacific O.",
+    "Co.": "Am. Samoa",
+    "St.": "",
+    "Locality": "Tutuila I. S. shore - Palo Lagoon (west bank)",
+    "Date": "6/8/78",
+    "Time": "2000",
+    "Coll'rs": "W.C.S., Pete Batty",
+    "Method": "angling - nite",
+    "H2O Temp": "85",
+    "Current": "",
+    "Width": "",
+    "Depth": "1-10",
+    "Substrate": "sand, mud, rubble",
+    "Veget.": "filamentous algae",
+    "Shore": "rocky banks",
+    "Comments": "",
+    "Species List": [
+      {
+        "No.": "",
+        "Spns.": "",
+        "Species": "Lethrinus harak",
+        "Notes": "caught on squid bait"
+      }
+    ]
+  },
+  "page_3": {
+    "Species List": [
+      {
+        "ID": "0902 x",
+        "Species": "Lethrinus harak"
+      }
+    ]
+  }
+}

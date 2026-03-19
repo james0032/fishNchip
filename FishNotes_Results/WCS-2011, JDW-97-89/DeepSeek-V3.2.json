@@ -1,0 +1,68 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: Form is an 'NCSM Aquatic/Marine Field Data Sheet'. Text is handwritten in blue ink, generally clear. Some uncertainty in reading the 'FIELD #' as the first digit of the number is smudged. 'RIPARIAN VEGETATION' abbreviation is ambiguous; possibly 'N.A.' or 'M.A.'. 'BOTTOM SUBSTRATES' abbreviations unclear. 'SALINITY' may be 'salt' or 'silt'. Some fields ('LOCALITY', 'HABITAT DESCRIPTION', 'BOTTOM SUBSTRATES', 'REMARKS') have text extending onto the printed line above the field; this has been included. Page 2: Form is a 'NCSM Aquatic/Marine Field Data Sheet' (back side). 'ADD. NOTES / SPECIES LISTS ETC.' section contains a structured list with 'SPECIES', 'COUNT', and 'REMARKS' columns, transcribed as an array of objects. Some species entries are abbreviated (e.g., 'B. chrysoura'). Remarks 'Rip' and 'Dead' are clear.",
+  "page_1": {
+    "DATE": "30 APR 1990",
+    "TIME": "1300",
+    "FIELD #": "WCS-?001",
+    "REGIONAL DATA": {
+      "freshwater": {
+        "STATE": "NC",
+        "COUNTY": "CARTERET",
+        "DRAINAGE": "NEWPORT R",
+        "MAJOR TRIB": "BOGUE SOUND"
+      },
+      "marine": {
+        "OCEAN": "",
+        "REGION": "",
+        "MARINE CONSTITUENCY": ""
+      }
+    },
+    "LOCALE DATA / COLLECTING INFORMATION": {
+      "LOCALITY": "Salt marsh at Salter Path, just north of bridge, in marsh bordering sound side of Bogue Banks",
+      "LAT./LONG.": "34.68616 / -76.89733",
+      "ELEVATION": "",
+      "METHOD CAPTURE": "Seine, 20' x 6' 1/4\" mesh, tidepool",
+      "TEMP.": "72F",
+      "HABITAT DESCRIPTION": "Shallow tidepools with some emergent grasses",
+      "STREAM WIDTH": "2m",
+      "MAX DEPTH": "0.15",
+      "CURRENT": "none",
+      "SALINITY": "slight",
+      "RIPARIAN VEGETATION": "M.A.",
+      "BOTTOM SUBSTRATES": "Silt M."
+    },
+    "ECOLOGICAL DATA": {
+      "OTHER ENVIRONMENTAL": "",
+      "REMARKS": "Very high water, clear weather"
+    },
+    "ACC.#": "",
+    "PROJ. OR AGENCY": "",
+    "TIDE": "High"
+  },
+  "page_2": {
+    "ADD. NOTES / SPECIES LISTS ETC.": {
+      "SPECIES_LIST": [
+        {
+          "SPECIES": "Fundulus heteroclitus",
+          "COUNT": "20",
+          "REMARKS": ""
+        },
+        {
+          "SPECIES": "Menidia menidia",
+          "COUNT": "1",
+          "REMARKS": "Rip"
+        },
+        {
+          "SPECIES": "Mugil cephalus",
+          "COUNT": "6",
+          "REMARKS": ""
+        },
+        {
+          "SPECIES": "B. chrysoura",
+          "COUNT": "2",
+          "REMARKS": "Dead"
+        }
+      ]
+    }
+  }
+}

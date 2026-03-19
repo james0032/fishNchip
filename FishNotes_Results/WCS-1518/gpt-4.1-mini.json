@@ -1,0 +1,46 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: W.C. Starnes Collection card. Some species names and notes were difficult to read or partially ambiguous, e.g. 'Creagrulinus' appeared multiple times. Some abbreviations and shorthand such as 'JAM', 'sp' and notes in parentheses were transcribed as-is without interpretation. Several species names or terms might be misspelled or scientific names are abbreviated. Handwriting was mostly legible but some entries required best effort guesses. Numeric counts and small annotations with uncertainties (e.g. + or ? marks) were included literally.",
+    "page_2": "Plain list format with some abbreviated family names and counts. Some species names and family names were ambiguous (e.g., 'Pinelodus' vs 'Pinelodella'). The term 'JAM 6' appears multiple times but meaning was not clear. Handwriting generally legible."
+  },
+  "page_1": {
+    "DATE": "16-18 Feb 1985",
+    "FIELD NO.": "WCS 1518",
+    "TIME": "1625",
+    "COLL. BY": "W. Starnes, M. Stiassny, J. Martinez, E. Bouchard",
+    "LAT.": "8°00' N",
+    "LONG.": "77°03'21' W",
+    "CHART": "",
+    "LOCALITY": "Panama: Darien Prov. Rio Pucuto just above confl. w/ Rio Tuira (Pacific)",
+    "ECOL. HABITAT": "small upland river, 7-12 m wide @ 90+ m alt.",
+    "VEGETATION": "riparian grasses, etc.",
+    "BOTTOM": "boulder bedrock, sand, small cobble riffles",
+    "TYPE SHORE": "forest",
+    "AREA SAMPLED": "",
+    "WATER TEMP.": "18.5",
+    "SALINITY": "",
+    "TURBIDITY": "clear",
+    "CURRENT": "mod - fast 62-37 m",
+    "TIDE": "",
+    "DEPTH WATER": "",
+    "DEPTH CAPTURE": "",
+    "METHOD CAPTURE": "seine, gillnet, angling",
+    "PRESERVATIVE": "formol habitat",
+    "PHOTOGRAPHS": "",
+    "GENERAL NOTES": "MLJ & 85-4 12 tiny cichlids C. tuyrense ?3 C. calobrense x2 (±10 small?) (±2) Ae. coeruleo punctatus x2 (±10 juveniles) + 5\nEigenmannia ±27 (3 JAM)\nGephyrocharax x25+\nCurimata magdalenae x3\nHemibrycon ? x2\nCreagrulinus x3 + 50+ (4 JAM) (w/kont coudal spot)\nCreagrulinus x3\nPteragonates x 6 (3 JAM) (w/broad spot)\nAstyanax sp 1 x3 +48? (5 JAM)\nRho boides x 17\nAstyanax sp 2 x 12\nCheirodon x 28\nAstyanax ? sp 3 x1\n5 small characins\nBrycon x 18\nHoplias x 4"
+  },
+  "page_2": {
+    "species_list": [
+      {"name": "Loricariidae", "count": "x3", "notes": "3-4 species"},
+      {"name": "Sygnathidae", "count": "x1", "notes": ""},
+      {"name": "Pterelucinus", "count": "x1", "notes": ""},
+      {"name": "Anciatus", "count": "x8", "notes": ""},
+      {"name": "Rhamdia", "count": "x2", "notes": ""},
+      {"name": "Pinelodus ?", "count": "x1", "notes": ""},
+      {"name": "Pinelodella", "count": "13", "notes": ""},
+      {"name": "Sturisoma", "count": "5", "notes": "(JAM 1 spec)"},
+      {"name": "other loricariids", "count": "28", "notes": "(3+ sp) (JAM 6)"},
+      {"name": "Gakidae Astyanax", "count": "x3", "notes": ""}
+    ]
+  }
+}

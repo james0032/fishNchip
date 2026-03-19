@@ -1,0 +1,144 @@
+{
+  "TRANSCRIPTION NOTES": "Substrate field on page_2 ('sand & a') is uncertain. Page_3 is heavily scribbled pencil notes with ambiguous spelling and grouping. Page_4 is the cleaned typed species list corresponding to the rough notes on page_3.",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "16 Jun 1978",
+    "TIME": "2030-1100",
+    "FIELD#": "WCS-0919",
+    "REGIONAL_DATA": {
+      "FOR_FRESHWATER_ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL_DRAINAGE": "",
+        "BASIN": "",
+        "RIVER_SUBBASINS": "",
+        "COUNTRY": "",
+        "ST_PROV": ""
+      },
+      "FOR_MARINE_ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN_SUBBASIN": "",
+        "COUNTRY_IF_COASTAL_COLLECTION": "Am. Samoa",
+        "ST_PROV": ""
+      }
+    },
+    "LOCALE_DATA_COLLECTING_INFORMATION": {
+      "COUNTIES": "",
+      "MAP_SHEET": "",
+      "LOCALITY": "Tutuila I., S shore ca. 3.5 air mi SW Pago Pago, Palo Lagoon (w bank) near airport",
+      "LAT": "14.3333° S",
+      "LONG": "170.7080° W",
+      "OTHER_COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Sec. 0887",
+      "COLLECTORS": "W.C. & L.B. Starnes",
+      "METHOD_CAPTURE": "25' seine",
+      "DEPTH_CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL_DATA": {
+      "GENERAL_HABITAT": "",
+      "ELEV": "",
+      "STREAM_WIDTH": "",
+      "MAX_DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM_TYPE": "",
+      "VEGETATION": "",
+      "SHORE_TYPE": ""
+    },
+    "ACC#": "2176",
+    "ADD_NOTES_SPECIES_LISTS_ETC_ON_BACK": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections Card",
+    "DRAINAGE_SYSTEM": "Pacific A",
+    "W.C._STARNES": "",
+    "COLL_ACT#": "6919",
+    "COLL_#": "23",
+    "CO": "",
+    "ST": "",
+    "LOCALITY": "Tutuila I., Palo Lagoon",
+    "DATE": "6/16/78",
+    "TIME": "2030-1100",
+    "COLL'RS": "W. & L. S.",
+    "METHOD": "seine",
+    "H2O_TEMP": "25°",
+    "CURRENT": "",
+    "WIDTH": "",
+    "DEPTH": "1-3",
+    "SUBSTRATE": "sand & a",
+    "VEGET": "scattered",
+    "SHORE": "both mangrove",
+    "COMMENTS": ""
+  },
+  "page_3": {
+    "text": "Choroichthys sculptus (pipefish)\nFlammeo sammara\nHepsetia pinguis (silverside)\nApogon lateralis (arrow lat. scaled)\nA. exostigma (under lat. scaled C for above)\nA. variegatus (variegated)\nParupenaeus barbarinus?\nSiganus spinus?\nMugil vaigiensis\nM. troschellii? = macrolysis\nM. schlei (liver scaled)\nPeriophthalmus koelreuteri\nPetroscirtes mitratus (blenning)\nAmblygobius phalaena (vert. bars - caudal ocellus)"
+  },
+  "page_4": {
+    "form_type": "Species list card",
+    "header": "0919 X",
+    "species_list": [
+      {
+        "species": "Choroichthys sculptus",
+        "notes": "(pipefish)"
+      },
+      {
+        "species": "Flammeo sammara",
+        "notes": ""
+      },
+      {
+        "species": "Hepsetia pinguis",
+        "notes": "(silverside)"
+      },
+      {
+        "species": "Apogon lateralis",
+        "notes": ""
+      },
+      {
+        "species": "A. exostigma",
+        "notes": ""
+      },
+      {
+        "species": "A. variegatus",
+        "notes": ""
+      },
+      {
+        "species": "Parupenaeus barbarinus",
+        "notes": ""
+      },
+      {
+        "species": "Siganus spinus ?",
+        "notes": ""
+      },
+      {
+        "species": "Mugil vaigiensis",
+        "notes": ""
+      },
+      {
+        "species": "M. troschellii? = macrolysis",
+        "notes": ""
+      },
+      {
+        "species": "M. schlei",
+        "notes": "(liver scaled)"
+      },
+      {
+        "species": "Periophthalmus koelreuteri",
+        "notes": ""
+      },
+      {
+        "species": "Petroscirtes mitatus",
+        "notes": "(blenning)"
+      },
+      {
+        "species": "Amblygobius phalaena",
+        "notes": "(vert. bars - caudal ocellus)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,214 @@
+```json
+{
+    "TRANSCRIPTION NOTES": [
+        "Page 1 is an NCSM Aquatic/Marine Field Data Sheet (front). Fields are mostly legible. The 'METHOD CAPTURE' text spills over and includes additional handwritten notes above and below the printed line.",
+        "Page 2 is the reverse of the NCSM Aquatic/Marine Field Data Sheet, containing 'ADD. NOTES / SPECIES LISTS ETC.'. It is a structured species list with columns 'NUMBER', 'NAME', 'COUNT', and 'NOTES'. All entries are legible.",
+        "Page 3 is a W.C. Starnes Collections card. All fields are typed except for what appears to be a date or identifier '8/3/86' in the 'Co' field, which may be a correction or addition. Handwriting in 'Width' and 'Depth' fields is somewhat smudged but legible.",
+        "Page 4 is a handwritten species list card with columns 'NO', 'NAME', and 'COUNT'. The handwriting is generally clear. The column heading 'COUNT' is circled. Entries for 'TOTAL' and 'TOTAL IND.' are included in the list."
+    ],
+    "page_1": {
+        "DATE": "7 JUL 1986",
+        "TIME": "0830-1100",
+        "FIELD#": "WCS-1755",
+        "REGIONAL DATA": {
+            "freshwater": {
+                "DRAINAGE": "Catawba R.",
+                "BASIN": "Santee"
+            },
+            "marine": {
+                "OCEAN": "",
+                "BASIN": "",
+                "COUNTRY": "USA",
+                "STATEPROV": "SC",
+                "COUNTY": "Fairfield"
+            }
+        },
+        "LOCALE DATA/COLLECTING INFORMATION": {
+            "LOCALITY": "Lake Wateree at Rt. I boat ramp, ca. 2.5 mi N of Winnsboro",
+            "LAT/LONG": "34.43795, -81.05233",
+            "H2O TEMP (°C)": "28",
+            "METHOD CAPTURE": "seine (100 ft) / backpack electrofisher; also angling",
+            "STREAM WIDTH (m)": "lake",
+            "MAX DEPTH (m)": "shallow near shore (ca. 0.3-0.6 m)",
+            "CURRENT": "none",
+            "SALINITY": "",
+            "TURBIDITY": "clear",
+            "COLOR": "",
+            "SUBSTRATE": "silt/mud",
+            "VEGETATION": "marginal grasses & scattered patches of hydrilla",
+            "ENVIRONS": "shoreline adjacent to boat ramp & open lake"
+        },
+        "ECOLOGICAL DATA": {
+            "MICROHABITAT": "",
+            "ASSOC. FAUNA": ""
+        },
+        "ACC.#": ""
+    },
+    "page_2": {
+        "ADD. NOTES / SPECIES LISTS ETC.": [
+            {
+                "NUMBER": "1",
+                "NAME": "Lepisosteus osseus",
+                "COUNT": "2",
+                "NOTES": "angled"
+            },
+            {
+                "NUMBER": "2",
+                "NAME": "Dorosoma cepedianum",
+                "COUNT": "1",
+                "NOTES": "angled"
+            },
+            {
+                "NUMBER": "3",
+                "NAME": "Esox americanus",
+                "COUNT": "1",
+                "NOTES": "angled"
+            },
+            {
+                "NUMBER": "4",
+                "NAME": "Esox niger",
+                "COUNT": "1",
+                "NOTES": "angled"
+            },
+            {
+                "NUMBER": "5",
+                "NAME": "Notemigonus crysoleucas",
+                "COUNT": "6",
+                "NOTES": "seined"
+            },
+            {
+                "NUMBER": "6",
+                "NAME": "Pimephales notatus",
+                "COUNT": "9",
+                "NOTES": "seined"
+            },
+            {
+                "NUMBER": "7",
+                "NAME": "Menidia beryllina",
+                "COUNT": "13",
+                "NOTES": "seined"
+            },
+            {
+                "NUMBER": "8",
+                "NAME": "Lepomis auritus",
+                "COUNT": "5",
+                "NOTES": "seined"
+            },
+            {
+                "NUMBER": "9",
+                "NAME": "Lepomis cyanellus",
+                "COUNT": "28",
+                "NOTES": "seined"
+            },
+            {
+                "NUMBER": "10",
+                "NAME": "Lepomis macrochirus",
+                "COUNT": "3",
+                "NOTES": "angled"
+            },
+            {
+                "NUMBER": "11",
+                "NAME": "Lepomis microlophus",
+                "COUNT": "8",
+                "NOTES": "seined"
+            },
+            {
+                "NUMBER": "12",
+                "NAME": "Micropterus salmoides",
+                "COUNT": "1",
+                "NOTES": "angled"
+            }
+        ]
+    },
+    "page_3": {
+        "Coll. Act.#": "1755",
+        "Continent": "N. America",
+        "Country": "USA",
+        "Drainage/System/Subsyst.": "Lake Wateree",
+        "Ocean-Region/Const.": "",
+        "ST": "SC",
+        "Co": "Fairfield  8/3/86",
+        "Locality": "Lake Wateree at Rt. I boat ramp, ca. 2.5 mi N of Winnsboro",
+        "Date": "7 Jul 86",
+        "Time": "0830-1100",
+        "Coll'rs": "Starnes, E. F.",
+        "Method": "seine (100 ft), backpack electrofisher, angling",
+        "H2O Temp": "28",
+        "Current": "none",
+        "Width": "lake",
+        "Depth": "shallow near shore",
+        "Color": "",
+        "Substrate": "silt/mud",
+        "Veget.": "hydrilla",
+        "Environs": "shoreline, boat ramp",
+        "Comments": ""
+    },
+    "page_4": [
+        {
+            "NO": "1",
+            "NAME": "Lepisosteus osseus",
+            "COUNT": "2"
+        },
+        {
+            "NO": "2",
+            "NAME": "Dorosoma cepedianum",
+            "COUNT": "1"
+        },
+        {
+            "NO": "3",
+            "NAME": "Esox americanus",
+            "COUNT": "1"
+        },
+        {
+            "NO": "4",
+            "NAME": "Esox niger",
+            "COUNT": "1"
+        },
+        {
+            "NO": "5",
+            "NAME": "Notemigonus crysoleucas",
+            "COUNT": "6"
+        },
+        {
+            "NO": "6",
+            "NAME": "Pimephales notatus",
+            "COUNT": "9"
+        },
+        {
+            "NO": "7",
+            "NAME": "Menidia beryllina",
+            "COUNT": "13"
+        },
+        {
+            "NO": "8",
+            "NAME": "Lepomis auritus",
+            "COUNT": "5"
+        },
+        {
+            "NO": "9",
+            "NAME": "Lepomis cyanellus",
+            "COUNT": "28"
+        },
+        {
+            "NO": "10",
+            "NAME": "Lepomis macrochirus",
+            "COUNT": "3"
+        },
+        {
+            "NO": "11",
+            "NAME": "Lepomis microlophus",
+            "COUNT": "8"
+        },
+        {
+            "NO": "12",
+            "NAME": "Micropterus salmoides",
+            "COUNT": "1"
+        },
+        {
+            "NO": "TOTAL",
+            "NAME": "TOTAL IND.",
+            "COUNT": "78"
+        }
+    ]
+}
+```

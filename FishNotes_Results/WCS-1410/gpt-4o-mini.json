@@ -1,0 +1,52 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a 'Species list card'. The handwriting is mostly legible, but '2 July 1981' was split across two lines. Some species names might have minor inconsistencies due to handwriting. Page 2 is a 'W.C. Starnes Collections card', and all information is clear.",
+  "page_1": {
+    "PACIFIC/E NOR/Wash.": "",
+    "Beach N of Queets R., Jefferson Co., Wa.": "2 July 1981 W & L Starnes",
+    "Species List": [
+      {
+        "ID": "O1",
+        "Species": "Microgadus proximus",
+        "Count": "2"
+      },
+      {
+        "ID": "O2",
+        "Species": "Amphistichus rhodoterus",
+        "Count": "6"
+      },
+      {
+        "ID": "O3",
+        "Species": "Hyperprosopon ellipticum",
+        "Count": "2"
+      },
+      {
+        "ID": "O4",
+        "Species": "Platicthys stellatus",
+        "Count": "1"
+      },
+      {
+        "ID": "O5",
+        "Species": "Psettichthys melanostictus",
+        "Count": "1"
+      }
+    ],
+    "Determined By": "WCS 12/81"
+  },
+  "page_2": {
+    "Continent": "N Am.",
+    "Country": "USA",
+    "ST": "Wa.",
+    "Co": "Jefferson",
+    "Locality": "Beach N of Queets R.",
+    "Date": "2 July 1981",
+    "Time": "21-2200",
+    "Coll'rs": "W. & L. S.",
+    "Method": "25' seine",
+    "H2O Temp": "62°",
+    "Current": "",
+    "Substrate": "sand",
+    "Veget.": "",
+    "Environs": "beach / front",
+    "Comments": ""
+  }
+}

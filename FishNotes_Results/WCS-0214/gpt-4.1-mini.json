@@ -1,0 +1,35 @@
+{
+  "page_1": {
+    "W.C. STARNES COLLECTIONS": "",
+    "Coll#": "?14",
+    "Drainage/System": "New",
+    "St": "NC",
+    "Co": "",
+    "Locality": "Elk C.",
+    "Date": "",
+    "Time": "",
+    "Coll'rs": "",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "Apl - 1973 (species list attached)"
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "W.C. Starnes Collections card",
+      "uncertain_fields": [
+        "Coll# contains a leading question mark and digits '214' or '?14'",
+        "Co is blank",
+        "Date, Time, Coll'rs, Method, H2O Temp, Current, Width, Depth, Substrate, Veget, Color, Shore fields are blank"
+      ],
+      "handwritten_text": "Apl - 1973 (species list attached)",
+      "legibility_issues": "Slight smearing and faint text around Coll# and handwriting but generally legible"
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "'Apr 2003",
+    "TIME": "1245-1845",
+    "FIELD#": "WCS-2392",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Savannah",
+        "RIVER SUBBASINS": "Stevens C.",
+        "COUNTRY": "USA",
+        "ST./PROV.": "SC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Edgefield",
+      "MAP. SHEET": "above",
+      "LOCALITY": "Beaverdam C., at S-51, 5.2 mi WNW Edgefield",
+      "LAT": "33.8137",
+      "LONG": "82.0358",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "SC-03-19",
+      "COLLECTORS": "See 2391",
+      "METHOD CAPTURE": "backpack electrofisher / 12' seine",
+      "DEPTH CAPTURE": "to 3'",
+      "PRESERVATIVE": "EtOH."
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "See 2002 notes",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP.": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "11363",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "text": ""
+  },
+  "TRANSCRIPTION NOTES": [
+    "Form type on page 1 identified as 'NCSM Aquatic/Marine Field Data Sheet'. Page 2 appears to be blank.",
+    "DATE written as an apostrophe followed by 'Apr 2003'; the exact day is not present.",
+    "MAP. SHEET reads 'above' (small text above the line).",
+    "LOCALITY handwriting partially unclear; interpreted as 'Beaverdam C., at S-51, 5.2 mi WNW Edgefield'. The route designation could not be confirmed and may include additional characters not legible.",
+    "LAT/LONG interpreted as 33.8137 and 82.0358; final digits were slightly faint.",
+    "COLLECTORS reads 'See 2391' (likely referring to another sheet).",
+    "METHOD CAPTURE had two parts: text above the line looked like 'bp electrofisher' (backpack electrofisher) and below the line '12' seine'. Exact spelling of 'electrofisher' uncertain due to handwriting.",
+    "PRESERVATIVE appears to be 'EtOH.'; final letters were a bit unclear.",
+    "ACC.# written as '11363' though spacing on the sheet looked like '11 36 3'."
+  ]
+}

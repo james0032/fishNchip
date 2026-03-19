@@ -1,0 +1,83 @@
+{
+  "TRANSCRIPTION NOTES": "All content clear and legible. Handwriting was present primarily on page 2 for environmental and locality details—there was no ambiguous text. The first page is a typed species list card, the second page is a W. C. Starnes Collections card, both standard forms in this collection.",
+  "page_1": {
+    "Header": {
+      "River": "KLAMATH (upper)/SPRAGUE",
+      "Collection Number": "1392"
+    },
+    "Locality Information": {
+      "Location": "Sprague R. at FS Rt 5850 12 mi E Chiloquin, Klamath Co., Ore.",
+      "Date": "20 June 1981",
+      "Collectors": "W & L Starnes"
+    },
+    "Species list": [
+      {
+        "number": "01",
+        "name": "Salmo gairdneri",
+        "count": "8",
+        "notes": ""
+      },
+      {
+        "number": "02",
+        "name": "Gila coerulea",
+        "count": "91",
+        "notes": ""
+      },
+      {
+        "number": "03",
+        "name": "Rhinichthys osculus",
+        "count": "3",
+        "notes": ""
+      },
+      {
+        "number": "04",
+        "name": "Catostomus snyderi",
+        "count": "14",
+        "notes": ""
+      },
+      {
+        "number": "05",
+        "name": "Ictalurus nebulosus",
+        "count": "1",
+        "notes": "(GR=13)"
+      },
+      {
+        "number": "06",
+        "name": "Cottus klamathensis",
+        "count": "9",
+        "notes": ""
+      }
+    ],
+    "Determiner and date": {
+      "Determiner": "WCS",
+      "Date": "8/81"
+    },
+    "Other": "S"
+  },
+  "page_2": {
+    "W. C. Starnes Collections": {
+      "Coll. Act.#": "1392",
+      "Continent": "N. Am.",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "Klamath",
+      "Ocean-Region/Const.": "Sprague",
+      "ST": "Ore.",
+      "Co": "Klamath",
+      "Locality": "Sprague R.: FS Rt 5850 12 mi E Chiloquin",
+      "Date": "20 June 1981",
+      "Time": "",
+      "Coll'rs": "W. & L.S.",
+      "Method": "seine",
+      "H2O Temp": "25°",
+      "Current": "mod",
+      "Width": "50'",
+      "Depth": "1-5'",
+      "Color": "muddy",
+      "Substrate": "bedrock, rubble, sand, silt",
+      "Veget.": "thick submargnt",
+      "Environs": "conif. woods, rip. bush",
+      "Comments": ""
+    },
+    "Collection Lists Filed Note": "Collection Lists Filed Separately by Drainage/System, Ocean-Region/Const., Continent/Country/ST. (Territorials)."
+  }
+}

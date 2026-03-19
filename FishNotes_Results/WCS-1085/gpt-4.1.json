@@ -1,0 +1,125 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a North Carolina State Museum Aquatic/Marine Field Data Sheet. Some handwritten collector names are heavily stylized but appear accurate. A signature or initials (possibly '0060-003') in the lower left were not directly associated to a field and were ignored per instructions. Some handwritten map sheet/country/state abbreviations overlapped but the intended meanings seem clear. Page 2 is a W.C. Starnes Collections card; all fields were transcribed as found, but small handwriting may make full accuracy difficult (especially plant names and a comment about 'beach dam'). Page 3 is a typed species list card; all content is clear.",
+  "page_1": {
+    "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES": "",
+    "AQUATIC/MARINE FIELD DATA SHEET": "",
+    "DATE": "6 Jul 1979",
+    "TIME": "",
+    "FIELD#": "WCS-1085",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Pee Dee",
+        "RIVER SUBBASINS": "Waccamaw"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      },
+      "COUNTRY": "USA",
+      "ST./PROV.": "NC"
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Columbus",
+      "MAP SHEET": "",
+      "LOCALITY": "Lake Waccamaw, S shore, 0.2-0.5 mi E spillway dam ca 12 mi ESE Whiteville",
+      "LAT": "34.2594 N",
+      "LONG": "78.5138 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. & L.B. Starnes, J.R. & P. Shute, D. Lindquist",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "(small/large stream, upland/lowland, swamp; beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "1085",
+      "Drainage/System/Subsyst.": "Pee Dee/Waccamaw",
+      "ST": "NC",
+      "Co": "Columbus",
+      "Locality": "Lake Waccamaw. S shore. c. ¼ mi. E. of dam",
+      "Date": "7/6/79",
+      "Time": "1430–1630",
+      "Coll'rs": "W.C. & L.B. Starnes, R.P. Shute, Lindquist",
+      "Method": "seines",
+      "H2O Temp": "86°",
+      "Current": "O",
+      "Width": "XS",
+      "Depth": "1-2",
+      "Color": "",
+      "Substrate": "sand, acid stain",
+      "Veget.": "mildem. cover",
+      "Environs": "",
+      "Comments": "Small tailwater from beach dam – ¼ mi E of dam (species list attached)"
+    }
+  },
+  "page_3": {
+    "PEEDEE/WACCAMAW R.": {
+      "Coll#": "1085",
+      "Locality": "Lake Waccamaw - S shore, ¼ to ½ mi E of dam, Columbus Co., N.C. 6 July 1979. W. & L. Starnes, R. & P. Shute, D. Lindquist.",
+      "species_list": [
+        {
+          "number": "01",
+          "name": "Notropis petersoni",
+          "count": "6",
+          "notes": ""
+        },
+        {
+          "number": "02",
+          "name": "Noturus gyrinus",
+          "count": "3",
+          "notes": "in (beer cans)"
+        },
+        {
+          "number": "03",
+          "name": "Noturus sp. (broadtail)",
+          "count": "1",
+          "notes": "( \" )"
+        },
+        {
+          "number": "04",
+          "name": "Fundulus waccamensis",
+          "count": "6",
+          "notes": ""
+        },
+        {
+          "number": "05",
+          "name": "Menidia extensa",
+          "count": "51",
+          "notes": "(10 - UT)"
+        },
+        {
+          "number": "06",
+          "name": "Etheostoma perlongum",
+          "count": "1",
+          "notes": "(LLS=54, A=II-10, nape part naked)"
+        }
+      ],
+      "Det": "WCS 12/79"
+    }
+  }
+}

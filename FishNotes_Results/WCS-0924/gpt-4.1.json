@@ -1,0 +1,153 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Page 1 is a standard NCSM Aquatic/Marine Field Data Sheet. Several fields use arrows or carets to indicate values are shared with related data sheets (field# WCS 6924/6923), requiring careful attention to which information is present. Some text under the DATE and LOCALITY fields is scribbled and partly illegible but the intent is mostly clear.",
+    "Some handwritten words (especially in sections on Page 1 such as under 'FOR FRESHWATER ONLY' and 'METHOD CAPTURE') are partially overwritten, but general structure and intended values appear transcribed.",
+    "On Page 2, the species list mixes clear typed text and some lightly overwritten, faint or cramped writing (especially near top, e.g. locality). For 'Atherina villosa?' the question mark is present, and there is some ambiguity in interpretation near species headers and counts.",
+    "Handwritten notes such as 'same data as 6923' are preserved where found.",
+    "Species names and counts are preserved as written."
+  ],
+  "page_1": {
+    "FORM_TYPE": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "ca. 1977-1978",
+    "TIME": "",
+    "FIELD#": "WCS 6924",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST/PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "COUNTRY": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "same data as 6923",
+      "LAT": "",
+      "LONG": "",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": ""
+    },
+    "METHOD CAPTURE": "",
+    "PRESERVATIVE": "",
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "FORM_TYPE": "W.C. Starnes Collections card and Species List",
+    "Drainage/System/Subsyst.": "Pacific O.",
+    "Co.": "Soc. Is.",
+    "Locality": "Tiahura R. est. - Moorea, Fr. Poly.",
+    "Coll. Act.#": "0924",
+    "Coll.": "W.C. STARNES",
+    "Date": "6/5/78",
+    "Time": "",
+    "Coll'rs": "R. v. L. R. & Sta. L.",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "",
+    "Veget.": "",
+    "Environs": "",
+    "Shore": "",
+    "Comments": "*Gift 25/V/78",
+    "Species": [
+      {
+        "No.": "1",
+        "name": "Antennarius nummifer"
+      },
+      {
+        "No.": "2",
+        "name": "Atherina villosa?"
+      },
+      {
+        "No.": "",
+        "name": "XXVIII"
+      },
+      {
+        "No.": "2",
+        "name": "Belone platyura"
+      },
+      {
+        "No.": "2",
+        "name": "Ambassis marianus"
+      },
+      {
+        "No.": "1",
+        "name": "Arothron meleagris"
+      },
+      {
+        "No.": "2",
+        "name": "Heniochus diphreutes"
+      },
+      {
+        "No.": "1",
+        "name": "Leiognathus equulus"
+      },
+      {
+        "No.": "1",
+        "name": "Herklotsichthys quadricans"
+      },
+      {
+        "No.": "1",
+        "name": "Aluterus scholpalmus"
+      },
+      {
+        "No.": "1",
+        "name": "Aspidontus taeniatus"
+      }
+    ],
+    "Species (reverse)": [
+      {
+        "No.": "1",
+        "name": "Entomacrodus striatus"
+      },
+      {
+        "No.": "1",
+        "name": "Acanthurus lineolatus"
+      },
+      {
+        "No.": "2",
+        "name": "A. triostegus"
+      },
+      {
+        "No.": "1",
+        "name": "Ctenochaetus binotatus"
+      },
+      {
+        "No.": "1",
+        "name": "C. striatus"
+      }
+    ]
+  }
+}

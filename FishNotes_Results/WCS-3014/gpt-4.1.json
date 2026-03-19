@@ -1,0 +1,65 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: Several handwritten fields required interpretation, especially 'RIVER SUBBASINS', 'LOCALITY', and the notes in 'ECOLGICAL DATA'. 'Potomac R.' and 'Chesapeake Bay' were somewhat hard to distinguish but are inferred from context. Handwriting for 'vegetation' and some substrate/bottom type notes is particularly difficult to interpret. 'Stream width' appears to be 1.8 mi, and temperature looks like 'slight' or 'sliny'. All attempts made to preserve formatting/continuation. Page 2: Handwritten genus/species names ('Channa', 'Hybog', 'Erimyzon', etc.) are difficult to verify due to handwriting. No columns; instead, a small species/notes list. Both pages are versions of the 'NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET' (Page 1) and freeform data/species notes (Page 2).",
+  "page_1": {
+    "Form Type": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET",
+    "DATE": "4 Sep 2013",
+    "TIME": "1315-1345 / 1415-1515",
+    "FIELD#": "WCS - 3014",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Chesapeake Bay",
+          "RIVER SUBBASINS": "Potomac"
+        },
+        "COUNTRY": "USA",
+        "ST./PROV.": "VA - MD"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Prince William - Charles",
+      "MAP SHEET": "",
+      "LOCALITY": "Potomac R.; W shore near crossing 31 mi ESE Dumfries",
+      "Additional locality info": "Possum Point Crossing, 3.1 mi. ESE Dumfries",
+      "Coords": "38.55101° - 38.54803° N / 77.27222 - 77.27548° W",
+      "LAT": "",
+      "LONG": "",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "VDGIF",
+      "COLLECTORS": "Sec 3010",
+      "METHOD CAPTURE": "EF Boat / + 12' Seine",
+      "DEPTH CAPTURE": "to 2m",
+      "PRESERVATIVE": "",
+      "photos": "46-52",
+      "waypoints": "30 + 31"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "very large tidal river",
+      "ELEV.": "",
+      "STREAM WIDTH": "1.8 mi",
+      "MAX DEPTH": "?",
+      "CURRENTS": "slg",
+      "COLOR": "turbid",
+      "TEMP": "",
+      "SALINITY": "slight",
+      "TIDE": "some ↑, then ↓, stp",
+      "BOTTOM TYPE": "sand, silt",
+      "VEGETATION": "aplomus, Hydro, hydrilla, some S.g.",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "12926",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "* Area of SAV Beds 214 + 215 in report of Hunter et al 2009 USGS"
+  },
+  "page_2": {
+    "text": "Some as 3016\nExagt.\nNO Channa, Hybog, Erimyzon\n* M. sayi, E. olmstedi\nPlus\n- F. diaphanus - abund."
+  }
+}

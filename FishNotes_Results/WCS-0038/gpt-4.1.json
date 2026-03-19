@@ -1,0 +1,84 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: Handwriting is generally clear, but a few fields are somewhat rushed, such as collector's name (interpreted as 'W.C. Starnes'), river subbasin (looks like 'Patapsco'), and method capture ('seine'). There is a caret and an upward line indicating a continuation for the ADD. NOTES field ('Some spec. prob. to be resolved via USNM?'). Page 2: Card is legible; system is 'Patapsco' and locality matches Page 1. No species list attached in these images. Form types: Page 1 is the NCSM Aquatic/Marine Field Data Sheet, and Page 2 is a W.C. Starnes Collection card.",
+  "page_1": {
+    "HEADER": {
+      "Institution": "NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES",
+      "Form Type": "AQUATIC/MARINE FIELD DATA SHEET"
+    },
+    "DATE": "21 Feb 1990",
+    "TIME": "",
+    "FIELD#": "WCS-0038",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Chesapeake Bay",
+        "RIVER SUBBASINS": "Patapsco",
+        "COUNTRY": "USA",
+        "ST/PROV": "MD"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": "",
+        "(notes)": "date voucher 1/14/01"
+      }
+    },
+    "30525-089": "",
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Carroll",
+      "MAP SHEET": "",
+      "LOCALITY": "Little Morgan Run at Klee Mill Rd., 3.2 mi NW Eldersburg",
+      "LAT": "39.4382 N",
+      "LONG": "76.9926 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes",
+      "METHOD CAPTURE": "seine",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland stream",
+      "(small/large stream, upland/lowland, swamp, beach, etc.)": "",
+      "ELEV.": "10-12",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "3'",
+      "CURRENT": "mod.",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "Some spec. prob. to be resolved via USNM?"
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "0038",
+      "Drainage/System": "Patapsco",
+      "St": "Md",
+      "Co": "Carroll",
+      "Locality": "Little Morgan Rn., at Klee Mill Rd.",
+      "Date": "21 Feb 1990",
+      "Time": "",
+      "Coll'rs": "WCS",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Color": "",
+      "Shore": "",
+      "Comments": "$10 (species list attached)"
+    }
+  }
+}

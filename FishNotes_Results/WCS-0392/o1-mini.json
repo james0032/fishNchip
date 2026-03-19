@@ -1,0 +1,159 @@
+{
+  "TRANSCRIPTION NOTES": [
+    "Ocean-Region/Const. 'NBUSE' likely 'NEUSE' but transcribed exactly as written.",
+    "County field on page 1 shows 'Pitt/Beaufort'—two counties separated by a slash.",
+    "On page 2, 'Collection #' handwritten 'NV/N' is ambiguous.",
+    "Collectors on page 2 listed as 'W.C.S., C.L.D.'; exact meaning unclear.",
+    "Species name 'Fundulus lenoletum' on both pages is handwritten and spelling uncertain.",
+    "Signature on page 2 is largely illegible; transcribed as seen.",
+    "Handwritten shoreline note 'Cypress Swamp' was adjacent to 'Shore:' field."
+  ],
+  "page_1": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll. Act.#": "392",
+    "Continent": "N. Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "NBUSE",
+    "ST": "N.C.",
+    "Co": "Pitt/Beaufort",
+    "Locality": "Creeping Swamp at NC 102",
+    "Date": "6/29/75",
+    "Time": "",
+    "Coll'rs": "STARNES, BETSON",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "0",
+    "Width": "25'",
+    "Depth": "2'",
+    "Color": "",
+    "Substrate": "MUD",
+    "Veget.": "MYRIOPHYLLUM",
+    "Environs": "CYPRESS SWAMP",
+    "Comments": [
+      {
+        "species": "Gambusia affinis",
+        "count": "11",
+        "notes": "N/R"
+      },
+      {
+        "species": "Umbra pygmaea",
+        "count": "6",
+        "notes": ""
+      },
+      {
+        "species": "Aphredoderus sayanus",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "species": "Fundulus lenoletum",
+        "count": "12",
+        "notes": ""
+      },
+      {
+        "species": "Chologaster cornuta",
+        "count": "2",
+        "notes": ""
+      },
+      {
+        "species": "Elassoma zonatum",
+        "count": "8",
+        "notes": ""
+      },
+      {
+        "species": "Enneacanthus gloriosus",
+        "count": "4",
+        "notes": ""
+      },
+      {
+        "species": "Etheostoma suriferum",
+        "count": "2",
+        "notes": ""
+      }
+    ]
+  },
+  "page_2": {
+    "form_type": "Species list continuation card",
+    "System": "Neuse",
+    "Date": "6/29/75",
+    "Collection #": "NV/N",
+    "Locality": "Creeping Swamp at NC 102",
+    "Co.": "Pitt/Beaufort, N.C.",
+    "Depth": "2'",
+    "Width": "25'",
+    "Current": "0",
+    "Shore": "Cypress Swamp",
+    "Temp": "",
+    "Substrate": "mud/Myriophyllum",
+    "Collectors": "W.C.S., C.L.D.",
+    "Collection Data": [
+      {
+        "No.": "1",
+        "Species": "Gambusia affinis",
+        "No. coll'd.": "10",
+        "Cat. #": "",
+        "notes": "*"
+      },
+      {
+        "No.": "2",
+        "Species": "Umbra pygmaea",
+        "No. coll'd.": "6",
+        "Cat. #": "1",
+        "notes": ""
+      },
+      {
+        "No.": "3",
+        "Species": "Aphredoderus sayanus",
+        "No. coll'd.": "2",
+        "Cat. #": "",
+        "notes": ""
+      },
+      {
+        "No.": "4",
+        "Species": "Fundulus lenoletum",
+        "No. coll'd.": "12",
+        "Cat. #": "2",
+        "notes": ""
+      },
+      {
+        "No.": "5",
+        "Species": "Chologaster cornuta",
+        "No. coll'd.": "2",
+        "Cat. #": "3",
+        "notes": ""
+      },
+      {
+        "No.": "6",
+        "Species": "Elassoma zonatum",
+        "No. coll'd.": "8",
+        "Cat. #": "4",
+        "notes": ""
+      },
+      {
+        "No.": "7",
+        "Species": "Enneacanthus gloriosus",
+        "No. coll'd.": "2 N/R",
+        "Cat. #": "",
+        "notes": "*"
+      },
+      {
+        "No.": "8",
+        "Species": "E. gloriosus",
+        "No. coll'd.": "4",
+        "Cat. #": "5",
+        "notes": ""
+      },
+      {
+        "No.": "9",
+        "Species": "Etheostoma suriferum",
+        "No. coll'd.": "2",
+        "Cat. #": "6",
+        "notes": ""
+      }
+    ],
+    "footnote": "* 5 species abundant many N/R",
+    "Signature": "J H W? 7/2/75",
+    "Recorded date": "2/6/83"
+  }
+}

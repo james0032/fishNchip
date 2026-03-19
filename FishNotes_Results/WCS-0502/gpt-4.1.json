@@ -1,0 +1,50 @@
+{
+  "TRANSCRIPTION NOTES": "Some handwritten text, especially personal notes and names, was difficult to decipher due to cursive handwriting and fading. Some species fields on Page 2 are completely empty, as expected from the form. Page 1 and Page 2 are W.C. Starnes Collections cards; Page 3 is a free-form field notes page.",
+  "page_1": {
+    "Header": "W.C. STARNES COLLECTIONS",
+    "Coll. Act.#": "502",
+    "Continent": "N. Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "BROAD-CONGAREE",
+    "ST": "N.C",
+    "Co": "POLK",
+    "Locality": "N. FK PACOLET RIVER, 1/4 mi BELOW INTERSECTION OF US 76 & NC 108",
+    "Date": "12/11/75",
+    "Time": "1700 / 1830",
+    "Coll'rs": "WELS",
+    "Method": "SEINE",
+    "H2O Temp": "44°",
+    "Current": "STRONG",
+    "Width": "25-40'",
+    "Depth": "0.5-2.5'",
+    "Color": "",
+    "Substrate": "SAND, GRAVEL, COBBLE",
+    "Veget.": "",
+    "Environs": "WOOD, PARK",
+    "Comments": "THALLOWSINIUM ASSOC. W/PART. SANDY SUBSTRATE VISITED CHARLESTON MUSEUM - NOTES ON ORIGINAL CARD.",
+    "Footer": "Collection Lists Filed Separately by Drainage/System, Ocean-Region/Const., or Continent/Country/ST. (Territorials)."
+  },
+  "page_2": {
+    "System": "Broad-Congaree",
+    "Date": "12/11/75",
+    "Collection #": "502",
+    "Locality": "N. FK. Pacolet R. 1/4 mi. HA below intersection of US #76 & N.C. 108",
+    "Co.": "Polk",
+    "St.": "N.C.",
+    "Depth": "0.5-2.5'",
+    "Width": "25-40'",
+    "Current": "strong",
+    "Shore": "wood/park",
+    "Temp": "44°",
+    "Substrate": "Cobble, gravel and sand",
+    "Collectors": "WCS, LBR",
+    "Collection Data": {
+      "Species List": []
+    },
+    "Free-form note": "Thallowsinium assoc. w/part sandy substrate"
+  },
+  "page_3": {
+    "text": "12/11/75 Reached Gisham Ferry St. Park About 2300. Too late to enter, campd 200 yds down stone timber trail across 1/4 from park entrance (Big Bamboo) 12/12 Reached Charleston Museum about 1000. Met Al Sanders, went through uncataloged USC material. Got E. Jackman's Room keys. Left resume for job and talked it up. Left museum about 1500 + went to Grice Marine Lab & Marine Resources Lab. Bill Anderson on sabbatical at OSNM. Paid up opposite. B. 7000 otoc at B____ Island / ff Hy 171 between Charleston & Folly Beach. 1830 - Sppt for Gas. Dr. Joseph - Director Dr. Burrell - head of museum _______ Miss Rinder Miss Margaret Ralph Massenburg Baron I. 4/6/83"
+  }
+}

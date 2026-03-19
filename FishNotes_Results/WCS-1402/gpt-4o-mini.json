@@ -1,0 +1,87 @@
+{
+  "TRANSCRIPTION NOTES": "The form type identified is 'W.C. Starnes Collections card'. All entries were legible; the only uncertainty is in the spacing of some numbers and species names.",
+  "page_1": {
+    "COLLECTING": {
+      "Coll#": "1402",
+      "Locality": "Willamette R. -E side Kiger I. off US 99W 2 mi S Corvallis, Benton Co., Ore. 28 June 1981",
+      "Collectors": "W & L Starnes, C. Gilbert",
+      "Species List": [
+        {
+          "number": "01",
+          "name": "Oncorhynchus tshawytscha",
+          "count": "1 juv",
+          "notes": ""
+        },
+        {
+          "number": "02",
+          "name": "Prosopium williamsoni",
+          "count": "3 (1 UT)",
+          "notes": ""
+        },
+        {
+          "number": "03",
+          "name": "Ptychocheilus oregonensis",
+          "count": "20 (5 UT)",
+          "notes": ""
+        },
+        {
+          "number": "04",
+          "name": "Rhinichthys falcatus",
+          "count": "40 (\" \")",
+          "notes": ""
+        },
+        {
+          "number": "05",
+          "name": "R. osculus",
+          "count": "8",
+          "notes": ""
+        },
+        {
+          "number": "06",
+          "name": "Richardsonius balteatus",
+          "count": "14 (UT)",
+          "notes": ""
+        },
+        {
+          "number": "07",
+          "name": "Catostomus columbianus",
+          "count": "1",
+          "notes": ""
+        },
+        {
+          "number": "08",
+          "name": "C. macrocheilus",
+          "count": "1 (hop. male)",
+          "notes": ""
+        },
+        {
+          "number": "09",
+          "name": "Cottus rhotheus",
+          "count": "2 juv. (UT)",
+          "notes": ""
+        }
+      ]
+    }
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "1402",
+      "Continent": "N. Am.",
+      "Country": "USA",
+      "State": "Benton",
+      "Locality": "Willamette R. -E side",
+      "Date": "28 June 1981",
+      "Time": "12:1600",
+      "Collectors": "W. & L. Starnes",
+      "Method": "H2O Temp 65°",
+      "Current": "",
+      "Width": "200+",
+      "Depth": "1-4+",
+      "Color": "Clear",
+      "Substrate": "gravel",
+      "Vegetation": "",
+      "Environs": "open fields, rip. bush",
+      "Comments": "R. falcatus is shallow, warmer water near mouth"
+    }
+  }
+}

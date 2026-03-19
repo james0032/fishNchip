@@ -1,0 +1,97 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "The form type is W.C. Starnes Collections card. Some fields have unclear handwriting, specifically regarding current and substrate categories.",
+    "page_2": "The form type is Species list card. Some species entries have crossed-out or unclear notes. Some species numbers might overlap in columns."
+  },
+  "page_1": {
+    "Coll. Act.#": "4997",
+    "Continent": "N/A",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Ocean-Region/Const.",
+    "ST": "TN",
+    "Co": "Campbell",
+    "Locality": "Clinch R. at Post Ford",
+    "Date": "11/30/75",
+    "Time": "",
+    "Coll'rs": "J. Lusk / M. Burkhardt",
+    "Method": "See XXXX",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "36.5302 N",
+    "Depth": "83.1504 W (based on WCS-2976)",
+    "Color": "",
+    "Substrate": "Veget.",
+    "Environs": "",
+    "Comments": "S.P. list - 578"
+  },
+  "page_2": {
+    "Species": [
+      {
+        "No": "1",
+        "Species": "Campostoma anomalum",
+        "Cat#": "39"
+      },
+      {
+        "No": "2",
+        "Species": "Noturus phaeostictus",
+        "Cat#": ""
+      },
+      {
+        "No": "3",
+        "Species": "N. volucellus",
+        "Cat#": "8"
+      },
+      {
+        "No": "4",
+        "Species": "Fremeophilus uranops",
+        "Cat#": ""
+      },
+      {
+        "No": "5",
+        "Species": "Finestrinum vitatus",
+        "Cat#": "2"
+      },
+      {
+        "No": "6",
+        "Species": "Noturus eleutherus",
+        "Cat#": "5 (N. sp. 40; not released)"
+      },
+      {
+        "No": "7",
+        "Species": "Laidesthes siculus",
+        "Cat#": ""
+      },
+      {
+        "No": "8",
+        "Species": "Abosolutes lineatris",
+        "Cat#": ""
+      },
+      {
+        "No": "9",
+        "Species": "E. junalinema",
+        "Cat#": ""
+      },
+      {
+        "No": "10",
+        "Species": "E. drepanone",
+        "Cat#": ""
+      },
+      {
+        "No": "11",
+        "Species": "E. semitraena",
+        "Cat#": "(15-3w to N?.)"
+      },
+      {
+        "No": "12",
+        "Species": "E. zemoides",
+        "Cat#": ""
+      },
+      {
+        "No": "13",
+        "Species": "Cottus bard",
+        "Cat#": "?"
+      }
+    ],
+    "text": "Table 2. Collections big bridge near Clinch at 12-17; 36.5302 N 83.1504 W (based on WCS-2976)(E. zemoides)."
+  }
+}

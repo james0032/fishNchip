@@ -1,0 +1,80 @@
+{
+  "TRANSCRIPTION NOTES": "Some handwritten species names and collector names on page 1 and 2 were difficult to read due to cursive or unclear writing. Certain abbreviations and shorthand (e.g. 'rip.', 'mt', 'catmstrs') were retained as written. Many species names on page 2 are abbreviated or partially written due to space or legibility. Crossed-out species were omitted. One field ('dog?') is ambiguous. Field sheet is the 'NORTH CAROLINA STATE MUSEUM OF NATURAL SCIENCES AQUATIC/MARINE FIELD DATA SHEET', page 1. Page 2 is a handwritten species tally list.",
+  "page_1": {
+    "DATE": "9 Nov 2011",
+    "TIME": "1515-1650",
+    "FIELD#": "WCS-2967",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "Miss.",
+        "RIVER SUBBASINS": "Ohio / Tenn / Little",
+        "COUNTRY": "USA",
+        "ST/PROV.": "Blount"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Blount",
+      "MAP SHEET": "",
+      "LOCALITY": "Little R. 200 mt road below Melrose Mill by Old wallpaint Hgwy 7.5 E ctn. of Maryville",
+      "LAT": "35.7847",
+      "LONG": "83.8371",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "TWRA 1189",
+      "COLLECTORS": "W.C. Starnes, B.H. Tracy, P. Uamake, E. Haneuman (or Haneuman/Handman; ambiguous)",
+      "METHOD CAPTURE": "bp shocker 12' Seine",
+      "DEPTH CAPTURE TO": "inst",
+      "PRESERVATIVE": "forml. etc."
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland river",
+      "ELEV.": "",
+      "STREAM WIDTH": "25-50 mt",
+      "MAX DEPTH": "1+",
+      "CURRENT": "fast",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "cobble, bedrock, large gravel, sand",
+      "VEGETATION": "Justicia, stubble",
+      "SHORE TYPE": "rip. woods & shrub bs"
+    },
+    "ACC.#": "12646",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "up mt 1 ft\ncolleting somewhat diffnt"
+  },
+  "page_2": {
+    "species_list": [
+      {"name": "Lamprey ammocoeta", "count": "1"},
+      {"name": "Campostoma", "count": "abund."},
+      {"name": "Erimystax insignis", "count": "3-4"},
+      {"name": "Hypselecara ombops", "count": "abund."},
+      {"name": "Luxilus coccogenis", "count": "abund."},
+      {"name": "Luxilus chrysocephalus", "count": "common"},
+      {"name": "Micropterus (M. microspiens/M. sp.)", "count": "common"},
+      {"name": "Notropis telescopus", "count": "abund."},
+      {"name": "Phoxinus orampis", "count": "1"},
+      {"name": "Hypentelium nigricans", "count": "abund."},
+      {"name": "Moxostoma dog?", "count": "3-4"},
+      {"name": "Etheostoma r. (remindasus)", "count": ""},
+      {"name": "Fundulus catenatus", "count": "common"},
+      {"name": "Catostomus carolinus", "count": "abund."},
+      {"name": "Lepomis auritus", "count": "few"},
+      {"name": "Lepomis cyanellus?", "count": "1-2"},
+      {"name": "Lepomis macrochirus", "count": "few"},
+      {"name": "Amblyoplites", "count": ""},
+      {"name": "Micropterus dolomieu", "count": "2-3"},
+      {"name": "Micropterus salmoides", "count": "1"}
+    ]
+  }
+}

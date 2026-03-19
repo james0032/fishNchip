@@ -1,0 +1,110 @@
+{
+  "page_1": {
+    "form_type": "W.C. STARNES COLLECTIONS card",
+    "Coll. Act.#": "601",
+    "Continent": "N. Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Pascagoula / Leaf",
+    "Ocean-Region/Const.": "",
+    "ST": "MS",
+    "Co": "Perry",
+    "Locality": "Juniper C. at MS 15; 0.9 mi N Richton",
+    "Date": "28 May 1976",
+    "Time": "",
+    "Coll'rs": "W.C. Starnes; U. Tenn. Regional Fauna class",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Color": "",
+    "Substrate": "sand (illegible note)",
+    "Veget.": "",
+    "Environs": "",
+    "Comments": "31.36238  88.93579; spp. list -> SVS file"
+  },
+  "page_2": {
+    "form_type": "Species list card (typed) with header fields",
+    "header": {
+      "Coll'rs": "W.C. STARNES",
+      "Date": "",
+      "Time": "",
+      "Coll#": "601",
+      "Other printed header fields": ""
+    },
+    "species_list": [
+      {
+        "No.": "3",
+        "Species": "Ambloplites ariommus",
+        "Cat#": ""
+      },
+      {
+        "No.": "14",
+        "Species": "Elassoma zonatum",
+        "Cat#": ""
+      },
+      {
+        "No.": "3",
+        "Species": "Lepomis macrochirus",
+        "Cat#": ""
+      },
+      {
+        "No.": "1",
+        "Species": "Micropterus salmoides",
+        "Cat#": ""
+      },
+      {
+        "No.": "",
+        "Species": "Etheostoma chlorosomum",
+        "Cat#": ""
+      },
+      {
+        "No.": "",
+        "Species": "Etheostoma swaini",
+        "Cat#": ""
+      },
+      {
+        "No.": "6",
+        "Species": "Percina nigrofasciata",
+        "Cat#": ""
+      },
+      {
+        "No.": "23",
+        "Species": "Notropis roseipinnis",
+        "Cat#": ""
+      },
+      {
+        "No.": "11",
+        "Species": "Notropis texanus",
+        "Cat#": ""
+      },
+      {
+        "No.": "",
+        "Species": "Opsopoeodus emiliae",
+        "Cat#": ""
+      },
+      {
+        "No.": "",
+        "Species": "Erimyzon tenuis",
+        "Cat#": ""
+      },
+      {
+        "No.": "",
+        "Species": "Noturus leptacanthus",
+        "Cat#": ""
+      },
+      {
+        "No.": "20",
+        "Species": "Fundulus olivaceus",
+        "Cat#": ""
+      },
+      {
+        "No.": "8",
+        "Species": "Gambusia affinis",
+        "Cat#": ""
+      }
+    ],
+    "notes": "Handwritten: 'Most spms in U.Tenn coll (selected spms ret'd by WCS)'; 'NR'. Additional marginal notations present and partly illegible (e.g., '3+5', '1/95')."
+  },
+  "TRANSCRIPTION NOTES": "Overall legibility was poor in several areas due to light, handwritten script and rotation of page 2. Page 1 is a W.C. STARNES COLLECTIONS card. I read the drainage as 'Pascagoula / Leaf', state 'MS', county 'Perry', locality 'Juniper C. at MS 15; 0.9 mi N Richton', date '28 May 1976', and collectors 'W.C. Starnes; U. Tenn. Regional Fauna class'. The 'Substrate' line appears to say 'sand' followed by an unreadable short note; kept as 'sand (illegible note)'. Comments contain two numbers that look like latitude/longitude ('31.36238' and '88.93579'); the abbreviations near them were unclear, and I transcribed them as-is. Page 2 is a typed species list card with a small header noting Coll# 601 and W.C. STARNES; most other header fields were blank or illegible. Many species names were legible; counts were legible for some but not all. Where numbers were unclear I left the 'No.' field blank. Several additional species in the left column were difficult to decipher; I included only those I could read with reasonable confidence (e.g., Notropis roseipinnis, N. texanus, Opsopoeodus emiliae, Erimyzon tenuis, Noturus leptacanthus, Fundulus olivaceus, Gambusia affinis; plus the right-column centrarchids and percids). Handwritten notes on page 2 read 'Most spms in U.Tenn coll (selected spms ret'd by WCS)' and 'NR'; other marginal jottings (e.g., '3+5', '1/95') were too context-poor to assign to a field."
+}

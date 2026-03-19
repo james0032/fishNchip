@@ -1,0 +1,81 @@
+{
+  "page_1": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll. Act.#": "1424",
+    "Continent": "N. Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Mobile / Coosa / Conasauga",
+    "Ocean-Region/Const.": "",
+    "ST": "Tn",
+    "Co": "Polk",
+    "Locality": "Conasauga R., Minnewauga C.; ca 4 mi E US 411",
+    "Date": "11 May 1986",
+    "Time": "aft. noon",
+    "Coll'rs": "W.C.S. & L.B. Starnes; G. Jaswick; L. Ostrowski",
+    "Method": "min",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "40'",
+    "Depth": "1-4'",
+    "Color": "clear",
+    "Substrate": "gravel, cobble, bedrock",
+    "Veget.": "-",
+    "Environs": "",
+    "Comments": "logweed w/ just over sand - BD,"
+  },
+  "page_2": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "11 May 1986",
+    "TIME": "",
+    "FIELD#": "WCS-1424",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am",
+        "PRINCIPAL DRAINAGE": "Mobile",
+        "BASIN (entering sea)": "Mobile",
+        "RIVER SUBBASINS": "Coosa / Conasauga",
+        "COUNTRY": "USA",
+        "ST/PROV.": "TN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Polk",
+      "MAP SHEET": "",
+      "LOCALITY": "Conasauga R. + Minnewauga C., at ca. 2.6 mi E US 411; 11.5 air mi S Benton",
+      "LAT": "35.0842 N",
+      "LONG": "84.6005 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. & L.B. Starnes, G. Jaswick, L. Ostrowski",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "TRANSCRIPTION NOTES": "Page 1 is a W.C. Starnes Collections card; Page 2 is an NCSM Aquatic/Marine Field Data Sheet. Several handwritten items were difficult to read. Drainage/System/Subsyst. on page 1 interpreted as 'Mobile / Coosa / Conasauga'. Locality names include 'Minnewauga C.'; spelling uncertain. Collectors include 'G. Jaswick' and 'L. Ostrowski'—surnames could be variants; handwriting not perfectly clear. Method on page 1 appears as 'min' (likely 'minnow seine'), but only 'min' is written. Substrate 'bedrock' is somewhat uncertain due to handwriting. Page 1 Comments line very hard to read; transcribed as 'logweed w/ just over sand - BD,' with uncertainty about the first word and the initials 'BD'. On page 2, 'RIVER SUBBASINS' interpreted as 'Coosa / Conasauga' although handwriting is messy. MAP SHEET contained crossed-out text and was left blank. A circled number '6093-016' appears near the ST/PROV area on page 2 but has no printed field label; noted here but not placed in a field."
+}

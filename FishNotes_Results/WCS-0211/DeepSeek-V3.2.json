@@ -1,0 +1,68 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a 'NCSM Aquatic/Marine Field Data Sheet'. The DATE field likely contains the year '1989' (written as superscript), the full date '5 AUG 1989' is clear. The TIME field is written as '0930-1130 1230-1345' and has been transcribed with a ' / ' separator. The FIELD# is 'WCS-2563'. 'LOCALITY' text spans two lines and has been combined. 'MAX DEPTH' has 'm' appended. The text below 'METHOD CAPTURE' includes abbreviations 'mud' and 'gravel' which are transcribed. Handwriting is generally clear and all content is associated with fields. Page 2 appears to be a species list card. Handwriting is very clear. It is structured as a list with columns for number, species name, number of specimens (count), and notes. This has been transcribed as an array of objects. The header 'NCSM 140021' is at the top. There is a separate annotation at the bottom: '2 species; 14 spec.', which has been included in the 'text' field for page 2.",
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "5 AUG 1989",
+    "TIME": "0930-1130 / 1230-1345",
+    "FIELD#": "WCS-2563",
+    "REGIONAL DATA": {
+      "FRESHWATER": {
+        "DRAINAGE": "Neuse River",
+        "RIVER": "Swift Creek",
+        "STREAM": ""
+      },
+      "MARINE": {
+        "BAY": "",
+        "SOUND": "",
+        "SUB BASIN": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "CONTINENT": "N. America",
+      "COUNTRY": "USA",
+      "STATE": "NC",
+      "COUNTY": "Wake",
+      "LOCALITY": "Swift Creek at NC 50 bridge, ca. 1 mi. NW of Holly Springs.",
+      "LAT/LONG": "35.65833 / -78.81500",
+      "METHOD CAPTURE": "seine - 30' | mud gravel bot.",
+      "STREAM WIDTH": "15 m",
+      "MAX DEPTH": "0.5 m",
+      "CURRENT": "moderate",
+      "SALINITY": "",
+      "TURBIDITY": "",
+      "CONDUCTANCE": "",
+      "pH": "",
+      "WATER TEMP": "29.5 C",
+      "AIR TEMP": "32 C",
+      "WEATHER": "clear"
+    },
+    "ECOLOGICAL DATA": {
+      "RIVER ZONE": "",
+      "ENVIRONMENT": "creek, riffles & runs over gravel & mud",
+      "SUBSTRATE": "gravel & mud",
+      "VEGETATION": "sparse",
+      "REMARKS": "",
+      "ACC.#": ""
+    },
+    "ADD. NOTES/SPECIES LISTS ETC. (back)": "see 2563 card"
+  },
+  "page_2": {
+    "form_type": "Species List Card",
+    "header": "NCSM 140021",
+    "species_list": [
+      {
+        "number": "1",
+        "species_name": "Notropis chalybaeus",
+        "count": "11",
+        "notes": ""
+      },
+      {
+        "number": "2",
+        "species_name": "Lepomis punctatus",
+        "count": "3",
+        "notes": ""
+      }
+    ],
+    "text": "2 species; 14 spec."
+  }
+}

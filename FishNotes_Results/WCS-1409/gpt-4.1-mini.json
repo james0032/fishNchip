@@ -1,0 +1,49 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "Species list card",
+      "uncertainties": "Species names are presumed correct as typed; 'Cottus perplexus' is uncommon but appears typed clearly. Count for C. rhotheus includes (3 UT) which might mean 3 untyped or unspecified. Minor smudging on numbers."
+    },
+    "page_2": {
+      "form_type": "W.C. Starnes Collections card",
+      "uncertainties": "Handwriting is mostly clear, but 'Several Oncorhynchus N/12' is ambiguous: N/12 might refer to a count or note. The phrase '1 - ? Sebro guedmi? N/E' is uncertain; spelling might be 'Sebro guedmi?' or similar, possibly scientific or local names; the question marks indicate uncertainty in the original. Some abbreviations like 'mod.' for current and 'H2O' were transcription challenges but clear."
+    }
+  },
+  "page_1": [
+    {
+      "Number": "01",
+      "Species": "Cottus perplexus",
+      "Count": "6",
+      "Notes": ""
+    },
+    {
+      "Number": "02",
+      "Species": "C. rhotheus",
+      "Count": "8",
+      "Notes": "(3 UT)"
+    }
+  ],
+  "page_2": {
+    "Coll. Act.#": "1409",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Quinalt",
+    "Ocean-Region/Const.": "Quinalt",
+    "ST": "Wa.",
+    "Co": "Grays Harbor",
+    "Locality": "Trib. Quinalt R. - US 101 2.6 mi S Neilton",
+    "Date": "2 July 1981",
+    "Time": "2000",
+    "Coll'rs": "W. & L. S.",
+    "Method": "Dive",
+    "H2O Temp": "62°",
+    "Current": "mod.",
+    "Width": "15'",
+    "Depth": "1-3",
+    "Color": "Clear",
+    "Substrate": "gravel - big rubble",
+    "Veget.": "",
+    "Environs": "conif. forest",
+    "Comments": "Several Oncorhynchus N/12; 1 - ? Sebro guedmi? N/E."
+  }
+}

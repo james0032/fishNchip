@@ -1,0 +1,168 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: NCSM Aquatic/Marine Field Data Sheet. Some handwriting difficult to decipher, especially river subbasins and parts of method capture. Time has two intervals separated by slash. Some scientific names and notes crossed out and ignored.",
+    "page_2": "Freehand species list with counts and some notes; some words and abbreviations difficult to fully decipher; use of abbreviations like 'ret.' (likely retention or similar), 'mt' (likely meter), 'ut' (uncertain meaning), and others. Handwriting legibility variable. Species names mostly legible but a few uncertain.",
+    "General": "Some abbreviations and scientific names are specialized and partially illegible, interpreted to best approximation without guessing beyond visible text."
+  },
+  "page_1": {
+    "DATE": "11 Oct 1997",
+    "TIME": "18-1900 / 23-2400",
+    "FIELD#": "WCS 2004",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "0101-147",
+        "BASIN (entering sea)": "Miss. R.",
+        "RIVER SUBBASINS": "Ohio / Tenn. / Hiwassee / Valley",
+        "COUNTRY": "USA",
+        "ST./PROV.": "NC"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Cherokee",
+      "MAP SHEET": "Peachtree 7.5",
+      "LOCALITY": "Valley R. at Riverbend Campground, by US 19-74, RM 3.5, ca. 8 mi NE Murphy",
+      "LAT": "35.1276 N",
+      "LONG": "83.9822 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Wcmpc 0599",
+      "COLLECTORS": "W.C. Starnes, K.O. Fitzpatrick, R.E. Jenkins, A.G. Gendero, A.B. Branch, M.C. Clements",
+      "METHOD CAPTURE": "6p seine / 70 2' ^ 12' Nite seine, light trap",
+      "DEPTH CAPTURE": "70 2'",
+      "PRESERVATIVE": "Formaldehyde"
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland river in wide valley",
+      "ELEV.": "",
+      "STREAM WIDTH": "30-40'",
+      "MAX DEPTH": "5-6'",
+      "CURRENT": "fast / slug",
+      "COLOR": "Clear",
+      "TEMP": "18°C",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "bedrock, rubble, gravel, sand",
+      "VEGETATION": "podostemum",
+      "SHORE TYPE": "riparian forest, fields"
+    },
+    "ACC.#": "97-11-3",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "species_list": [
+      {
+        "name": "Lux. coccagena",
+        "count": "17"
+      },
+      {
+        "name": "Cyp. galostan",
+        "count": "3 ut"
+      },
+      {
+        "name": "Campostoma",
+        "count": "20±",
+        "notes": "11 ut"
+      },
+      {
+        "name": "Hybgn. amblops",
+        "count": "1"
+      },
+      {
+        "name": "Nocomis micropogon",
+        "count": "30±",
+        "notes": "(11 ut.)"
+      },
+      {
+        "name": "Notropis leuciodus",
+        "count": "8 ut"
+      },
+      {
+        "name": "N. rubellus",
+        "count": "3"
+      },
+      {
+        "name": "N. spectrunculus",
+        "count": "2-5",
+        "notes": "14"
+      },
+      {
+        "name": "Ambloplites rupestris",
+        "count": "10±",
+        "notes": "(2 ret)"
+      },
+      {
+        "name": "2. oaractus",
+        "count": "4-5",
+        "notes": "(1 ut)"
+      },
+      {
+        "name": "Etheostoma blennioides",
+        "count": "4-5",
+        "notes": "(3\")"
+      },
+      {
+        "name": "5. fusifilumatus",
+        "count": "2",
+        "notes": "s. zone 3"
+      },
+      {
+        "name": "Percina evidata",
+        "count": "5",
+        "notes": "Sec. gri (2 ret)"
+      },
+      {
+        "name": "M. dolomanii",
+        "count": "2-3",
+        "notes": "(1 ret)"
+      },
+      {
+        "name": "M. salmoides",
+        "count": "1 ad/pc"
+      },
+      {
+        "name": "Cottus spp.",
+        "count": "39 ret"
+      }
+    ],
+    "additional_species_info": {
+      "observations": "observed swimming",
+      "max_species": {
+        "P. signifer in \"2-3 adults\"": "",
+        "M. quinatum": "",
+        "M. duquesnini": ""
+      },
+      "harps": {
+        "Sternotherus odoratus": "1 ad/pc",
+        "Eurecin sp.": "1 N/pc",
+        "Regina septemvittata": "1 ad/pc",
+        "Thamnophis sirtalis": "1 N/pc"
+      },
+      "light_trap_overnite": [
+        {
+          "species": "pl. amlops",
+          "count": "1, 4"
+        },
+        {
+          "species": "n. spectr.",
+          "count": "11 (20-38)"
+        },
+        {
+          "species": "n. telescopum",
+          "count": "1, 41"
+        }
+      ],
+      "max_cf_derivatives": "max. cf. derivatives 4 (50.2-55.7 m), m. eryth., m sp. csilba. d) 44.7 73.84, H. nigricans 2 42.3, 50.8",
+      "notes_scattered": "Mox.cf. derivates -4, m. eryth., m sp. csilbad d) 44.7 73.84, H. nigricans 2 42.3 50.8",
+      "misc": "Max. cf. designations 2 (NCSM), hypotalidae 4 NCSM"
+    }
+  }
+}

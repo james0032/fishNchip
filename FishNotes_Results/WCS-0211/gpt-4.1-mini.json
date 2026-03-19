@@ -1,0 +1,36 @@
+{
+  "page_1": {
+    "W.C. STARNES COLLECTIONS": "",
+    "Coll#.": "211",
+    "Drainage/System": "Flint?",
+    "St.": "GA",
+    "Co.": "Monroe",
+    "Locality": "Stream 1 mi N. Culloden",
+    "Date": "",
+    "Time": "",
+    "Coll'rs": "Menherek, Maddox",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "Aq'd 1973",
+    "species list attached": ""
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "W.C. Starnes Collections card",
+      "uncertainties": {
+        "Drainage/System": "Uncertainty about 'Flint?' - may be 'Flint' or similar",
+        "Coll'rs": "First name unclear, appears as 'Menherek', possibly 'Menkerek' or similar"
+      },
+      "legibility_issues": "Some smudging and faded text, especially in 'Coll'rs' and 'Locality' fields",
+      "handwritten_notes": "Aq'd 1973 appears in Comments",
+      "general": "No date or time provided; most fields other than locality and collectors are blank"
+    }
+  }
+}

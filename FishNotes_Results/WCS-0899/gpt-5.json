@@ -1,0 +1,114 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "8 Jan 1978",
+    "TIME": "1100-1200",
+    "FIELD#": "WCS-0899",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "",
+        "RIVER SUBBASINS": "",
+        "COUNTRY": "",
+        "ST./PROV.": ""
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "Pacific",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "Am. Samoa",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "",
+      "MAP SHEET": "",
+      "LOCALITY": "Tutuila Is., S. coast (Pala Lagoon), 3.5 mi SW Pago Pago near airport",
+      "LAT": "",
+      "LONG": "",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "see 0897",
+      "COLLECTORS": "WC & LB Starnes",
+      "METHOD CAPTURE": "seine/handnet",
+      "DEPTH CAPTURE": "to 1 m",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "(small/ large stream, upland/lowland, swamp; beach, etc.)": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2196",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Drainage/System": "Pacific O.",
+    "Collector": "W.C. STARNES",
+    "Coll#": "0899",
+    "Co.": "Am. Samoa",
+    "St.": "Tutuila I.",
+    "Locality": "Pala lagoon - west side",
+    "Date": "6/8/78",
+    "Time": "11-1200",
+    "Coll'rs": "W.C. & L.B.",
+    "Method": "seine; handnet",
+    "H2O Temp.": "85°",
+    "Current": "n",
+    "Width": "",
+    "Depth": "to 3'",
+    "Color": "",
+    "Substrate": "coral, sand, volcanic rock rubble",
+    "Veget.": "filamentous algae",
+    "Shore": "rocky beach",
+    "Environs": "",
+    "Comments": "seining difficult",
+    "Species entries": [
+      {
+        "No. Spns.": "3 spns",
+        "Species": "Periophthalmus kalolo",
+        "Notes": "Mudskipper caught by handnet. Now USNM 283226"
+      }
+    ]
+  },
+  "page_3": {
+    "form_type": "Back of card",
+    "text": ""
+  },
+  "page_4": {
+    "form_type": "Species list card",
+    "header": "0899x",
+    "species_list": [
+      {
+        "Species": "Mugil troschelli",
+        "Notes": ""
+      },
+      {
+        "Species": "M. seheh",
+        "Notes": "liverscaled"
+      },
+      {
+        "Species": "Hepsettia pinguis",
+        "Notes": "mispelled"
+      },
+      {
+        "Species": "choeroichthys sculptus",
+        "Notes": ""
+      }
+    ]
+  },
+  "TRANSCRIPTION NOTES": "Form types: page_1 NCSM Aquatic/Marine Field Data Sheet; page_2 W.C. Starnes collections card; page_3 appears to be the blank back of a card with only bleed-through; page_4 handwritten species list card. Page_1: coordinates were written faintly and were not legible enough to transcribe; left as blank. LOCALITY deciphered as 'Tutuila Is., S. coast (Pala Lagoon), 3.5 mi SW Pago Pago near airport'—direction 'SW' inferred from handwriting that resembled 'mi sw'; if 'SW' is incorrect, this should be revisited. ACC.# read as 2196 but the third digit could be a 7; uncertain. Page_2: Date appears as '6/8/78' (handwriting ambiguous); kept exactly as seen. H2O temperature has a degree symbol; recorded as 85°. Current marked 'n' (interpreted as none). Substrate line read as 'coral, sand, volcanic rock rubble'. Notes at bottom mention a mudskipper and USNM number; captured under species entries. Page_4: Species spellings and notes were transcribed exactly as written, even if misspelled or with inconsistent capitalization (e.g., 'Hepsettia pinguis (mispelled)', 'choeroichthys sculptus')."
+}

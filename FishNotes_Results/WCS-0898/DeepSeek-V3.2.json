@@ -1,0 +1,95 @@
+```json
+{
+    "TRANSCRIPTION NOTES": {
+        "notes": [
+            "Page 1 is a partially completed 'NCSM Aquatic/Marine Field Data Sheet'. Several printed field labels (e.g., within 'REGIONAL DATA', 'ECOLOGICAL DATA') are left blank and are represented as empty strings.",
+            "The handwriting on Page 1 is generally clear. The 'METHOD CAPTURE' field contains a handwritten annotation that is partially on the printed line and partially below it. It has been transcribed as a single field value.",
+            "Page 2 is a 'Species List' card. The printed column headers are 'NO.', 'NAME', and 'NOTES'. The fourth column has no printed header; the hand-written header 'COUNT' is transcribed as the key for that column.",
+            "Handwriting on Page 2 is clear. The species names are scientific names with some common name abbreviations (e.g., 'redhorse sp.') or descriptors (e.g., 'juv.') in the 'NOTES' column."
+        ]
+    },
+    "page_1": {
+        "DATE": "27 JUL 2005",
+        "TIME": "1630-1730",
+        "FIELD#": "WCS-11038",
+        "REGIONAL DATA": {
+            "COUNTRY": "USA",
+            "DISTRICT/STATE": "VA",
+            "COUNTY": "Grayson",
+            "FRESHWATER": {
+                "DRAINAGE SYSTEM": "New River",
+                "TRIBUTARY": "",
+                "SUB-TRIBUTARY": ""
+            },
+            "MARINE": {
+                "OCEAN": "",
+                "REGION": "",
+                "CONSTITUENT": "",
+                "SUB-REGION": ""
+            }
+        },
+        "LOCALE DATA / COLLECTING INFORMATION": {
+            "LOCALITY": "Little Wilson Creek at VA Rt 603, 3.4 air km S Mouth of Wilson",
+            "LAT / LONG": "36.61265° / -81.31827°",
+            "ELEV": "",
+            "METHOD CAPTURE": "Seine - 6' x 10', 4 mm mesh (1/8\")",
+            "TEMP": "",
+            "SALINITY": "",
+            "HABITAT TYPE": ""
+        },
+        "ECOLOGICAL DATA": {
+            "STREAM WIDTH": "6 m",
+            "MAX DEPTH": "",
+            "CURRENT": "",
+            "SUBSTRATE": "",
+            "WATER COLOR": "",
+            "VEGETATION": "",
+            "AQUATIC": "",
+            "RIPARIAN": ""
+        },
+        "ACC.#": "",
+        "ADD. NOTES / SPECIES LISTS ETC.": ""
+    },
+    "page_2": {
+        "form_type": "Species List",
+        "list": [
+            {
+                "NO.": "1",
+                "NAME": "Nocomis leptocephalus",
+                "COUNT": "5",
+                "NOTES": ""
+            },
+            {
+                "NO.": "2",
+                "NAME": "Rhinichthys atratulus",
+                "COUNT": "24",
+                "NOTES": ""
+            },
+            {
+                "NO.": "3",
+                "NAME": "Campostoma anomalum",
+                "COUNT": "2",
+                "NOTES": "juv."
+            },
+            {
+                "NO.": "4",
+                "NAME": "Clinostomus funduloides",
+                "COUNT": "12",
+                "NOTES": ""
+            },
+            {
+                "NO.": "5",
+                "NAME": "Moxostoma sp.",
+                "COUNT": "1",
+                "NOTES": "redhorse sp. (juv.)"
+            },
+            {
+                "NO.": "6",
+                "NAME": "Cottus carolinae",
+                "COUNT": "4",
+                "NOTES": ""
+            }
+        ]
+    }
+}
+```

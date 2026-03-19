@@ -1,0 +1,82 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: NCSM Aquatic/Marine Field Data Sheet. Some handwritten text was difficult to read precisely — 'Chesapeake Bay' and 'Patapsco' for basin and subbasin, locality line has unclear scribbles, and abbreviation 'mod.' for current. The accession number is handwritten as '2176'. 'Some spp. prob. to Bernhardt - USNM ?' is a note at the bottom right. There is a correction dated 10/14/01 for data upgrade but no detail on changes.",
+    "page_2": "Form type: W.C. Starnes Collections card. Handwriting was mostly clear. The number in the comment line, '$10', was ambiguous in significance but transcribed literally. Field 'Collector' uses initials 'wcs'. Empty fields were left blank as specified."
+  },  
+  "page_1": {
+    "DATE": "21 Feb 1970",
+    "TIME": "",
+    "FIELD#": "WCS-0038",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Chesapeake Bay",
+        "BASIN (entering sea)": "Chesapeake Bay",
+        "RIVER SUBBASINS": "Patapsco",
+        "COUNTRY": "USA",
+        "ST./PROV.": "MD"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Carroll",
+      "MAP SHEET": "",
+      "LOCALITY": "Little Morgan Run at Klee Mill Rd., 3.2 mi NW Eldersburg",
+      "LAT": "39.4782 N",
+      "LONG": "76.9925 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes",
+      "METHOD CAPTURE": "seine",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "Small upland stream",
+      "ELEV.": "",
+      "STREAM WIDTH": "10-12",
+      "MAX DEPTH": "3'",
+      "CURRENT": "mod.",
+      "COLOR": "clear",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "Some spp. prob. to Bernhardt - USNM ?"
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll.#": "0038",
+      "Md.": "",
+      "Co.": "Carroll",
+      "Drainage/System": "Patapsco",
+      "St.": "Md",
+      "Locality": "Little Morgan Run at Klee Mill Rd.",
+      "Date": "21 Feb 1970",
+      "Time": "",
+      "Coll'rs": "wcs",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Color": "",
+      "Shore": "",
+      "Comments": "$10 (species list attached)"
+    }
+  }
+}

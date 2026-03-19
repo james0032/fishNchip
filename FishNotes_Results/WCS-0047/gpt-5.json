@@ -1,0 +1,91 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "27 Jan 1970",
+    "TIME": "",
+    "FIELD#": "WCS-0047",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "Chesapeake Bay",
+        "RIVER SUBBASINS": "James",
+        "COUNTRY": "USA",
+        "ST/PROV": "VA"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Craig",
+      "MAP SHEET": "",
+      "LOCALITY": "Craig Co. at RT 614, 4.9 mi NE New Castle",
+      "LAT": "37.535° N",
+      "LONG": "80.0033 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, R.W. Burkhead",
+      "METHOD CAPTURE": "Std. equip.",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "* There are 3 crossings of Craig C. by RT 614; not sure which one collecting occurred at",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "0047.1",
+      "Drainage/System": "James",
+      "St/Co": "Va., Craig",
+      "Locality": "Craig C. at Rt 614",
+      "Date": "27 Jan 1970",
+      "Time": "",
+      "Coll'rs": "W.C. & R. Burkhead",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Colors": "",
+      "Shore": "",
+      "Comments": "P. caerulea voucher (species list attached)"
+    }
+  },
+  "TRANSCRIPTION NOTES": [
+    "Form types identified: Page 1 is an NCSM Aquatic/Marine Field Data Sheet; Page 2 is a W.C. Starnes Collections card.",
+    "Page 1 DATE read as '27 Jan 1970'.",
+    "Field number read as 'WCS-0047'; there is an additional '2/8/01' annotation near the header that was not tied to a specific field.",
+    "Freshwater section: continent 'N. Am.', principal drainage 'Chesapeake Bay', river subbasin 'James', country 'USA', state 'VA'.",
+    "Locality deciphered as 'Craig Co. at RT 614, 4.9 mi NE New Castle'; the mileage and 'NE' were somewhat faint.",
+    "Coordinates are difficult to read; transcribed as '37.535° N' and '80.0033 W' but may contain small digit errors.",
+    "Method Capture appears to read 'Std. equip.'; not certain whether this meant a specific gear type.",
+    "Ecological data note exactly as written with leading asterisk and uncertainty about which of three RT 614 crossings was sampled.",
+    "An oval with '0652-079' appears near the ST/PROV area on page 1; no printed field aligned to it, so it was not assigned.",
+    "Page 2 Coll# handwriting unclear; interpreted as '0047.1'.",
+    "Page 2 Comments read as 'P. caerulea voucher'; species name handwriting could be another spelling variant.",
+    "Some small marginal marks (e.g., 'L3°', 'T2') near the locality/coordinate area could not be confidently tied to fields and were omitted."
+  ]
+}

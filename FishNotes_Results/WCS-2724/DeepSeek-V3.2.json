@@ -1,0 +1,60 @@
+```json
+{
+    "TRANSCRIPTION NOTES": "Page 1 is an NCSM Aquatic/Marine Field Data Sheet with sections for date, time, field number, regional data, locale data, ecological data, accession number, and notes. Most fields are filled in with clear handwriting. 'Date' uses a numeric month (04) which has been transcribed as written. 'LOCALE' line 2 uses an apostrophe in 'NE' of'. Page 2 is a white card with the heading 'W.C. Starnes Collections'. Most fields are handwritten; the format matches a typical collection summary card. 'ST' field abbreviation is ambiguous (could be 'NC', but is written with a distinct 'S' and 'T'; transcribed as 'S T'). 'Time' field has a 'T' prefix, transcribed as written. 'Width', 'Depth', and 'H2O Temp' fields contain unit abbreviations which have been transcribed as part of the field value.",
+    "page_1": {
+        "DATE": "29 04 2019",
+        "TIME": "1115-1215",
+        "FIELD#": "WCS-19438",
+        "REGIONAL DATA": {
+            "FRESHWATER": {
+                "RIVER DRAINAGE": "Northeast Cape Fear River",
+                "SYSTEM (ORDER)": "Black River",
+                "SUBSYSTEM": "Bullshead Creek"
+            },
+            "MARINE": {
+                "OCEAN": "",
+                "REGION": "",
+                "SUBREGION": ""
+            }
+        },
+        "LOCALE DATA / COLLECTING INFORMATION": {
+            "LOCALE": "NE of Ivanhoe / in tributary to Bullshead Cr",
+            "LAT/LONG (DECIMAL DEGREES)": "34.68333 / -78.23667",
+            "METHOD CAPTURE": "Seine (3m) / Dip Net"
+        },
+        "ECOLOGICAL DATA": {
+            "STREAM WIDTH (M)": "~3-5",
+            "MAX DEPTH (M)": "~0.5",
+            "CURRENT": "sluggish",
+            "SUBSTRATE": "sand",
+            "SALINITY": "slight",
+            "REMARKS": "clear"
+        },
+        "ACC.#": "2019-001",
+        "ADD. NOTES / SPECIES LISTS ETC.": "1. Lepomis auritus 3 / 2. Enneacanthus obesus 2 / 3. Fundulus rubrifrons 1 juv"
+    },
+    "page_2": {
+        "Coll. Act.#": "19438",
+        "Continent": "NA",
+        "Country": "USA",
+        "Drainage/System/Subsyst.": "Northeast Cape Fear River / Black River / Bullshead Creek",
+        "Ocean-Region/Const.": "",
+        "ST": "S T",
+        "Co": "Pender",
+        "Locality": "NE of Ivanhoe",
+        "Date": "29 IV 19",
+        "Time": "T 1115-1215",
+        "Coll'rs": "C. Lavett Smith, A. George, P. Rhyne",
+        "Method": "Seine (3m)/dip net",
+        "H2O Temp": "~21.5C",
+        "Current": "sluggish",
+        "Width": "~3-5m",
+        "Depth": "~0.5m",
+        "Color": "clear",
+        "Substrate": "sand",
+        "Veget.": "",
+        "Environs": "",
+        "Comments": "2019-001 / L. auritus 3 / E. obesus 2 / F. rubrifrons 1 juv"
+    }
+}
+```

@@ -1,0 +1,97 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "2 July 1984",
+    "TIME": "1600",
+    "FIELD#": "LCS-0784",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am. 013 - 007",
+        "PRINCIPAL DRAINAGE": "",
+        "BASIN (entering sea)": "San Antonio Bay",
+        "RIVER SUBBASINS": "Guadalupe",
+        "COUNTRY": "USA",
+        "ST/PROV.": "TX"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Kerr",
+      "MAP SHEET": "",
+      "LOCALITY": "Bumble Bee Creek at TX 39 ca. 5 ; 12 mi W Ingram",
+      "LAT": "30.0704",
+      "LONG": "99.3615",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "Tx P&W",
+      "COLLECTORS": "WC Starnes + CB Starnes",
+      "METHOD CAPTURE": "Seine",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "on back",
+    "text": "Note in right margin: 'Ca. name appears from road sign. Can't locate this creek by name on topo map; lat-long is for ____' (remainder illegible)."
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "header": {
+      "Locality": "Bumble Bee Crk at Tx 39, Kerr Co., Tex.; 12 mi W Ingram",
+      "Date": "7/2/84",
+      "Time": "1600",
+      "Coll'rs": "W.C. Starnes & C.B. Starnes",
+      "Method": "seine",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Color": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Shore": ""
+    },
+    "species_list": [
+      {
+        "No.": "2",
+        "Cat#": "",
+        "Species": "Campostoma anomalum",
+        "Notes": ""
+      },
+      {
+        "No.": "3",
+        "Cat#": "",
+        "Species": "Etheostoma lepidum",
+        "Notes": ""
+      },
+      {
+        "No.": "1",
+        "Cat#": "",
+        "Species": "Bufo punctatus",
+        "Notes": "Herp"
+      }
+    ],
+    "additional_text": "Left margin label reads 'W.C. STARNES'. Some environmental fields present but largely illegible."
+  },
+  "TRANSCRIPTION NOTES": "Form types: Page 1 is the NCSM Aquatic/Marine Field Data Sheet; Page 2 is a W.C. Starnes collections/species list card. Many handwritten entries were faint or overwritten. Page 1 date year was difficult to read; interpreted as 1984 to match the card on page 2 (7/2/84). A check-marked '10/4/83' appears at the top margin of page 1 but did not clearly relate to a field and was not entered. Basin recorded as 'San Antonio Bay'; river subbasin handwriting looked like 'Guadalupe' but was not crystal-clear. Locality line had additional notes and partial words; transcribed the legible portions ('Bumble Bee Creek at TX 39 ca. 5' and '12 mi W Ingram'). Latitude/longitude were read as 30.0704 and 99.3615; final digits were somewhat hard to verify. Margin note on page 1 about the creek name and topo map was copied into a free-form text field. Page 2 environmental fields (H2O temperature, current, width, depth, substrate, vegetation, shore) were largely illegible; left blank rather than guessed. Species names and counts were clearer: 'Campostoma anomalum' (2), 'Etheostoma lepidum' (3). A herpetological record 'Bufo punctatus' (1) was listed and recorded with 'Herp' in Notes. Any crossed-out text was ignored."
+}

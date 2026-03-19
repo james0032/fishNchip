@@ -1,0 +1,30 @@
+{
+  "page_1": {
+    "Coll.#": "222",
+    "Drainage/System": "Waccamaw",
+    "St": "NC",
+    "Co": "Columbus",
+    "Locality": "/ Waccamaw N shore",
+    "Date": "6/28/69",
+    "Time": "",
+    "Coll'rs": "Menhenick Chapman Joel",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "",
+    "Veget": "",
+    "Color": "",
+    "Shore": "",
+    "Comments": "Ogil 1973 (species list attached)"
+  },
+  "TRANSCRIPTION NOTES": {
+    "Page_1": {
+      "FormType": "W.C. Starnes Collections card",
+      "UncertainFields": ["Locality - handwritten text partly above and to the side, transcribed as best possible."],
+      "LegibilityIssues": "General faintness and slight smudging on the form; some handwritten cursive may be less clear.",
+      "AdditionalNotes": "No values are given for Time, Method, H2O Temp, Current, Width, Depth, Substrate, Veget, Color, Shore."
+    }
+  }
+}

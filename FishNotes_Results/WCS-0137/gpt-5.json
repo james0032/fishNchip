@@ -1,0 +1,270 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "9 Aug 1972",
+    "TIME": "",
+    "FIELD#": "WCS - 0137",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am",
+        "PRINCIPAL DRAINAGE": "Miss",
+        "BASIN (entering sea)": "Miss",
+        "RIVER SUBBASINS": "Hatchie",
+        "COUNTRY": "USA",
+        "ST/PROV.": "Tn"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST/PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Hardeman",
+      "MAP SHEET": "",
+      "LOCALITY": "Hatchie R at TN 18, 2 mi NE Ctr of Bolivar",
+      "LAT": "",
+      "LONG": "",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "Wc - 0137",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "",
+    "text": "Marginal notes present including: 'later transcribed 4/21/01 wcs'. Some small annotations near the right margin."
+  },
+  "page_2": {
+    "form_type": "Field Notes / Species List",
+    "FIELDS": {
+      "STREAM LOCALITY": "Hatchie R @ Tenn 18, near Bolivar (NE side island)",
+      "COLLECTION NO.": "#7137 (notation near header)",
+      "COUNTY": "Hardeman",
+      "DATE": "8/9/72",
+      "NOTES": {
+        "DEPTH": "2-6",
+        "WIDTH": "30-40",
+        "CURRENT": "mod",
+        "SUBSTRATE": "sand & sand, stone",
+        "SHORE": "natural woods"
+      },
+      "MISC": ""
+    },
+    "SPECIES COLLECTED": [
+      {
+        "number": "1",
+        "name": "E. americanus",
+        "count": "1",
+        "notes": "",
+        "raw": "E. americanus -1"
+      },
+      {
+        "number": "2",
+        "name": "",
+        "count": "2",
+        "notes": "",
+        "raw": "Lepisosteus [illegible] - 2"
+      },
+      {
+        "number": "3",
+        "name": "",
+        "count": "",
+        "notes": "",
+        "raw": "[illegible]"
+      },
+      {
+        "number": "4",
+        "name": "P. vigilax",
+        "count": "12",
+        "notes": "",
+        "raw": "P. vigilax -12"
+      },
+      {
+        "number": "5",
+        "name": "P. notatus",
+        "count": "",
+        "notes": "",
+        "raw": "P. notatus -"
+      },
+      {
+        "number": "6",
+        "name": "N. [illegible]",
+        "count": "1",
+        "notes": "",
+        "raw": "N. [illegible] -1"
+      },
+      {
+        "number": "7",
+        "name": "H. nuchalis?",
+        "count": "1?",
+        "notes": "",
+        "raw": "H. nuchalis - 1?"
+      },
+      {
+        "number": "8",
+        "name": "",
+        "count": "1",
+        "notes": "",
+        "raw": "A. [illegible] - 1"
+      },
+      {
+        "number": "9",
+        "name": "N. [illegible]",
+        "count": "15-16 (13 new)",
+        "notes": "",
+        "raw": "N. [illegible] - 15-16 (13 new)"
+      },
+      {
+        "number": "10",
+        "name": "N. camurus",
+        "count": "2",
+        "notes": "",
+        "raw": "N. camurus - 2"
+      },
+      {
+        "number": "11",
+        "name": "N. [illegible]",
+        "count": "6",
+        "notes": "",
+        "raw": "N. [illegible] - 6"
+      },
+      {
+        "number": "12",
+        "name": "N. venustus",
+        "count": "3",
+        "notes": "",
+        "raw": "N. venustus - 3"
+      },
+      {
+        "number": "13",
+        "name": "N. umbratilis",
+        "count": "1",
+        "notes": "",
+        "raw": "N. umbratilis - 1"
+      },
+      {
+        "number": "14",
+        "name": "Ictalurus punctatus",
+        "count": "4",
+        "notes": "",
+        "raw": "Ictalurus punctatus - 4"
+      },
+      {
+        "number": "15",
+        "name": "Ictalurus natalis",
+        "count": "2",
+        "notes": "",
+        "raw": "Ictalurus natalis - 2"
+      },
+      {
+        "number": "16",
+        "name": "Noturus [illegible]",
+        "count": "2",
+        "notes": "*",
+        "raw": "* N. [illegible] - 2"
+      },
+      {
+        "number": "17",
+        "name": "N. [illegible]",
+        "count": "3",
+        "notes": "",
+        "raw": "N. [illegible] - 3"
+      },
+      {
+        "number": "18",
+        "name": "N. [illegible]",
+        "count": "3",
+        "notes": "",
+        "raw": "N. [illegible] - 3"
+      },
+      {
+        "number": "19",
+        "name": "N. [illegible]",
+        "count": "9",
+        "notes": "",
+        "raw": "N. [illegible] - 9"
+      },
+      {
+        "number": "20",
+        "name": "A. sayanus",
+        "count": "1",
+        "notes": "",
+        "raw": "A. sayanus - 1"
+      },
+      {
+        "number": "21",
+        "name": "F. olivaceus",
+        "count": "1",
+        "notes": "",
+        "raw": "F. olivaceus - 1"
+      },
+      {
+        "number": "22",
+        "name": "L. cyanellus",
+        "count": "2",
+        "notes": "",
+        "raw": "L. cyanellus - 2"
+      },
+      {
+        "number": "23",
+        "name": "L. megalotis",
+        "count": "2",
+        "notes": "",
+        "raw": "L. megalotis - 2"
+      },
+      {
+        "number": "24",
+        "name": "L. microlophus",
+        "count": "5",
+        "notes": "*",
+        "raw": "* L. microlophus - 5"
+      }
+    ],
+    "text": "Many larger released 'channel cat'; 1 largemouth observed. Additional marginal species notes difficult to read include: 'M. [illegible] 1 obs.; E. chlorosoma - 10; E. [illegible] - 1; E. [illegible] - 1; E. [illegible] - 8; P. [illegible] punctatus - 7; P. [illegible] - 1'. Asterisk note: '* 12-14 rays 3-4 non [illegible]'."
+  },
+  "page_3": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll. Act.#": "0137",
+    "Continent": "N. Am",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "",
+    "Ocean-Region/Const.": "",
+    "ST": "TN",
+    "Co": "Hardeman",
+    "Locality": "HATCHIE R AT TN18 NEAR BOLIVAR (NE SIDE OF ISLAND)",
+    "Date": "8/9/72",
+    "Time": "",
+    "Coll'rs": "",
+    "Method": "",
+    "H2O Temp": "",
+    "Current": "MOD",
+    "Width": "30-40",
+    "Depth": "2-6",
+    "Color": "",
+    "Substrate": "SAND, MUD, STONES",
+    "Veget.": "",
+    "Environs": "NATURAL WOODS",
+    "Comments": "Species LIST - 30"
+  },
+  "TRANSCRIPTION NOTES": "Overall legibility was mixed; many handwritten species names on page 2 were difficult to decipher. Page 1 is the 'NCSM Aquatic/Marine Field Data Sheet'; Page 2 is a handwritten 'Field Notes' sheet with a species list; Page 3 is a 'W.C. Starnes Collections' summary card. Specific uncertainties: (1) Page 1 'COLLECTORS' appears as 'Wc - 0137' (uncertain capitalization and whether this was intended as a collector name or simply the field number repeated). (2) Page 1 coordinates were present faintly but not legible—left as blank. (3) Page 1 'PRINCIPAL DRAINAGE' and 'BASIN' both appear to read 'Miss'; retained as written though placement may be off. (4) Page 2 header locality includes '(NE side island)'—parenthetical text preserved as best read. (5) Species list on page 2 contains numerous crossed-out items and check marks; crossed-out items were omitted per instructions. Several species names and counts were only partly legible; these entries include '[illegible]' placeholders in the 'raw' field and, where possible, tentative genus/species abbreviations with question marks. Counts for some items are uncertain (e.g., '1?' as written). (6) Additional marginal notes at the bottom right of page 2 list several Etheostoma spp. and other taxa, but many words are indistinct; these are recorded verbatim in the free-text block. (7) Page 3 'Comments' reads 'Species LIST - 30'; exact punctuation uncertain. Coordinates, H2O Temp, Method, and several other fields were blank on the forms."
+}

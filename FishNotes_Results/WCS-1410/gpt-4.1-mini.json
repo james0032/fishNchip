@@ -1,0 +1,66 @@
+{
+  "page_1": {
+    "PACIFIC/E.NOR/Wash.": "",
+    "Coll#": "1419",
+    "Location": "Beach N of Queets R., Jefferson Co., Wa.",
+    "Date": "2 July 1981",
+    "Collectors": "W & L Starnes",
+    "Species List": [
+      {
+        "No": "01",
+        "Species": "Microgadus proximus",
+        "Count": "2"
+      },
+      {
+        "No": "02",
+        "Species": "Amphistichus rhodoterus",
+        "Count": "6"
+      },
+      {
+        "No": "03",
+        "Species": "Hyperprosopon ellipticum",
+        "Count": "2"
+      },
+      {
+        "No": "04",
+        "Species": "Platichthys stellatus",
+        "Count": "1"
+      },
+      {
+        "No": "05",
+        "Species": "Psettichthys melanostictus",
+        "Count": "1"
+      }
+    ],
+    "Det": "WCS 12/81"
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": "",
+    "Coll. Act.#": "1410",
+    "Continent": "N. Am.",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Pacific / E Nor",
+    "ST": "Wa.",
+    "Co": "Jefferson",
+    "Locality": "Beach N of Queets R.",
+    "Date": "2 July 1981",
+    "Time": "21-2200",
+    "Coll'rs": "W. & L. S.",
+    "Method": "25' seine",
+    "H2O Temp": "62°",
+    "Current": "",
+    "Width": "",
+    "Depth": "1-3",
+    "Color": "sandy",
+    "Substrate": "sand",
+    "Veget.": "",
+    "Environs": "beach front",
+    "Comments": "",
+    "Footer Note": "Collection Lists Filed Separately by Drainage/System, Ocean-Region/Const., Continent/Country/ST. (Territorials)."
+  },
+  "TRANSCRIPTION NOTES": {
+    "page_1": "Form type: Species list card for W.C. Starnes Collections. All text was legible. The abbreviation 'W & L Starnes' likely refers to collectors.",
+    "page_2": "Form type: W.C. Starnes Collections card with handwritten entries. Some field labels refer to drainage, location, and environmental data. All handwritten text was legible except 'Current' and 'Width' fields which were left blank. Degree symbol in H2O Temp is interpreted from handwritten '62°'.",
+    "General": "Numbers in species list correspond to each species. No overlapping or crossed-out text."
+  }
+}

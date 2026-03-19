@@ -1,0 +1,50 @@
+{
+  "TRANSCRIPTION NOTES": "All pre-printed and handwritten text was legible. Page 1 is a typed species list card with specimen counts and notes. Page 2 is a W.C. Starnes Collections summary card — all handwritten fields were clear, but the word 'ulocentra' in the comments may be a taxonomic reference or field note. Both pages reference the same collection (#852) and site. Legible abbreviations: 'd/c' and '\"' in notes column on species list. 'd/c' likely denotes 'data collected'.",
+  "page_1": {
+    "Coll#": "852",
+    "Location": "Trace Fork at Labascus by Rt 501 3.3 mi E US 127 jct, Casey Co., Ky.",
+    "Date": "23 Oct 1977",
+    "Collectors": "W. & L. Starnes",
+    "Species_List": [
+      {"number": "01", "name": "Campostoma anomalum", "count": "1", "notes": "d/c"},
+      {"number": "02", "name": "Hybopsis amblops", "count": "1", "notes": ""},
+      {"number": "03", "name": "Notropis ardens", "count": "2", "notes": "d/c"},
+      {"number": "04", "name": "N. cornutus", "count": "1", "notes": "\""},
+      {"number": "05", "name": "N. leuciodus", "count": "4", "notes": ""},
+      {"number": "06", "name": "Moxostoma erythrurum", "count": "2", "notes": "d/c"},
+      {"number": "07", "name": "Noturus elegans", "count": "3", "notes": ""},
+      {"number": "08", "name": "Etheostoma barbouri", "count": "19", "notes": ""},
+      {"number": "09", "name": "E. bellum", "count": "3", "notes": ""},
+      {"number": "10", "name": "E. blenniodes", "count": "1", "notes": "d/c"},
+      {"number": "11", "name": "E. caeruleum", "count": "2", "notes": "\""},
+      {"number": "12", "name": "E. flabellare", "count": "7", "notes": ""},
+      {"number": "13", "name": "E. (Ulocentra) sp.", "count": "2", "notes": ""}
+    ],
+    "Species_Determination": "Det WCS 6/81"
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll. Act.#": "852",
+      "Continent": "N. Am.",
+      "Country": "USA",
+      "Drainage/System/Subsyst.": "Ohio",
+      "Ocean-Region/Const.": "Green",
+      "ST": "Ky.",
+      "Co": "Casey",
+      "Locality": "Trace Fork at Labascus by Rt 501 3.3 mi E US 127",
+      "Date": "23 Oct 1977",
+      "Time": "1900",
+      "Coll'rs": "W.D.L.S.",
+      "Method": "seine",
+      "H2O Temp": "55°",
+      "Current": "moderate",
+      "Width": "10'",
+      "Depth": "1-2'",
+      "Color": "clear",
+      "Substrate": "bedrock, scattered gravel",
+      "Veget.": "",
+      "Environs": "ripar. bush",
+      "Comments": "ulocentra along gravel - bedrock interface (only 2 seen)"
+    }
+  }
+}

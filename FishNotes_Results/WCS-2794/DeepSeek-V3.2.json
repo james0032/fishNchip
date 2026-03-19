@@ -1,0 +1,84 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1: Form is 'NCSM Aquatic/Marine Field Data Sheet' (Revised Jan 2001). Text is generally legible. The 'LAT/LONG' field shows start and end coordinates separated by an arrow; transcribed with ' / '. The values for 'STREAM WIDTH / MAX DEPTH' and 'CURRENT' are written above the printed lines. Some field values (e.g., parts of 'LOCALITY') are written in small, slightly cramped handwriting. The 'METHOD CAPTURE' text uses a caret (^) to continue onto the second line, as per the instruction. Page 2: Form is a free-form species list/notes page. It appears to be a continuation from page 1. Handwriting is generally clear. Entries are structured as a numbered list of species with counts and notes. Some species entries have additional notes (e.g., 'saved' for #2, stomach contents for #4 and #5). The word 'Continued' at the top indicates this is an extension of the 'ADD. NOTES/SPECIES LISTS ETC.' section from the front page. This content is transcribed as an array of objects under a 'species_list' key.",
+  "page_1": {
+    "DATE": "22 OCT 2003",
+    "TIME": "1100-1300",
+    "FIELD#": "WCS-5007",
+    "REGIONAL DATA": {
+      "freshwater": {
+        "ST": "FL",
+        "CO": "Liberty",
+        "DRAINAGE": "Apalachicola"
+      },
+      "marine": {
+        "OCEAN-REGION": "",
+        "SUB-REGION/COUNTY": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "Hogtown Bayou at N end of FR 127, NE Sumatra (approx 1.3 km S of US 90 & SR 267 jet.)",
+      "HABITAT": "creek, tannic, spring-fed tributary to Econfina Creek system",
+      "LAT/LONG": "30.05167, -84.98333 / 30.05056, -84.98306",
+      "DEPTH / TOPO": "",
+      "METHOD CAPTURE": "15' bag seine ^  1/4\" mesh",
+      "ASSOC. FAUNA": "",
+      "OTHER COLL'RS": "",
+      "STREAM WIDTH / MAX DEPTH": "3 m / 1 m",
+      "CURRENT": "sluggish",
+      "SALINITY": "fresh",
+      "OTHER": ""
+    },
+    "ECOLOGICAL DATA": {
+      "SUBSTRATE": "sand, silt",
+      "COVER": "some sub. veg.; brush",
+      "TEMP": "20.8 C",
+      "pH": "7.4",
+      "DO": "6.4 ppm",
+      "SPEC. COND.": "",
+      "VEGETATION": "Cabomba, Ceratophyllum"
+    },
+    "ACC.#": "Acc. 20030169",
+    "COLLECTORS": "W.C. Starnes, D.A. Neely, R.L. Mayden"
+  },
+  "page_2": {
+    "text": "Continued",
+    "species_list": [
+      {
+        "number": "1",
+        "name": "Ameiurus natalis",
+        "count": "4",
+        "notes": "juvs.; 1 saved"
+      },
+      {
+        "number": "2",
+        "name": "Lepomis auritus",
+        "count": "3",
+        "notes": "saved"
+      },
+      {
+        "number": "3",
+        "name": "Lepomis macrochirus",
+        "count": "15",
+        "notes": ""
+      },
+      {
+        "number": "4",
+        "name": "Lepomis punctatus",
+        "count": "3",
+        "notes": "stomachs full of gastropods; 1 saved"
+      },
+      {
+        "number": "5",
+        "name": "Lepomis marginatus",
+        "count": "10",
+        "notes": "stomachs full of gastropods"
+      },
+      {
+        "number": "6",
+        "name": "Lepomis microlophus",
+        "count": "2",
+        "notes": ""
+      }
+    ]
+  }
+}

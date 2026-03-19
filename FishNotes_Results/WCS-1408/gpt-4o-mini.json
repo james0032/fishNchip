@@ -1,0 +1,48 @@
+{
+  "TRANSCRIPTION NOTES": "The forms were generally clear but some characters in the second page were slightly smudged. The species name 'Salmo clarki clarki' had a bit of smearing, but was readable. 'C. rhotheus' had a faint ink trail, making the last part a bit unclear. The forms were identified as W.C. Starnes Collections cards.",
+  "page_1": {
+    "Coll#": "1408",
+    "Locality": "Waddell Cr. 3 mi NW Littlerock, Thurston Co., Wa.",
+    "Date": "2 July 1981",
+    "Collectors": "W & L Starnes",
+    "Species": [
+      {
+        "number": "01",
+        "name": "Salmo clarki clarki",
+        "count": "4"
+      },
+      {
+        "number": "02",
+        "name": "S. gairdneri",
+        "count": "2"
+      },
+      {
+        "number": "03",
+        "name": "Cottus gulosus",
+        "count": "4"
+      },
+      {
+        "number": "04",
+        "name": "C. rhotheus",
+        "count": "5"
+      }
+    ]
+  },
+  "page_2": {
+    "Continent": "N.Am",
+    "Country": "USA",
+    "ST": "Wa.",
+    "Co": "Thurston",
+    "Locality": "Waddell G. 3 mi NW Littlerock",
+    "Date": "2 July 1981",
+    "Method": "seine",
+    "H2O Temp": "65°",
+    "Current": "",
+    "Width": "2-3",
+    "Depth": ".53",
+    "Color": "Clear",
+    "Substrate": "Cobble-gravel-sand",
+    "Environs": "Conif. forest",
+    "Comments": "several S. gairdneri"
+  }
+}

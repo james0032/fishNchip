@@ -1,0 +1,191 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+    "DATE": "22 Oct 1977",
+    "TIME": "",
+    "FIELD#": "WCS-0847",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": "Miss.",
+        "RIVER SUBBASINS": "ohio; Cumb., Big S. Fk., L. S. Fk.",
+        "COUNTRY": "USA",
+        "ST./PROV.": "KY (date upgraded 9/00 wcs)"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "McCreary - Wayne",
+      "MAP SHEET": "",
+      "LOCALITY": "Little South Fk. R. at Freedom Church Ford, 2.1 air mi SSW confl. Little + Big South Fks, 8.6 air mi NW Whitley City",
+      "LAT": "36.7899",
+      "LONG": "84.59680",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W. C. & L. B. Starnes"
+    },
+    "METHOD CAPTURE": "",
+    "DEPTH CAPTURE": "",
+    "PRESERVATIVE": "",
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "form_type": "W.C. Starnes Collections card",
+    "Coll. Act.#": "847",
+    "Continent": "N. AM",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "CUMB./B.S. FK",
+    "Ocean-Region/Const.": "",
+    "ST": "KY",
+    "Co": "WAYNE/McCREARY",
+    "Locality": "LITTLE SOUTH FORK CUMB. R AT FREEDOM CHURCH FORD, MONTICELLO",
+    "Date": "10/22/77",
+    "Time": "",
+    "Coll'rs": "W & L S",
+    "Method": "SEINE",
+    "H2O Temp": "52",
+    "Current": "MOD-FAST",
+    "Width": "60-80'",
+    "Depth": ".5-4'",
+    "Color": "CLEAR",
+    "Substrate": "RUBBLE - GRAVEL , BEDROCK",
+    "Veget.": "JUSTICIA",
+    "Environs": "DECID. FOREST",
+    "Comments": "PEGIAS OCCURRING IN TOP OF RIFFLE ON W. SIDE 8 DEEP MOD. CURRENT ON DARK SAND"
+  },
+  "page_3": {
+    "form_type": "Species list card",
+    "header": "CUMBERLAND/BIG S FK/L S FK",
+    "Coll#": "847",
+    "Locality": "Little South Fork at Freedom Church Ford @ 14 air mi E Monticello, Wayne-McCreary cos., 22 Oct 1977. W & L Starnes",
+    "species_list": [
+      {
+        "no": "01",
+        "name": "Campostoma anomalum",
+        "count": "2",
+        "notes": "d/c"
+      },
+      {
+        "no": "02",
+        "name": "Notropis ardens",
+        "count": "17",
+        "notes": "d/c"
+      },
+      {
+        "no": "03",
+        "name": "N. atherinoides",
+        "count": "11",
+        "notes": ""
+      },
+      {
+        "no": "04",
+        "name": "N. cornutus",
+        "count": "6",
+        "notes": "d/c"
+      },
+      {
+        "no": "05",
+        "name": "N. galacturus",
+        "count": "17",
+        "notes": ""
+      },
+      {
+        "no": "06",
+        "name": "N. photogenis",
+        "count": "3",
+        "notes": ""
+      },
+      {
+        "no": "07",
+        "name": "N. rubellus",
+        "count": "2",
+        "notes": "d/c"
+      },
+      {
+        "no": "08",
+        "name": "N. telescopus",
+        "count": "8",
+        "notes": "d/c"
+      },
+      {
+        "no": "09",
+        "name": "N. sp. (cf procne)",
+        "count": "1",
+        "notes": ""
+      }
+    ]
+  },
+  "page_4": {
+    "form_type": "Species list card (cont.)",
+    "Coll#": "847",
+    "species_list": [
+      {
+        "no": "10",
+        "name": "Pimephales notatus",
+        "count": "8",
+        "notes": "d/c"
+      },
+      {
+        "no": "11",
+        "name": "Cottus carolinae",
+        "count": "2",
+        "notes": "f/c"
+      },
+      {
+        "no": "12",
+        "name": "Etheostoma blennioides",
+        "count": "1",
+        "notes": "f/c"
+      },
+      {
+        "no": "13",
+        "name": "E. camurum",
+        "count": "2",
+        "notes": "d/c"
+      },
+      {
+        "no": "14",
+        "name": "E. caeruleum",
+        "count": "5",
+        "notes": "d/c"
+      },
+      {
+        "no": "15",
+        "name": "E. maculatum",
+        "count": "5",
+        "notes": ""
+      },
+      {
+        "no": "16",
+        "name": "E. obeyense",
+        "count": "1",
+        "notes": "d/c"
+      }
+    ],
+    "Determiner": "Det WCS 1977"
+  },
+  "TRANSCRIPTION NOTES": "Form types: page 1 = NCSM Aquatic/Marine Field Data Sheet; page 2 = W.C. Starnes Collections card; pages 3–4 = species list cards. Several handwritten elements were difficult to read. Page 1 regional section: the relationship between 'PRINCIPAL DRAINAGE' and 'BASIN (entering sea)' is unclear; text read as 'Miss.'; 'RIVER SUBBASINS' contains two lines that were combined here as 'ohio; Cumb., Big S. Fk., L. S. Fk.'. Page 1 locality contains distances that were hard to confirm; transcribed as best as legible. Page 1 latitude and longitude were faint; interpreted as 36.7899 and 84.59680; values may contain minor digit errors. Note near ST./PROV. ('date upgraded 9/00 wcs') included with that field. Page 2 locality line had stray 'MONTICELLO' and other faint words; only the clearly legible parts were transcribed. Page 2 comments were written in all caps; 'PEGIAS' retained as written; the phrase '8 DEEP' likely means 8 in. deep but was left exactly as written. Page 3 species no. 08 appeared slightly misspelled on the card; it likely refers to Notropis telescopus but the original letters were ambiguous; recorded here as 'N. telescopus'. Page 4 notes for Cottus carolinae read as 'f/c' (uncertain). Overall, blanks were left empty where no information was provided."
+}

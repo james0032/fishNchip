@@ -1,0 +1,90 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": {
+      "form_type": "NCSM Aquatic/Marine Field Data Sheet",
+      "uncertainties": "Some abbreviations and handwritten words were difficult to fully decipher, including entries under 'BASIN (entering sea)' and 'RIVER SUBBASINS' in Regional Data. Latitude and longitude coordinates were partially scattered around the locality field.",
+      "handwriting_legibility": "Generally clear, but portions of the 'COUNTIES' and 'LOCALITY' fields had handwriting that merged with coordinates written below, requiring interpretation."
+    },
+    "page_2": {
+      "form_type": "W.C. Starnes Collections card",
+      "uncertainties": "Handwriting is cursive and somewhat compressed; 'Method' and environmental fields were left blank. Collection number includes a mix of digits and letters that were interpreted as '0017...V'.",
+      "handwriting_legibility": "Moderate, readable with some effort especially for locality and collectors' field."
+    }
+  },
+  "page_1": {
+    "DATE": "7 Aug 1969",
+    "TIME": "",
+    "FIELD#": "WCS-0017",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE": {
+          "BASIN (entering sea)": "Miss.",
+          "RIVER SUBBASINS": "Ohio/Combs. Big 5. Fk"
+        },
+        "COUNTRY": "USA",
+        "ST./PROV.": "TNN"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": "Upgraded 9/14/69 WCS"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Pikatt",
+      "MAP SHEET": "",
+      "LOCALITY": "Rock Co. at TN 154 Ca. 13 air mi NE Jamestown",
+      "LAT": "36.5785 N",
+      "LONG": "84.7856 W",
+      "OTHER COORDS": "0101 - 210",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "",
+      "COLLECTORS": "W.C. Starnes, R.W. Bouland",
+      "METHOD CAPTURE": "",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2126",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": ""
+  },
+  "page_2": {
+    "W.C. STARNES COLLECTIONS": {
+      "Coll#": "0017...V",
+      "Drainage/System": "Comb.",
+      "St": "TN",
+      "Co": "Pickett",
+      "Locality": "Rock Co. - tn/154",
+      "Date": "7 Aug 1969",
+      "Time": "",
+      "Coll'rs": "W.C. Starnes, R.W. Bouland",
+      "Method": "",
+      "H2O Temp": "",
+      "Current": "",
+      "Width": "",
+      "Depth": "",
+      "Substrate": "",
+      "Veget.": "",
+      "Color": "",
+      "Shore": "",
+      "Comments": "6 (species list attached)"
+    }
+  }
+}

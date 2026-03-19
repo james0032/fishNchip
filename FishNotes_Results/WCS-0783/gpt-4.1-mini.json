@@ -1,0 +1,162 @@
+{
+  "TRANSCRIPTION NOTES": {
+    "page_1": "NCSM Aquatic/Marine Field Data Sheet. Some handwritten text is difficult to decipher fully, especially locality details and some notes under ADD. NOTES/SPECIES LISTS ETC. Field # WCS-0783. Date is partially uncertain '1-2 Jul 1977'. Country and continent abbreviations used (e.g., N. Am., TX).",
+    "page_2": "W.C. Starnes Collections card with species list typed; handwritten notes annotations present. Some abbreviations and handwritten notes partially ambiguous (e.g., locality details and notes related to numbers and 'Ca#'). Some species names abbreviated or abbreviated genus names. Some parts of the species list column headers are rotated 90 degrees and handwritten notes added. Species counts typed. Some notes on right margin and top left handwritten."
+  },
+  "page_1": {
+    "DATE": "1-2 Jul 1977",
+    "TIME": "",
+    "FIELD#": "WCS-0783",
+    "REGIONAL DATA": {
+      "FOR FRESHWATER ONLY": {
+        "CONTINENT": "N. Am.",
+        "PRINCIPAL DRAINAGE BASIN (entering sea)": "San Antonio Bay",
+        "RIVER SUBBASINS": "Guadalupe",
+        "COUNTRY": "N. Am",
+        "ST./PROV.": "TX"
+      },
+      "FOR MARINE ONLY": {
+        "OCEAN": "",
+        "OCEAN SUBBASIN": "",
+        "COUNTRY (if coastal collection)": "",
+        "ST./PROV.": "Data req. 10/5/87"
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTIES": "Kerr",
+      "MAP SHEET": "",
+      "LOCALITY": "Guadalupe R. below dam, below Kerrville St. Park, ca. 4.5 mi SE Kerrville",
+      "LAT": "29.9850 N",
+      "LONG": "94.1067 W",
+      "OTHER COORDS": "",
+      "VESSEL": "",
+      "CRUISE": "",
+      "STA#": "",
+      "PERMIT": "TX POW",
+      "COLLECTORS": "W. C. & L. B. Starnes",
+      "METHOD CAPTURE": "5 min",
+      "DEPTH CAPTURE": "",
+      "PRESERVATIVE": ""
+    },
+    "ECOLOGICAL DATA": {
+      "GENERAL HABITAT": "",
+      "ELEV.": "",
+      "STREAM WIDTH": "",
+      "MAX DEPTH": "",
+      "CURRENT": "",
+      "COLOR": "",
+      "TEMP": "",
+      "SALINITY": "",
+      "TIDE": "",
+      "BOTTOM TYPE": "",
+      "VEGETATION": "",
+      "SHORE TYPE": ""
+    },
+    "ACC.#": "2176",
+    "ADD. NOTES/SPECIES LISTS ETC. on back": "old # 5m/60-3"
+  },
+  "page_2": {
+    "System/Drainage": "N. Am. St. Tx. W. C. STARNES",
+    "Coll'rs": "W. C. Starnes",
+    "Date": "7/1-2/77 20 series",
+    "Time": "",
+    "Locality": "Guadalupe R. below dam, Kerrville St. Park",
+    "H2O Temp": "",
+    "Current": "",
+    "Width": "",
+    "Depth": "",
+    "Substrate": "gravel",
+    "Veget.": "non",
+    "Shore": "no",
+    "Species List": [
+      {
+        "No.": 1,
+        "Species": "Alosa chrysochloris",
+        "Ca#": 8
+      },
+      {
+        "No.": 10,
+        "Species": "Campostoma anomalum",
+        "Ca#": 2
+      },
+      {
+        "No.": 12,
+        "Species": "Notropis amabilis",
+        "Ca#": ""
+      },
+      {
+        "No.": 10,
+        "Species": "N. blennius",
+        "Ca#": ""
+      },
+      {
+        "No.": 4,
+        "Species": "Volucellus",
+        "Ca#": ""
+      },
+      {
+        "No.": 23,
+        "Species": "Venustus",
+        "Ca#": ""
+      },
+      {
+        "No.": 11,
+        "Species": "Pimephales vigilax",
+        "Ca#": ""
+      },
+      {
+        "No.": 2,
+        "Species": "Species coroygestum",
+        "Ca#": ""
+      },
+      {
+        "No.": 4,
+        "Species": "Moxostoma punctatus",
+        "Ca#": ""
+      },
+      {
+        "No.": 4,
+        "Species": "Ictailurus olivaceas (= olivaceus?)",
+        "Ca#": ""
+      },
+      {
+        "No.": 3,
+        "Species": "Pylodictus affinis",
+        "Ca#": ""
+      },
+      {
+        "No.": 3,
+        "Species": "Gambusia auritus",
+        "Ca#": ""
+      },
+      {
+        "No.": 3,
+        "Species": "Lepomis auritus",
+        "Ca#": ""
+      },
+      {
+        "No.": 3,
+        "Species": "Micropterus salmoids",
+        "Ca#": ""
+      },
+      {
+        "No.": 5,
+        "Species": "M. treculi (4 juvs) (1 juv)",
+        "Ca#": ""
+      }
+    ],
+    "Herps": [
+      "Etheostoma lepidum",
+      "Percina caprodes carbonaria",
+      "Graptemys geographica",
+      "Gastrophryne olivacea",
+      "E. lepidum Blackburn"
+    ],
+    "Notes": {
+      "Method": "seine",
+      "Collrs": "W. C. Starnes",
+      "ID by": "Lacy 1/2 400",
+      "Additional handwritten notes": "small; varied; 6-7 kilos"
+    }
+  }
+}

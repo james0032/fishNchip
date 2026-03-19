@@ -1,0 +1,59 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 is a standard 'NCSM Aquatic/Marine Field Data Sheet' with sections for REGIONAL DATA, LOCALE DATA, and ECOLOGICAL DATA. Page 2 is the reverse of the same form, used for species list and notes. The handwriting is generally clear. Ambiguities: 1) The date could be '04 Aug 2004' or '04 Aug 2006' - '2004' is more consistent with writing style. 2) The LOCALITY field likely combines the text on the line and the handwritten addition 'RIVER' above the line. 3) The LAT/LONG field appears to contain start coordinates (35°15.23' N, 82° 15.43' W) and end coordinates (35° 15.22' N, 82° 15.43' W) on two lines; interpreted as a start/end pair. 4) The species names on page 2 are handwritten; 'Brim' is likely an abbreviation for 'Bream' and 'Am. eel' for 'American eel'. 5) The METHOD CAPTURE field includes text above the line.",
+  "page_1": {
+    "DATE": "04 Aug 2004",
+    "TIME": "1530",
+    "FIELD#": "WCS-12407",
+    "REGIONAL DATA": {
+      "freshwater": {
+        "Drainage": "Savannah R."
+      },
+      "marine": {
+        "Ocean": "",
+        "Subregion": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "RIVER BULLARDS CREEK (at Old Hwy 64 bridge & upstream)",
+      "LAT/LONG": "35°15.23'N, 82° 15.43'W / 35° 15.22'N, 82° 15.43'W",
+      "METHOD CAPTURE": "Backpack electrofisher (Smith-Root model 12-A).",
+      "ENVIRONS": ""
+    },
+    "ECOLOGICAL DATA": {
+      "STREAM WIDTH": "6-8 m",
+      "MAX DEPTH": "0.7 m",
+      "CURRENT": "fast",
+      "SALINITY": "",
+      "H2O TEMP": "20°C",
+      "pH": "",
+      "SECCHI DEPTH": "",
+      "COLLECTING TIME": ""
+    },
+    "ACC.#": ""
+  },
+  "page_2": {
+    "ADD. NOTES/SPECIES LISTS ETC.": {
+      "species_list": [
+        {
+          "number": "1",
+          "species": "Brim (juveniles)",
+          "count": "3",
+          "notes": ""
+        },
+        {
+          "number": "2",
+          "species": "Sunfish sp.",
+          "count": "4",
+          "notes": "juveniles"
+        },
+        {
+          "number": "3",
+          "species": "Am. eel",
+          "count": "1",
+          "notes": "subadult"
+        }
+      ],
+      "text": "Site heavily eroded by recent heavy rain, many deep silted pools. Species diversity low."
+    }
+  }
+}

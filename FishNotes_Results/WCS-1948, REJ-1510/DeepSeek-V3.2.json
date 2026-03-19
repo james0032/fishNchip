@@ -1,0 +1,137 @@
+{
+  "page_1": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet (Front)",
+    "DATE": "26 JAN 1991",
+    "TIME": "1000-1600",
+    "FIELD#": "WCS-11441",
+    "REGIONAL DATA": {
+      "FRESH WATER": {
+        "CONTINENT": "N. America",
+        "COUNTRY": "USA",
+        "STATE": "SC",
+        "DRAINAGE": "Saluda River Drainage"
+      },
+      "MARINE": ""
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "COUNTY": "Anderson",
+      "LOCALITY": "Saluda River at US Hwy 178 bridge ca. 5.8 miles NW of Pelzer and ca. 1.9 miles SW of Ware Place",
+      "LAT/LONG": "34.7033°N, 082.5226°W / 34.6898°N, 082.5364°W",
+      "METHOD CAPTURE": "Seine - 1.2 m, 6.1 m length (1/4\" mesh); dip net (small, fine mesh)",
+      "STREAM WIDTH": "ca. 40-45 m",
+      "MAX DEPTH": "1.5 m (ca.)",
+      "CURRENT": "mod-fast",
+      "SALINITY": ""
+    },
+    "ECOLOGICAL DATA": {
+      "TEMP": "Water 13°C",
+      "CURRENT": "moderately fast",
+      "SUBSTRATE": "Bedrock/boulders, sand, silt",
+      "COLOR": "slight stain (muddy) after rain yesterday",
+      "VEGETATION": "filamentous algae on rocks",
+      "ENVIRONS": "",
+      "PH": "",
+      "D.O.": "",
+      "SALINITY": ""
+    },
+    "ACC.#": "1991-0040"
+  },
+  "page_2": {
+    "form_type": "NCSM Aquatic/Marine Field Data Sheet (Back) - Notes and Species List",
+    "ADD. NOTES/SPECIES LISTS ETC.": {
+      "text": "Collection WCS-11441 part of: (1) NCSM general collection (2) USGS / UNC study of Saluda River fishes.",
+      "species_list": [
+        {
+          "number": "1",
+          "species": "Notropis lutipinnis",
+          "count": "22",
+          "notes": "Juvs., YOY"
+        },
+        {
+          "number": "2",
+          "species": "Notropis asperifrons",
+          "count": "2",
+          "notes": "YOY"
+        },
+        {
+          "number": "3",
+          "species": "Notropis scepticus",
+          "count": "15",
+          "notes": "YOY, juvs."
+        },
+        {
+          "number": "4",
+          "species": "Lythrurus ardens",
+          "count": "1",
+          "notes": "YOY"
+        },
+        {
+          "number": "5",
+          "species": "Pteronotropis hypselopterus",
+          "count": "5",
+          "notes": "YOY, juvs."
+        },
+        {
+          "number": "6",
+          "species": "Cyprinella galactura",
+          "count": "9",
+          "notes": "Juvs."
+        },
+        {
+          "number": "7",
+          "species": "Nocomis leptocephalus",
+          "count": "4",
+          "notes": "YOY"
+        },
+        {
+          "number": "8",
+          "species": "Hyperteilium etowanum",
+          "count": "14",
+          "notes": "Juvs., YOY"
+        },
+        {
+          "number": "9",
+          "species": "Lepomis auritus",
+          "count": "3",
+          "notes": "YOY"
+        },
+        {
+          "number": "10",
+          "species": "Lepomis gulosus",
+          "count": "4",
+          "notes": "Juvs."
+        }
+      ]
+    }
+  },
+  "page_3": {
+    "form_type": "W.C. Starnes Collections Card",
+    "Coll. Act.#": "11441",
+    "Continent": "N. America",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Saluda River Drainage",
+    "Ocean-Region/Const.": "",
+    "ST": "SC",
+    "Co": "Anderson",
+    "Locality": "Saluda River at US Hwy 178 bridge ca. 5.8 miles NW of Pelzer and ca. 1.9 miles SW of Ware Place",
+    "Date": "26 Jan 91",
+    "Time": "1000-1600",
+    "Coll'rs": "Rohde, F., Arndt, R., Quattro, J.",
+    "Method": "Seine, dip net",
+    "H2O Temp": "13°C",
+    "Current": "mod-fast",
+    "Width": "ca. 40-45 m",
+    "Depth": "1.5 m",
+    "Color": "slight stain",
+    "Substrate": "Bedrock/boulders, sand, silt",
+    "Veget.": "filamentous algae",
+    "Environs": "",
+    "Comments": "See field data sheet & species list for more detail"
+  },
+  "TRANSCRIPTION NOTES": [
+    "Page 1: All fields legible. 'Saluda River Drainage' in REGIONAL DATA section spans two lines but was transcribed as a single string. LAT/LONG includes two coordinate pairs separated by a slash as per the instruction; the first pair is associated with 'START' and the second with 'END' on the form.",
+    "Page 2: Species list transcribed as an array. The abbreviation 'YOY' and 'juvs.' appear in notes. The 'ADD. NOTES/SPECIES LISTS ETC.' section includes a text field and a separate species_list array.",
+    "Page 3: Collection card transcribed. 'Coll. Act.#' is interpreted as 'Coll. Act.#' from the card. The 'Date' field on the card uses a two-digit year ('91'), transcribed as written. 'Method' is abbreviated. All text is legible.",
+    "General: No crossed-out text was observed. No values were inferred; all fields left blank on the forms are represented as empty strings."
+  ]
+}

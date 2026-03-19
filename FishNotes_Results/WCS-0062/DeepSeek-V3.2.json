@@ -1,0 +1,125 @@
+{
+  "TRANSCRIPTION NOTES": "Page 1 appears to be a structured 'NCSM Aquatic/Marine Field Data Sheet' form, mostly typed with some handwritten entries. The printed field label 'FIELD#' is unclear due to dark shading. The handwritten locality text on the two 'LOCALITY' lines is partially obscured by a stamp. The handwriting for 'METHOD CAPTURE' is somewhat smudged, but the reading is reasonably confident. The 'WIDTH / MAX DEPTH' values appear to be written as '10m+ / 0.4m', but the '10m+' notation is unusual. 'SALINITY' is checked as 'slight' on the marine side. 'VEGETATION' is handwritten and legible. Page 2 contains a printed 'SPECIMEN DATA' card, likely a 'W.C. Starnes Collections card'. Most fields are typed or stamped, with some handwritten entries. The handwriting for the depth value '0.5' is clear but small. The 'COMMENTS' field is typed and fully legible. Page 3 is a typed species list titled 'ADDITIONAL DATA', representing the specimen tally from the collection. All text is typed and completely legible, with 'No.' likely abbreviating 'Number'. No significant legibility issues were encountered on any page.",
+  "page_1": {
+    "DATE": "26 MAR 2014",
+    "TIME": "0945-1115",
+    "FIELD#": "WCS-13038",
+    "REGIONAL DATA": {
+      "Freshwater": {
+        "DRAINAGE": "Cape Fear River Basin"
+      },
+      "Marine": {
+        "ESTUARINE REGION": "",
+        "CONSTITUENCY": ""
+      }
+    },
+    "LOCALE DATA/COLLECTING INFORMATION": {
+      "LOCALITY": "Marsh grass habitat on the W side of the ICW, appx 100 m upstream of the US 17 bridge, at the N end of Topsail Island. Pender Co., NC (33.95478, -77.61194).",
+      "LAT/LONG": "33.95478 / -77.61194",
+      "METHOD CAPTURE": "20' bag seine, 1/8\" mesh",
+      "COLLECTORS": "W.C. Starnes & A.R. Bogan"
+    },
+    "ECOLOGICAL DATA": {
+      "WIDTH / MAX DEPTH": "10m+ / 0.4m",
+      "CURRENT": "sluggish",
+      "SUBSTRATE": "mud",
+      "SALINITY": "slight",
+      "VEGETATION": "Spartina marsh"
+    },
+    "ACC.#": "",
+    "ADD. NOTES/SPECIES LISTS ETC.": "On back"
+  },
+  "page_2": {
+    "Coll. Act.#": "WCS-13038",
+    "Continent": "North America",
+    "Country": "USA",
+    "Drainage/System/Subsyst.": "Cape Fear River Basin",
+    "Ocean-Region/Const.": "NW Atlantic",
+    "ST": "NC",
+    "Co": "Pender",
+    "Locality": "Marsh grass habitat on the W side of the ICW, appx 100 m upstream of the US 17 bridge, at the N end of Topsail Island.",
+    "Date": "26 March 2014",
+    "Time": "0945-1115",
+    "Coll'rs": "W.C. Starnes & A.R. Bogan",
+    "Method": "20' bag seine, 1/8\" mesh",
+    "H2O Temp": "",
+    "Current": "sluggish",
+    "Width": "10 m",
+    "Depth": "0.5 m",
+    "Color": "",
+    "Substrate": "mud",
+    "Veget.": "Spartina",
+    "Environs": "Marsh",
+    "Comments": "Backpack seine; tide at slack high; salinity slight; 11 species; see back for sp list. A few shrimp and crabs."
+  },
+  "page_3": {
+    "ADDITIONAL DATA": [
+      {
+        "No.": "1",
+        "Species Name": "Opsanus tau",
+        "Count": "2",
+        "Notes": "Larvae"
+      },
+      {
+        "No.": "2",
+        "Species Name": "Gobiosoma bosc",
+        "Count": "5",
+        "Notes": ""
+      },
+      {
+        "No.": "3",
+        "Species Name": "Cynoscion regalis",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "No.": "4",
+        "Species Name": "Leiostomus xanthurus",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "No.": "5",
+        "Species Name": "Micropogonias undulatus",
+        "Count": "3",
+        "Notes": ""
+      },
+      {
+        "No.": "6",
+        "Species Name": "Menidia beryllina",
+        "Count": "6",
+        "Notes": ""
+      },
+      {
+        "No.": "7",
+        "Species Name": "Lagodon rhomboides",
+        "Count": "5",
+        "Notes": ""
+      },
+      {
+        "No.": "8",
+        "Species Name": "Syngnathus spp.",
+        "Count": "1",
+        "Notes": "Pipefish"
+      },
+      {
+        "No.": "9",
+        "Species Name": "Gambusia affinis",
+        "Count": "2",
+        "Notes": ""
+      },
+      {
+        "No.": "10",
+        "Species Name": "Fundulus heteroclitus",
+        "Count": "1",
+        "Notes": ""
+      },
+      {
+        "No.": "11",
+        "Species Name": "Fundulus majalis",
+        "Count": "1",
+        "Notes": ""
+      }
+    ]
+  }
+}
