@@ -181,5 +181,990 @@
     "lat": 34.8884971,
     "lon": -79.0722541,
     "display": "Lumber Bridge, Robeson County, North Carolina, United States"
+  },
+  "search:Dan R. 1416, Stokes County, North Carolina:us": {
+    "lat": 36.4322548,
+    "lon": -80.2753613,
+    "display": "1416, Dan River Shores Road, Dan River Shores, Stokes County, North Carolina, 27016, United States"
+  },
+  "search:/ Waccamaw N shore, Columbus County, North Carolina:us": null,
+  "search:Columbus County, North Carolina:us": {
+    "lat": 34.2814497,
+    "lon": -78.666593,
+    "display": "Columbus County, North Carolina, United States"
+  },
+  "search:Long G. - NC 16, Mecklenburg County, North Carolina:us": null,
+  "search:Mecklenburg County, North Carolina:us": {
+    "lat": 35.2356385,
+    "lon": -80.8139485,
+    "display": "Mecklenburg County, North Carolina, United States"
+  },
+  "search:Lake Wylie, Mecklenburg County, North Carolina:us": {
+    "lat": 35.110422,
+    "lon": -81.0538064,
+    "display": "Lake Wylie, York County, South Carolina, United States"
+  },
+  "search:Mississippi:us": {
+    "lat": 32.9715285,
+    "lon": -89.7348497,
+    "display": "Mississippi, United States"
+  },
+  "search:Swamp off TN 89 near Palmersville, Weakley County, Tennessee:us": null,
+  "search:Weakley County, Tennessee:us": {
+    "lat": 36.2902404,
+    "lon": -88.7263475,
+    "display": "Weakley County, West Tennessee, Tennessee, United States"
+  },
+  "search:Conasauga R (2 locations) Isle above RR bridge + at TN 74, Polk/Bradley County, Tennessee:us": null,
+  "search:Polk/Bradley County, Tennessee:us": {
+    "lat": 35.1538304,
+    "lon": -84.8590644,
+    "display": "Polk County Avenue Northeast, Bradley County, East Tennessee, Tennessee, 37311, United States"
+  },
+  "search:Conasauga R. at Minnewawa Cr., Polk County, Alabama:us": null,
+  "search:Polk County, Alabama:us": {
+    "lat": 30.8159126,
+    "lon": -95.11235,
+    "display": "Alabama, Onalaska, Polk County, Texas, 77360, United States"
+  },
+  "search:Emory R. at Nemo @ 4 air mi WSW Wartburg, Morgan County, Tennessee:us": null,
+  "search:Morgan County, Tennessee:us": {
+    "lat": 36.1372409,
+    "lon": -84.629496,
+    "display": "Morgan County, East Tennessee, Tennessee, United States"
+  },
+  "search:Road Prong (trib. W Prong L. Pigeon R.) @ \u00bd mi above mouth, W. 7 air mi S Gatlinburg, (GSMNP), Seveir County, Tennessee:us": null,
+  "search:Seveir County, Tennessee:us": null,
+  "search:Tennessee:us": {
+    "lat": 35.7730076,
+    "lon": -86.2820081,
+    "display": "Tennessee, United States"
+  },
+  "search:Naked C. at NC 73 E. of Ellerbe, Richmond County, North Carolina:us": null,
+  "search:Richmond County, North Carolina:us": {
+    "lat": 35.0288383,
+    "lon": -79.7333261,
+    "display": "Richmond County, North Carolina, United States"
+  },
+  "search:MALLARD CREEK AT MALLARD CR ROAD, MUHLENBERG County, North Carolina:us": null,
+  "search:MUHLENBERG County, North Carolina:us": {
+    "lat": 36.084576,
+    "lon": -79.5241124,
+    "display": "Muhlenberg Court, Elon, Alamance County, North Carolina, United States"
+  },
+  "search:Little Tennessee R. W. side, Tellico I. C. mi S. Lenoir City, Lawson County, Tennessee:us": null,
+  "search:Lawson County, Tennessee:us": {
+    "lat": 35.9622856,
+    "lon": -83.9194931,
+    "display": "Lawson McGhee Library, 500, West Church Avenue, Knoxville Central Business District, Downtown Knoxville, Fort Sanders, Knoxville, Knox County, East Tennessee, Tennessee, 37902, United States"
+  },
+  "search:Swift CR at Co. Rd. 1126, Pitt County, North Carolina:us": null,
+  "search:Pitt County, North Carolina:us": {
+    "lat": 35.611481,
+    "lon": -77.3707461,
+    "display": "Pitt County, North Carolina, United States"
+  },
+  "search:SWIFT CR AT CO RD 1923, PITT County, North Carolina:us": null,
+  "search:PITT County, North Carolina:us": {
+    "lat": 35.611481,
+    "lon": -77.3707461,
+    "display": "Pitt County, North Carolina, United States"
+  },
+  "search:CREEPING SWAMP AT US43 43 ON CRAVEN/PITT LINE, CRAVEN/PITT County, North Carolina:us": null,
+  "search:CRAVEN/PITT County, North Carolina:us": null,
+  "search:CREEPING SWAMP AT NC 102, PITT/BEAUFORT County, North Carolina:us": null,
+  "search:PITT/BEAUFORT County, North Carolina:us": null,
+  "search:CLAYROOT SWAMP AT CO RD 1925, Pitt County, North Carolina:us": null,
+  "search:Neuse R. at Rt. 1002 S. La Grange, Lenoir County, North Carolina:us": null,
+  "search:Lenoir County, North Carolina:us": {
+    "lat": 35.2590371,
+    "lon": -77.6484879,
+    "display": "Lenoir County, North Carolina, United States"
+  },
+  "search:Bogue Sound - estuary on island side, Carteret County, North Carolina:us": null,
+  "search:Carteret County, North Carolina:us": {
+    "lat": 34.8496625,
+    "lon": -76.5931208,
+    "display": "Carteret County, North Carolina, United States"
+  },
+  "search:Big South Fork, Cumberland River at NORTH STATION CAMP, Scott County, Tennessee:us": null,
+  "search:Scott County, Tennessee:us": {
+    "lat": 36.4380433,
+    "lon": -84.5095507,
+    "display": "Scott County, East Tennessee, Tennessee, United States"
+  },
+  "search:Clinch R. at Ford 3.7 mi NE Tw3, Hawchey County, Tennessee:us": null,
+  "search:Hawchey County, Tennessee:us": null,
+  "search:N. FK PACOLET RIVER, 1/4 mi BELOW INTERSECTION OF US 76 & NC 108, POLK County, North Carolina:us": null,
+  "search:POLK County, North Carolina:us": {
+    "lat": 35.2779217,
+    "lon": -82.176176,
+    "display": "Polk County, North Carolina, United States"
+  },
+  "search:Clinch R.-(Norris Reservoir) at Cove Cr. embayment, Campbell Co., Tn., Campbell County, Tennessee:us": null,
+  "search:Campbell County, Tennessee:us": {
+    "lat": 36.3865389,
+    "lon": -84.1351617,
+    "display": "Campbell County, East Tennessee, Tennessee, United States"
+  },
+  "search:Conasauga R. - 1.3 mi NW Tennga between US 411 & Tn 74, Polk County, Tennessee:us": null,
+  "search:Polk County, Tennessee:us": {
+    "lat": 35.1269463,
+    "lon": -84.5303524,
+    "display": "Polk County, East Tennessee, Tennessee, United States"
+  },
+  "search:Ohio Key, Monroe County, Florida:us": {
+    "lat": 24.672441,
+    "lon": -81.2458515,
+    "display": "Ohio Key, Monroe County, Florida, United States"
+  },
+  "search:Tamiami Canal by US41 ca. 2 mi E. Ochopee, Collier County, Florida:us": null,
+  "search:Collier County, Florida:us": {
+    "lat": 26.087964,
+    "lon": -81.3794941,
+    "display": "Collier County, Florida, United States"
+  },
+  "search:Indian R. ca 2 mi S. Ft. Pierce Beach, St. Lucie County, Florida:us": null,
+  "search:St. Lucie County, Florida:us": {
+    "lat": 27.3900897,
+    "lon": -80.457904,
+    "display": "Saint Lucie County, Florida, United States"
+  },
+  "search:Little R. US 411 E Maryville, Blount County, Tennessee:us": {
+    "lat": 35.8521074,
+    "lon": -83.985856,
+    "display": "Little River Mobile Home Park, Alcoa, Blount County, East Tennessee, Tennessee, United States"
+  },
+  "search:No Business G. - US 25 W, Campbell County, Tennessee:us": null,
+  "search:Mississippi R. at Riverside Ranch Sub., Plaquemines County, Louisiana:us": null,
+  "search:Plaquemines County, Louisiana:us": null,
+  "search:Louisiana:us": {
+    "lat": 30.8703881,
+    "lon": -92.007126,
+    "display": "Louisiana, United States"
+  },
+  "search:Conasauga R. at Tn 74, Bradley County, Tennessee:us": null,
+  "search:Bradley County, Tennessee:us": {
+    "lat": 35.1694469,
+    "lon": -84.855938,
+    "display": "Bradley County, East Tennessee, Tennessee, United States"
+  },
+  "search:Trib. to Black Warrior R. at road 3.0 mi SE Rt. 11 & 43 bridge over river, Tuscaloosa County, Alabama:us": null,
+  "search:Tuscaloosa County, Alabama:us": {
+    "lat": 33.2668398,
+    "lon": -87.4862182,
+    "display": "Tuscaloosa County, Alabama, United States"
+  },
+  "search:Trib. - Black Warrior R. - 3.7 air mi SE US 11-73 bridge, Tuscaloosa County, Alabama:us": null,
+  "search:Red Bank 59.7 5.75 miles mi W Little Pigeon R., Sevier County, Alabama:us": null,
+  "search:Sevier County, Alabama:us": {
+    "lat": 35.8999405,
+    "lon": -83.7059063,
+    "display": "Alabama Street, Oak City, Sevier County, East Tennessee, Tennessee, United States"
+  },
+  "search:Beaverdam C. at MS 15 0.9 mi N Richton, Perry County, Mississippi:us": null,
+  "search:Perry County, Mississippi:us": {
+    "lat": 31.153317,
+    "lon": -88.9830577,
+    "display": "Perry County, Mississippi, United States"
+  },
+  "search:Archers CR AT CUMBERLAND FALLS RD 3.5 mi W KY 204 JCT Co.,, WHITLEY County, Kentucky:us": null,
+  "search:WHITLEY County, Kentucky:us": {
+    "lat": 36.7324324,
+    "lon": -84.1512134,
+    "display": "Whitley County, Kentucky, United States"
+  },
+  "search:Ocracoke Island - Silver Lake, Hyde? County, North Carolina:us": null,
+  "search:Hyde? County, North Carolina:us": {
+    "lat": 35.3935017,
+    "lon": -76.1253302,
+    "display": "Hyde County, North Carolina, United States"
+  },
+  "search:Mississippi R. - Columbus, Hickman County, Kentucky:us": null,
+  "search:Hickman County, Kentucky:us": {
+    "lat": 36.6903525,
+    "lon": -88.9587214,
+    "display": "Hickman County, Kentucky, United States"
+  },
+  "search:Trammel Fork at Ky 240 1 mi W Allen Springs, Allen Co., Ky., Allen County, Kentucky:us": null,
+  "search:Allen County, Kentucky:us": {
+    "lat": 36.7528961,
+    "lon": -86.1924103,
+    "display": "Allen County, Kentucky, United States"
+  },
+  "search:Coldwater Spring, 6.3 mi W US-78 Ala. 21 jct; 1/4 mi N US 78 on Rt 109, Calhoun County, Alabama:us": null,
+  "search:Calhoun County, Alabama:us": {
+    "lat": 33.7514505,
+    "lon": -85.8315666,
+    "display": "Calhoun County, Alabama, United States"
+  },
+  "search:Platte R., Benzie County, Michigan:us": {
+    "lat": 44.6557652,
+    "lon": -85.9628332,
+    "display": "Platte River, Benzie County, Michigan, United States"
+  },
+  "search:Cape Alava 3.3 mi. NW Lake Ozette, Clallam County, Washington:us": null,
+  "search:Clallam County, Washington:us": {
+    "lat": 47.9998383,
+    "lon": -123.7373472,
+    "display": "Clallam County, Washington, United States"
+  },
+  "search:Alexander Cr. 3 mi S St. Francisville at abandoned La.-Ark. RR trestle, West Feliciana Par., La., West Feliciana County, Louisiana:us": null,
+  "search:West Feliciana County, Louisiana:us": {
+    "lat": 30.9981851,
+    "lon": -90.8382233,
+    "display": "West Fork Amite River, East Feliciana Parish, Louisiana, United States"
+  },
+  "reverse:29.9750,-94.1067": {
+    "state": "Texas",
+    "county": "Jefferson County",
+    "display": "Jefferson County, Texas, United States"
+  },
+  "reverse:30.0704,-99.3615": {
+    "state": "Texas",
+    "county": "Kerr County",
+    "display": "Kerr County, Texas, United States"
+  },
+  "search:Washington:us": {
+    "lat": 38.8950368,
+    "lon": -77.0365427,
+    "display": "Washington, District of Columbia, United States"
+  },
+  "reverse:36.7899,-84.5968": {
+    "state": "Kentucky",
+    "county": "McCreary County",
+    "display": "McCreary County, Kentucky, United States"
+  },
+  "reverse:37.2583,-85.5822": {
+    "state": "Kentucky",
+    "county": "Green County",
+    "display": "Green County, Kentucky, United States"
+  },
+  "search:Big Cr. - Ky 61 3 mi NNW Greensburg, Green County, Kentucky:us": null,
+  "search:Green County, Kentucky:us": {
+    "lat": 37.2433976,
+    "lon": -85.5346302,
+    "display": "Green County, Kentucky, United States"
+  },
+  "reverse:37.2061,-85.0068": {
+    "state": "Kentucky",
+    "county": "Casey County",
+    "display": "Casey County, Kentucky, United States"
+  },
+  "search:Allen Cr. at US 127 7 mi SW Liberty, Casey Co., Ky., CASEY County, Kentucky:us": null,
+  "search:CASEY County, Kentucky:us": {
+    "lat": 37.2911032,
+    "lon": -84.9146294,
+    "display": "Casey County, Kentucky, United States"
+  },
+  "search:Trace Fork at Labascus by Rt 501 3.3 mi E US 127, Casey County, Kentucky:us": null,
+  "search:Casey County, Kentucky:us": {
+    "lat": 37.2911032,
+    "lon": -84.9146294,
+    "display": "Casey County, Kentucky, United States"
+  },
+  "reverse:14.2673,-170.6800": {
+    "state": "",
+    "county": "",
+    "display": ""
+  },
+  "search:Tutuila Island, S shore W of Pago Pago, Pago beach reef area, Am. Samoa County, American Samoa:as": null,
+  "search:Am. Samoa County, American Samoa:as": null,
+  "search:American Samoa:as": null,
+  "reverse:14.2349,-170.6840": {
+    "state": "",
+    "county": "",
+    "display": ""
+  },
+  "reverse:-14.3042,-170.7080": {
+    "state": "American Samoa",
+    "county": "Eastern District",
+    "display": "Nu\u02bbuuli, Itu\u02bbau County, Eastern District, American Samoa, United States"
+  },
+  "search:Tutuila I., 5 shore W of Pago Pago reef area at Alega, Am. Samoa County, American Samoa:as": null,
+  "reverse:-14.2700,-170.6800": {
+    "state": "American Samoa",
+    "county": "Eastern District",
+    "display": "Leloaloa, Ma\u02bbop\u016btasi County, Eastern District, American Samoa, United States"
+  },
+  "reverse:14.3333,-170.7080": {
+    "state": "",
+    "county": "",
+    "display": ""
+  },
+  "reverse:-14.3333,-170.6266": {
+    "state": "American Samoa",
+    "county": "Eastern District",
+    "display": "A\u02bbumi, Su\u02bba County, Eastern District, American Samoa, United States"
+  },
+  "reverse:14.2634,-170.6000": {
+    "state": "",
+    "county": "",
+    "display": ""
+  },
+  "reverse:-14.3580,-170.7780": {
+    "state": "American Samoa",
+    "county": "Western District",
+    "display": "Taputimu, Tualatai County, Western District, American Samoa, United States"
+  },
+  "reverse:-14.3393,-170.6600": {
+    "state": "American Samoa",
+    "county": "Eastern District",
+    "display": "Matu'u, Itu\u02bbau County, Eastern District, American Samoa, United States"
+  },
+  "reverse:-14.2760,-170.6700": {
+    "state": "American Samoa",
+    "county": "Eastern District",
+    "display": "\u02bbA\u016ba, Ma\u02bbop\u016btasi County, Eastern District, American Samoa, United States"
+  },
+  "reverse:14.2354,-170.5476": {
+    "state": "",
+    "county": "",
+    "display": ""
+  },
+  "reverse:-14.3333,-170.7050": {
+    "state": "American Samoa",
+    "county": "Western District",
+    "display": "Tafuna, Tualauta County, Western District, American Samoa, United States"
+  },
+  "reverse:-14.3500,-170.6666": {
+    "state": "American Samoa",
+    "county": "Eastern District",
+    "display": "Nu\u02bbuuli, Itu\u02bbau County, Eastern District, American Samoa, United States"
+  },
+  "reverse:-14.2800,-170.6000": {
+    "state": "American Samoa",
+    "county": "Eastern District",
+    "display": "\u0100l\u014dfau, Sa\u02bbole County, Eastern District, American Samoa, United States"
+  },
+  "reverse:14.2350,-170.6868": {
+    "state": "",
+    "county": "",
+    "display": ""
+  },
+  "search:Tutuila I, south shore, Pago Pago harbor in Pago Pago, Am. Samoa County, American Samoa:as": null,
+  "reverse:14.2633,-170.6800": {
+    "state": "",
+    "county": "",
+    "display": ""
+  },
+  "reverse:0.0000,-170.7790": {
+    "state": "",
+    "county": "",
+    "display": ""
+  },
+  "reverse:-14.2850,-170.7220": {
+    "state": "American Samoa",
+    "county": "Eastern District",
+    "display": "Fagasa, Itu\u02bbau County, Eastern District, American Samoa, United States"
+  },
+  "reverse:-14.2700,-170.6750": {
+    "state": "American Samoa",
+    "county": "Eastern District",
+    "display": "Leloaloa, Ma\u02bbop\u016btasi County, Eastern District, American Samoa, United States"
+  },
+  "reverse:-14.3380,-170.7080": {
+    "state": "American Samoa",
+    "county": "Western District",
+    "display": "Tafuna, Tualauta County, Western District, American Samoa, United States"
+  },
+  "reverse:-14.2806,-170.6750": {
+    "state": "American Samoa",
+    "county": "Eastern District",
+    "display": "Leloaloa, Ma\u02bbop\u016btasi County, Eastern District, American Samoa, United States"
+  },
+  "reverse:-14.3333,-170.7065": {
+    "state": "American Samoa",
+    "county": "Western District",
+    "display": "Tafuna, Tualauta County, Western District, American Samoa, United States"
+  },
+  "reverse:-14.3333,-170.7080": {
+    "state": "American Samoa",
+    "county": "Western District",
+    "display": "Tafuna, Tualauta County, Western District, American Samoa, United States"
+  },
+  "reverse:14.2370,-170.6800": {
+    "state": "",
+    "county": "",
+    "display": ""
+  },
+  "reverse:-14.2350,-170.6666": {
+    "state": "American Samoa",
+    "county": "Eastern District",
+    "display": "Vatia, Vaifanua County, Eastern District, American Samoa, United States"
+  },
+  "search:Spruce Lake (T61 R12 S18/19), St. Louis County, Minnesota:us": null,
+  "search:St. Louis County, Minnesota:us": {
+    "lat": 47.6201005,
+    "lon": -92.4363343,
+    "display": "Saint Louis County, Minnesota, United States"
+  },
+  "search:Goose Cr. - Rt. 1524 @ 4 mi E US 74, 0.7 mi S Mecklenburg Co. line, Union Co., N.C., Union County, North Carolina:us": null,
+  "search:Union County, North Carolina:us": {
+    "lat": 34.9795158,
+    "lon": -80.5128209,
+    "display": "Union County, North Carolina, United States"
+  },
+  "search:Stream - 0.5 mi N Pine Bluff on US 1, Moore Co., N.C., Moore County, North Carolina:us": null,
+  "search:Moore County, North Carolina:us": {
+    "lat": 35.3054614,
+    "lon": -79.4761236,
+    "display": "Moore County, North Carolina, United States"
+  },
+  "search:Lumber R. -by Wagram-Maxton Hy @ 5 mi SSE Wagram, Scotland Co., N.C., Hoke-Scotland County, North Carolina:us": null,
+  "search:Hoke-Scotland County, North Carolina:us": null,
+  "reverse:34.2594,-78.5138": {
+    "state": "North Carolina",
+    "county": "Columbus County",
+    "display": "Columbus County, North Carolina, United States"
+  },
+  "search:Lake Waccamaw - N shore, \u00bc mi W of public beach, Columbus Co., N.C., Columbus County, North Carolina:us": null,
+  "search:Lake Waccamaw - N shore at public beach, Columbus Co., N.C., Columbus County, North Carolina:us": null,
+  "search:South R. - US 701, @ 16 mi S Clinton, Sampson Co., N.C., Sampson County, North Carolina:us": null,
+  "search:Sampson County, North Carolina:us": {
+    "lat": 35.0078434,
+    "lon": -78.3609662,
+    "display": "Sampson County, North Carolina, United States"
+  },
+  "search:Eno R. - Rt 1401 (Cole Mill Rd) N of Durham, Durham Co., N.C., Durham County, North Carolina:us": null,
+  "search:Durham County, North Carolina:us": {
+    "lat": 36.0181316,
+    "lon": -78.8751582,
+    "display": "Durham County, North Carolina, United States"
+  },
+  "search:Coon Cr. - Rt 1609, @ 4 mi SE Oxford, Granville Co., N.C., Granville County, North Carolina:us": null,
+  "search:Granville County, North Carolina:us": {
+    "lat": 36.3210127,
+    "lon": -78.6593963,
+    "display": "Granville County, North Carolina, United States"
+  },
+  "reverse:36.1751,-78.4970": {
+    "state": "North Carolina",
+    "county": "Granville County",
+    "display": "Granville County, North Carolina, United States"
+  },
+  "search:Pinch Out Cr. - NC 66 @ 3 mi E NC 89 jct, Stokes Co., N.C., Stokes County, North Carolina:us": null,
+  "search:Stokes County, North Carolina:us": {
+    "lat": 36.4120995,
+    "lon": -80.2288089,
+    "display": "Stokes County, North Carolina, United States"
+  },
+  "search:Roaring R.-confluence W & Middle prongs, rt 1002-1745 jct., 13 air mi NNE Wilkesboro, Wilkes Co., N.C., Wilkes County, North Carolina:us": null,
+  "search:Wilkes County, North Carolina:us": {
+    "lat": 36.1998247,
+    "lon": -81.1341351,
+    "display": "Wilkes County, North Carolina, United States"
+  },
+  "search:New R. (N Fk) - off NC 88 just below Fig (town), Ashe Co., N.C., Ashe County, North Carolina:us": null,
+  "search:Ashe County, North Carolina:us": {
+    "lat": 36.4393554,
+    "lon": -81.5076569,
+    "display": "Ashe County, North Carolina, United States"
+  },
+  "reverse:44.2820,-68.0940": {
+    "state": "Maine",
+    "county": "Hancock County",
+    "display": "Winter Harbor, Hancock County, Maine, 04693, United States"
+  },
+  "reverse:36.6693,-89.5482": {
+    "state": "Missouri",
+    "county": "New Madrid County",
+    "display": "New Madrid County, Missouri, United States"
+  },
+  "search:Copper Cr. by Rt 627 3.0 rd mi E Rt 665 jct; 2.3 air mi NNW Gate City, Scott County, Virginia:us": null,
+  "search:Scott County, Virginia:us": {
+    "lat": 36.7117473,
+    "lon": -82.5893052,
+    "display": "Scott County, Virginia, United States"
+  },
+  "reverse:-170.6666,14.2350": {
+    "state": "",
+    "county": "",
+    "display": ""
+  },
+  "search:Tutuila Island (no further data), Am. Samoa County, American Samoa:as": null,
+  "search:Rocky R. tributary (** exact loc. unknown), Mecklenburg County, North Carolina:us": null,
+  "reverse:35.7850,-83.8829": {
+    "state": "Tennessee",
+    "county": "Blount County",
+    "display": "Blount County, East Tennessee, Tennessee, United States"
+  },
+  "reverse:34.9964,-84.7753": {
+    "state": "Tennessee",
+    "county": "Bradley County",
+    "display": "Bradley County, East Tennessee, Tennessee, United States"
+  },
+  "search:Conasauga R. - Tr. 74 S Cleveland, Bradley County, Tennessee:us": null,
+  "reverse:25.7620,-80.1590": {
+    "state": "Florida",
+    "county": "Miami-Dade County",
+    "display": "Miami, Miami-Dade County, Florida, United States"
+  },
+  "reverse:26.3274,-80.1284": {
+    "state": "Florida",
+    "county": "Broward County",
+    "display": "Deerfield Beach, Broward County, Florida, United States"
+  },
+  "search:Conasauga R. near Minnewauga Cr., Polk Co., Tn., Polk County, Tennessee:us": null,
+  "search:Nolichucky R. at Steele I. (RM 19.7), Greene County, Tennessee:us": null,
+  "search:Greene County, Tennessee:us": {
+    "lat": 36.1698443,
+    "lon": -82.8766356,
+    "display": "Greene County, East Tennessee, Tennessee, United States"
+  },
+  "search:Taylor Br. at Middle Settlements, Blount Co., Tn., Blount County, Tennessee:us": null,
+  "search:Blount County, Tennessee:us": {
+    "lat": 35.6719722,
+    "lon": -83.9314465,
+    "display": "Blount County, East Tennessee, Tennessee, United States"
+  },
+  "search:Catawba R. S Old Fort, McDowell County, North Carolina:us": {
+    "lat": 35.6185484,
+    "lon": -82.2067892,
+    "display": "Catawba River Road, Old Fort, McDowell County, North Carolina, 28762, United States"
+  },
+  "search:Laurel Cr. & Big Laurel Cr. S of Belva, Madison Co;, N.C., Madison County, North Carolina:us": null,
+  "search:Madison County, North Carolina:us": {
+    "lat": 35.8482034,
+    "lon": -82.6931063,
+    "display": "Madison County, North Carolina, United States"
+  },
+  "reverse:38.1808,-122.4407": {
+    "state": "California",
+    "county": "Sonoma County",
+    "display": "Sonoma County, California, United States"
+  },
+  "search:Carson R. by Cal. 89 just E Markleeville, Alpine Co., Cal., Alpine County, California:us": null,
+  "search:Alpine County, California:us": {
+    "lat": 38.5893934,
+    "lon": -119.8345013,
+    "display": "Alpine County, California, United States"
+  },
+  "search:Hot Cr. \u00bd mi below Fales Hot Springs, @ 2 mi E Cal. 108 jct by US 395, Mono Co., Cal., Mono County, California:us": null,
+  "search:Mono County, California:us": {
+    "lat": 37.9533927,
+    "lon": -118.9398758,
+    "display": "Mono County, California, United States"
+  },
+  "search:Hat Cr. \u00bc mi above Cal. 299 @ 10 mi W Fall R. Mills, Shasta County, California:us": null,
+  "search:Shasta County, California:us": {
+    "lat": 40.7965121,
+    "lon": -121.9979194,
+    "display": "Shasta County, California, United States"
+  },
+  "search:Twentymile Creek 7 air mi SW Adel, Lake Co., Ore., Lake County, Oregon:us": null,
+  "search:Lake County, Oregon:us": {
+    "lat": 42.7702847,
+    "lon": -120.4528326,
+    "display": "Lake County, Oregon, United States"
+  },
+  "search:Thomas Cr. @ 8 mi NW Lakeview, Lake Co., Ore., Lake County, Oregon:us": null,
+  "search:Sprague R. at FS Rt 5850 12 mi E Chiloquin, Klamath County, Oregon:us": null,
+  "search:Klamath County, Oregon:us": {
+    "lat": 42.6052565,
+    "lon": -121.739544,
+    "display": "Klamath County, Oregon, United States"
+  },
+  "search:Spencer Cr. @ 4 mi above confl. w/ Klamath R. @ 15 air mi W Klamath Falls, Klamath County, Oregon:us": null,
+  "search:Klamath R. (Big Bend Reservoir) & lower Spencer Cr., Klamath Co., Ore., Klamath County, Oregon:us": null,
+  "search:Yaquina Head @ 3 mi N Newport, Lincoln Co., Ore., Lincoln County, Oregon:us": null,
+  "search:Lincoln County, Oregon:us": {
+    "lat": 44.6201742,
+    "lon": -123.9276915,
+    "display": "Lincoln County, Oregon, United States"
+  },
+  "search:Marys R. S Philomath, Benton Co., Ore., Benton County, Oregon:us": null,
+  "search:Benton County, Oregon:us": {
+    "lat": 44.494937,
+    "lon": -123.4065679,
+    "display": "Benton County, Oregon, United States"
+  },
+  "search:Lookingglass Cr. at Ore. 42 0.4 mi E Tenmile Douglas Co., Ore., Douglas County, Oregon:us": null,
+  "search:Douglas County, Oregon:us": {
+    "lat": 43.1922115,
+    "lon": -123.1135963,
+    "display": "Douglas County, Oregon, United States"
+  },
+  "search:South Umpqua R. \u00bc mi below (W) I-5, Douglas Co., Ore., Douglas County, Oregon:us": null,
+  "search:Coast Fk. Willamette R. 2 mi E Creswell, Lane County, Oregon:us": null,
+  "search:Lane County, Oregon:us": {
+    "lat": 43.9314567,
+    "lon": -122.8575849,
+    "display": "Lane County, Oregon, United States"
+  },
+  "search:Willamette R. - E side Kiger I. off US 99W 2 mi S Corvallis, Benton Co., Ore., Benton County, Oregon:us": null,
+  "search:Lacamas Creek at Rt 506 @ 2 mi W I-5, Lewis Co., Wa., Lewis County, Washington:us": null,
+  "search:Lewis County, Washington:us": {
+    "lat": 46.589237,
+    "lon": -122.3843571,
+    "display": "Lewis County, Washington, United States"
+  },
+  "search:Ahtanum Cr. at S 16th Ave 3-4 mi W Yakima, Yakima Co., Wa., Yakima County, Washington:us": null,
+  "search:Yakima County, Washington:us": {
+    "lat": 46.4135961,
+    "lon": -120.730253,
+    "display": "Yakima County, Washington, United States"
+  },
+  "search:Trib. B Carbon R. @ 1 mi W Mt. Rainier N.P., Pierce County, Washington:us": null,
+  "search:Pierce County, Washington:us": {
+    "lat": 47.0022547,
+    "lon": -122.2117983,
+    "display": "Pierce County, Washington, United States"
+  },
+  "search:Chehalis R. & mouth Satsop R. 2 mi SSW Satsop, Grays Harbor County, Washington:us": null,
+  "search:Grays Harbor County, Washington:us": {
+    "lat": 47.1744169,
+    "lon": -123.8658829,
+    "display": "Grays Harbor County, Washington, United States"
+  },
+  "search:Salmon Creek @ 1 mi E I-5, @ 6 mi S Tumwater, Thurston Co., Wa., Thurston County, Washington:us": null,
+  "search:Thurston County, Washington:us": {
+    "lat": 46.9319983,
+    "lon": -122.8855155,
+    "display": "Thurston County, Washington, United States"
+  },
+  "search:Waddell Cr. 3 mi NW Littlerock Thurston Co., Wa., Thurston County, Washington:us": null,
+  "search:Tributary of Quinalt R. at US 101 2.6 mi S Neilton, Grays Harbor County, Washington:us": null,
+  "search:Beach N of Queets R., Jefferson County, Washington:us": null,
+  "search:Jefferson County, Washington:us": {
+    "lat": 47.7325289,
+    "lon": -123.6328565,
+    "display": "Jefferson County, Washington, United States"
+  },
+  "search:Strait Juan de Fuca E of Pillar Point, Clallam County, Washington:us": null,
+  "search:Puget Sound-Bainbridge I. at Manitou Beach, Kitsap Co., Wa., Kitsap County, Washington:us": null,
+  "search:Kitsap County, Washington:us": {
+    "lat": 47.594502,
+    "lon": -122.6474421,
+    "display": "Kitsap County, Washington, United States"
+  },
+  "search:Lake Washington - Sandy Pt. & Swamp C., King County, Washington:us": null,
+  "search:King County, Washington:us": {
+    "lat": 47.4873376,
+    "lon": -121.8622122,
+    "display": "King County, Washington, United States"
+  },
+  "search:Marsh Cr. (?) 0.2 mi S Rt 1470-592 592 jct 4 mi E Pine Knot, McCreary Co., Ky., McCreary County, Kentucky:us": null,
+  "search:McCreary County, Kentucky:us": {
+    "lat": 36.735774,
+    "lon": -84.4960095,
+    "display": "McCreary County, Kentucky, United States"
+  },
+  "reverse:35.0042,-84.6905": {
+    "state": "Tennessee",
+    "county": "Polk County",
+    "display": "Polk County, East Tennessee, Tennessee, United States"
+  },
+  "search:Bradley Creek estuarary at Wrightsville Ave., New Hanover Co., NC., New Hanover County, North Carolina:us": null,
+  "search:New Hanover County, North Carolina:us": {
+    "lat": 34.2751052,
+    "lon": -77.8818627,
+    "display": "New Hanover County, North Carolina, United States"
+  },
+  "reverse:8.0000,-77.0321": {
+    "state": "Choc\u00f3",
+    "county": "",
+    "display": "Ungu\u00eda, Dari\u00e9n, Choc\u00f3, RAP Pac\u00edfico, 278030, Colombia"
+  },
+  "reverse:35.5352,-84.0492": {
+    "state": "Tennessee",
+    "county": "Monroe County",
+    "display": "Monroe County, East Tennessee, Tennessee, United States"
+  },
+  "reverse:-24.2394,-84.0571": {
+    "state": "",
+    "county": "",
+    "display": ""
+  },
+  "reverse:35.1276,-83.9822": {
+    "state": "North Carolina",
+    "county": "Cherokee County",
+    "display": "Cherokee County, North Carolina, United States"
+  },
+  "search:Otter Cr. at FL 24 1.0 mi. SW of US 98-19 jct & Otter Creek (town), Levy County, Florida:us": null,
+  "search:Levy County, Florida:us": {
+    "lat": 29.3008632,
+    "lon": -82.7824592,
+    "display": "Levy County, Florida, United States"
+  },
+  "reverse:35.1650,-83.3287": {
+    "state": "North Carolina",
+    "county": "Macon County",
+    "display": "Macon County, North Carolina, United States"
+  },
+  "reverse:27.9168,-82.8279": {
+    "state": "Florida",
+    "county": "Pinellas County",
+    "display": "Belleair Bluffs, Pinellas County, Florida, United States"
+  },
+  "reverse:25.9604,-80.2093": {
+    "state": "Florida",
+    "county": "Miami-Dade County",
+    "display": "Miami Gardens, Miami-Dade County, Florida, United States"
+  },
+  "reverse:35.4630,-87.5347": {
+    "state": "Tennessee",
+    "county": "Lewis County",
+    "display": "Lewis County, Middle Tennessee, Tennessee, 38462, United States"
+  },
+  "reverse:35.4863,-86.3352": {
+    "state": "Tennessee",
+    "county": "Bedford County",
+    "display": "Bedford County, Middle Tennessee, Tennessee, United States"
+  },
+  "reverse:35.7856,-83.8829": {
+    "state": "Tennessee",
+    "county": "Blount County",
+    "display": "Blount County, East Tennessee, Tennessee, United States"
+  },
+  "reverse:35.2219,-83.3725": {
+    "state": "North Carolina",
+    "county": "Macon County",
+    "display": "Macon County, North Carolina, United States"
+  },
+  "reverse:10.3700,-98.7506": {
+    "state": "",
+    "county": "",
+    "display": ""
+  },
+  "reverse:35.8925,-82.8265": {
+    "state": "North Carolina",
+    "county": "Madison County",
+    "display": "Hot Springs, Madison County, North Carolina, United States"
+  },
+  "reverse:35.8105,-87.9375": {
+    "state": "Tennessee",
+    "county": "Perry County",
+    "display": "Perry County, Middle Tennessee, Tennessee, United States"
+  },
+  "reverse:36.4208,-86.8214": {
+    "state": "Tennessee",
+    "county": "Robertson County",
+    "display": "Robertson County, Middle Tennessee, Tennessee, United States"
+  },
+  "reverse:33.8137,-82.0358": {
+    "state": "South Carolina",
+    "county": "Edgefield County",
+    "display": "Edgefield County, South Carolina, United States"
+  },
+  "reverse:35.4327,-80.0140": {
+    "state": "North Carolina",
+    "county": "Montgomery County",
+    "display": "Montgomery County, North Carolina, United States"
+  },
+  "reverse:36.3082,-86.0489": {
+    "state": "Tennessee",
+    "county": "Smith County",
+    "display": "Smith County, Middle Tennessee, Tennessee, United States"
+  },
+  "reverse:33.5580,-92.6759": {
+    "state": "Arkansas",
+    "county": "Calhoun County",
+    "display": "Calhoun County, Arkansas, United States"
+  },
+  "reverse:35.8474,-91.6272": {
+    "state": "Arkansas",
+    "county": "Independence County",
+    "display": "Independence County, Arkansas, United States"
+  },
+  "reverse:35.9039,-91.6357": {
+    "state": "Arkansas",
+    "county": "Independence County",
+    "display": "Independence County, Arkansas, United States"
+  },
+  "reverse:35.5210,-79.6844": {
+    "state": "North Carolina",
+    "county": "Randolph County",
+    "display": "Randolph County, North Carolina, United States"
+  },
+  "reverse:35.3738,-79.8537": {
+    "state": "North Carolina",
+    "county": "Montgomery County",
+    "display": "Montgomery County, North Carolina, United States"
+  },
+  "reverse:35.3541,-79.6517": {
+    "state": "North Carolina",
+    "county": "Moore County",
+    "display": "Moore County, North Carolina, United States"
+  },
+  "reverse:31.2252,-90.5300": {
+    "state": "Mississippi",
+    "county": "Pike County",
+    "display": "Pike County, Mississippi, United States"
+  },
+  "reverse:37.3080,-91.4120": {
+    "state": "Missouri",
+    "county": "Shannon County",
+    "display": "Shannon County, Missouri, United States"
+  },
+  "reverse:35.3049,-85.3518": {
+    "state": "Tennessee",
+    "county": "Sequatchie County",
+    "display": "Sequatchie County, Middle Tennessee, Tennessee, 37327, United States"
+  },
+  "reverse:30.7168,-84.8244": {
+    "state": "Georgia",
+    "county": "Decatur County",
+    "display": "Decatur County, Georgia, United States"
+  },
+  "search:Apalachicola R. from just below Woodruff Dam to Mosquito Creek on W side of Chattahoochee, Gadsden - Jackson County, Florida:us": null,
+  "search:Gadsden - Jackson County, Florida:us": {
+    "lat": 30.6744572,
+    "lon": -84.8782156,
+    "display": "Gadsden Trail, Jackson County, Florida, United States"
+  },
+  "reverse:18.3166,-65.8886": {
+    "state": "Puerto Rico",
+    "county": "Can\u00f3vanas",
+    "display": "Can\u00f3vanas, Puerto Rico, United States"
+  },
+  "reverse:18.3470,-65.8240": {
+    "state": "Puerto Rico",
+    "county": "R\u00edo Grande",
+    "display": "R\u00edo Grande, Puerto Rico, United States"
+  },
+  "reverse:18.2763,-65.7166": {
+    "state": "Puerto Rico",
+    "county": "Fajardo",
+    "display": "Fajardo, Puerto Rico, United States"
+  },
+  "reverse:18.0499,-66.5545": {
+    "state": "Puerto Rico",
+    "county": "Ponce",
+    "display": "Ponce, Puerto Rico, 00730, United States"
+  },
+  "reverse:18.0247,-66.6409": {
+    "state": "Puerto Rico",
+    "county": "Ponce",
+    "display": "Ponce, Puerto Rico, 00730, United States"
+  },
+  "reverse:18.0536,-66.7085": {
+    "state": "Puerto Rico",
+    "county": "Pe\u00f1uelas",
+    "display": "Pe\u00f1uelas, Puerto Rico, United States"
+  },
+  "reverse:18.3862,-65.7163": {
+    "state": "Puerto Rico",
+    "county": "",
+    "display": "Puerto Rico, United States"
+  },
+  "reverse:18.1180,-67.0627": {
+    "state": "Puerto Rico",
+    "county": "San Germ\u00e1n",
+    "display": "San Germ\u00e1n, Puerto Rico, United States"
+  },
+  "reverse:18.2087,-67.1152": {
+    "state": "Puerto Rico",
+    "county": "Mayag\u00fcez",
+    "display": "Mayag\u00fcez, Puerto Rico, 00682, United States"
+  },
+  "reverse:18.2381,-67.6455": {
+    "state": "",
+    "county": "",
+    "display": ""
+  },
+  "reverse:18.3728,-66.9701": {
+    "state": "Puerto Rico",
+    "county": "San Sebasti\u00e1n",
+    "display": "San Sebasti\u00e1n, Puerto Rico, United States"
+  },
+  "reverse:17.9846,-65.9661": {
+    "state": "Puerto Rico",
+    "county": "Patillas",
+    "display": "Patillas, Puerto Rico, 00723, United States"
+  },
+  "reverse:18.4179,-66.6975": {
+    "state": "Puerto Rico",
+    "county": "Arecibo",
+    "display": "Arecibo, Puerto Rico, 00614, United States"
+  },
+  "reverse:35.5819,-82.4938": {
+    "state": "North Carolina",
+    "county": "Buncombe County",
+    "display": "Asheville, Buncombe County, North Carolina, United States"
+  },
+  "reverse:35.9188,-82.9780": {
+    "state": "Tennessee",
+    "county": "Cocke County",
+    "display": "Cocke County, East Tennessee, Tennessee, United States"
+  },
+  "search:Shut-in Cr., lower 125 m from just above RR crossing to mouth, by Lower Shut-in Rd., 3.0 air mi NW Hot Springs (SR 1303), Madison County, North Carolina:us": null,
+  "reverse:35.8932,-82.8274": {
+    "state": "North Carolina",
+    "county": "Madison County",
+    "display": "Hot Springs, Madison County, North Carolina, United States"
+  },
+  "reverse:35.9138,-82.8665": {
+    "state": "North Carolina",
+    "county": "Madison County",
+    "display": "Madison County, North Carolina, United States"
+  },
+  "reverse:38.9124,-77.3393": {
+    "state": "Virginia",
+    "county": "Fairfax County",
+    "display": "Reston, Fairfax County, Virginia, 20192, United States"
+  },
+  "reverse:35.6612,-83.7092": {
+    "state": "Tennessee",
+    "county": "Blount County",
+    "display": "Blount County, East Tennessee, Tennessee, United States"
+  },
+  "reverse:35.7497,-83.8371": {
+    "state": "Tennessee",
+    "county": "Blount County",
+    "display": "Blount County, East Tennessee, Tennessee, United States"
+  },
+  "reverse:35.7865,-83.8832": {
+    "state": "Tennessee",
+    "county": "Blount County",
+    "display": "Blount County, East Tennessee, Tennessee, United States"
+  },
+  "reverse:36.5362,-83.1509": {
+    "state": "Tennessee",
+    "county": "Hancock County",
+    "display": "Hancock County, East Tennessee, Tennessee, United States"
+  },
+  "reverse:38.8478,-77.3587": {
+    "state": "Virginia",
+    "county": "Fairfax County",
+    "display": "Reston, Fairfax County, Virginia, 20192, United States"
+  },
+  "reverse:38.3665,-77.3388": {
+    "state": "Virginia",
+    "county": "Stafford County",
+    "display": "Stafford County, Virginia, United States"
+  },
+  "search:Powell Cr lower tidal portion Kane Co. and Belmont Bay area of Potomac R. Woodbridge, Fairfax - Prince William County, Virginia:us": null,
+  "search:Fairfax - Prince William County, Virginia:us": {
+    "lat": 38.8406473,
+    "lon": -77.2611554,
+    "display": "Chabad of Northern Virginia, 3939, Prince William Drive, Doveville, Mantua, Fairfax County, Virginia, 22031, United States"
+  },
+  "search:Powells G., lower tidal reach E of CSX RR bridge, on ft ENE Dumfries, Prince William County, Virginia:us": null,
+  "search:Prince William County, Virginia:us": {
+    "lat": 38.7389846,
+    "lon": -77.5536743,
+    "display": "Prince William County, Virginia, United States"
+  },
+  "reverse:38.5510,-77.2755": {
+    "state": "Virginia",
+    "county": "Prince William County",
+    "display": "Prince William County, Virginia, United States"
+  },
+  "search:Backwater area of Appomattox R. (\"The Stump Field\") 9.4 - mi NW of Sutherland, Chesterfield County, Virginia:us": null,
+  "search:Chesterfield County, Virginia:us": {
+    "lat": 37.3859982,
+    "lon": -77.578509,
+    "display": "Chesterfield County, Virginia, United States"
+  },
+  "reverse:38.0154,-76.8148": {
+    "state": "Virginia",
+    "county": "Richmond County",
+    "display": "Richmond County, Virginia, United States"
+  },
+  "reverse:38.3408,-77.8577": {
+    "state": "Virginia",
+    "county": "Orange County",
+    "display": "Orange County, Virginia, United States"
   }
 }

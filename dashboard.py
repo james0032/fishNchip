@@ -23,7 +23,7 @@ from urllib.parse import urlparse
 
 PORT = 8050
 BASE_DIR = Path(__file__).parent
-INPUT = BASE_DIR / "sites_consensus.tsv"
+INPUT = BASE_DIR / "sites_deduce.tsv"
 REFINEMENTS_FILE = BASE_DIR / "refinements.json"
 
 MONTH_MAP = {
@@ -68,22 +68,45 @@ def load_sites():
         reader = csv.DictReader(f, delimiter="\t")
         rows = list(reader)
     for r in rows:
-        lat_s, lon_s = r.get("latitude", ""), r.get("longitude", "")
-        has_coords = bool(lat_s and lon_s)
+        # Original coordinates
+        lat_orig_s = r.get("latitude", "")
+        lon_orig_s = r.get("longitude", "")
         try:
-            lat = float(lat_s) if lat_s else None
-            lon = float(lon_s) if lon_s else None
+            lat_orig = float(lat_orig_s) if lat_orig_s else None
+            lon_orig = float(lon_orig_s) if lon_orig_s else None
         except ValueError:
-            lat = lon = None
-            has_coords = False
+            lat_orig = lon_orig = None
+
+        # Deduced coordinates (preferred for display)
+        lat_ded_s = r.get("latitude_deduced", "")
+        lon_ded_s = r.get("longitude_deduced", "")
+        try:
+            lat_ded = float(lat_ded_s) if lat_ded_s else None
+            lon_ded = float(lon_ded_s) if lon_ded_s else None
+        except ValueError:
+            lat_ded = lon_ded = None
+
+        # Use deduced coords if available, else original
+        lat = lat_ded if lat_ded is not None else lat_orig
+        lon = lon_ded if lon_ded is not None else lon_orig
+        has_coords = lat is not None and lon is not None
+
+        geocode_source = r.get("geocode_source", "")
+        geocode_confidence = r.get("geocode_confidence", "")
+        state_norm = r.get("state_normalized", r.get("state", ""))
+
         site = {
             "site_id": r.get("site_id", ""),
             "lat": lat,
             "lon": lon,
-            "has_coords": has_coords and lat is not None and lon is not None,
+            "lat_original": lat_orig,
+            "lon_original": lon_orig,
+            "has_coords": has_coords,
+            "geocode_source": geocode_source,
+            "geocode_confidence": geocode_confidence,
             "locality": r.get("locality", ""),
             "county": r.get("county", ""),
-            "state": r.get("state", ""),
+            "state": state_norm,
             "country": r.get("country", ""),
             "date_raw": r.get("date", ""),
             "date_iso": parse_date(r.get("date", "")),
@@ -136,6 +159,10 @@ canvas {{ width: 100% !important; }}
 .custom-pin {{ width: 24px; height: 36px; position: relative; }}
 .custom-pin .pin-head {{ width: 24px; height: 24px; background: #e94560; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); border: 2px solid #fff; box-shadow: 0 2px 5px rgba(0,0,0,0.4); }}
 .custom-pin .pin-dot {{ width: 8px; height: 8px; background: #fff; border-radius: 50%; position: absolute; top: 8px; left: 8px; }}
+#legend {{ position: absolute; bottom: 20px; right: 20px; background: rgba(22,33,62,0.92); border-radius: 8px; padding: 10px 14px; z-index: 1000; font-size: 12px; border: 1px solid #0f3460; }}
+#legend .legend-title {{ font-weight: 600; margin-bottom: 6px; color: #e0e0e0; }}
+#legend .legend-item {{ display: flex; align-items: center; gap: 8px; margin: 4px 0; }}
+#legend .legend-dot {{ width: 14px; height: 14px; border-radius: 50%; border: 2px solid #fff; flex-shrink: 0; }}
 .marker-cluster-small {{ background-color: rgba(233, 69, 96, 0.4) !important; }}
 .marker-cluster-small div {{ background-color: rgba(233, 69, 96, 0.7) !important; color: #fff !important; }}
 .marker-cluster-medium {{ background-color: rgba(15, 52, 96, 0.5) !important; }}
@@ -149,7 +176,15 @@ canvas {{ width: 100% !important; }}
   <h1>Fishnote Collection Sites</h1>
   <div class="stats" id="stats"></div>
 </div>
-<div id="map-container"><div id="map"></div></div>
+<div id="map-container">
+  <div id="map"></div>
+  <div id="legend">
+    <div class="legend-title">Geocode Confidence</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#e94560"></div> High</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#f0a500"></div> Medium</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#888888"></div> Low / None</div>
+  </div>
+</div>
 <div id="chart-container">
   <div id="controls">
     <label>From: <input type="date" id="date-from"></label>
@@ -180,7 +215,10 @@ function createPinIcon(color = '#e94560') {{
   }});
 }}
 
-const pinIcon = createPinIcon('#e94560');
+const CONFIDENCE_COLORS = {{ high: '#e94560', medium: '#f0a500', low: '#888888', none: '#888888', '': '#888888' }};
+const pinIcons = {{}};
+Object.entries(CONFIDENCE_COLORS).forEach(([k, c]) => {{ pinIcons[k] = createPinIcon(c); }});
+
 const clusterGroup = L.markerClusterGroup({{
   maxClusterRadius: 40, spiderfyOnMaxZoom: true, showCoverageOnHover: false, zoomToBoundsOnClick: true
 }});
@@ -190,12 +228,15 @@ const sitesWithCoords = SITES.filter(s => s.has_coords && s.lat !== null && s.lo
 const sitesWithDates = SITES.filter(s => s.date_iso);
 
 sitesWithCoords.forEach(site => {{
-  const marker = L.marker([site.lat, site.lon], {{ icon: pinIcon }});
-  // Tooltip on hover for quick preview
-  marker.bindTooltip(`<b>${{site.site_id}}</b><br>${{site.locality.substring(0, 60)}}...`, {{
-    direction: 'top', offset: [0, -36]
-  }});
-  // Click navigates to detail page
+  const conf = site.geocode_confidence || '';
+  const icon = pinIcons[conf] || pinIcons[''];
+  const marker = L.marker([site.lat, site.lon], {{ icon }});
+  const srcLabel = site.geocode_source ? site.geocode_source.replace(/_/g, ' ') : 'unknown';
+  const confLabel = conf || 'unknown';
+  marker.bindTooltip(
+    `<b>${{site.site_id}}</b><br>${{site.locality.substring(0, 60)}}...<br><span style="color:#aaa;font-size:11px">${{srcLabel}} &middot; ${{confLabel}}</span>`,
+    {{ direction: 'top', offset: [0, -36] }}
+  );
   marker.on('click', () => {{
     window.location.href = '/site/' + encodeURIComponent(site.site_id);
   }});
@@ -213,8 +254,9 @@ if (markers.length > 0) {{
 const totalSites = SITES.length;
 const mappedSites = sitesWithCoords.length;
 const datedSites = sitesWithDates.length;
+const deducedSites = SITES.filter(s => s.geocode_source && s.geocode_source !== 'original_validated' && s.geocode_source !== 'original_unvalidated' && s.has_coords).length;
 document.getElementById('stats').textContent =
-  `${{totalSites}} sites total | ${{mappedSites}} mapped | ${{datedSites}} with dates`;
+  `${{totalSites}} sites total | ${{mappedSites}} mapped (${{deducedSites}} geocoded) | ${{datedSites}} with dates`;
 
 function aggregateByMonth(sites) {{
   const counts = {{}};
@@ -265,7 +307,7 @@ function filterMarkers(fromDate, toDate) {{
     if (!iso) {{ clusterGroup.addLayer(m); count++; return; }}
     if ((!fromDate || iso >= fromDate) && (!toDate || iso <= toDate)) {{ clusterGroup.addLayer(m); count++; }}
   }});
-  document.getElementById('stats').textContent = `${{totalSites}} sites total | ${{count}} shown on map | ${{datedSites}} with dates`;
+  document.getElementById('stats').textContent = `${{totalSites}} sites total | ${{count}} shown on map (${{deducedSites}} geocoded) | ${{datedSites}} with dates`;
 }}
 
 function onChartZoom({{ chart }}) {{
@@ -302,14 +344,20 @@ def build_detail_html(site):
     sid = esc(site["site_id"])
     lat = site["lat"]
     lon = site["lon"]
+    lat_orig = site.get("lat_original")
+    lon_orig = site.get("lon_original")
     has_coords = site["has_coords"]
     locality = esc(site["locality"])
     county = esc(site["county"])
     state = esc(site["state"])
     country = esc(site["country"])
     date_raw = esc(site["date_raw"])
+    geocode_source = esc(site.get("geocode_source", ""))
+    geocode_confidence = esc(site.get("geocode_confidence", ""))
     lat_str = f"{lat:.4f}" if lat is not None else ""
     lon_str = f"{lon:.4f}" if lon is not None else ""
+    lat_orig_str = f"{lat_orig:.4f}" if lat_orig is not None else ""
+    lon_orig_str = f"{lon_orig:.4f}" if lon_orig is not None else ""
 
     map_div = ""
     map_script = ""
@@ -386,6 +434,10 @@ body {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; 
       <div class="field-row"><div class="field-label">Site ID</div><div class="field-value">{sid}</div></div>
       <div class="field-row"><div class="field-label">Latitude</div><div class="field-value">{lat_str}</div></div>
       <div class="field-row"><div class="field-label">Longitude</div><div class="field-value">{lon_str}</div></div>
+      <div class="field-row"><div class="field-label">Orig. Lat</div><div class="field-value">{lat_orig_str}</div></div>
+      <div class="field-row"><div class="field-label">Orig. Lon</div><div class="field-value">{lon_orig_str}</div></div>
+      <div class="field-row"><div class="field-label">Geocode Src</div><div class="field-value">{geocode_source}</div></div>
+      <div class="field-row"><div class="field-label">Confidence</div><div class="field-value">{geocode_confidence}</div></div>
       <div class="field-row"><div class="field-label">Locality</div><div class="field-value">{locality}</div></div>
       <div class="field-row"><div class="field-label">County</div><div class="field-value">{county}</div></div>
       <div class="field-row"><div class="field-label">State</div><div class="field-value">{state}</div></div>
